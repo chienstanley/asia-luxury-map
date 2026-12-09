@@ -576,7 +576,10 @@ var asiaLuxuryProperties = [
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys nestled in the Arashiyama foothills with private gardens",
-    "website": "https://www.aman.com/resorts/aman-kyoto"
+    "website": "https://www.aman.com/resorts/aman-kyoto",
+    "nameZh": "\u4eac\u90fd\u5b89\u7e35",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u96b1\u8eab\u65bc\u5d50\u5c71\u5c71\u9e93\u4e26\u64c1\u6709\u79c1\u4eba\u5ead\u5712"
   },
   {
     "id": 29,
@@ -597,7 +600,10 @@ var asiaLuxuryProperties = [
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys on the former Mitsui family residence site with restored machiya aesthetics and private gardens.",
-    "website": "https://www.hotelthemitsui.com/"
+    "website": "https://www.hotelthemitsui.com/",
+    "nameZh": "\u4eac\u90fd\u4e09\u4e95\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97\u53ca\u6c34\u7642\u4e2d\u5fc3",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\uff0c\u5750\u843d\u65bc\u4e09\u4e95\u5bb6\u65cf\u820a\u5b85\u539f\u5740\uff0c\u878d\u5408\u4fee\u5fa9\u753a\u5bb6\u7f8e\u5b78\u8207\u79c1\u4eba\u5ead\u5712\u3002"
   },
   {
     "id": 30,
@@ -620,7 +626,10 @@ var asiaLuxuryProperties = [
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys perched on a Higashiyama hillside with rooftop onsen and panoramic views of Yasaka Pagoda.",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk",
+    "nameZh": "\u4eac\u90fd\u67cf\u6085\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u5ea7\u843d\u65bc\u6771\u5c71\u5c71\u5761\uff0c\u8a2d\u6709\u5c4b\u9802\u6eab\u6cc9\u4e26\u53ef\u98fd\u89bd\u516b\u5742\u5854\u5168\u666f\u3002"
   },
   {
     "id": 31,
@@ -641,7 +650,10 @@ var asiaLuxuryProperties = [
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Hilton's LXR brand in Kyoto with forest-inspired design",
-    "website": "https://www.hilton.com/en/hotels/rokukl-roku-kyoto"
+    "website": "https://www.hilton.com/en/hotels/rokukl-roku-kyoto",
+    "nameZh": "\u4eac\u90fd ROKU \u9152\u5e97\uff08LXR \u9152\u5e97\u53ca\u5ea6\u5047\u6751\uff09",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u5e0c\u723e\u9813\u65d7\u4e0b LXR \u54c1\u724c\u4eac\u90fd\u64da\u9ede\uff0c\u4ee5\u68ee\u6797\u70ba\u9748\u611f\u6253\u9020\u5efa\u7bc9\u8a2d\u8a08"
   },
   {
     "id": 32,
@@ -663,7 +675,10 @@ var asiaLuxuryProperties = [
     "openYear": 2023,
     "privateOnsen": false,
     "highlight": "IHG's luxury wellness brand in Kyoto with sustainability-focused design",
-    "website": "https://www.sixsenses.com/kyoto"
+    "website": "https://www.sixsenses.com/kyoto",
+    "nameZh": "\u4eac\u90fd\u516d\u5584\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u6d32\u969b\u9152\u5e97\u96c6\u5718\u65d7\u4e0b\u4eac\u90fd\u5962\u83ef\u990a\u751f\u54c1\u724c\uff0c\u4e3b\u6253\u6c38\u7e8c\u74b0\u4fdd\u8a2d\u8a08\u7406\u5ff5"
   },
   {
     "id": 33,
@@ -686,7 +701,10 @@ var asiaLuxuryProperties = [
     "openYear": 2014,
     "privateOnsen": false,
     "highlight": "Kamo River-side property channeling Heian-era elegance with a rooftop terrace",
-    "website": "https://www.ritzcarlton.com/en/hotels/ukyrz-the-ritz-carlton-kyoto/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/ukyrz-the-ritz-carlton-kyoto/overview/",
+    "nameZh": "\u4eac\u90fd\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u5750\u843d\u65bc\u9d28\u5ddd\u7554\uff0c\u9ad4\u73fe\u5e73\u5b89\u6642\u4ee3\u512a\u96c5\u98a8\u97fb\u4e26\u8a2d\u6709\u5c4b\u9802\u9732\u53f0"
   },
   {
     "id": 34,
@@ -708,7 +726,10 @@ var asiaLuxuryProperties = [
     "openYear": 2017,
     "privateOnsen": false,
     "highlight": "Set within a 4",
-    "website": "https://www.fourseasons.com/kyoto"
+    "website": "https://www.fourseasons.com/kyoto",
+    "nameZh": "\u4eac\u90fd\u56db\u5b63\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u5750\u843d\u65bc\u4e00\u5ea74"
   },
   {
     "id": 35,
@@ -731,7 +752,10 @@ var asiaLuxuryProperties = [
     "openYear": 2011,
     "privateOnsen": false,
     "highlight": "Hillside retreat beside Kiyomizu-dera with bamboo forest setting",
-    "website": "https://www.banyantree.com/japan/kyoto"
+    "website": "https://www.banyantree.com/japan/kyoto",
+    "nameZh": "\u4eac\u90fd\u6771\u5c71\u6085\u6995\u838a",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u6bd7\u9130\u6e05\u6c34\u5bfa\u7684\u5c71\u5761\u975c\u8b10\u5ea6\u5047\u52dd\u5730\uff0c\u74b0\u7e5e\u65bc\u7fe0\u7da0\u7af9\u6797\u4e4b\u4e2d"
   },
   {
     "id": 36,
@@ -752,7 +776,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys on a quiet Gion lane near Yasaka Shrine with just 19 rooms",
-    "website": "https://www.theshinmonzen.com/"
+    "website": "https://www.theshinmonzen.com/",
+    "nameZh": "\u4eac\u90fd\u65b0\u9580\u524d\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u96b1\u8eab\u65bc\u516b\u5742\u795e\u793e\u65c1\u7684\u7947\u5712\u975c\u5df7\uff0c\u50c5\u8a2d 19 \u9593\u5ba2\u623f"
   },
   {
     "id": 37,
@@ -774,7 +801,10 @@ var asiaLuxuryProperties = [
     "openYear": 2012,
     "privateOnsen": true,
     "highlight": "Accessible only by private boat along the Hozu River in Arashiyama with riverside villas",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/",
+    "nameZh": "\u8679\u5915\u8afe\u96c5 \u4eac\u90fd",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u50c5\u80fd\u642d\u4e58\u79c1\u4eba\u904a\u8239\u6cbf\u5d50\u5c71\u4fdd\u6d25\u5ddd\u62b5\u9054\u7684\u6cb3\u7554\u5225\u5885\u5ea6\u5047\u6751"
   },
   {
     "id": 38,
@@ -796,7 +826,10 @@ var asiaLuxuryProperties = [
     "openYear": 2011,
     "privateOnsen": false,
     "highlight": "Riverside Luxury Collection resort in Arashiyama with private river-facing onsen baths",
-    "website": "https://www.marriott.com/hotels/travel/tyolc-suiran"
+    "website": "https://www.marriott.com/hotels/travel/tyolc-suiran",
+    "nameZh": "\u4eac\u90fd\u5d50\u5c71\u7fe0\u5d50\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u4f4d\u65bc\u5d50\u5c71\u6cb3\u7554\u7684\u8c6a\u83ef\u7cbe\u9078\u5ea6\u5047\u9152\u5e97\uff0c\u8a2d\u6709\u9762\u5411\u6eaa\u8c37\u7684\u79c1\u4eba\u6eab\u6cc9\u6d74\u6c60"
   },
   {
     "id": 39,
@@ -819,7 +852,10 @@ var asiaLuxuryProperties = [
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Creative boutique hotel in downtown Kyoto with rooftop bar",
-    "website": "https://www.acehotel.com/kyoto"
+    "website": "https://www.acehotel.com/kyoto",
+    "nameZh": "\u4eac\u90fd Ace \u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u4f4d\u65bc\u4eac\u90fd\u5e02\u4e2d\u5fc3\u7684\u5275\u610f\u7cbe\u54c1\u9152\u5e97\uff0c\u8a2d\u6709\u5c4b\u9802\u9152\u5427"
   },
   {
     "id": 40,
@@ -842,7 +878,10 @@ var asiaLuxuryProperties = [
     "openYear": 2021,
     "privateOnsen": false,
     "highlight": "Boutique hotel steps from Nijo Castle with design rooms inspired by Kyoto merchant houses and curated local art.",
-    "website": "https://www.garrya.com/en/destinations/kyoto"
+    "website": "https://www.garrya.com/en/destinations/kyoto",
+    "nameZh": "\u4eac\u90fd\u4e8c\u689d\u57ce\u6085\u67f3\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u8ddd\u96e2\u4e8c\u689d\u57ce\u50c5\u5e7e\u6b65\u4e4b\u9059\u7684\u7cbe\u54c1\u9152\u5e97\uff0c\u5ba2\u623f\u8a2d\u8a08\u9748\u611f\u6e90\u81ea\u4eac\u90fd\u753a\u5bb6\u4e26\u7cbe\u9078\u5728\u5730\u85dd\u8853\u54c1\u3002"
   },
   {
     "id": 42,
@@ -864,7 +903,10 @@ var asiaLuxuryProperties = [
     "openYear": 2020,
     "privateOnsen": true,
     "highlight": "Boutique luxury ryokan in central Kyoto with rooftop onsen city views",
-    "website": "https://sowaka.com/"
+    "website": "https://sowaka.com/",
+    "nameZh": "\u4eac\u90fd\u8607\u548c\u5361\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u4f4d\u65bc\u4eac\u90fd\u5e02\u4e2d\u5fc3\u7684\u5962\u83ef\u7cbe\u54c1\u65c5\u9928\uff0c\u8a2d\u6709\u53ef\u4fef\u77b0\u5e02\u666f\u7684\u5c4b\u9802\u6eab\u6cc9"
   },
   {
     "id": 44,
@@ -886,7 +928,10 @@ var asiaLuxuryProperties = [
     "openYear": 1990,
     "privateOnsen": false,
     "highlight": "Historic Kyoto hotel with refined Western-style rooms",
-    "website": "https://www.imperialhotel.co.jp/kyoto/"
+    "website": "https://www.imperialhotel.co.jp/kyoto/",
+    "nameZh": "\u4eac\u90fd\u5e1d\u570b\u98ef\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u6b77\u53f2\u60a0\u4e45\u7684\u4eac\u90fd\u540d\u9580\u9152\u5e97\uff0c\u63d0\u4f9b\u5178\u96c5\u7cbe\u7dfb\u7684\u897f\u5f0f\u5ba2\u623f"
   },
   {
     "id": 48,
@@ -4495,7 +4540,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Capella Kyoto \u2014 Michelin 2 Key hotel in Japan.",
-    "website": "https://capellahotels.com/jp/capella-kyoto"
+    "website": "https://capellahotels.com/jp/capella-kyoto",
+    "nameZh": "\u4eac\u90fd\u5609\u4f69\u6a02\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u4eac\u90fd\u5609\u4f69\u6a02\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e8c\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 234,
@@ -4516,7 +4564,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Yoan Nishitomiya \u2014 Michelin 2 Key hotel in Japan.",
-    "website": "https://www.kanamean.co.jp/"
+    "website": "https://www.kanamean.co.jp/",
+    "nameZh": "\u8981\u5eb5\u897f\u5bcc\u5bb6",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u8981\u5eb5\u897f\u5bcc\u5bb6 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e8c\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 235,
@@ -5146,7 +5197,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Kifune Ugenta \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.ugenta.co.jp/"
+    "website": "https://www.ugenta.co.jp/",
+    "nameZh": "\u8cb4\u8239\u53f3\u6e90\u592a",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u8cb4\u8239\u53f3\u6e90\u592a \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 266,
@@ -5167,7 +5221,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Genji Kyoto \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.genjikyoto.com/"
+    "website": "https://www.genjikyoto.com/",
+    "nameZh": "\u4eac\u90fd\u6e90\u6c0f\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u4eac\u90fd\u6e90\u6c0f\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 267,
@@ -5188,7 +5245,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "The Hotel Seiryu Kyoto Kiyomizu \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.princehotels.com/seiryu-kiyomizu/"
+    "website": "https://www.princehotels.com/seiryu-kiyomizu/",
+    "nameZh": "\u4eac\u90fd\u6e05\u6c34\u9752\u9f8d\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u4eac\u90fd\u6e05\u6c34\u9752\u9f8d\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 268,
@@ -5209,7 +5269,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Dusit Thani Kyoto \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.dusit.com/dusitthani-kyoto/"
+    "website": "https://www.dusit.com/dusitthani-kyoto/",
+    "nameZh": "\u4eac\u90fd\u90fd\u559c\u5929\u9e97\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u4eac\u90fd\u90fd\u559c\u5929\u9e97\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 269,
@@ -5230,7 +5293,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Hiiragiya \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.hiiragiya.co.jp/en/"
+    "website": "https://www.hiiragiya.co.jp/en/",
+    "nameZh": "\u67ca\u5bb6\u65c5\u9928",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u67ca\u5bb6\u65c5\u9928 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 270,
@@ -5251,7 +5317,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Fufu Kyoto \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.fufukyoto.jp/"
+    "website": "https://www.fufukyoto.jp/",
+    "nameZh": "\u99a5\u5e9c \u4eac\u90fd",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u99a5\u5e9c \u4eac\u90fd \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 271,
@@ -5272,7 +5341,10 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Hotel The Celestine Kyoto Gion \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.celestinehotels.jp/kyoto-gion/"
+    "website": "https://www.celestinehotels.jp/kyoto-gion/",
+    "nameZh": "\u4eac\u90fd\u7947\u5712\u585e\u840a\u65af\u5ef7\u9152\u5e97",
+    "cityZh": "\u4eac\u90fd",
+    "highlightZh": "\u4eac\u90fd\u7947\u5712\u585e\u840a\u65af\u5ef7\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
   },
   {
     "id": 273,

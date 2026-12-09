@@ -165,6 +165,51 @@ var i18n = {
 };
 
 function getT() { return i18n[LANG] || i18n['en']; }
+// ── Bilingual Property Helpers (EN / zh-TW) ──────────────
+var COUNTRY_ZH = {
+  'Japan': '\u65e5\u672c', 'Thailand': '\u6cf0\u570b', 'Singapore': '\u65b0\u52a0\u5761',
+  'South Korea': '\u97d3\u570b', 'Indonesia': '\u5370\u5c3c', 'Malaysia': '\u99ac\u4f86\u897f\u4e9e',
+  'Taiwan': '\u53f0\u7063', 'Vietnam': '\u8d8a\u5357', 'Philippines': '\u83f2\u5f8b\u8cd3',
+  'Cambodia': '\u67ec\u57d4\u5be8', 'Laos': '\u5bee\u570b', 'Bhutan': '\u4e0d\u4e39'
+};
+var REGION_ZH = {
+  'japan-tokyo': '\u6771\u4eac', 'japan-kyoto': '\u4eac\u90fd', 'japan-osaka': '\u5927\u962a',
+  'japan-hakone': '\u7bb1\u6839\u8207\u5bcc\u58eb\u5c71', 'japan-hokkaido': '\u5317\u6d77\u9053',
+  'japan-okinawa': '\u6c96\u7e69', 'japan-kyushu': '\u4e5d\u5dde', 'japan-other': '\u65e5\u672c\u5176\u4ed6',
+  'korea-seoul': '\u9996\u723e', 'korea-busan': '\u91dc\u5c71', 'korea-jeju': '\u6fdf\u5dde',
+  'korea-other': '\u97d3\u570b\u5176\u4ed6', 'singapore': '\u65b0\u52a0\u5761',
+  'thailand-bangkok': '\u66fc\u8c37', 'thailand-phuket': '\u666e\u5409\u5cf6',
+  'thailand-chiangmai': '\u6e05\u9081', 'thailand-samui': '\u8607\u6885\u5cf6',
+  'thailand-krabi': '\u7532\u7c73', 'thailand-phangnga': '\u6500\u7259\u7063',
+  'thailand-huahin': '\u83ef\u6b23', 'thailand-chiangrai': '\u6e05\u840a',
+  'thailand-other': '\u6cf0\u570b\u5176\u4ed6', 'indonesia-bali': '\u5cc7\u91cc\u5cf6',
+  'indonesia-jakarta': '\u96c5\u52a0\u9054', 'indonesia-jogja': '\u65e5\u60f9',
+  'indonesia-sumbawa': '\u677e\u5df4\u54c7\u5cf6', 'vietnam-hcmc': '\u80e1\u5fd7\u660e\u5e02',
+  'vietnam-hanoi': '\u6cb3\u5167', 'vietnam-danang': '\u5cf4\u6e2f', 'vietnam-hoian': '\u6703\u5b89',
+  'vietnam-ninavan': '\u5be7\u51e1\u7063', 'vietnam-condao': '\u5d11\u5d19\u5cf6',
+  'vietnam-baria': '\u5ddd\u5d11 / \u982d\u9813', 'malaysia-kuala-lumpur': '\u5409\u9686\u5761',
+  'malaysia-langkawi': '\u862d\u5361\u5a01', 'malaysia-penang': '\u6ab3\u57ce',
+  'malaysia-johor': '\u8fea\u6c99\u9b6f\u6d77\u5cb8', 'philippines-manila': '\u99ac\u5c3c\u62c9',
+  'philippines-cebu': '\u5bbf\u9727', 'philippines-elnido': '\u611b\u59ae\u5cf6',
+  'philippines-sipalay': '\u897f\u5e15\u840a', 'taipei': '\u53f0\u7063 / \u53f0\u5317',
+  'cambodia-phnompenh': '\u91d1\u908a', 'cambodia-siemreap': '\u66b9\u7c92',
+  'cambodia-krabey': '\u514b\u62c9\u8c9d\u5cf6', 'laos-luangprabang': '\u7405\u52c3\u62c9\u90a6',
+  'bhutan': '\u4e0d\u4e39'
+};
+function getPropName(p) {
+  if (LANG === 'zh-TW' && p.nameZh) {
+    var zh = p.nameZh.trim();
+    var en = (p.name || '').trim();
+    if (!en || zh.toLowerCase() === en.toLowerCase()) return zh;
+    if (zh.toLowerCase().indexOf(en.toLowerCase()) !== -1 || /\([A-Za-z0-9]/.test(zh)) return zh;
+    return zh + ' (' + en + ')';
+  }
+  return p.name;
+}
+function getPropCity(p) { return (LANG === 'zh-TW' && p.cityZh) ? p.cityZh : p.city; }
+function getPropCountry(p) { return (LANG === 'zh-TW' && (p.countryZh || COUNTRY_ZH[p.country])) ? (p.countryZh || COUNTRY_ZH[p.country]) : p.country; }
+function getPropHighlight(p) { return (LANG === 'zh-TW' && p.highlightZh) ? p.highlightZh : p.highlight; }
+
 
 function toggleLanguage() {
   LANG = LANG === 'en' ? 'zh-TW' : 'en';
@@ -191,7 +236,9 @@ var state = {
     program: new Set(),
     chain: new Set(),
     onsenOnly: false,
-    stayedOnly: false
+    stayedOnly: false,
+    travelMonth: 0,
+    primeMonthOnly: false
   },
   sectionOpen: {
     country: true,
@@ -284,7 +331,8 @@ if (styleSelectEl) {
 L.control.zoom({ position: 'topright' }).addTo(map);
 
 var markerClusterGroup = L.markerClusterGroup({
-  maxClusterRadius: 46,
+  maxClusterRadius: 58,
+  disableClusteringAtZoom: 13,
   spiderfyOnMaxZoom: true,
   showCoverageOnHover: false,
   iconCreateFunction: function(cluster) {
@@ -295,7 +343,7 @@ var markerClusterGroup = L.markerClusterGroup({
     return L.divIcon({
       html: '<div><span>' + count + '</span></div>',
       className: 'marker-cluster marker-cluster-' + size,
-      iconSize: L.point(38, 38)
+      iconSize: L.point(34, 34)
     });
   }
 });
@@ -394,6 +442,7 @@ var regionLabelMap = {
 };
 
 function formatRegionLabel(slug) {
+  if (LANG === 'zh-TW' && REGION_ZH[slug]) return REGION_ZH[slug];
   if (regionLabelMap[slug]) return regionLabelMap[slug];
   return slug.split('-').map(function(w) { return w.charAt(0).toUpperCase() + w.slice(1); }).join(' ');
 }
@@ -420,7 +469,7 @@ function getFilterSections() {
   var countryOrder = ['Japan','Thailand','Singapore','South Korea','Indonesia','Malaysia','Taiwan','Vietnam','Philippines','Cambodia','Laos','Bhutan'];
   var countryOpts = countryOrder
     .filter(function(c) { return countryCounts[c] > 0; })
-    .map(function(c) { return { value: c, label: c, count: countryCounts[c], color: '' }; });
+    .map(function(c) { return { value: c, label: (LANG === 'zh-TW' && COUNTRY_ZH[c]) ? COUNTRY_ZH[c] : c, count: countryCounts[c], color: '' }; });
 
   // Narrow Region options when Country filter is active
   var regionSlugs = Object.keys(regionCounts).filter(function(slug) {
@@ -453,9 +502,6 @@ function getFilterSections() {
       title: t.filterProgram,
       options: [
         { value: 'michelin-key', label: t.legendMichelin, count: progCounts['michelin-key'] || 0, color: 'gold' },
-        { value: 'michelin-3', label: t.quick3Keys, count: progCounts['michelin-3'] || 0, color: 'gold' },
-        { value: 'michelin-2', label: t.quick2Keys, count: progCounts['michelin-2'] || 0, color: 'gold' },
-        { value: 'michelin-1', label: t.quick1Key, count: progCounts['michelin-1'] || 0, color: 'gold' },
         { value: 'amex-fhr', label: 'Amex FHR', count: progCounts['amex-fhr'] || 0, color: 'navy' },
         { value: 'chase-edit', label: 'Chase The Edit', count: progCounts['chase-edit'] || 0, color: 'emerald' },
         { value: 'other-luxury', label: t.otherLuxury, count: progCounts['other-luxury'] || 0, color: 'slate' }
@@ -504,18 +550,23 @@ function createMarkerIcon(prop) {
     stayRing = '<circle cx="16" cy="14" r="12.5" stroke="#0A6C4D" stroke-width="2.6" fill="none"/>';
   }
 
-  var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="42" viewBox="0 0 32 42">' +
-    '<path d="M16 1C7.716 1 1 7.716 1 16c0 11.4 15 25 15 25s15-13.6 15-25C31 7.716 24.284 1 16 1z" fill="' + mc.color + '" stroke="rgba(255,255,255,.85)" stroke-width="1.4"/>' +
-    '<circle cx="16" cy="14" r="7.5" fill="rgba(255,255,255,.22)"/>' +
+  var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="31" viewBox="0 0 32 42">' +
+    '<path d="M16 1C7.716 1 1 7.716 1 16c0 11.4 15 25 15 25s15-13.6 15-25C31 7.716 24.284 1 16 1z" fill="' + mc.color + '" stroke="rgba(255,255,255,.9)" stroke-width="1.8"/>' +
+    '<circle cx="16" cy="14" r="7" fill="rgba(255,255,255,.22)"/>' +
     (innerText ? '<text x="16" y="18" text-anchor="middle" font-size="11" font-weight="700" font-family="Inter,sans-serif" fill="#fff">' + innerText + '</text>' : '') +
     stayRing + '</svg>';
 
+  if (state.filters.travelMonth > 0 && seasonalIndex[String(prop.id)]) {
+    var mRating = seasonalIndex[String(prop.id)].r[state.filters.travelMonth - 1];
+    if (mRating === 3) svg = svg.replace('<svg ', '<svg style="filter:drop-shadow(0 0 6px rgba(182,145,64,.95));" ');
+    else if (mRating <= 1) svg = svg.replace('<svg ', '<svg style="opacity:0.42;" ');
+  }
   return L.divIcon({
     html: svg,
     className: 'custom-marker',
-    iconSize: [32, 42],
-    iconAnchor: [16, 42],
-    popupAnchor: [0, -40]
+    iconSize: [24, 31],
+    iconAnchor: [12, 31],
+    popupAnchor: [0, -29]
   });
 }
 
@@ -563,8 +614,8 @@ function buildPopupHTML(prop) {
 
   return '<div class="popup-content">' +
     '<div class="popup-accent" style="background:' + mc.color + '"></div>' +
-    '<h3>' + prop.name + '</h3>' +
-    '<div class="popup-city">' + prop.city + ', ' + prop.country + ' \u00B7 ' + getTypeLabel(prop.type) + '</div>' +
+    '<h3>' + getPropName(prop) + '</h3>' +
+    '<div class="popup-city">' + getPropCity(prop) + ', ' + getPropCountry(prop) + ' \u00B7 ' + getTypeLabel(prop.type) + '</div>' +
     '<div class="popup-badges">' +
     allBadges.map(function(b) { return '<span class="program-badge ' + b.cls + '" style="padding:2px 8px;font-size:10px;">' + b.text + '</span>'; }).join('') +
     '</div>' +
@@ -659,6 +710,10 @@ function matchesFilter(prop) {
   if (f.type.size > 0 && !f.type.has(prop.type)) return false;
   if (f.onsenOnly && !prop.privateOnsen) return false;
   if (f.stayedOnly && !state.stays[prop.id]) return false;
+  if (f.primeMonthOnly && f.travelMonth > 0) {
+    var sEntry = seasonalIndex[String(prop.id)];
+    if (!sEntry || sEntry.r[f.travelMonth - 1] !== 3) return false;
+  }
 
   if (f.program.size > 0) {
     var programMatch = false;
@@ -685,7 +740,7 @@ function matchesFilter(prop) {
   if (state.searchQuery) {
     var q = state.searchQuery.toLowerCase().trim();
     if (q) {
-      var searchable = (prop.name + ' ' + prop.city + ' ' + prop.country + ' ' + prop.region + ' ' + prop.type + ' ' + prop.highlight).toLowerCase();
+      var searchable = (prop.name + ' ' + (prop.nameZh || '') + ' ' + prop.city + ' ' + (prop.cityZh || '') + ' ' + prop.country + ' ' + (COUNTRY_ZH[prop.country] || '') + ' ' + prop.region + ' ' + prop.type + ' ' + prop.highlight + ' ' + (prop.highlightZh || '')).toLowerCase();
       if (searchable.indexOf(q) === -1) {
         var aliases = searchAliases[prop.region] || [];
         var aliasMatch = aliases.some(function(a) { return a.toLowerCase().indexOf(q) !== -1; });
@@ -732,7 +787,10 @@ function updateQuickPills() {
   document.querySelectorAll('.quick-pill').forEach(function(pill) {
     var q = pill.dataset.quick;
     var active = false;
-    if (q === 'onsen') active = state.filters.onsenOnly;
+    if (q === 'prime-month') {
+      active = state.filters.primeMonthOnly;
+      pill.style.display = state.filters.travelMonth > 0 ? 'inline-flex' : 'none';
+    } else if (q === 'onsen') active = state.filters.onsenOnly;
     else if (q === 'stayed') active = state.filters.stayedOnly;
     else active = state.filters.program.has(q);
     pill.classList.toggle('active', active);
@@ -743,7 +801,9 @@ document.getElementById('quick-filters').addEventListener('click', function(e) {
   var pill = e.target.closest('.quick-pill');
   if (!pill) return;
   var q = pill.dataset.quick;
-  if (q === 'onsen') {
+  if (q === 'prime-month') {
+    state.filters.primeMonthOnly = !state.filters.primeMonthOnly;
+  } else if (q === 'onsen') {
     state.filters.onsenOnly = !state.filters.onsenOnly;
   } else if (q === 'stayed') {
     state.filters.stayedOnly = !state.filters.stayedOnly;
@@ -840,9 +900,7 @@ function applyLanguage() {
   legendSpans.forEach(function(el, i) { if (legendLabels[i]) el.textContent = legendLabels[i]; });
 
   var quickMap = {
-    'michelin-3': t.quick3Keys,
-    'michelin-2': t.quick2Keys,
-    'michelin-1': t.quick1Key,
+    'michelin-key': (LANG === 'zh-TW' ? '\u7c73\u5176\u6797\u9470\u5319' : 'Key'),
     'amex-fhr': t.quickFHR,
     'chase-edit': t.quickEdit,
     'onsen': t.quickOnsen,
@@ -929,7 +987,9 @@ document.addEventListener('keydown', function(e) {
 //  RESET & FIT ALL
 // ═══════════════════════════════════════════════════════════
 document.getElementById('reset-btn').addEventListener('click', function() {
-  state.filters = { country: new Set(), region: new Set(), type: new Set(), program: new Set(), chain: new Set(), onsenOnly: false, stayedOnly: false };
+  state.filters = { country: new Set(), region: new Set(), type: new Set(), program: new Set(), chain: new Set(), onsenOnly: false, stayedOnly: false, travelMonth: 0, primeMonthOnly: false };
+  var ms = document.getElementById('month-select'); if (ms) ms.value = '0';
+  var mp = document.getElementById('month-select-pill'); if (mp) mp.classList.remove('active');
   state.searchQuery = '';
   searchInput.value = '';
   searchClear.classList.remove('visible');
@@ -938,7 +998,46 @@ document.getElementById('reset-btn').addEventListener('click', function() {
   map.setView([16.0, 114.0], 4);
 });
 
-document.getElementById('fit-all-btn').addEventListener('click', function() {
+function fitMatchedBounds() {
+  var bounds = [];
+  asiaLuxuryProperties.forEach(function(prop) { if (matchesFilter(prop)) bounds.push([prop.lat, prop.lng]); });
+  if (bounds.length > 0) map.flyToBounds(L.latLngBounds(bounds), { padding: [50, 50], maxZoom: 11, duration: 0.7 });
+  else map.setView([16.0, 114.0], 4);
+}
+var fitCtrl = L.control({ position: 'topright' });
+fitCtrl.onAdd = function() {
+  var div = L.DomUtil.create('div', 'leaflet-bar leaflet-control');
+  div.innerHTML = '<a href="#" class="leaflet-fit-btn" title="Fit / Reset View"><i class="fas fa-expand-arrows-alt"></i></a>';
+  div.querySelector('a').addEventListener('click', function(e) { e.preventDefault(); fitMatchedBounds(); });
+  return div;
+};
+fitCtrl.addTo(map);
+
+var inlineClear = document.getElementById('inline-clear-btn');
+if (inlineClear) {
+  inlineClear.addEventListener('click', function() { document.getElementById('reset-btn').click(); });
+}
+
+var _origUpdateFilterBar = updateFilterBar;
+updateFilterBar = function() {
+  _origUpdateFilterBar();
+  var cnt = 0;
+  ['country', 'region', 'type', 'program', 'chain'].forEach(function(k) { cnt += state.filters[k].size; });
+  if (state.filters.onsenOnly) cnt++;
+  if (state.filters.stayedOnly) cnt++;
+  if (state.filters.primeMonthOnly) cnt++;
+  if (state.filters.travelMonth > 0) cnt++;
+  if (state.searchQuery.trim()) cnt++;
+  var btn = document.getElementById('inline-clear-btn');
+  if (btn) {
+    btn.style.display = cnt > 0 ? 'inline-flex' : 'none';
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = (LANG === 'zh-TW' ? '\u6e05\u9664' : 'Clear') + ' (' + cnt + ')';
+  }
+};
+
+var fitOldEl = document.getElementById('fit-all-btn');
+if (fitOldEl) fitOldEl.addEventListener('click', function() {
   var bounds = [];
   asiaLuxuryProperties.forEach(function(prop) {
     if (matchesFilter(prop)) bounds.push([prop.lat, prop.lng]);
@@ -963,8 +1062,8 @@ function openDetail(id, skipFly) {
   var heroEl = document.querySelector('.detail-hero');
   heroEl.className = 'detail-hero ' + (prop.michelinKeys > 0 ? 'michelin' : prop.type);
 
-  document.getElementById('detail-name').textContent = prop.name;
-  document.getElementById('detail-location').querySelector('span').textContent = prop.city + ', ' + prop.country;
+  document.getElementById('detail-name').textContent = getPropName(prop);
+  document.getElementById('detail-location').querySelector('span').textContent = getPropCity(prop) + ', ' + getPropCountry(prop);
 
   var typeBadge = document.getElementById('detail-type');
   typeBadge.textContent = getTypeLabel(prop.type);
@@ -977,7 +1076,7 @@ function openDetail(id, skipFly) {
     return '<span class="program-badge ' + b.cls + '">' + b.text + '</span>';
   }).join('');
 
-  document.getElementById('detail-highlight').textContent = prop.highlight;
+  document.getElementById('detail-highlight').textContent = getPropHighlight(prop);
 
   var metaContainer = document.getElementById('detail-meta');
   var metaHTML = '';
@@ -1005,6 +1104,7 @@ function openDetail(id, skipFly) {
   var gmapsBtn = document.getElementById('detail-gmaps');
   gmapsBtn.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(prop.name + ' ' + prop.city + ' ' + prop.country) + '&center=' + prop.lat + ',' + prop.lng;
 
+  renderDetailSeasonal(prop);
   updateSaveButton(prop.id);
   updateStaySection(prop.id);
 
@@ -1097,7 +1197,7 @@ function renderShortlist() {
     var mc = getMarkerColor(prop);
     return '<div class="shortlist-item" onclick="openDetail(' + prop.id + ')">' +
       '<div class="sl-pin" style="background:' + mc.color + '"></div>' +
-      '<div class="sl-info"><div class="sl-name">' + prop.name + '</div><div class="sl-city">' + prop.city + ', ' + prop.country + ' \u00B7 ' + getTypeLabel(prop.type) + '</div></div>' +
+      '<div class="sl-info"><div class="sl-name">' + getPropName(prop) + '</div><div class="sl-city">' + getPropCity(prop) + ', ' + getPropCountry(prop) + ' \u00B7 ' + getTypeLabel(prop.type) + '</div></div>' +
       '<button class="sl-remove" onclick="event.stopPropagation(); removeFromShortlist(' + prop.id + ')" title="Remove"><i class="fas fa-times"></i></button></div>';
   }).join('');
 
@@ -1248,7 +1348,7 @@ function renderStays() {
     }
     return '<div class="shortlist-item" onclick="openDetail(' + prop.id + ')">' +
       '<div class="sl-pin" style="background:' + mc.color + '"></div>' +
-      '<div class="sl-info"><div class="sl-name">' + prop.name + '</div><div class="sl-city">' + prop.city + ', ' + prop.country + '</div>' +
+      '<div class="sl-info"><div class="sl-name">' + getPropName(prop) + '</div><div class="sl-city">' + getPropCity(prop) + ', ' + getPropCountry(prop) + '</div>' +
       '<div style="margin-top:4px;display:flex;align-items:center;gap:6px;">' + starsHTML +
       '<span style="font-size:10.5px;color:#888E99;">' + stay.rating + '/5' + (stay.date ? ' \u00B7 ' + stay.date : '') + '</span></div></div>' +
       '<button class="sl-remove" onclick="event.stopPropagation(); removeStay(' + prop.id + ')" title="Remove"><i class="fas fa-times"></i></button></div>';
@@ -1448,6 +1548,14 @@ function renderListOverlay() {
       ? '<span class="list-card-onsen"><i class="fas fa-hot-tub"></i> ' + t.privateOnsen + '</span>'
       : '';
 
+    var seasonBadge = '';
+    if (state.filters.travelMonth > 0 && seasonalIndex[String(prop.id)]) {
+      var sInf = seasonalIndex[String(prop.id)];
+      var sr = sInf.r[state.filters.travelMonth - 1];
+      var mLbl = getMonthShort(state.filters.travelMonth);
+      var rText = sr === 3 ? getT().primeLabel : sr === 2 ? getT().shoulderLabel : sr === 0 ? getT().closedLabel : getT().avoidLabel;
+      seasonBadge = '<span class="list-card-season r' + sr + '">' + mLbl + ' \u00B7 ' + (sr > 0 ? sr + '/3 ' : '') + rText + '</span>';
+    }
     var stayBadge = '';
     if (stay) {
       var starsHTML = '';
@@ -1460,11 +1568,11 @@ function renderListOverlay() {
     return '<div class="list-card" onclick="openDetail(' + prop.id + '); closeListView();">' +
       '<div class="list-card-pin" style="background:' + mc.color + '"></div>' +
       '<div class="list-card-info">' +
-      '<div class="list-card-name">' + prop.name + '</div>' +
-      '<div class="list-card-location"><i class="fas fa-map-marker-alt"></i> ' + prop.city + ', ' + prop.country + ' \u00B7 ' + getTypeLabel(prop.type) + '</div>' +
+      '<div class="list-card-name">' + getPropName(prop) + '</div>' +
+      '<div class="list-card-location"><i class="fas fa-map-marker-alt"></i> ' + getPropCity(prop) + ', ' + getPropCountry(prop) + ' \u00B7 ' + getTypeLabel(prop.type) + '</div>' +
       '<div class="list-card-badges">' + allBadges.map(function(b) { return '<span class="list-card-badge ' + b.cls + '">' + b.text + '</span>'; }).join('') + '</div>' +
-      ((yearBadge || onsenBadge || stayBadge) ? '<div class="list-card-meta">' + yearBadge + onsenBadge + stayBadge + '</div>' : '') +
-      '<div class="list-card-highlight">' + prop.highlight + '</div></div>' +
+      ((yearBadge || onsenBadge || stayBadge || seasonBadge) ? '<div class="list-card-meta">' + seasonBadge + yearBadge + onsenBadge + stayBadge + '</div>' : '') +
+      '<div class="list-card-highlight">' + getPropHighlight(prop) + '</div></div>' +
       '<button class="list-card-heart ' + (isSaved ? 'saved' : '') + '" onclick="event.stopPropagation(); toggleShortlistFromList(' + prop.id + ')" title="' + (isSaved ? t.saved : t.saveToTrip) + '"><i class="' + (isSaved ? 'fas' : 'far') + ' fa-heart"></i></button></div>';
   }).join('');
 
@@ -1506,3 +1614,223 @@ renderShortlist();
 updateShortlistCount();
 renderStays();
 updateStaysCount();
+
+// ═══════════════════════════════════════════════════════════
+//  V1.2 SEASONAL CULTURAL GUIDE & TRAVEL MONTH MODULE
+// ═══════════════════════════════════════════════════════════
+var seasonalIndex = {};
+var seasonalCache = {};
+
+Object.assign(i18n['en'], {
+  anyMonth: 'Any Month',
+  seasonalGuideTitle: 'Seasonal & Cultural Guide',
+  primeLabel: 'Prime',
+  shoulderLabel: 'Good / Shoulder',
+  avoidLabel: 'Low Season',
+  closedLabel: 'Closed',
+  crowdsLow: 'Low Crowds',
+  crowdsMod: 'Moderate Crowds',
+  crowdsHigh: 'High Crowds',
+  crowdsPeak: 'Peak Crowds',
+  rainLow: 'Low Rain',
+  rainMod: 'Mod. Rain',
+  rainHigh: 'High Rain',
+  upcomingEvents: 'Upcoming Dated Events',
+  topExperiences: 'Top Cultural Experiences',
+  insiderTipLabel: 'Insider Tip:',
+  scopeOnProperty: 'On-Property',
+  scopeConcierge: 'Concierge Access',
+  scopeNearby: 'Nearby Cultural',
+  prime3Only: '3\u2605 Prime',
+  loadingGuide: 'Loading seasonal guide...'
+});
+
+Object.assign(i18n['zh-TW'], {
+  anyMonth: '\u4efb\u4f55\u6708\u4efd',
+  seasonalGuideTitle: '\u5b63\u7bc0\u8207\u6df1\u5ea6\u6587\u5316\u6307\u5357',
+  primeLabel: '\u6700\u4f73\u5b63\u7bc0',
+  shoulderLabel: '\u5e73\u5b63\u4f73\u9078',
+  avoidLabel: '\u5b63\u7bc0\u8f03\u5f31',
+  closedLabel: '\u4f11\u9928',
+  crowdsLow: '\u4eba\u6f6e\u5c11',
+  crowdsMod: '\u4eba\u6f6e\u9069\u4e2d',
+  crowdsHigh: '\u4eba\u6f6e\u8f03\u591a',
+  crowdsPeak: '\u65fa\u5b63\u5c16\u5cf0',
+  rainLow: '\u5c11\u96e8',
+  rainMod: '\u9069\u4e2d\u964d\u96e8',
+  rainHigh: '\u591a\u96e8',
+  upcomingEvents: '\u8fd1\u671f\u9650\u5b9a\u6d3b\u52d5',
+  topExperiences: '\u7cbe\u9078\u6587\u5316\u9ad4\u9a57',
+  insiderTipLabel: '\u884c\u5bb6\u5efa\u8b70\uff1a',
+  scopeOnProperty: '\u9928\u5167\u9ad4\u9a57',
+  scopeConcierge: '\u79ae\u8cd3\u79c1\u623f',
+  scopeNearby: '\u5468\u908a\u6587\u5316',
+  prime3Only: '3\u2605 \u6700\u4f73',
+  loadingGuide: '\u8f09\u5165\u5b63\u7bc0\u6307\u5357\u4e2d...'
+});
+
+var MONTH_SHORT_EN = ['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var MONTH_SHORT_ZH = ['','1\u6708','2\u6708','3\u6708','4\u6708','5\u6708','6\u6708','7\u6708','8\u6708','9\u6708','10\u6708','11\u6708','12\u6708'];
+function getMonthShort(m) { return LANG === 'zh-TW' ? MONTH_SHORT_ZH[m] : MONTH_SHORT_EN[m]; }
+
+function syncSeasonalLang() {
+  var t = getT();
+  var ms = document.getElementById('month-select');
+  if (ms) {
+    var prev = ms.value || '0';
+    var opts = '<option value="0">' + t.anyMonth + '</option>';
+    for (var m = 1; m <= 12; m++) opts += '<option value="' + m + '">' + getMonthShort(m) + '</option>';
+    ms.innerHTML = opts;
+    ms.value = prev;
+  }
+  var pp = document.getElementById('prime-month-pill');
+  if (pp && pp.querySelector('span')) pp.querySelector('span').textContent = t.prime3Only;
+  if (state.currentProperty && document.getElementById('detail-panel').classList.contains('open')) {
+    renderDetailSeasonal(state.currentProperty);
+  }
+}
+
+var _origApplyLanguage = applyLanguage;
+applyLanguage = function() {
+  _origApplyLanguage();
+  syncSeasonalLang();
+};
+
+var _origToggleLanguage = toggleLanguage;
+toggleLanguage = function() {
+  _origToggleLanguage();
+  syncSeasonalLang();
+};
+
+var monthSel = document.getElementById('month-select');
+if (monthSel) {
+  monthSel.addEventListener('change', function(e) {
+    var val = parseInt(e.target.value, 10) || 0;
+    state.filters.travelMonth = val;
+    if (val === 0) state.filters.primeMonthOnly = false;
+    var pill = document.getElementById('month-select-pill');
+    if (pill) pill.classList.toggle('active', val > 0);
+    updateMapMarkers();
+    applyFilters(false);
+  });
+}
+
+function renderDetailSeasonal(prop, selectedMonth) {
+  var box = document.getElementById('detail-seasonal');
+  if (!box) return;
+  var idx = seasonalIndex[String(prop.id)];
+  if (!idx) {
+    box.style.display = 'none';
+    box.innerHTML = '';
+    return;
+  }
+  box.style.display = 'block';
+  var t = getT();
+
+  var activeM = selectedMonth || (state.filters.travelMonth > 0 ? state.filters.travelMonth : (idx.best && idx.best[0]) || (new Date().getMonth() + 1));
+
+  function draw(guide) {
+    var stripHTML = '';
+    for (var m = 1; m <= 12; m++) {
+      var r = idx.r[m - 1];
+      var st = idx.s ? idx.s[m - 1] : 'o';
+      var cls = st === 'c' ? 'r0' : ('r' + r);
+      var sel = m === activeM ? ' selected' : '';
+      var scoreLbl = st === 'c' ? '\u00D7' : (r === 3 ? '\u26053' : String(r));
+      stripHTML += '<button class="month-cell ' + cls + sel + '" data-m="' + m + '"><span class="m-abbr">' + getMonthShort(m) + '</span><span class="m-score">' + scoreLbl + '</span></button>';
+    }
+
+    var bodyHTML = '';
+    if (!guide) {
+      bodyHTML = '<div style="font-size:12px;color:var(--text-muted);padding:8px 0;">' + t.loadingGuide + '</div>';
+    } else {
+      var mo = guide.months[String(activeM)];
+      var rateCls = mo.propertyStatus === 'closed' ? 'rate-1' : ('rate-' + mo.visitRating);
+      var rateTxt = mo.propertyStatus === 'closed' ? t.closedLabel : (mo.visitRating === 3 ? ('3/3 ' + t.primeLabel) : mo.visitRating === 2 ? ('2/3 ' + t.shoulderLabel) : ('1/3 ' + t.avoidLabel));
+      var crowdMap = { low: t.crowdsLow, moderate: t.crowdsMod, high: t.crowdsHigh, peak: t.crowdsPeak };
+      var rainMap = { low: t.rainLow, moderate: t.rainMod, high: t.rainHigh };
+      var w = mo.weather || {};
+
+      var todayISO = new Date().toISOString().slice(0, 10);
+      var activeEvents = (mo.oneTimeEvents || []).filter(function(ev) {
+        return !ev.endDate || ev.endDate >= todayISO;
+      });
+
+      var eventsHTML = activeEvents.length ? ('<div class="s-subhead"><i class="fas fa-star"></i> ' + t.upcomingEvents + '</div>' + activeEvents.map(function(ev) {
+        return '<div class="s-event"><div class="s-event-dates">' + ev.startDate + (ev.endDate && ev.endDate !== ev.startDate ? ' \u2013 ' + ev.endDate : '') + '</div><div class="s-event-title">' + ev.title + '</div><div class="s-event-note">' + ev.note + '</div></div>';
+      }).join('')) : '';
+
+      var scopeLbl = { 'on-property': t.scopeOnProperty, 'concierge-access': t.scopeConcierge, 'nearby-cultural': t.scopeNearby };
+      var actsHTML = (mo.topActivities && mo.topActivities.length) ? ('<div class="s-subhead"><i class="fas fa-compass"></i> ' + t.topExperiences + '</div>' + mo.topActivities.map(function(a) {
+        return '<div class="s-activity"><div class="s-act-head"><span class="s-act-title">' + a.title + '</span><span class="s-scope ' + a.scope + '">' + (scopeLbl[a.scope] || a.scope) + '</span></div><div class="s-act-detail">' + a.detail + '</div></div>';
+      }).join('')) : '';
+
+      var tagZhMap = {
+        'cherry-blossom': '\u8cde\u6afb', 'autumn-foliage': '\u8cde\u6953', 'festivals': '\u796d\u5178\u6176\u5178',
+        'culinary-peak': '\u65ec\u5473\u7f8e\u98df', 'onsen-season': '\u540d\u6e6f\u6ce1\u6e6f', 'beach-weather': '\u6d77\u6ff1\u5ea6\u5047',
+        'ski-snow': '\u96ea\u666f\u7c89\u96ea', 'wildlife-nature': '\u81ea\u7136\u79d8\u5883', 'art-design': '\u85dd\u8853\u5efa\u7bc9',
+        'wellness-retreat': '\u8eab\u5fc3\u7642\u7652', 'shoulder-sweet-spot': '\u5e73\u5b63\u79d8\u5883', 'monsoon-risk': '\u96e8\u5b63\u98a8\u96aa',
+        'extreme-heat': '\u9177\u6691\u7559\u610f', 'seasonal-closure': '\u5b63\u7bc0\u4f11\u9928'
+      };
+      var tagsHTML = (mo.tags || []).map(function(tg) {
+        var lbl = (LANG === 'zh-TW' && tagZhMap[tg]) ? tagZhMap[tg] : tg.replace(/-/g, ' ');
+        return '<span class="s-tag">#' + lbl + '</span>';
+      }).join('');
+
+      bodyHTML = '<div class="seasonal-card">' +
+        '<div class="seasonal-card-top"><div class="seasonal-month-name">' + mo.monthName + '</div></div>' +
+        '<div class="seasonal-pills">' +
+        '<span class="s-pill ' + rateCls + '">' + rateTxt + '</span>' +
+        '<span class="s-pill crowd"><i class="fas fa-users"></i> ' + (crowdMap[mo.crowdLevel] || mo.crowdLevel) + '</span>' +
+        '<span class="s-pill weather"><i class="fas fa-cloud-sun"></i> ' + w.tempMinC + '\u2013' + w.tempMaxC + '\u00B0C \u00B7 ' + (rainMap[w.rainLevel] || '') + '</span>' +
+        '</div>' +
+        (tagsHTML ? '<div class="s-tags">' + tagsHTML + '</div>' : '') +
+        '<div class="s-reason">' + mo.ratingReason + '</div>' +
+        '<div class="s-body">' + mo.seasonalHighlights + '</div>' +
+        eventsHTML + actsHTML +
+        (mo.insiderTip ? '<div class="s-tip"><strong><i class="fas fa-lightbulb"></i> ' + t.insiderTipLabel + '</strong> ' + mo.insiderTip + '</div>' : '') +
+        '</div>';
+    }
+
+    box.innerHTML = '<div class="seasonal-header"><div class="seasonal-title"><i class="fas fa-calendar-check"></i> ' + t.seasonalGuideTitle + '</div></div>' +
+      (guide && guide.annualOverview ? '<div class="seasonal-overview">' + guide.annualOverview + '</div>' : '') +
+      '<div class="month-strip">' + stripHTML + '</div>' +
+      bodyHTML;
+
+    box.querySelectorAll('.month-cell').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var m = parseInt(btn.dataset.m, 10);
+        renderDetailSeasonal(prop, m);
+      });
+    });
+  }
+
+  var cacheKey = LANG + ':' + prop.id;
+  if (seasonalCache[cacheKey]) {
+    draw(seasonalCache[cacheKey]);
+  } else {
+    draw(null);
+    var primaryUrl = (LANG === 'zh-TW' ? 'seasonal/guides-zh/' : 'seasonal/guides/') + prop.id + '.json';
+    fetch(primaryUrl)
+      .then(function(r) {
+        if (r.ok) return r.json();
+        if (LANG === 'zh-TW') return fetch('seasonal/guides/' + prop.id + '.json').then(function(r2) { return r2.ok ? r2.json() : null; });
+        return null;
+      })
+      .then(function(data) {
+        if (data) {
+          seasonalCache[cacheKey] = data;
+          if (state.currentProperty && state.currentProperty.id === prop.id) draw(data);
+        }
+      }).catch(function() {});
+  }
+}
+
+fetch('seasonal/index.json')
+  .then(function(r) { return r.ok ? r.json() : {}; })
+  .then(function(data) {
+    seasonalIndex = data || {};
+    syncSeasonalLang();
+    updateMapMarkers();
+    if (document.getElementById('list-overlay').classList.contains('open')) renderListOverlay();
+  }).catch(function() {});
