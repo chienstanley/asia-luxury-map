@@ -576,7 +576,10 @@
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys nestled in the Arashiyama foothills with private gardens",
-    "website": "https://www.aman.com/resorts/aman-kyoto"
+    "website": "https://www.aman.com/resorts/aman-kyoto",
+    "nameZh": "京都安縵",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林二星鑰，隱身於嵐山山麓並擁有私人庭園"
   },
   {
     "id": 29,
@@ -597,7 +600,10 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys on the former Mitsui family residence site with restored machiya aesthetics and private gardens.",
-    "website": "https://www.hotelthemitsui.com/"
+    "website": "https://www.hotelthemitsui.com/",
+    "nameZh": "京都三井豪華精選酒店及水療中心",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林三星鑰，坐落於三井家族舊宅原址，融合修復町家美學與私人庭園。"
   },
   {
     "id": 30,
@@ -620,7 +626,10 @@
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys perched on a Higashiyama hillside with rooftop onsen and panoramic views of Yasaka Pagoda.",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk",
+    "nameZh": "京都柏悅酒店",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林二星鑰，座落於東山山坡，設有屋頂溫泉並可飽覽八坂塔全景。"
   },
   {
     "id": 31,
@@ -641,7 +650,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Hilton's LXR brand in Kyoto with forest-inspired design",
-    "website": "https://www.hilton.com/en/hotels/rokukl-roku-kyoto"
+    "website": "https://www.hilton.com/en/hotels/rokukl-roku-kyoto",
+    "nameZh": "京都 ROKU 酒店（LXR 酒店及度假村）",
+    "cityZh": "京都",
+    "highlightZh": "希爾頓旗下 LXR 品牌京都據點，以森林為靈感打造建築設計"
   },
   {
     "id": 32,
@@ -663,7 +675,10 @@
     "openYear": 2023,
     "privateOnsen": false,
     "highlight": "IHG's luxury wellness brand in Kyoto with sustainability-focused design",
-    "website": "https://www.sixsenses.com/kyoto"
+    "website": "https://www.sixsenses.com/kyoto",
+    "nameZh": "京都六善酒店",
+    "cityZh": "京都",
+    "highlightZh": "洲際酒店集團旗下京都奢華養生品牌，主打永續環保設計理念"
   },
   {
     "id": 33,
@@ -686,7 +701,10 @@
     "openYear": 2014,
     "privateOnsen": false,
     "highlight": "Kamo River-side property channeling Heian-era elegance with a rooftop terrace",
-    "website": "https://www.ritzcarlton.com/en/hotels/ukyrz-the-ritz-carlton-kyoto/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/ukyrz-the-ritz-carlton-kyoto/overview/",
+    "nameZh": "京都麗思卡爾頓酒店",
+    "cityZh": "京都",
+    "highlightZh": "坐落於鴨川畔，體現平安時代優雅風韻並設有屋頂露台"
   },
   {
     "id": 34,
@@ -708,7 +726,10 @@
     "openYear": 2017,
     "privateOnsen": false,
     "highlight": "Set within a 4",
-    "website": "https://www.fourseasons.com/kyoto"
+    "website": "https://www.fourseasons.com/kyoto",
+    "nameZh": "京都四季酒店",
+    "cityZh": "京都",
+    "highlightZh": "坐落於一座4"
   },
   {
     "id": 35,
@@ -731,7 +752,10 @@
     "openYear": 2011,
     "privateOnsen": false,
     "highlight": "Hillside retreat beside Kiyomizu-dera with bamboo forest setting",
-    "website": "https://www.banyantree.com/japan/kyoto"
+    "website": "https://www.banyantree.com/japan/kyoto",
+    "nameZh": "京都東山悅榕莊",
+    "cityZh": "京都",
+    "highlightZh": "毗鄰清水寺的山坡靜謐度假勝地，環繞於翠綠竹林之中"
   },
   {
     "id": 36,
@@ -752,7 +776,10 @@
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys on a quiet Gion lane near Yasaka Shrine with just 19 rooms",
-    "website": "https://www.theshinmonzen.com/"
+    "website": "https://www.theshinmonzen.com/",
+    "nameZh": "京都新門前酒店",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林二星鑰，隱身於八坂神社旁的祇園靜巷，僅設 19 間客房"
   },
   {
     "id": 37,
@@ -774,7 +801,10 @@
     "openYear": 2012,
     "privateOnsen": true,
     "highlight": "Accessible only by private boat along the Hozu River in Arashiyama with riverside villas",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/",
+    "nameZh": "虹夕諾雅 京都",
+    "cityZh": "京都",
+    "highlightZh": "僅能搭乘私人遊船沿嵐山保津川抵達的河畔別墅度假村"
   },
   {
     "id": 38,
@@ -796,7 +826,10 @@
     "openYear": 2011,
     "privateOnsen": false,
     "highlight": "Riverside Luxury Collection resort in Arashiyama with private river-facing onsen baths",
-    "website": "https://www.marriott.com/hotels/travel/tyolc-suiran"
+    "website": "https://www.marriott.com/hotels/travel/tyolc-suiran",
+    "nameZh": "京都嵐山翠嵐豪華精選酒店",
+    "cityZh": "京都",
+    "highlightZh": "位於嵐山河畔的豪華精選度假酒店，設有面向溪谷的私人溫泉浴池"
   },
   {
     "id": 39,
@@ -819,7 +852,10 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Creative boutique hotel in downtown Kyoto with rooftop bar",
-    "website": "https://www.acehotel.com/kyoto"
+    "website": "https://www.acehotel.com/kyoto",
+    "nameZh": "京都 Ace 酒店",
+    "cityZh": "京都",
+    "highlightZh": "位於京都市中心的創意精品酒店，設有屋頂酒吧"
   },
   {
     "id": 40,
@@ -842,7 +878,10 @@
     "openYear": 2021,
     "privateOnsen": false,
     "highlight": "Boutique hotel steps from Nijo Castle with design rooms inspired by Kyoto merchant houses and curated local art.",
-    "website": "https://www.garrya.com/en/destinations/kyoto"
+    "website": "https://www.garrya.com/en/destinations/kyoto",
+    "nameZh": "京都二條城悅柳酒店",
+    "cityZh": "京都",
+    "highlightZh": "距離二條城僅幾步之遙的精品酒店，客房設計靈感源自京都町家並精選在地藝術品。"
   },
   {
     "id": 42,
@@ -864,7 +903,10 @@
     "openYear": 2020,
     "privateOnsen": true,
     "highlight": "Boutique luxury ryokan in central Kyoto with rooftop onsen city views",
-    "website": "https://sowaka.com/"
+    "website": "https://sowaka.com/",
+    "nameZh": "京都蘇和卡酒店",
+    "cityZh": "京都",
+    "highlightZh": "位於京都市中心的奢華精品旅館，設有可俯瞰市景的屋頂溫泉"
   },
   {
     "id": 44,
@@ -886,7 +928,10 @@
     "openYear": 1990,
     "privateOnsen": false,
     "highlight": "Historic Kyoto hotel with refined Western-style rooms",
-    "website": "https://www.imperialhotel.co.jp/kyoto/"
+    "website": "https://www.imperialhotel.co.jp/kyoto/",
+    "nameZh": "京都帝國飯店",
+    "cityZh": "京都",
+    "highlightZh": "歷史悠久的京都名門酒店，提供典雅精緻的西式客房"
   },
   {
     "id": 48,
@@ -4495,7 +4540,10 @@
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Capella Kyoto — Michelin 2 Key hotel in Japan.",
-    "website": "https://capellahotels.com/jp/capella-kyoto"
+    "website": "https://capellahotels.com/jp/capella-kyoto",
+    "nameZh": "京都嘉佩樂酒店",
+    "cityZh": "京都",
+    "highlightZh": "京都嘉佩樂酒店 — 日本米其林二星鑰酒店。"
   },
   {
     "id": 234,
@@ -4516,7 +4564,10 @@
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Yoan Nishitomiya — Michelin 2 Key hotel in Japan.",
-    "website": "https://www.kanamean.co.jp/"
+    "website": "https://www.kanamean.co.jp/",
+    "nameZh": "要庵西富家",
+    "cityZh": "京都",
+    "highlightZh": "要庵西富家 — 日本米其林二星鑰酒店。"
   },
   {
     "id": 235,
@@ -5146,7 +5197,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Kifune Ugenta — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.ugenta.co.jp/"
+    "website": "https://www.ugenta.co.jp/",
+    "nameZh": "貴船右源太",
+    "cityZh": "京都",
+    "highlightZh": "貴船右源太 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 266,
@@ -5167,7 +5221,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Genji Kyoto — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.genjikyoto.com/"
+    "website": "https://www.genjikyoto.com/",
+    "nameZh": "京都源氏酒店",
+    "cityZh": "京都",
+    "highlightZh": "京都源氏酒店 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 267,
@@ -5188,7 +5245,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "The Hotel Seiryu Kyoto Kiyomizu — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.princehotels.com/seiryu-kiyomizu/"
+    "website": "https://www.princehotels.com/seiryu-kiyomizu/",
+    "nameZh": "京都清水青龍酒店",
+    "cityZh": "京都",
+    "highlightZh": "京都清水青龍酒店 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 268,
@@ -5209,7 +5269,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Dusit Thani Kyoto — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.dusit.com/dusitthani-kyoto/"
+    "website": "https://www.dusit.com/dusitthani-kyoto/",
+    "nameZh": "京都都喜天麗酒店",
+    "cityZh": "京都",
+    "highlightZh": "京都都喜天麗酒店 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 269,
@@ -5230,7 +5293,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Hiiragiya — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.hiiragiya.co.jp/en/"
+    "website": "https://www.hiiragiya.co.jp/en/",
+    "nameZh": "柊家旅館",
+    "cityZh": "京都",
+    "highlightZh": "柊家旅館 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 270,
@@ -5251,7 +5317,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Fufu Kyoto — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.fufukyoto.jp/"
+    "website": "https://www.fufukyoto.jp/",
+    "nameZh": "馥府 京都",
+    "cityZh": "京都",
+    "highlightZh": "馥府 京都 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 271,
@@ -5272,7 +5341,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Hotel The Celestine Kyoto Gion — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.celestinehotels.jp/kyoto-gion/"
+    "website": "https://www.celestinehotels.jp/kyoto-gion/",
+    "nameZh": "京都祇園塞萊斯廷酒店",
+    "cityZh": "京都",
+    "highlightZh": "京都祇園塞萊斯廷酒店 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 273,

@@ -34,7 +34,7 @@
   --border: #E8E2D6;
   --text: #1B1E24;
   --text-muted: #666E7C;
-  --sidebar-w: 372px;
+  --sidebar-w: 336px;
   --radius: 14px;
   --shadow-sm: 0 2px 10px rgba(20,32,56,.07);
   --shadow: 0 10px 30px rgba(20,32,56,.13);
@@ -692,6 +692,147 @@ html, body {
   .leaflet-control-zoom { margin-top: 56px !important; margin-right: 10px !important; }
   .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); left: 14px; right: 14px; justify-content: center; }
 }
+
+/* ── V1.2 Seasonal Intelligence ─────────────────────────── */
+.month-select-pill {
+  height: 34px; padding: 0 10px; border-radius: 999px;
+  background: rgba(255,255,255,.94); backdrop-filter: blur(8px);
+  border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 11.5px; font-weight: 600; color: var(--navy);
+}
+.month-select-pill i { color: var(--gold); font-size: 11px; }
+.month-select-pill select {
+  border: none; background: transparent; font-family: var(--font);
+  font-size: 11.5px; font-weight: 600; color: var(--navy); cursor: pointer; outline: none;
+}
+.month-select-pill.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+.month-select-pill.active select { color: #fff; }
+.month-select-pill.active select option { color: var(--text); background: #fff; }
+
+.detail-seasonal {
+  margin-top: 16px; padding: 16px; border-radius: 12px;
+  border: 1px solid var(--border); background: #fff;
+}
+.seasonal-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-bottom: 8px;
+}
+.seasonal-title {
+  font-family: var(--font-serif); font-size: 18px; font-weight: 700; color: var(--navy);
+  display: flex; align-items: center; gap: 7px;
+}
+.seasonal-title i { color: var(--gold); font-size: 14px; }
+.seasonal-overview {
+  font-size: 12.5px; line-height: 1.6; color: var(--text-muted); margin-bottom: 12px;
+}
+.month-strip {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; margin-bottom: 14px;
+}
+.month-cell {
+  border: 1px solid var(--border); border-radius: 8px; padding: 5px 2px;
+  cursor: pointer; text-align: center; transition: all .15s;
+  background: var(--bg); font-family: var(--font);
+}
+.month-cell .m-abbr { display: block; font-size: 10.5px; font-weight: 700; color: var(--navy); }
+.month-cell .m-score { display: block; font-size: 9.5px; font-weight: 700; margin-top: 1px; }
+.month-cell.r3 { background: #FAF3DC; border-color: #DFC378; }
+.month-cell.r3 .m-score { color: #8C640F; }
+.month-cell.r2 { background: #EFF8F4; border-color: #B7E0CD; }
+.month-cell.r2 .m-score { color: #0A6C4D; }
+.month-cell.r1 { background: #F4F3F0; border-color: #E2DFD7; opacity: .78; }
+.month-cell.r1 .m-score { color: #6B7280; }
+.month-cell.r0 { background: #FEE2E2; border-color: #FECACA; text-decoration: line-through; opacity: .75; }
+.month-cell.selected {
+  outline: 2px solid var(--navy); outline-offset: 1px; transform: translateY(-1px);
+  box-shadow: var(--shadow-sm); opacity: 1;
+}
+.seasonal-card { border-top: 1px solid var(--border); padding-top: 13px; }
+.seasonal-card-top {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+  margin-bottom: 8px;
+}
+.seasonal-month-name { font-family: var(--font-serif); font-size: 19px; font-weight: 700; color: var(--navy); }
+.seasonal-pills { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 9px; }
+.s-pill {
+  display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px;
+  border-radius: 999px; font-size: 11px; font-weight: 600;
+}
+.s-pill.rate-3 { background: var(--gold-light); color: #7C5C14; border: 1px solid #DFC378; }
+.s-pill.rate-2 { background: var(--emerald-light); color: var(--emerald); }
+.s-pill.rate-1 { background: var(--slate-light); color: var(--slate); }
+.s-pill.crowd { background: #E7ECF4; color: var(--navy); }
+.s-pill.weather { background: #EFF6FF; color: #1E40AF; }
+.s-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 10px; }
+.s-tag {
+  font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+  background: var(--bg); border: 1px solid var(--border); color: var(--text-muted);
+}
+.s-reason { font-size: 12.5px; font-weight: 600; color: var(--navy); line-height: 1.5; margin-bottom: 8px; }
+.s-body { font-size: 12.5px; line-height: 1.65; color: #374151; margin-bottom: 12px; }
+.s-subhead {
+  font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--slate); margin: 12px 0 6px; display: flex; align-items: center; gap: 5px;
+}
+.s-event {
+  padding: 8px 10px; border-radius: 9px; background: #FFFBF0;
+  border: 1px solid #EFE1B8; margin-bottom: 6px;
+}
+.s-event-dates { font-size: 10px; font-weight: 700; color: var(--gold-dark); }
+.s-event-title { font-size: 12px; font-weight: 600; color: var(--navy); margin-top: 1px; }
+.s-event-note { font-size: 11px; color: var(--text-muted); margin-top: 2px; line-height: 1.4; }
+.s-activity {
+  padding: 9px 11px; border-radius: 9px; background: var(--bg);
+  border: 1px solid var(--border); margin-bottom: 6px;
+}
+.s-act-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 3px; }
+.s-act-title { font-size: 12px; font-weight: 700; color: var(--navy); }
+.s-scope { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.s-scope.on-property { background: var(--gold-light); color: #7C5C14; }
+.s-scope.concierge-access { background: var(--purple-light); color: var(--purple); }
+.s-scope.nearby-cultural { background: var(--emerald-light); color: var(--emerald); }
+.s-act-detail { font-size: 11.5px; line-height: 1.5; color: #4A515E; }
+.s-tip {
+  margin-top: 10px; padding: 10px 12px; border-radius: 9px;
+  background: #F4F7FA; border-left: 3px solid var(--navy);
+  font-size: 12px; line-height: 1.55; color: #2D3340;
+}
+.s-tip strong { color: var(--navy); }
+.list-card-season { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.list-card-season.r3 { background: var(--gold-light); color: #7C5C14; border: 1px solid #DFC378; }
+.list-card-season.r2 { background: var(--emerald-light); color: var(--emerald); }
+.list-card-season.r1 { background: var(--slate-light); color: var(--slate); }
+
+/* ── Clean Map View Refinements ─────────────────────────── */
+#filter-bar { display: none !important; }
+.quick-pill[data-quick="michelin-key"].active { background: var(--gold); border-color: var(--gold); color: #fff; }
+.inline-clear-pill { background: #FEE2E2 !important; color: #B83B3B !important; border-color: #FECACA !important; }
+.inline-clear-pill:hover { background: #B83B3B !important; color: #fff !important; }
+
+.legend { padding: 0; overflow: hidden; max-width: 195px; }
+.legend h4 {
+  padding: 8px 12px; margin: 0; cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+}
+.legend h4::after { content: '\25B6'; font-size: 8px; transition: transform .2s; }
+.legend.expanded h4::after { transform: rotate(90deg); }
+.legend-body { max-height: 0; overflow: hidden; transition: max-height .25s; padding: 0 12px; }
+.legend.expanded .legend-body { max-height: 200px; padding: 0 12px 10px; }
+
+.custom-marker { width: 24px; height: 31px; filter: drop-shadow(0 2px 3px rgba(20,32,56,.25)); }
+.marker-cluster-small div, .marker-cluster-medium div, .marker-cluster-large div {
+  font-size: 11px !important; width: 28px !important; height: 28px !important; margin-left: 3px !important; margin-top: 3px !important; line-height: 24px !important;
+}
+.leaflet-fit-btn {
+  width: 30px; height: 30px; background: #fff; color: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; cursor: pointer; text-decoration: none;
+}
+.leaflet-fit-btn:hover { background: var(--bg); color: var(--gold-dark); }
+@media (max-width: 768px) {
+  .leaflet-control-zoom { display: none !important; }
+  .leaflet-top.leaflet-right .leaflet-control { margin-top: calc(env(safe-area-inset-top, 0px) + 10px) !important; margin-right: 10px !important; }
+}
 </style>
 </head>
 <body>
@@ -746,15 +887,24 @@ html, body {
     <div id="map-top-controls">
       <button id="sidebar-toggle" class="map-pill-btn" title="Toggle Sidebar"><i class="fas fa-chevron-left"></i></button>
       <button id="list-toggle" class="map-pill-btn" title="Toggle List View"><i class="fas fa-list"></i> <span>List</span></button>
-      <button id="fit-all-btn" class="map-pill-btn" title="Reset Map View"><i class="fas fa-expand-arrows-alt"></i></button>
+      <div class="month-select-pill" id="month-select-pill" title="Travel Month">
+        <i class="fas fa-calendar-alt"></i>
+        <select id="month-select" aria-label="Travel Month">
+          <option value="0">Any Month</option>
+          <option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option>
+          <option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option>
+          <option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option>
+          <option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option>
+        </select>
+      </div>
       <div class="quick-filters" id="quick-filters">
-        <button class="quick-pill" data-quick="michelin-3"><i class="fas fa-key"></i> <span>3 Keys</span></button>
-        <button class="quick-pill" data-quick="michelin-2"><i class="fas fa-key"></i> <span>2 Keys</span></button>
-        <button class="quick-pill" data-quick="michelin-1"><i class="fas fa-key"></i> <span>1 Key</span></button>
-        <button class="quick-pill" data-quick="amex-fhr"><span>Amex FHR</span></button>
+        <button class="quick-pill" id="prime-month-pill" data-quick="prime-month" style="display:none;"><i class="fas fa-sun"></i> <span>3★ Prime</span></button>
+        <button class="quick-pill" data-quick="michelin-key"><i class="fas fa-key"></i> <span>Key</span></button>
+        <button class="quick-pill" data-quick="amex-fhr"><span>FHR</span></button>
         <button class="quick-pill" data-quick="chase-edit"><span>Chase Edit</span></button>
         <button class="quick-pill" data-quick="onsen"><i class="fas fa-hot-tub"></i> <span>Onsen</span></button>
         <button class="quick-pill" data-quick="stayed"><i class="fas fa-check-circle"></i> <span>Stayed</span></button>
+        <button class="quick-pill inline-clear-pill" id="inline-clear-btn" style="display:none;"><i class="fas fa-times"></i> <span>Clear</span></button>
       </div>
     </div>
 
@@ -828,6 +978,7 @@ html, body {
     <div class="detail-badges" id="detail-badges"></div>
     <div class="detail-meta" id="detail-meta"></div>
     <div class="detail-highlight" id="detail-highlight"></div>
+    <div class="detail-seasonal" id="detail-seasonal" style="display:none;"></div>
     <div class="detail-actions">
       <button class="save-btn" id="detail-save"><i class="far fa-heart"></i> Save to Trip</button>
       <a class="website-btn" id="detail-website" href="#" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Website</a>

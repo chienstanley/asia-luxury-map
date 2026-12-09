@@ -1,17 +1,17 @@
 # OS files
 .DS_Store
 Thumbs.db
-
 # Editor files
 *.swp
 *.swo
 *~
 .idea/
 .vscode/
-
 # Logs
 *.log
-
 # Temp files
 *.tmpbackups/
 backups/
+seasonal/raw/
+seasonal/raw-zh/
+seasonal/kyoto_cards_zh.json
