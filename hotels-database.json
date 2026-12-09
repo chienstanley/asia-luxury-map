@@ -19,7 +19,10 @@
     "openYear": 2014,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys atop Otemachi Tower with sweeping Imperial Palace garden views and a 30-meter indoor infinity pool.",
-    "website": "https://www.aman.com/hotels/aman-tokyo"
+    "website": "https://www.aman.com/hotels/aman-tokyo",
+    "nameZh": "東京安縵 (Aman Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林二星鑰匙殊榮，高踞大手町大廈之巔，坐擁皇居御苑壯麗全景與 30 公尺室內無邊際天際泳池。"
   },
   {
     "id": 2,
@@ -342,8 +345,8 @@
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.658,
-    "lng": 139.758,
+    "lat": 35.6509,
+    "lng": 139.7576,
     "chains": [
       "independent"
     ],
@@ -454,8 +457,8 @@
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.657,
-    "lng": 139.753,
+    "lat": 35.63464,
+    "lng": 139.73932,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -764,8 +767,8 @@
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.001,
-    "lng": 135.774,
+    "lat": 35.00496,
+    "lng": 135.77465,
     "chains": [
       "independent"
     ],
@@ -788,8 +791,8 @@
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.014,
-    "lng": 135.6762,
+    "lat": 35.01627,
+    "lng": 135.66663,
     "chains": [
       "independent"
     ],
@@ -864,8 +867,8 @@
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.014,
-    "lng": 135.748,
+    "lat": 35.01106,
+    "lng": 135.74957,
     "chains": [
       "independent"
     ],
@@ -1182,8 +1185,8 @@
     "region": "japan-hokkaido",
     "country": "Japan",
     "type": "hotel",
-    "lat": 43.062,
-    "lng": 141.354,
+    "lat": 43.04792,
+    "lng": 141.3571,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -1245,8 +1248,8 @@
     "region": "japan-hokkaido",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.62791,
-    "lng": 134.80388,
+    "lat": 35.62534,
+    "lng": 134.80552,
     "chains": [
       "independent"
     ],
@@ -1266,8 +1269,8 @@
     "region": "japan-hakone",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.2417,
-    "lng": 139.1072,
+    "lat": 35.24741,
+    "lng": 139.04854,
     "chains": [
       "independent"
     ],
@@ -1331,8 +1334,8 @@
     "region": "japan-hakone",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.238,
-    "lng": 139.106,
+    "lat": 35.25331,
+    "lng": 139.04003,
     "chains": [
       "independent"
     ],
@@ -1394,8 +1397,8 @@
     "region": "japan-hakone",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 34.818,
-    "lng": 138.97,
+    "lat": 34.96906,
+    "lng": 138.92474,
     "chains": [
       "independent"
     ],
@@ -1415,8 +1418,8 @@
     "region": "japan-hakone",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.505,
-    "lng": 138.76,
+    "lat": 35.5295,
+    "lng": 138.7532,
     "chains": [
       "independent"
     ],
@@ -1437,8 +1440,8 @@
     "region": "japan-hakone",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 34.82,
-    "lng": 138.98,
+    "lat": 34.89157,
+    "lng": 138.92346,
     "chains": [
       "independent"
     ],
@@ -1630,8 +1633,8 @@
     "region": "japan-okinawa",
     "country": "Japan",
     "type": "hotel",
-    "lat": 26.535,
-    "lng": 127.865,
+    "lat": 26.5057,
+    "lng": 127.85966,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -1836,8 +1839,8 @@
     "region": "japan-other",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 36.744,
-    "lng": 139.601,
+    "lat": 36.7516,
+    "lng": 139.58901,
     "chains": [
       "independent"
     ],
@@ -1922,8 +1925,8 @@
     "region": "japan-other",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.185,
-    "lng": 136.9,
+    "lat": 35.18521,
+    "lng": 136.89577,
     "chains": [
       "independent"
     ],
@@ -2811,8 +2814,8 @@
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.55,
-    "lng": 100.06667,
+    "lat": 9.5683,
+    "lng": 100.0681,
     "chains": [
       "independent"
     ],
@@ -2872,8 +2875,8 @@
     "region": "thailand-chiangmai",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 18.796,
-    "lng": 98.978,
+    "lat": 18.79189,
+    "lng": 99.00405,
     "chains": [
       "independent"
     ],
@@ -3241,8 +3244,8 @@
     "region": "vietnam-danang",
     "country": "Vietnam",
     "type": "resort",
-    "lat": 16.054,
-    "lng": 108.202,
+    "lat": 16.00739,
+    "lng": 108.2663,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -3285,8 +3288,8 @@
     "region": "vietnam-baria",
     "country": "Vietnam",
     "type": "resort",
-    "lat": 10.483,
-    "lng": 107.183,
+    "lat": 10.48462,
+    "lng": 107.45512,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -3717,8 +3720,8 @@
     "region": "philippines-cebu",
     "country": "Philippines",
     "type": "hotel",
-    "lat": 10.316,
-    "lng": 123.891,
+    "lat": 10.27166,
+    "lng": 123.88194,
     "chains": [
       "independent"
     ],
@@ -3738,8 +3741,8 @@
     "region": "philippines-manila",
     "country": "Philippines",
     "type": "hotel",
-    "lat": 14.538,
-    "lng": 121.008,
+    "lat": 14.51943,
+    "lng": 121.01816,
     "chains": [
       "independent"
     ],
@@ -3780,8 +3783,8 @@
     "region": "philippines-cebu",
     "country": "Philippines",
     "type": "resort",
-    "lat": 10.316,
-    "lng": 123.958,
+    "lat": 10.30796,
+    "lng": 124.02085,
     "chains": [
       "independent"
     ],
@@ -3865,8 +3868,8 @@
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.507,
-    "lng": 115.507,
+    "lat": -8.49991,
+    "lng": 115.53768,
     "chains": [
       "independent"
     ],
@@ -4011,8 +4014,8 @@
     "region": "japan-okinawa",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 26.4204,
-    "lng": 127.7148,
+    "lat": 26.41799,
+    "lng": 127.71431,
     "chains": [
       "independent"
     ],
@@ -4055,8 +4058,8 @@
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.4769,
-    "lng": 115.3038,
+    "lat": -8.47573,
+    "lng": 115.3024,
     "chains": [
       "independent"
     ],
@@ -4494,8 +4497,8 @@
     "region": "taipei",
     "country": "Taiwan",
     "type": "hotel",
-    "lat": 25.052,
-    "lng": 121.565,
+    "lat": 25.05321,
+    "lng": 121.54998,
     "chains": [
       "independent"
     ],
@@ -4584,8 +4587,8 @@
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.01,
-    "lng": 135.75139,
+    "lat": 35.00666,
+    "lng": 135.76481,
     "chains": [
       "independent"
     ],
@@ -5385,8 +5388,8 @@
     "region": "japan-other",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.6789,
-    "lng": 135.83885,
+    "lat": 34.67934,
+    "lng": 135.83722,
     "chains": [
       "independent"
     ],
@@ -5511,8 +5514,8 @@
     "region": "japan-other",
     "country": "Japan",
     "type": "hotel",
-    "lat": 33.92586,
-    "lng": 132.83066,
+    "lat": 33.92291,
+    "lng": 132.81703,
     "chains": [
       "independent"
     ],
@@ -5624,8 +5627,8 @@
     "region": "japan-kyushu",
     "country": "Japan",
     "type": "hotel",
-    "lat": 31.81753,
-    "lng": 130.73274,
+    "lat": 31.80969,
+    "lng": 130.75823,
     "chains": [
       "independent"
     ],
@@ -5774,8 +5777,8 @@
     "region": "malaysia-kuala-lumpur",
     "country": "Malaysia",
     "type": "hotel",
-    "lat": 3.1453,
-    "lng": 101.6968,
+    "lat": 3.14422,
+    "lng": 101.69636,
     "chains": [
       "independent"
     ],
@@ -5795,8 +5798,8 @@
     "region": "malaysia-desaru",
     "country": "Malaysia",
     "type": "resort",
-    "lat": 1.5295,
-    "lng": 104.2672,
+    "lat": 1.53086,
+    "lng": 104.27685,
     "chains": [
       "independent"
     ],
@@ -5859,8 +5862,8 @@
     "region": "malaysia-kuala-lumpur",
     "country": "Malaysia",
     "type": "hotel",
-    "lat": 3.1538,
-    "lng": 101.7131,
+    "lat": 3.15242,
+    "lng": 101.71437,
     "chains": [
       "independent"
     ],
@@ -5943,8 +5946,8 @@
     "region": "singapore",
     "country": "Singapore",
     "type": "hotel",
-    "lat": 1.2959,
-    "lng": 103.8433,
+    "lat": 1.29604,
+    "lng": 103.84567,
     "chains": [
       "independent"
     ],
@@ -5985,8 +5988,8 @@
     "region": "singapore",
     "country": "Singapore",
     "type": "resort",
-    "lat": 1.2504,
-    "lng": 103.8229,
+    "lat": 1.24714,
+    "lng": 103.82647,
     "chains": [
       "independent"
     ],
@@ -6114,8 +6117,8 @@
     "region": "singapore",
     "country": "Singapore",
     "type": "resort",
-    "lat": 1.4043,
-    "lng": 103.793,
+    "lat": 1.40719,
+    "lng": 103.79161,
     "chains": [
       "independent"
     ],
@@ -6198,8 +6201,8 @@
     "region": "singapore",
     "country": "Singapore",
     "type": "resort",
-    "lat": 1.2568,
-    "lng": 103.8202,
+    "lat": 1.25754,
+    "lng": 103.81883,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -6546,8 +6549,8 @@
     "region": "thailand-chiangmai",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 18.7869,
-    "lng": 98.9813,
+    "lat": 18.78701,
+    "lng": 98.97993,
     "chains": [
       "independent"
     ],
@@ -6611,8 +6614,8 @@
     "region": "thailand-phangnga",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.7245,
-    "lng": 98.2485,
+    "lat": 8.73581,
+    "lng": 98.24203,
     "chains": [
       "independent"
     ],
@@ -6741,8 +6744,8 @@
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.67401,
-    "lng": 139.76776,
+    "lat": 35.67415,
+    "lng": 139.76495,
     "chains": [
       "independent"
     ],
@@ -6953,8 +6956,8 @@
     "region": "taipei",
     "country": "Taiwan",
     "type": "resort",
-    "lat": 23.8644,
-    "lng": 120.9108,
+    "lat": 23.8628,
+    "lng": 120.9079,
     "chains": [
       "independent"
     ],
@@ -6996,8 +6999,8 @@
     "region": "taipei",
     "country": "Taiwan",
     "type": "hotel",
-    "lat": 25.1378,
-    "lng": 121.5112,
+    "lat": 25.13772,
+    "lng": 121.50818,
     "chains": [
       "independent"
     ],
@@ -7123,8 +7126,8 @@
     "region": "thailand-huahin",
     "country": "Thailand",
     "type": "resort",
-    "lat": 12.3455,
-    "lng": 99.9965,
+    "lat": 12.35461,
+    "lng": 99.99754,
     "chains": [
       "independent"
     ],
@@ -7144,8 +7147,8 @@
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.2685,
-    "lng": 98.2785,
+    "lat": 8.25446,
+    "lng": 98.28154,
     "chains": [
       "independent"
     ],
@@ -7186,8 +7189,8 @@
     "region": "thailand-huahin",
     "country": "Thailand",
     "type": "resort",
-    "lat": 12.6185,
-    "lng": 99.9535,
+    "lat": 12.61654,
+    "lng": 99.95288,
     "chains": [
       "independent"
     ],
@@ -7312,8 +7315,8 @@
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.5752,
-    "lng": 100.0895,
+    "lat": 9.57305,
+    "lng": 100.08809,
     "chains": [
       "independent"
     ],
@@ -7459,8 +7462,8 @@
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.5772,
-    "lng": 100.0815,
+    "lat": 9.5795,
+    "lng": 100.07971,
     "chains": [
       "independent"
     ],
@@ -7501,8 +7504,8 @@
     "region": "thailand-kohlipe",
     "country": "Thailand",
     "type": "resort",
-    "lat": 6.4945,
-    "lng": 99.3095,
+    "lat": 6.49424,
+    "lng": 99.3077,
     "chains": [
       "independent"
     ],
@@ -7522,8 +7525,8 @@
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.5795,
-    "lng": 100.0705,
+    "lat": 9.58916,
+    "lng": 100.06634,
     "chains": [
       "independent"
     ],
@@ -7610,8 +7613,8 @@
     "region": "thailand-pattaya",
     "country": "Thailand",
     "type": "resort",
-    "lat": 12.7965,
-    "lng": 100.9095,
+    "lat": 12.79837,
+    "lng": 100.91739,
     "chains": [
       "independent"
     ],
@@ -7652,8 +7655,8 @@
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.7406,
-    "lng": 100.5464,
+    "lat": 13.73821,
+    "lng": 100.54636,
     "chains": [
       "independent"
     ],
@@ -7716,8 +7719,8 @@
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.5718,
-    "lng": 100.0842,
+    "lat": 9.57256,
+    "lng": 100.0801,
     "chains": [
       "independent"
     ],
@@ -7842,8 +7845,8 @@
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.0278,
-    "lng": 98.2952,
+    "lat": 8.02281,
+    "lng": 98.3017,
     "chains": [
       "independent"
     ],
@@ -7950,8 +7953,8 @@
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.0912,
-    "lng": 98.3018,
+    "lat": 8.08622,
+    "lng": 98.29805,
     "chains": [
       "independent"
     ],
@@ -7971,8 +7974,8 @@
     "region": "thailand-huahin",
     "country": "Thailand",
     "type": "resort",
-    "lat": 12.5485,
-    "lng": 99.9625,
+    "lat": 12.54311,
+    "lng": 99.96422,
     "chains": [
       "independent"
     ],
@@ -7992,8 +7995,8 @@
     "region": "thailand-chiangmai",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 18.7755,
-    "lng": 98.9524,
+    "lat": 18.78348,
+    "lng": 98.95664,
     "chains": [
       "independent"
     ],
