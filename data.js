@@ -1664,7 +1664,9 @@ var asiaLuxuryProperties = [
     "openYear": 2000,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key clifftop onsen resort overlooking Beppu's volcanic landscape with 12 types of natural hot spring baths.",
-    "website": "https://www.ihg.com/intercontinental/hotels/beppu"
+    "website": "https://www.ihg.com/intercontinental/hotels/beppu",
+    "nameZh": "\u5225\u5e9c\u5168\u65e5\u7a7a\u6d32\u969b\u5ea6\u5047\u9152\u5e97 (ANA InterContinental Beppu Resort & Spa)",
+    "cityZh": "\u5225\u5e9c"
   },
   {
     "id": 88,
@@ -1686,7 +1688,9 @@ var asiaLuxuryProperties = [
     "openYear": 2023,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Hakata Bay with Fukuoka Tower views",
-    "website": "https://www.ritzcarlton.com/en/hotels/fukrz-the-ritz-carlton-fukuoka/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/fukrz-the-ritz-carlton-fukuoka/overview/",
+    "nameZh": "\u798f\u5ca1\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton, Fukuoka)",
+    "cityZh": "\u798f\u5ca1"
   },
   {
     "id": 89,
@@ -1707,7 +1711,9 @@ var asiaLuxuryProperties = [
     "openYear": 2001,
     "privateOnsen": false,
     "highlight": "Canal City Hakata complex with direct mall access",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh",
+    "nameZh": "\u798f\u5ca1\u541b\u6085\u9152\u5e97 (Grand Hyatt Fukuoka)",
+    "cityZh": "\u798f\u5ca1"
   },
   {
     "id": 90,
@@ -1728,7 +1734,9 @@ var asiaLuxuryProperties = [
     "openYear": 2023,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys in Yufuin's art village with contemporary onsen suites",
-    "website": "https://www.enowa.jp/"
+    "website": "https://www.enowa.jp/",
+    "nameZh": "\u7531\u5e03\u9662 ENOWA (ENOWA Yufu)",
+    "cityZh": "\u7531\u5e03\u9662"
   },
   {
     "id": 91,
@@ -1749,7 +1757,9 @@ var asiaLuxuryProperties = [
     "openYear": 1896,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys historic Yufuin inn dating to 1896 with wood-paneled interiors and natural onsen flowing from the source.",
-    "website": "https://www.kamenoi.jp/"
+    "website": "https://www.kamenoi.jp/",
+    "nameZh": "\u9f9c\u4e4b\u4e95\u5225\u838a (Kamenoi Besso)",
+    "cityZh": "\u7531\u5e03\u9662"
   },
   {
     "id": 93,
@@ -1770,7 +1780,9 @@ var asiaLuxuryProperties = [
     "openYear": 2022,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key remote island retreat in the Goto Archipelago with beachfront bungalows and slow-paced island living.",
-    "website": "https://goto.by-onko-chishin.com/"
+    "website": "https://goto.by-onko-chishin.com/",
+    "nameZh": "\u4e94\u5cf6 \u6eab\u6545\u77e5\u65b0 Retreat ray (Goto Retreat ray by Onko Chishin)",
+    "cityZh": "\u4e94\u5cf6"
   },
   {
     "id": 94,
@@ -4288,7 +4300,9 @@ var asiaLuxuryProperties = [
     "openYear": 2025,
     "privateOnsen": false,
     "highlight": "Brand new (April 2025) luxury hotel directly connected to Tenjin Station on floors 18-19",
-    "website": "https://onefukuokahotel.jp/en/"
+    "website": "https://onefukuokahotel.jp/en/",
+    "nameZh": "ONE FUKUOKA \u9152\u5e97 (ONE FUKUOKA HOTEL)",
+    "cityZh": "\u798f\u5ca1"
   },
   {
     "id": 221,
@@ -4309,7 +4323,9 @@ var asiaLuxuryProperties = [
     "openYear": 2024,
     "privateOnsen": true,
     "highlight": "Renovated July 2024",
-    "website": "https://www.kamigakure.jp/"
+    "website": "https://www.kamigakure.jp/",
+    "nameZh": "\u9ad8\u5343\u7a57 \u96e2\u308c\u4e4b\u5bbf \u795e\u96b1 (Takachiho Hanare no Yado Kamigakure)",
+    "cityZh": "\u9ad8\u5343\u7a57"
   },
   {
     "id": 222,
@@ -4330,7 +4346,9 @@ var asiaLuxuryProperties = [
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "Traditional Takachiho kaiseki ryokan with the 2019-built 'Bettei Kaminya' annex and the 100-tsubo independent 'Hanare Korogi no Sho\u0304'",
-    "website": "https://www.takachiho-shinsen.co.jp/"
+    "website": "https://www.takachiho-shinsen.co.jp/",
+    "nameZh": "\u9ad8\u5343\u7a57 \u65c5\u9928 \u795e\u4ed9 (Ryokan Shinsen)",
+    "cityZh": "\u9ad8\u5343\u7a57"
   },
   {
     "id": 223,
@@ -4351,7 +4369,9 @@ var asiaLuxuryProperties = [
     "openYear": 2018,
     "privateOnsen": true,
     "highlight": "Kyushu's 'Gora Kadan-level' ultra-luxury bamboo forest secret onsen",
-    "website": "https://www.takefue.com/"
+    "website": "https://www.takefue.com/",
+    "nameZh": "\u7af9\u6953\u5eb5 (Takefue)",
+    "cityZh": "\u9ed1\u5ddd\u6eab\u6cc9"
   },
   {
     "id": 224,
@@ -4372,7 +4392,9 @@ var asiaLuxuryProperties = [
     "openYear": 2015,
     "privateOnsen": true,
     "highlight": "Perched on a private hilltop with only 8 detached villas",
-    "website": "https://gekkoujyu.com/"
+    "website": "https://gekkoujyu.com/",
+    "nameZh": "\u9ed1\u5ddd\u6eab\u6cc9 \u6708\u5149\u6a39 (Gekkoju Kurokawa)",
+    "cityZh": "\u9ed1\u5ddd\u6eab\u6cc9"
   },
   {
     "id": 225,
@@ -4393,7 +4415,9 @@ var asiaLuxuryProperties = [
     "openYear": 2026,
     "privateOnsen": true,
     "highlight": "Brand new (April 2026) private villa-style inn facing Mt. Yufu",
-    "website": "https://www.angel-hotels.com/agv-yufuin/"
+    "website": "https://www.angel-hotels.com/agv-yufuin/",
+    "nameZh": "\u7531\u5e03\u9662\u5929\u4f7f\u683c\u862d\u5225\u5885 (Angel Gran Villa Yufuin)",
+    "cityZh": "\u7531\u5e03\u9662"
   },
   {
     "id": 226,
@@ -4414,7 +4438,9 @@ var asiaLuxuryProperties = [
     "openYear": 1990,
     "privateOnsen": true,
     "highlight": "Classic Yufuin ryokan known for its artistic interiors",
-    "website": "https://www.sansou-murata.com/"
+    "website": "https://www.sansou-murata.com/",
+    "nameZh": "\u5c71\u838a \u7121\u91cf\u5854 (Sanso Murata)",
+    "cityZh": "\u7531\u5e03\u9662"
   },
   {
     "id": 227,
@@ -4435,7 +4461,9 @@ var asiaLuxuryProperties = [
     "openYear": 2017,
     "privateOnsen": true,
     "highlight": "Hoshino Resorts' KAI brand in Yufuin with curated local experiences",
-    "website": "https://hoshinoresorts.com/en/hotels/kai-yufuin/"
+    "website": "https://hoshinoresorts.com/en/hotels/kai-yufuin/",
+    "nameZh": "\u754c \u7531\u5e03\u9662 (KAI Yufuin)",
+    "cityZh": "\u7531\u5e03\u9662"
   },
   {
     "id": 228,
@@ -4456,7 +4484,9 @@ var asiaLuxuryProperties = [
     "openYear": 2027,
     "privateOnsen": true,
     "highlight": "Opening February 2027 \u2014 1",
-    "website": "https://www.beppu-shinsen.jp/"
+    "website": "https://www.beppu-shinsen.jp/",
+    "nameZh": "\u5225\u5e9c \u795e\u4ed9 (Beppu Shinsen)",
+    "cityZh": "\u5225\u5e9c"
   },
   {
     "name": "Capella Taipei",
@@ -4498,7 +4528,9 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Oyado Chikurintei \u2014 Michelin 2 Key hotel in Japan.",
-    "website": "https://www.chikurintei.jp/"
+    "website": "https://www.chikurintei.jp/",
+    "nameZh": "\u5fa1\u5bbf \u7af9\u6797\u4ead (Onyado Chikurintei)",
+    "cityZh": "\u6b66\u96c4"
   },
   {
     "id": 232,
@@ -5512,7 +5544,9 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Ryotei Hansuiro \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://hanzuiryo-unzen.jp/"
+    "website": "https://hanzuiryo-unzen.jp/",
+    "nameZh": "\u65c5\u4ead \u534a\u6c34\u76e7 (Ryotei Hansuiro)",
+    "cityZh": "\u96f2\u4ed9"
   },
   {
     "id": 282,
@@ -5533,7 +5567,9 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "TAYUTA \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://amakusa-tayuta.com/"
+    "website": "https://amakusa-tayuta.com/",
+    "nameZh": "\u5929\u8349 TAYUTA (TAYUTA)",
+    "cityZh": "\u5929\u8349"
   },
   {
     "id": 283,
@@ -5554,7 +5590,9 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Yufuin Tamanoyu \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://tamanoyu.co.jp/"
+    "website": "https://tamanoyu.co.jp/",
+    "nameZh": "\u7531\u5e03\u9662 \u7389\u4e4b\u6e6f (Yufuin Tamanoyu)",
+    "cityZh": "\u7531\u5e03\u9662"
   },
   {
     "id": 284,
@@ -5575,7 +5613,9 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "sankara hotel & spa Yakushima \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.sankarahotel-spa.com/"
+    "website": "https://www.sankarahotel-spa.com/",
+    "nameZh": "\u5c4b\u4e45\u5cf6 sankara \u9152\u5e97\u53ca\u6c34\u7642\u4e2d\u5fc3 (sankara hotel & spa Yakushima)",
+    "cityZh": "\u5c4b\u4e45\u5cf6"
   },
   {
     "id": 285,
@@ -5596,7 +5636,9 @@ var asiaLuxuryProperties = [
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Myoken Ishiharaso \u2014 Michelin 1 Key hotel in Japan.",
-    "website": "https://www.m-ishiharaso.com/en/"
+    "website": "https://www.m-ishiharaso.com/en/",
+    "nameZh": "\u5999\u898b\u77f3\u539f\u838a (Myoken Ishiharaso)",
+    "cityZh": "\u9727\u5cf6"
   },
   {
     "id": 286,
@@ -6647,7 +6689,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Celebrated thatched-roof countryside ryokan beside the Amori River with organic farm dining.",
     "website": "https://gajoen.jp/",
-    "id": 334
+    "id": 334,
+    "nameZh": "\u5fd8\u4e4b\u91cc \u96c5\u6558\u82d1 (GAJOEN (Myoken Onsen))",
+    "cityZh": "\u9727\u5cf6"
   },
   {
     "name": "AZUMA FARM Koiwai",

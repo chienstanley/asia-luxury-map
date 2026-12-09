@@ -1664,7 +1664,9 @@
     "openYear": 2000,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key clifftop onsen resort overlooking Beppu's volcanic landscape with 12 types of natural hot spring baths.",
-    "website": "https://www.ihg.com/intercontinental/hotels/beppu"
+    "website": "https://www.ihg.com/intercontinental/hotels/beppu",
+    "nameZh": "別府全日空洲際度假酒店 (ANA InterContinental Beppu Resort & Spa)",
+    "cityZh": "別府"
   },
   {
     "id": 88,
@@ -1686,7 +1688,9 @@
     "openYear": 2023,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Hakata Bay with Fukuoka Tower views",
-    "website": "https://www.ritzcarlton.com/en/hotels/fukrz-the-ritz-carlton-fukuoka/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/fukrz-the-ritz-carlton-fukuoka/overview/",
+    "nameZh": "福岡麗思卡爾頓酒店 (The Ritz-Carlton, Fukuoka)",
+    "cityZh": "福岡"
   },
   {
     "id": 89,
@@ -1707,7 +1711,9 @@
     "openYear": 2001,
     "privateOnsen": false,
     "highlight": "Canal City Hakata complex with direct mall access",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh",
+    "nameZh": "福岡君悅酒店 (Grand Hyatt Fukuoka)",
+    "cityZh": "福岡"
   },
   {
     "id": 90,
@@ -1728,7 +1734,9 @@
     "openYear": 2023,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys in Yufuin's art village with contemporary onsen suites",
-    "website": "https://www.enowa.jp/"
+    "website": "https://www.enowa.jp/",
+    "nameZh": "由布院 ENOWA (ENOWA Yufu)",
+    "cityZh": "由布院"
   },
   {
     "id": 91,
@@ -1749,7 +1757,9 @@
     "openYear": 1896,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys historic Yufuin inn dating to 1896 with wood-paneled interiors and natural onsen flowing from the source.",
-    "website": "https://www.kamenoi.jp/"
+    "website": "https://www.kamenoi.jp/",
+    "nameZh": "龜之井別莊 (Kamenoi Besso)",
+    "cityZh": "由布院"
   },
   {
     "id": 93,
@@ -1770,7 +1780,9 @@
     "openYear": 2022,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key remote island retreat in the Goto Archipelago with beachfront bungalows and slow-paced island living.",
-    "website": "https://goto.by-onko-chishin.com/"
+    "website": "https://goto.by-onko-chishin.com/",
+    "nameZh": "五島 溫故知新 Retreat ray (Goto Retreat ray by Onko Chishin)",
+    "cityZh": "五島"
   },
   {
     "id": 94,
@@ -4288,7 +4300,9 @@
     "openYear": 2025,
     "privateOnsen": false,
     "highlight": "Brand new (April 2025) luxury hotel directly connected to Tenjin Station on floors 18-19",
-    "website": "https://onefukuokahotel.jp/en/"
+    "website": "https://onefukuokahotel.jp/en/",
+    "nameZh": "ONE FUKUOKA 酒店 (ONE FUKUOKA HOTEL)",
+    "cityZh": "福岡"
   },
   {
     "id": 221,
@@ -4309,7 +4323,9 @@
     "openYear": 2024,
     "privateOnsen": true,
     "highlight": "Renovated July 2024",
-    "website": "https://www.kamigakure.jp/"
+    "website": "https://www.kamigakure.jp/",
+    "nameZh": "高千穗 離れ之宿 神隱 (Takachiho Hanare no Yado Kamigakure)",
+    "cityZh": "高千穗"
   },
   {
     "id": 222,
@@ -4330,7 +4346,9 @@
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "Traditional Takachiho kaiseki ryokan with the 2019-built 'Bettei Kaminya' annex and the 100-tsubo independent 'Hanare Korogi no Shō'",
-    "website": "https://www.takachiho-shinsen.co.jp/"
+    "website": "https://www.takachiho-shinsen.co.jp/",
+    "nameZh": "高千穗 旅館 神仙 (Ryokan Shinsen)",
+    "cityZh": "高千穗"
   },
   {
     "id": 223,
@@ -4351,7 +4369,9 @@
     "openYear": 2018,
     "privateOnsen": true,
     "highlight": "Kyushu's 'Gora Kadan-level' ultra-luxury bamboo forest secret onsen",
-    "website": "https://www.takefue.com/"
+    "website": "https://www.takefue.com/",
+    "nameZh": "竹楓庵 (Takefue)",
+    "cityZh": "黑川溫泉"
   },
   {
     "id": 224,
@@ -4372,7 +4392,9 @@
     "openYear": 2015,
     "privateOnsen": true,
     "highlight": "Perched on a private hilltop with only 8 detached villas",
-    "website": "https://gekkoujyu.com/"
+    "website": "https://gekkoujyu.com/",
+    "nameZh": "黑川溫泉 月光樹 (Gekkoju Kurokawa)",
+    "cityZh": "黑川溫泉"
   },
   {
     "id": 225,
@@ -4393,7 +4415,9 @@
     "openYear": 2026,
     "privateOnsen": true,
     "highlight": "Brand new (April 2026) private villa-style inn facing Mt. Yufu",
-    "website": "https://www.angel-hotels.com/agv-yufuin/"
+    "website": "https://www.angel-hotels.com/agv-yufuin/",
+    "nameZh": "由布院天使格蘭別墅 (Angel Gran Villa Yufuin)",
+    "cityZh": "由布院"
   },
   {
     "id": 226,
@@ -4414,7 +4438,9 @@
     "openYear": 1990,
     "privateOnsen": true,
     "highlight": "Classic Yufuin ryokan known for its artistic interiors",
-    "website": "https://www.sansou-murata.com/"
+    "website": "https://www.sansou-murata.com/",
+    "nameZh": "山莊 無量塔 (Sanso Murata)",
+    "cityZh": "由布院"
   },
   {
     "id": 227,
@@ -4435,7 +4461,9 @@
     "openYear": 2017,
     "privateOnsen": true,
     "highlight": "Hoshino Resorts' KAI brand in Yufuin with curated local experiences",
-    "website": "https://hoshinoresorts.com/en/hotels/kai-yufuin/"
+    "website": "https://hoshinoresorts.com/en/hotels/kai-yufuin/",
+    "nameZh": "界 由布院 (KAI Yufuin)",
+    "cityZh": "由布院"
   },
   {
     "id": 228,
@@ -4456,7 +4484,9 @@
     "openYear": 2027,
     "privateOnsen": true,
     "highlight": "Opening February 2027 — 1",
-    "website": "https://www.beppu-shinsen.jp/"
+    "website": "https://www.beppu-shinsen.jp/",
+    "nameZh": "別府 神仙 (Beppu Shinsen)",
+    "cityZh": "別府"
   },
   {
     "name": "Capella Taipei",
@@ -4498,7 +4528,9 @@
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Oyado Chikurintei — Michelin 2 Key hotel in Japan.",
-    "website": "https://www.chikurintei.jp/"
+    "website": "https://www.chikurintei.jp/",
+    "nameZh": "御宿 竹林亭 (Onyado Chikurintei)",
+    "cityZh": "武雄"
   },
   {
     "id": 232,
@@ -5512,7 +5544,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Ryotei Hansuiro — Michelin 1 Key hotel in Japan.",
-    "website": "https://hanzuiryo-unzen.jp/"
+    "website": "https://hanzuiryo-unzen.jp/",
+    "nameZh": "旅亭 半水盧 (Ryotei Hansuiro)",
+    "cityZh": "雲仙"
   },
   {
     "id": 282,
@@ -5533,7 +5567,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "TAYUTA — Michelin 1 Key hotel in Japan.",
-    "website": "https://amakusa-tayuta.com/"
+    "website": "https://amakusa-tayuta.com/",
+    "nameZh": "天草 TAYUTA (TAYUTA)",
+    "cityZh": "天草"
   },
   {
     "id": 283,
@@ -5554,7 +5590,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Yufuin Tamanoyu — Michelin 1 Key hotel in Japan.",
-    "website": "https://tamanoyu.co.jp/"
+    "website": "https://tamanoyu.co.jp/",
+    "nameZh": "由布院 玉之湯 (Yufuin Tamanoyu)",
+    "cityZh": "由布院"
   },
   {
     "id": 284,
@@ -5575,7 +5613,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "sankara hotel & spa Yakushima — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.sankarahotel-spa.com/"
+    "website": "https://www.sankarahotel-spa.com/",
+    "nameZh": "屋久島 sankara 酒店及水療中心 (sankara hotel & spa Yakushima)",
+    "cityZh": "屋久島"
   },
   {
     "id": 285,
@@ -5596,7 +5636,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Myoken Ishiharaso — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.m-ishiharaso.com/en/"
+    "website": "https://www.m-ishiharaso.com/en/",
+    "nameZh": "妙見石原莊 (Myoken Ishiharaso)",
+    "cityZh": "霧島"
   },
   {
     "id": 286,
@@ -6647,7 +6689,9 @@
     "privateOnsen": true,
     "highlight": "Celebrated thatched-roof countryside ryokan beside the Amori River with organic farm dining.",
     "website": "https://gajoen.jp/",
-    "id": 334
+    "id": 334,
+    "nameZh": "忘之里 雅敘苑 (GAJOEN (Myoken Onsen))",
+    "cityZh": "霧島"
   },
   {
     "name": "AZUMA FARM Koiwai",
