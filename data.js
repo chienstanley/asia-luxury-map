@@ -6,8 +6,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.6869,
-    "lng": 139.6917,
+    "lat": 35.68559,
+    "lng": 139.76539,
     "chains": [
       "independent"
     ],
@@ -28,8 +28,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.6826,
-    "lng": 139.7592,
+    "lat": 35.6845,
+    "lng": 139.76124,
     "chains": [
       "independent"
     ],
@@ -74,8 +74,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.6712,
-    "lng": 139.765,
+    "lat": 35.67936,
+    "lng": 139.7689,
     "chains": [
       "independent"
     ],
@@ -119,8 +119,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.672,
-    "lng": 139.738,
+    "lat": 35.6741,
+    "lng": 139.74092,
     "chains": [
       "independent"
     ],
@@ -141,8 +141,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.678,
-    "lng": 139.765,
+    "lat": 35.68772,
+    "lng": 139.76502,
     "chains": [
       "independent"
     ],
@@ -163,8 +163,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.6644,
-    "lng": 139.7667,
+    "lat": 35.66633,
+    "lng": 139.73136,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -186,8 +186,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.6702,
-    "lng": 139.7487,
+    "lat": 35.6673,
+    "lng": 139.7498,
     "chains": [
       "world-of-hyatt"
     ],
@@ -209,8 +209,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.676,
-    "lng": 139.763,
+    "lat": 35.67453,
+    "lng": 139.76072,
     "chains": [
       "independent"
     ],
@@ -232,8 +232,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.665,
-    "lng": 139.767,
+    "lat": 35.66217,
+    "lng": 139.74032,
     "chains": [
       "independent"
     ],
@@ -254,8 +254,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.67,
-    "lng": 139.749,
+    "lat": 35.66471,
+    "lng": 139.74544,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -275,8 +275,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.682,
-    "lng": 139.767,
+    "lat": 35.68715,
+    "lng": 139.77289,
     "chains": [
       "independent"
     ],
@@ -296,8 +296,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.658,
-    "lng": 139.751,
+    "lat": 35.66699,
+    "lng": 139.74399,
     "chains": [
       "independent"
     ],
@@ -319,8 +319,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.677,
-    "lng": 139.761,
+    "lat": 35.68223,
+    "lng": 139.7692,
     "chains": [
       "independent"
     ],
@@ -388,8 +388,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.658,
-    "lng": 139.727,
+    "lat": 35.65985,
+    "lng": 139.72829,
     "chains": [
       "world-of-hyatt"
     ],
@@ -410,8 +410,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.662,
-    "lng": 139.705,
+    "lat": 35.66997,
+    "lng": 139.74047,
     "chains": [
       "independent"
     ],
@@ -432,8 +432,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.683,
-    "lng": 139.737,
+    "lat": 35.67962,
+    "lng": 139.73693,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -476,8 +476,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.664,
-    "lng": 139.76,
+    "lat": 35.663,
+    "lng": 139.7615,
     "chains": [
       "hilton-honors"
     ],
@@ -497,8 +497,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.682,
-    "lng": 139.738,
+    "lat": 35.68084,
+    "lng": 139.7341,
     "chains": [
       "independent"
     ],
@@ -519,8 +519,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.629,
-    "lng": 139.74,
+    "lat": 35.62782,
+    "lng": 139.74074,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -541,8 +541,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.692,
-    "lng": 139.705,
+    "lat": 35.68594,
+    "lng": 139.6923,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -563,8 +563,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.0297,
-    "lng": 135.7764,
+    "lat": 35.05035,
+    "lng": 135.73123,
     "chains": [
       "independent"
     ],
@@ -588,8 +588,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.0038,
-    "lng": 135.7787,
+    "lat": 35.01338,
+    "lng": 135.75275,
     "chains": [
       "independent"
     ],
@@ -612,8 +612,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.9978,
-    "lng": 135.7808,
+    "lat": 34.99897,
+    "lng": 135.781,
     "chains": [
       "world-of-hyatt"
     ],
@@ -638,8 +638,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.035,
-    "lng": 135.75,
+    "lat": 35.04767,
+    "lng": 135.7346,
     "chains": [
       "hilton-honors"
     ],
@@ -687,8 +687,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.9944,
-    "lng": 135.767,
+    "lat": 35.01362,
+    "lng": 135.7709,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -713,8 +713,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.994,
-    "lng": 135.785,
+    "lat": 34.98977,
+    "lng": 135.776,
     "chains": [
       "independent"
     ],
@@ -813,8 +813,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.013,
-    "lng": 135.677,
+    "lat": 35.01363,
+    "lng": 135.6733,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -838,8 +838,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.004,
-    "lng": 135.768,
+    "lat": 35.00977,
+    "lng": 135.76,
     "chains": [
       "independent"
     ],
@@ -890,8 +890,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyoto",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.011,
-    "lng": 135.778,
+    "lat": 35.00176,
+    "lng": 135.77846,
     "chains": [
       "independent"
     ],
@@ -940,8 +940,8 @@ var asiaLuxuryProperties = [
     "region": "japan-osaka",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.7055,
-    "lng": 135.4909,
+    "lat": 34.69341,
+    "lng": 135.4954,
     "chains": [
       "hilton-honors"
     ],
@@ -962,8 +962,8 @@ var asiaLuxuryProperties = [
     "region": "japan-osaka",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.696,
-    "lng": 135.496,
+    "lat": 34.69888,
+    "lng": 135.4928,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -984,8 +984,8 @@ var asiaLuxuryProperties = [
     "region": "japan-osaka",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.668,
-    "lng": 135.494,
+    "lat": 34.67781,
+    "lng": 135.4999,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -1028,8 +1028,8 @@ var asiaLuxuryProperties = [
     "region": "japan-osaka",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.679,
-    "lng": 135.5009,
+    "lat": 34.68324,
+    "lng": 135.5011,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -1072,8 +1072,8 @@ var asiaLuxuryProperties = [
     "region": "japan-osaka",
     "country": "Japan",
     "type": "hotel",
-    "lat": 34.695,
-    "lng": 135.494,
+    "lat": 34.70667,
+    "lng": 135.4942,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -1138,8 +1138,8 @@ var asiaLuxuryProperties = [
     "region": "japan-hokkaido",
     "country": "Japan",
     "type": "hotel",
-    "lat": 42.8048,
-    "lng": 140.6874,
+    "lat": 42.84574,
+    "lng": 140.685,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -1159,8 +1159,8 @@ var asiaLuxuryProperties = [
     "region": "japan-hokkaido",
     "country": "Japan",
     "type": "hotel",
-    "lat": 42.861,
-    "lng": 140.678,
+    "lat": 42.89423,
+    "lng": 140.6982,
     "chains": [
       "world-of-hyatt"
     ],
@@ -1373,8 +1373,8 @@ var asiaLuxuryProperties = [
     "region": "japan-hakone",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.418,
-    "lng": 138.743,
+    "lat": 35.52531,
+    "lng": 138.74513,
     "chains": [
       "independent"
     ],
@@ -1458,8 +1458,8 @@ var asiaLuxuryProperties = [
     "region": "japan-okinawa",
     "country": "Japan",
     "type": "hotel",
-    "lat": 26.534,
-    "lng": 127.864,
+    "lat": 26.52655,
+    "lng": 127.9227,
     "chains": [
       "independent"
     ],
@@ -1480,8 +1480,8 @@ var asiaLuxuryProperties = [
     "region": "japan-okinawa",
     "country": "Japan",
     "type": "hotel",
-    "lat": 24.798,
-    "lng": 125.284,
+    "lat": 24.84321,
+    "lng": 125.2865,
     "chains": [
       "independent"
     ],
@@ -1502,8 +1502,8 @@ var asiaLuxuryProperties = [
     "region": "japan-okinawa",
     "country": "Japan",
     "type": "hotel",
-    "lat": 24.797,
-    "lng": 125.283,
+    "lat": 24.80938,
+    "lng": 125.1888,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -1523,8 +1523,8 @@ var asiaLuxuryProperties = [
     "region": "japan-okinawa",
     "country": "Japan",
     "type": "hotel",
-    "lat": 26.48,
-    "lng": 127.88,
+    "lat": 26.52824,
+    "lng": 127.9399,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -1609,8 +1609,8 @@ var asiaLuxuryProperties = [
     "region": "japan-okinawa",
     "country": "Japan",
     "type": "hotel",
-    "lat": 24.344,
-    "lng": 124.157,
+    "lat": 24.33421,
+    "lng": 124.18506,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -1675,8 +1675,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyushu",
     "country": "Japan",
     "type": "hotel",
-    "lat": 33.59,
-    "lng": 130.402,
+    "lat": 33.58931,
+    "lng": 130.3948,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -1699,8 +1699,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyushu",
     "country": "Japan",
     "type": "hotel",
-    "lat": 33.591,
-    "lng": 130.408,
+    "lat": 33.58985,
+    "lng": 130.41039,
     "chains": [
       "world-of-hyatt"
     ],
@@ -1745,8 +1745,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyushu",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 33.257,
-    "lng": 131.355,
+    "lat": 33.26559,
+    "lng": 131.36814,
     "chains": [
       "independent"
     ],
@@ -1768,8 +1768,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyushu",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 32.82,
-    "lng": 128.853,
+    "lat": 32.65278,
+    "lng": 128.86177,
     "chains": [
       "independent"
     ],
@@ -1791,8 +1791,8 @@ var asiaLuxuryProperties = [
     "region": "japan-other",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 34.435,
-    "lng": 136.843,
+    "lat": 34.29473,
+    "lng": 136.7971,
     "chains": [
       "independent"
     ],
@@ -1813,8 +1813,8 @@ var asiaLuxuryProperties = [
     "region": "japan-other",
     "country": "Japan",
     "type": "hotel",
-    "lat": 36.742,
-    "lng": 139.599,
+    "lat": 36.73836,
+    "lng": 139.4976,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -1879,8 +1879,8 @@ var asiaLuxuryProperties = [
     "region": "japan-other",
     "country": "Japan",
     "type": "hotel",
-    "lat": 39.928,
-    "lng": 141.127,
+    "lat": 40.00143,
+    "lng": 140.96836,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -1943,8 +1943,8 @@ var asiaLuxuryProperties = [
     "region": "japan-other",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 35.1,
-    "lng": 139.073,
+    "lat": 35.11293,
+    "lng": 139.08672,
     "chains": [
       "independent"
     ],
@@ -2092,8 +2092,8 @@ var asiaLuxuryProperties = [
     "region": "japan-other",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.371,
-    "lng": 138.928,
+    "lat": 35.36675,
+    "lng": 138.9173,
     "chains": [
       "independent"
     ],
@@ -2136,8 +2136,8 @@ var asiaLuxuryProperties = [
     "region": "korea-seoul",
     "country": "South Korea",
     "type": "hotel",
-    "lat": 37.5112,
-    "lng": 127.098,
+    "lat": 37.51257,
+    "lng": 127.10282,
     "chains": [
       "independent"
     ],
@@ -2158,8 +2158,8 @@ var asiaLuxuryProperties = [
     "region": "korea-seoul",
     "country": "South Korea",
     "type": "hotel",
-    "lat": 37.57,
-    "lng": 126.977,
+    "lat": 37.57038,
+    "lng": 126.9752,
     "chains": [
       "independent"
     ],
@@ -2244,8 +2244,8 @@ var asiaLuxuryProperties = [
     "region": "korea-jeju",
     "country": "South Korea",
     "type": "resort",
-    "lat": 33.45,
-    "lng": 126.42,
+    "lat": 33.24288,
+    "lng": 126.5382,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -2436,7 +2436,7 @@ var asiaLuxuryProperties = [
     "country": "Singapore",
     "type": "hotel",
     "lat": 1.294,
-    "lng": 103.854,
+    "lng": 103.855,
     "chains": [
       "independent"
     ],
@@ -2458,8 +2458,8 @@ var asiaLuxuryProperties = [
     "region": "singapore",
     "country": "Singapore",
     "type": "resort",
-    "lat": 1.25,
-    "lng": 103.82,
+    "lat": 1.2497,
+    "lng": 103.82443,
     "chains": [
       "independent"
     ],
@@ -2523,8 +2523,8 @@ var asiaLuxuryProperties = [
     "region": "singapore",
     "country": "Singapore",
     "type": "hotel",
-    "lat": 1.283,
-    "lng": 103.86,
+    "lat": 1.2821,
+    "lng": 103.8585,
     "chains": [
       "independent"
     ],
@@ -2613,8 +2613,8 @@ var asiaLuxuryProperties = [
     "region": "singapore",
     "country": "Singapore",
     "type": "hotel",
-    "lat": 1.3,
-    "lng": 103.84,
+    "lat": 1.30576,
+    "lng": 103.8269,
     "chains": [
       "independent"
     ],
@@ -2678,8 +2678,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.77,
-    "lng": 100.494,
+    "lat": 13.78161,
+    "lng": 100.5057,
     "chains": [
       "independent"
     ],
@@ -2723,8 +2723,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.746,
-    "lng": 100.533,
+    "lat": 13.73986,
+    "lng": 100.5398,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -2745,8 +2745,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 7.952,
-    "lng": 98.3,
+    "lat": 7.98467,
+    "lng": 98.27621,
     "chains": [
       "independent"
     ],
@@ -2768,8 +2768,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-chiangmai",
     "country": "Thailand",
     "type": "resort",
-    "lat": 18.767,
-    "lng": 98.963,
+    "lat": 18.91496,
+    "lng": 98.93152,
     "chains": [
       "independent"
     ],
@@ -2790,8 +2790,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-krabi",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.005,
-    "lng": 98.845,
+    "lat": 8.08494,
+    "lng": 98.74568,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -2893,8 +2893,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.731,
-    "lng": 100.578,
+    "lat": 13.7376,
+    "lng": 100.57236,
     "chains": [
       "independent"
     ],
@@ -2914,8 +2914,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 7.89,
-    "lng": 98.3,
+    "lat": 7.94012,
+    "lng": 98.28185,
     "chains": [
       "independent"
     ],
@@ -2935,8 +2935,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.84385,
-    "lng": 115.12066,
+    "lat": -8.84002,
+    "lng": 115.12458,
     "chains": [
       "independent"
     ],
@@ -2957,8 +2957,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.50167,
-    "lng": 115.24279,
+    "lat": -8.50169,
+    "lng": 115.2439,
     "chains": [
       "independent"
     ],
@@ -2980,8 +2980,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.783,
-    "lng": 115.167,
+    "lat": -8.78338,
+    "lng": 115.1591,
     "chains": [
       "independent"
     ],
@@ -3002,8 +3002,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.44842,
-    "lng": 115.26819,
+    "lat": -8.44664,
+    "lng": 115.2697,
     "chains": [
       "independent"
     ],
@@ -3024,8 +3024,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-jogja",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -7.608,
-    "lng": 110.204,
+    "lat": -7.63161,
+    "lng": 110.202,
     "chains": [
       "independent"
     ],
@@ -3047,8 +3047,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.8129,
-    "lng": 115.22764,
+    "lat": -8.81265,
+    "lng": 115.2266,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -3069,8 +3069,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.82908,
-    "lng": 115.21647,
+    "lat": -8.82857,
+    "lng": 115.2156,
     "chains": [
       "independent"
     ],
@@ -3132,8 +3132,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.644,
-    "lng": 115.138,
+    "lat": -8.65435,
+    "lng": 115.12588,
     "chains": [
       "independent"
     ],
@@ -3175,8 +3175,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-bali",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.83047,
-    "lng": 115.21515,
+    "lat": -8.8299,
+    "lng": 115.2142,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -3196,8 +3196,8 @@ var asiaLuxuryProperties = [
     "region": "vietnam-ninavan",
     "country": "Vietnam",
     "type": "resort",
-    "lat": 11.71167,
-    "lng": 109.19583,
+    "lat": 11.7097,
+    "lng": 109.193,
     "chains": [
       "independent"
     ],
@@ -3219,8 +3219,8 @@ var asiaLuxuryProperties = [
     "region": "vietnam-hoian",
     "country": "Vietnam",
     "type": "resort",
-    "lat": 15.88,
-    "lng": 108.338,
+    "lat": 15.9407,
+    "lng": 108.3065,
     "chains": [
       "independent"
     ],
@@ -3498,8 +3498,8 @@ var asiaLuxuryProperties = [
     "region": "taipei",
     "country": "Taiwan",
     "type": "hotel",
-    "lat": 25.033,
-    "lng": 121.565,
+    "lat": 25.04075,
+    "lng": 121.5657,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -3563,8 +3563,8 @@ var asiaLuxuryProperties = [
     "region": "cambodia-phnompenh",
     "country": "Cambodia",
     "type": "hotel",
-    "lat": 11.567,
-    "lng": 104.928,
+    "lat": 11.57627,
+    "lng": 104.91836,
     "chains": [
       "independent"
     ],
@@ -3607,8 +3607,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.722,
-    "lng": 100.514,
+    "lat": 13.71231,
+    "lng": 100.5102,
     "chains": [
       "independent"
     ],
@@ -3630,8 +3630,8 @@ var asiaLuxuryProperties = [
     "region": "vietnam-hanoi",
     "country": "Vietnam",
     "type": "hotel",
-    "lat": 21.028,
-    "lng": 105.854,
+    "lat": 21.02574,
+    "lng": 105.8567,
     "chains": [
       "independent"
     ],
@@ -3652,8 +3652,8 @@ var asiaLuxuryProperties = [
     "region": "vietnam-hanoi",
     "country": "Vietnam",
     "type": "hotel",
-    "lat": 21.024,
-    "lng": 105.854,
+    "lat": 21.02562,
+    "lng": 105.8561,
     "chains": [
       "independent"
     ],
@@ -3801,8 +3801,8 @@ var asiaLuxuryProperties = [
     "region": "cambodia-siemreap",
     "country": "Cambodia",
     "type": "hotel",
-    "lat": 13.35836,
-    "lng": 103.85393,
+    "lat": 13.35862,
+    "lng": 103.8516,
     "chains": [
       "world-of-hyatt"
     ],
@@ -3844,8 +3844,8 @@ var asiaLuxuryProperties = [
     "region": "indonesia-sumbawa",
     "country": "Indonesia",
     "type": "resort",
-    "lat": -8.507,
-    "lng": 117.367,
+    "lat": -8.26273,
+    "lng": 117.4987,
     "chains": [
       "independent"
     ],
@@ -4140,8 +4140,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phangnga",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.005,
-    "lng": 98.645,
+    "lat": 8.11975,
+    "lng": 98.62512,
     "chains": [
       "independent"
     ],
@@ -4161,8 +4161,8 @@ var asiaLuxuryProperties = [
     "region": "vietnam-condao",
     "country": "Vietnam",
     "type": "resort",
-    "lat": 8.683,
-    "lng": 106.608,
+    "lat": 8.70099,
+    "lng": 106.63385,
     "chains": [
       "independent"
     ],
@@ -4182,8 +4182,8 @@ var asiaLuxuryProperties = [
     "region": "vietnam-ninavan",
     "country": "Vietnam",
     "type": "resort",
-    "lat": 12.35932,
-    "lng": 109.27765,
+    "lat": 12.35588,
+    "lng": 109.2765,
     "chains": [
       "independent"
     ],
@@ -4245,8 +4245,8 @@ var asiaLuxuryProperties = [
     "region": "bhutan",
     "country": "Bhutan",
     "type": "resort",
-    "lat": 27.41827,
-    "lng": 89.66305,
+    "lat": 27.42029,
+    "lng": 89.66242,
     "chains": [
       "independent"
     ],
@@ -4266,8 +4266,8 @@ var asiaLuxuryProperties = [
     "region": "japan-tokyo",
     "country": "Japan",
     "type": "hotel",
-    "lat": 35.679,
-    "lng": 139.762,
+    "lat": 35.67786,
+    "lng": 139.767,
     "chains": [
       "independent"
     ],
@@ -4403,8 +4403,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyushu",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 33.2886,
-    "lng": 131.3688,
+    "lat": 33.26666,
+    "lng": 131.33261,
     "chains": [
       "independent"
     ],
@@ -4449,8 +4449,8 @@ var asiaLuxuryProperties = [
     "region": "japan-kyushu",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 33.28009,
-    "lng": 131.36029,
+    "lat": 33.27882,
+    "lng": 131.35431,
     "chains": [
       "independent"
     ],
@@ -5730,8 +5730,8 @@ var asiaLuxuryProperties = [
     "region": "malaysia-langkawi",
     "country": "Malaysia",
     "type": "resort",
-    "lat": 6.4335,
-    "lng": 99.8112,
+    "lat": 6.4463,
+    "lng": 99.80772,
     "chains": [
       "independent"
     ],
@@ -5880,8 +5880,8 @@ var asiaLuxuryProperties = [
     "region": "malaysia-desaru",
     "country": "Malaysia",
     "type": "resort",
-    "lat": 1.5472,
-    "lng": 104.2625,
+    "lat": 1.53856,
+    "lng": 104.2677,
     "chains": [
       "independent"
     ],
@@ -5901,8 +5901,8 @@ var asiaLuxuryProperties = [
     "region": "malaysia-langkawi",
     "country": "Malaysia",
     "type": "resort",
-    "lat": 6.3049,
-    "lng": 99.8632,
+    "lat": 6.29607,
+    "lng": 99.86226,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -6028,8 +6028,8 @@ var asiaLuxuryProperties = [
     "region": "singapore",
     "country": "Singapore",
     "type": "hotel",
-    "lat": 1.3042,
-    "lng": 103.8282,
+    "lat": 1.30529,
+    "lng": 103.82725,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -6050,8 +6050,8 @@ var asiaLuxuryProperties = [
     "region": "singapore",
     "country": "Singapore",
     "type": "hotel",
-    "lat": 1.3016,
-    "lng": 103.8378,
+    "lat": 1.30417,
+    "lng": 103.8367,
     "chains": [
       "independent"
     ],
@@ -6135,8 +6135,8 @@ var asiaLuxuryProperties = [
     "region": "singapore",
     "country": "Singapore",
     "type": "hotel",
-    "lat": 1.2804,
-    "lng": 103.843,
+    "lat": 1.2788,
+    "lng": 103.8419,
     "chains": [
       "independent"
     ],
@@ -6240,8 +6240,8 @@ var asiaLuxuryProperties = [
     "region": "korea-seoul",
     "country": "South Korea",
     "type": "hotel",
-    "lat": 37.5254,
-    "lng": 126.9265,
+    "lat": 37.52475,
+    "lng": 126.9242,
     "chains": [
       "hilton-honors"
     ],
@@ -6283,8 +6283,8 @@ var asiaLuxuryProperties = [
     "region": "korea-seoul",
     "country": "South Korea",
     "type": "hotel",
-    "lat": 37.5269,
-    "lng": 126.9958,
+    "lat": 37.52845,
+    "lng": 126.9931,
     "chains": [
       "independent"
     ],
@@ -6325,8 +6325,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.7469,
-    "lng": 100.5471,
+    "lat": 13.746,
+    "lng": 100.546,
     "chains": [
       "independent"
     ],
@@ -6347,8 +6347,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-chiangrai",
     "country": "Thailand",
     "type": "resort",
-    "lat": 20.3547,
-    "lng": 100.0755,
+    "lat": 20.3673,
+    "lng": 100.0775,
     "chains": [
       "independent"
     ],
@@ -6369,8 +6369,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-krabi",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.0985,
-    "lng": 98.7462,
+    "lat": 8.09567,
+    "lng": 98.74755,
     "chains": [
       "independent"
     ],
@@ -6392,8 +6392,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.4718,
-    "lng": 100.0685,
+    "lat": 9.47297,
+    "lng": 100.0696,
     "chains": [
       "independent"
     ],
@@ -6415,8 +6415,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.7285,
-    "lng": 100.5372,
+    "lat": 13.72827,
+    "lng": 100.5381,
     "chains": [
       "independent"
     ],
@@ -6437,8 +6437,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.5705,
-    "lng": 99.9318,
+    "lat": 9.57249,
+    "lng": 99.9239,
     "chains": [
       "independent"
     ],
@@ -6460,8 +6460,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phangnga",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.2585,
-    "lng": 98.2795,
+    "lat": 8.28696,
+    "lng": 98.27497,
     "chains": [
       "independent"
     ],
@@ -6481,8 +6481,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 7.9628,
-    "lng": 98.2825,
+    "lat": 7.96199,
+    "lng": 98.2838,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -6589,8 +6589,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 7.8825,
-    "lng": 98.2775,
+    "lat": 7.88541,
+    "lng": 98.27322,
     "chains": [
       "independent"
     ],
@@ -6654,8 +6654,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.0315,
-    "lng": 98.2738,
+    "lat": 8.03604,
+    "lng": 98.27596,
     "chains": [
       "independent"
     ],
@@ -6888,8 +6888,8 @@ var asiaLuxuryProperties = [
     "region": "taipei",
     "country": "Taiwan",
     "type": "hotel",
-    "lat": 22.6119,
-    "lng": 120.3029,
+    "lat": 22.61101,
+    "lng": 120.30331,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -6910,8 +6910,8 @@ var asiaLuxuryProperties = [
     "region": "taipei",
     "country": "Taiwan",
     "type": "hotel",
-    "lat": 25.0416,
-    "lng": 121.5458,
+    "lat": 25.04037,
+    "lng": 121.54553,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -7017,8 +7017,8 @@ var asiaLuxuryProperties = [
     "region": "taipei",
     "country": "Taiwan",
     "type": "hotel",
-    "lat": 21.9598,
-    "lng": 120.8118,
+    "lat": 21.95591,
+    "lng": 120.8086,
     "chains": [
       "independent"
     ],
@@ -7038,8 +7038,8 @@ var asiaLuxuryProperties = [
     "region": "taipei",
     "country": "Taiwan",
     "type": "hotel",
-    "lat": 25.0434,
-    "lng": 121.545,
+    "lat": 25.0394,
+    "lng": 121.54607,
     "chains": [
       "independent"
     ],
@@ -7165,8 +7165,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-chiangmai",
     "country": "Thailand",
     "type": "resort",
-    "lat": 18.7745,
-    "lng": 98.9554,
+    "lat": 18.78644,
+    "lng": 98.95308,
     "chains": [
       "independent"
     ],
@@ -7228,8 +7228,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-kohphangan",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.7765,
-    "lng": 100.0628,
+    "lat": 9.77671,
+    "lng": 100.0544,
     "chains": [
       "independent"
     ],
@@ -7249,8 +7249,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 7.9518,
-    "lng": 98.2815,
+    "lat": 7.94923,
+    "lng": 98.2752,
     "chains": [
       "independent"
     ],
@@ -7270,8 +7270,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.7276,
-    "lng": 100.5467,
+    "lat": 13.72758,
+    "lng": 100.54549,
     "chains": [
       "world-of-hyatt"
     ],
@@ -7291,8 +7291,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-pattaya",
     "country": "Thailand",
     "type": "resort",
-    "lat": 12.7835,
-    "lng": 100.9085,
+    "lat": 12.79189,
+    "lng": 100.9115,
     "chains": [
       "world-of-hyatt"
     ],
@@ -7333,8 +7333,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.7445,
-    "lng": 100.4919,
+    "lat": 13.74363,
+    "lng": 100.49264,
     "chains": [
       "independent"
     ],
@@ -7354,8 +7354,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-huahin",
     "country": "Thailand",
     "type": "resort",
-    "lat": 12.5365,
-    "lng": 99.9645,
+    "lat": 12.53948,
+    "lng": 99.96486,
     "chains": [
       "independent"
     ],
@@ -7375,8 +7375,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.7244,
-    "lng": 100.5426,
+    "lat": 13.72341,
+    "lng": 100.5395,
     "chains": [
       "independent"
     ],
@@ -7417,8 +7417,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-huahin",
     "country": "Thailand",
     "type": "resort",
-    "lat": 12.6425,
-    "lng": 99.9555,
+    "lat": 12.6606,
+    "lng": 99.95736,
     "chains": [
       "independent"
     ],
@@ -7438,8 +7438,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-krabi",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.6985,
-    "lng": 98.2465,
+    "lat": 8.66543,
+    "lng": 98.25222,
     "chains": [
       "independent"
     ],
@@ -7480,8 +7480,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-khaoyai",
     "country": "Thailand",
     "type": "resort",
-    "lat": 14.5115,
-    "lng": 101.4715,
+    "lat": 14.51131,
+    "lng": 101.5347,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -7543,8 +7543,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.5695,
-    "lng": 100.0825,
+    "lat": 9.57379,
+    "lng": 100.0793,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -7566,8 +7566,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.739,
-    "lng": 100.5441,
+    "lat": 13.73773,
+    "lng": 100.5435,
     "chains": [
       "ihg-one-rewards"
     ],
@@ -7673,8 +7673,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-chiangmai",
     "country": "Thailand",
     "type": "resort",
-    "lat": 18.8548,
-    "lng": 98.9839,
+    "lat": 18.84861,
+    "lng": 98.98526,
     "chains": [
       "independent"
     ],
@@ -7694,8 +7694,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-krabi",
     "country": "Thailand",
     "type": "resort",
-    "lat": 8.0085,
-    "lng": 98.8395,
+    "lat": 8.00744,
+    "lng": 98.83968,
     "chains": [
       "independent"
     ],
@@ -7928,8 +7928,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.7279,
-    "lng": 100.5472,
+    "lat": 13.72827,
+    "lng": 100.54574,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -8013,8 +8013,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-phuket",
     "country": "Thailand",
     "type": "resort",
-    "lat": 7.9975,
-    "lng": 98.2975,
+    "lat": 8.01302,
+    "lng": 98.29583,
     "chains": [
       "independent"
     ],
@@ -8035,8 +8035,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.4125,
-    "lng": 99.9278,
+    "lat": 9.4192,
+    "lng": 99.92963,
     "chains": [
       "hilton-honors"
     ],
@@ -8056,8 +8056,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-chiangrai",
     "country": "Thailand",
     "type": "resort",
-    "lat": 20.3592,
-    "lng": 100.0801,
+    "lat": 20.3737,
+    "lng": 100.0778,
     "chains": [
       "independent"
     ],
@@ -8077,8 +8077,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-bangkok",
     "country": "Thailand",
     "type": "hotel",
-    "lat": 13.7481,
-    "lng": 100.5356,
+    "lat": 13.74872,
+    "lng": 100.5349,
     "chains": [
       "independent"
     ],
@@ -8120,8 +8120,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.5785,
-    "lng": 100.0752,
+    "lat": 9.58,
+    "lng": 100.0748,
     "chains": [
       "marriott-bonvoy"
     ],
@@ -8142,8 +8142,8 @@ var asiaLuxuryProperties = [
     "region": "thailand-samui",
     "country": "Thailand",
     "type": "resort",
-    "lat": 9.5065,
-    "lng": 100.0585,
+    "lat": 9.5079,
+    "lng": 100.0564,
     "chains": [
       "marriott-bonvoy"
     ],
