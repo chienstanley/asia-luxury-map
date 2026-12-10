@@ -1522,7 +1522,8 @@
     "highlight": "One MICHELIN Key clifftop lodge at Mt. Fuji's base with glass-domed cabins",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyafuji/",
     "nameZh": "虹夕諾雅 富士 (Hoshinoya Fuji)",
-    "cityZh": "富士河口湖"
+    "cityZh": "富士河口湖",
+    "highlightZh": "榮獲米其林一星鑰，座落富士山麓高地，擁有景觀玻璃小屋與山林奢華露營體驗"
   },
   {
     "id": 71,
@@ -1545,7 +1546,8 @@
     "highlight": "Ultra-exclusive 17-room ryokan on the Izu Peninsula coast with private infinity onsen pools and dedicated butler service.",
     "website": "https://asaba.jp/",
     "nameZh": "淺羽樓 (Asaba)",
-    "cityZh": "伊豆"
+    "cityZh": "伊豆",
+    "highlightZh": "伊豆半島極致隱奢的 17 間客房名宿，坐擁私人無邊際溫泉浴池與專屬管家款待"
   },
   {
     "id": 72,
@@ -1569,7 +1571,8 @@
     "highlight": "Two MICHELIN Keys overlooking Lake Kawaguchiko with Mt. Fuji backdrop",
     "website": "https://www.fufukawaguchiko.jp/",
     "nameZh": "馥府 河口湖 (Fufu Kawaguchiko)",
-    "cityZh": "富士河口湖"
+    "cityZh": "富士河口湖",
+    "highlightZh": "榮獲米其林二星鑰，俯瞰河口湖粼粼水色並以富士山壯麗山景為背景"
   },
   {
     "id": 74,
@@ -1592,7 +1595,8 @@
     "highlight": "One MICHELIN Key clifftop ryokan on the Izu Peninsula with infinity onsen pools overlooking the Pacific and design-forward suites.",
     "website": "https://www.arcanaresorts.com/",
     "nameZh": "Arcana Izu (Arcana Izu)",
-    "cityZh": "伊豆"
+    "cityZh": "伊豆",
+    "highlightZh": "榮獲米其林一星鑰的伊豆半島設計溫泉旅館，擁有眺望太平洋的無邊際湯池與當代美學套房"
   },
   {
     "id": 77,
@@ -1616,7 +1620,8 @@
     "highlight": "Two MICHELIN Keys bringing Hawaiian luxury to Okinawa with oceanfront rooms and the 'House Befitting Heaven' philosophy.",
     "website": "https://www.okinawa.halekulani.com/en/",
     "nameZh": "沖繩海麗客蘭尼度假村 (Halekulani Okinawa)",
-    "cityZh": "恩納"
+    "cityZh": "恩納",
+    "highlightZh": "榮獲米其林二星鑰，將夏威夷「天國之邸」奢華款待哲學引入沖繩，全館皆享絕美海景"
   },
   {
     "id": 78,
@@ -1640,7 +1645,8 @@
     "highlight": "Opened March 2025 on an untouched peninsula with overwater villas",
     "website": "https://www.rosewoodhotels.com/miyakojima",
     "nameZh": "宮古島瑰麗酒店 (Rosewood Miyakojima)",
-    "cityZh": "宮古島"
+    "cityZh": "宮古島",
+    "highlightZh": "2025 年 3 月於宮古島秘境半島揭幕，呈獻飽覽蔚藍海景的獨立奢華別墅"
   },
   {
     "id": 79,
@@ -1663,7 +1669,8 @@
     "highlight": "Luxury Collection resort on Irabu Island with overwater bungalows",
     "website": "https://www.marriott.com/en-us/hotels/okalc-iraph-sui-a-luxury-collection-hotel-miyako-okinawa/overview/",
     "nameZh": "伊良部島翠豪華精選酒店 (IRAPH SUI)",
-    "cityZh": "宮古島"
+    "cityZh": "宮古島",
+    "highlightZh": "座落伊良部島的豪華精選度假酒店，以臨海別墅與琉球湛藍海景聞名"
   },
   {
     "id": 80,
@@ -1687,7 +1694,8 @@
     "highlight": "Tropical resort on Zanpa Misaki cape with two lagoons",
     "website": "https://www.ritzcarlton.com/en/hotels/okarz-the-ritz-carlton-okinawa/overview/",
     "nameZh": "沖繩麗思卡爾頓酒店 (The Ritz-Carlton Okinawa)",
-    "cityZh": "沖繩"
+    "cityZh": "沖繩",
+    "highlightZh": "座落沖繩熱帶岬角高地，坐擁雙重潟湖水景與經典麗思卡爾頓奢華度假體驗"
   },
   {
     "id": 81,
@@ -1711,7 +1719,8 @@
     "highlight": "Oceanfront resort on Cape Zanpa with cliff-edge infinity pools",
     "website": "https://www.fourseasons.com/okinawa",
     "nameZh": "沖繩四季酒店 (Four Seasons Resort Okinawa)",
-    "cityZh": "恩納"
+    "cityZh": "恩納",
+    "highlightZh": "座落殘波岬海岸線的海濱奢華度假村，以懸崖邊無邊際泳池俯瞰東海景致"
   },
   {
     "id": 82,
@@ -1734,7 +1743,8 @@
     "highlight": "Two MICHELIN Keys boutique ryokan on Ishigaki Island with private infinity onsen pools overlooking the coral reef.",
     "website": "https://jusandi.com/",
     "nameZh": "喬珊蒂私人別墅 (Jusandi)",
-    "cityZh": "石垣島"
+    "cityZh": "石垣島",
+    "highlightZh": "榮獲米其林二星鑰的石垣島精品別墅，在私人無邊際泳池與靜謐林間眺望珊瑚礁海色"
   },
   {
     "id": 83,
@@ -1757,7 +1767,8 @@
     "highlight": "One MICHELIN Key beachfront island retreat in the Yaeyama archipelago with coral-stone bungalows and turquoise water access.",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyataketomi/",
     "nameZh": "虹夕諾雅 竹富島 (Hoshino Resorts Hoshinoya Taketomi Island)",
-    "cityZh": "竹富"
+    "cityZh": "竹富",
+    "highlightZh": "榮獲米其林一星鑰的八重山群島秘境度假村，以傳統珊瑚石紅瓦聚落與澄澈蔚藍海域著稱"
   },
   {
     "id": 84,
@@ -1780,7 +1791,8 @@
     "highlight": "Resort on Ishigaki's western coast with infinity pools facing the East China Sea and coral reef activities.",
     "website": "https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/",
     "nameZh": "ANA石垣島洲際渡假酒店 (ANA InterContinental Ishigaki Resort)",
-    "cityZh": "石垣島"
+    "cityZh": "石垣島",
+    "highlightZh": "座落石垣島海岸的濱海度假酒店，設有面向東海的無邊際泳池與豐富珊瑚礁海域體驗"
   },
   {
     "id": 85,
@@ -1803,7 +1815,8 @@
     "highlight": "Clifftop Okinawa resort with infinity pools overlooking the East China Sea",
     "website": "https://www.ihg.com/intercontinental/hotels/okinawa",
     "nameZh": "ANA洲際萬座海灘度假酒店 (ANA InterContinental Manza Beach Resort)",
-    "cityZh": "恩納"
+    "cityZh": "恩納",
+    "highlightZh": "盤踞沖繩萬座毛海岸岬角，擁有俯瞰東海湛藍海景的無邊際泳池"
   },
   {
     "id": 87,
@@ -1973,7 +1986,8 @@
     "highlight": "Three MICHELIN Keys overlooking Ago Bay in Ise-Shima with private onsen suites and pearl farming excursions.",
     "website": "https://www.aman.com/resorts/amanemu",
     "nameZh": "安縵伊沐 (Amanemu)",
-    "cityZh": "志摩"
+    "cityZh": "志摩",
+    "highlightZh": "榮獲米其林三星鑰殊榮，俯瞰伊勢志摩英虞灣，提供私人溫泉套房與在地珍珠養殖文化體驗"
   },
   {
     "id": 95,
@@ -1998,7 +2012,8 @@
     "highlight": "Two MICHELIN Keys at Nikko National Park's entrance with private hot spring baths and kaiseki near Toshogu Shrine.",
     "website": "https://www.ritzcarlton.com/en/hotels/tyonz-the-ritz-carlton-nikko/overview/",
     "nameZh": "日光麗思卡爾頓酒店 (The Ritz-Carlton Nikko)",
-    "cityZh": "日光"
+    "cityZh": "日光",
+    "highlightZh": "榮獲米其林二星鑰，座落日光國立公園入口，毗鄰東照宮並享有天然溫泉與懷石美饌"
   },
   {
     "id": 96,
@@ -2021,7 +2036,8 @@
     "highlight": "Two MICHELIN Keys in the Nikko highlands with forest-immersed onsen baths and seasonal kaiseki using Tochigi produce.",
     "website": "https://www.fufunikko.jp/",
     "nameZh": "馥府 日光 (Fufu Nikko)",
-    "cityZh": "日光"
+    "cityZh": "日光",
+    "highlightZh": "榮獲米其林二星鑰，隱身日光高原林間，結合森境私湯與嚴選栃木時令食材的懷石料理"
   },
   {
     "id": 97,
@@ -2045,7 +2061,8 @@
     "highlight": "Modern luxury hotel near Nara Park with Todai-ji Temple views and access to Japan's first permanent capital's ancient temples.",
     "website": "https://www.marriott.com/en-us/hotels/osajw-jw-marriott-hotel-nara/overview/",
     "nameZh": "奈良JW萬豪酒店 (JW Marriott Hotel Nara)",
-    "cityZh": "奈良"
+    "cityZh": "奈良",
+    "highlightZh": "毗鄰奈良公園的當代奢華酒店，遠眺東大寺並輕鬆探訪日本古都千年寺社文化"
   },
   {
     "id": 99,
@@ -2069,7 +2086,8 @@
     "highlight": "One MICHELIN Key ski resort in Tohoku's Appi Kogen with powder-snow access",
     "website": "https://www.ihg.com/intercontinental/hotels/jp/hachimantai/appic/",
     "nameZh": "安比高原全日空洲際度假酒店 (ANA InterContinental Appi Kogen Resort)",
-    "cityZh": "八幡平"
+    "cityZh": "八幡平",
+    "highlightZh": "榮獲米其林一星鑰的東北安比高原滑雪度假酒店，坐擁頂級粉雪滑道與山岳四季景致"
   },
   {
     "id": 100,
@@ -2092,7 +2110,8 @@
     "highlight": "Nagoya luxury hotel with panoramic city views",
     "website": "https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/",
     "nameZh": "名古屋康萊德酒店 (Conrad Nagoya)",
-    "cityZh": "名古屋"
+    "cityZh": "名古屋",
+    "highlightZh": "座落名古屋核心地段的現代奢華酒店，盡覽開闊都會天際線全景"
   },
   {
     "id": 101,
@@ -2115,7 +2134,8 @@
     "highlight": "Nagoya hotel near Nagoya Castle with contemporary rooms and easy access to the historic fortress and city attractions.",
     "website": "https://www.espacio.world/",
     "nameZh": "ESPACIO 名古屋城 (Espacio Nagoya Castle)",
-    "cityZh": "名古屋"
+    "cityZh": "名古屋",
+    "highlightZh": "緊鄰名古屋城的頂級設計酒店，以當代雅致客房與絕佳歷史地標景觀著稱"
   },
   {
     "id": 102,
@@ -2138,7 +2158,8 @@
     "highlight": "One MICHELIN Key onsen ryokan overlooking Sagami Bay in Atami with ocean-view baths and storied onsen tradition.",
     "website": "https://izusan-karaku.orixhotelsandresorts.com/",
     "nameZh": "熱海・伊豆山 佳ら久 (Atami Izusan Karaku)",
-    "cityZh": "熱海"
+    "cityZh": "熱海",
+    "highlightZh": "榮獲米其林一星鑰的熱海溫泉旅館，俯瞰相模灣海景並承襲千年名湯傳統"
   },
   {
     "id": 103,
@@ -2161,7 +2182,8 @@
     "highlight": "Luxury onsen resort at Mt. Fuji's foot overlooking Suruga Bay with infinity baths and tea-themed dining.",
     "website": "https://kukuna.jp/",
     "nameZh": "THE KUKUNA",
-    "cityZh": "富士河口湖"
+    "cityZh": "富士河口湖",
+    "highlightZh": "座落富士山麓的奢華溫泉度假飯店，以無邊際露天風呂與茶韻餐飲美學聞名"
   },
   {
     "id": 104,
@@ -2184,7 +2206,8 @@
     "highlight": "Two MICHELIN Keys on Miyajima Island near Itsukushima Shrine with private onsen torii gate views and Setouchi seafood kaiseki.",
     "website": "https://www.sekitei.to/en/",
     "nameZh": "庭園之宿 石亭 (Sekitei)",
-    "cityZh": "廿日市"
+    "cityZh": "廿日市",
+    "highlightZh": "榮獲米其林二星鑰，鄰近宮島嚴島神社，享有海景溫泉與瀨戶內海旬味海鮮懷石料理"
   },
   {
     "id": 105,
@@ -2207,7 +2230,8 @@
     "highlight": "Two MICHELIN Keys art hotel on Naoshima Island where rooms double as exhibition spaces within Tadao Ando's architecture.",
     "website": "https://benesse-artsite.jp/stay/",
     "nameZh": "倍樂生之家 (Benesse House)",
-    "cityZh": "直島"
+    "cityZh": "直島",
+    "highlightZh": "榮獲米其林二星鑰的直島藝術旅宿，入住安藤忠雄清水模建築之中，與當代藝術共眠"
   },
   {
     "id": 106,
@@ -2231,7 +2255,8 @@
     "highlight": "Setouchi island ryokan with Seto Inland Sea views",
     "website": "https://www.azumisetoda.com/",
     "nameZh": "Azumi Setoda",
-    "cityZh": "瀨戶田"
+    "cityZh": "瀨戶田",
+    "highlightZh": "座落瀨戶內海生口島的現代日式旅宿，感受靜謐海島慢旅與古宅新生美學"
   },
   {
     "id": 107,
@@ -2254,7 +2279,8 @@
     "highlight": "One MICHELIN Key highland resort in Karuizawa with forest-immersed design",
     "website": "https://global.hiramatsuhotels.com/miyota/",
     "nameZh": "THE HIRAMATSU 輕井澤 御代田 (THE HIRAMATSU Karuizawa Miyota)",
-    "cityZh": "輕井澤"
+    "cityZh": "輕井澤",
+    "highlightZh": "榮獲米其林一星鑰的輕井澤高原法式旅宿，將森林秘境美學與極致星級餐飲融為一體"
   },
   {
     "id": 108,
@@ -2278,7 +2304,8 @@
     "highlight": "Yokohama bayfront resort with Hawaiian-inspired luxury",
     "website": "https://thekahala.jp/yokohama/",
     "nameZh": "橫濱卡哈拉度假飯店 (The Kahala Hotel & Resort Yokohama)",
-    "cityZh": "橫濱"
+    "cityZh": "橫濱",
+    "highlightZh": "座落橫濱港灣水岸的奢華度假酒店，延續夏威夷經典名門優雅款待風格"
   },
   {
     "id": 109,
@@ -2302,7 +2329,8 @@
     "highlight": "Trackside hotel at Fuji Speedway with motorsport-themed suites",
     "website": "https://www.hyatt.com/unbound-collection/en-US/fswub-fuji-speedway-hotel",
     "nameZh": "富士賽道酒店 (Fuji Speedway Hotel)",
-    "cityZh": "富士"
+    "cityZh": "富士",
+    "highlightZh": "緊鄰富士國際賽車場的賽道奢華酒店，主打賽車美學套房與富士山壯闊視野"
   },
   {
     "id": 110,
@@ -2326,7 +2354,8 @@
     "highlight": "Marriott Autograph Collection property in Nagoya with contemporary design rooms and curated local experiences.",
     "website": "https://hotel-tiad.com/",
     "nameZh": "TIAD 傲途格精選酒店 (TIAD Autograph Collection)",
-    "cityZh": "名古屋"
+    "cityZh": "名古屋",
+    "highlightZh": "名古屋傲途格精選酒店，以當代都會設計客房與精選在地文化體驗打造質感下榻時光"
   },
   {
     "id": 111,
@@ -2348,7 +2377,10 @@
     "openYear": 2017,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys atop Lotte World Tower on floors 76-100",
-    "website": "https://www.lottehotel.com/seoul-signiel/en.html"
+    "website": "https://www.lottehotel.com/seoul-signiel/en.html",
+    "nameZh": "首爾喜格尼爾酒店 (Signiel Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林二星鑰的高空奢華巔峰，盤踞樂天世界塔 76 至 101 樓，匯聚 STAY 與 Bicena 星級美饌"
   },
   {
     "id": 112,
@@ -2371,7 +2403,10 @@
     "openYear": 2005,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in the heart of Seoul with palatial suites",
-    "website": "https://www.fourseasons.com/seoul"
+    "website": "https://www.fourseasons.com/seoul",
+    "nameZh": "首爾四季酒店 (Four Seasons Hotel Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林二星鑰的光化門核心奢華殿堂，坐擁宮殿視野、米其林一星豫園粵菜與亞洲名酒吧 Charles H."
   },
   {
     "id": 113,
@@ -2392,7 +2427,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Haeundae with ocean-view rooms",
-    "website": "https://www.lottehotel.com/busan-signiel/en.html"
+    "website": "https://www.lottehotel.com/busan-signiel/en.html",
+    "nameZh": "釜山喜格尼爾酒店 (Signiel Busan)",
+    "cityZh": "釜山",
+    "highlightZh": "榮獲米其林二星鑰的海雲台 LCT 地標旅宿，坐擁壯闊海景無邊際恆溫泳池與米其林入選朝蘭中餐廳"
   },
   {
     "id": 114,
@@ -2413,7 +2451,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Jamsil with contemporary design",
-    "website": "https://fairmont-seoul.com/"
+    "website": "https://fairmont-seoul.com/",
+    "nameZh": "首爾費爾蒙大使酒店 (Fairmont Ambassador Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林一星鑰的汝矣島當代奢華地標，由 Richard Rogers 操刀建築，坐擁 29 樓 Mariposa 露台餐酒館"
   },
   {
     "id": 115,
@@ -2434,7 +2475,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Gangnam with contemporary Korean design",
-    "website": "https://www.marriott.com/en-us/hotels/sellc-josun-palace-a-luxury-collection-hotel-seoul-gangnam/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/sellc-josun-palace-a-luxury-collection-hotel-seoul-gangnam/overview/",
+    "nameZh": "首爾朝鮮宮殿豪華精選酒店 (Josun Palace)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林一星鑰的江南奢華宮殿，融匯朝鮮皇室底蘊與現代藝術，並坐擁星級餐廳 Eatanic Garden"
   },
   {
     "id": 116,
@@ -2456,7 +2500,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Jeju Island with volcanic landscape views",
-    "website": "https://www.marriott.com/en-us/hotels/cjuju-jw-marriott-jeju-resort-and-spa/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/cjuju-jw-marriott-jeju-resort-and-spa/overview/",
+    "nameZh": "濟州JW萬豪度假酒店 (JW Marriott Jeju Resort & Spa)",
+    "cityZh": "濟州",
+    "highlightZh": "榮獲米其林一星鑰的西歸浦火山懸崖度假村，由 Bill Bensley 設計並以海女無菜單料理 Yeoumul 聞名"
   },
   {
     "id": 117,
@@ -2477,7 +2524,10 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key art-themed resort near Incheon Airport with contemporary art installations",
-    "website": "https://www.p-city.com/"
+    "website": "https://www.p-city.com/",
+    "nameZh": "百樂達斯城藝術天堂酒店 (Art Paradiso at Paradise City)",
+    "cityZh": "仁川",
+    "highlightZh": "榮獲米其林一星鑰的仁川全套房成人藝術精品酒店，珍藏草間彌生等大師作品並直通 Cimer 頂級水療"
   },
   {
     "id": 118,
@@ -2499,7 +2549,10 @@
     "openYear": 1975,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on a hillside overlooking Seoul's business district with traditional Korean hospitality and mountain views.",
-    "website": "https://www.shillahotels.com/"
+    "website": "https://www.shillahotels.com/",
+    "nameZh": "首爾新羅酒店 (The Shilla Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林一星鑰的南山山麓韓國國寶級名門，以羅宴韓食、Urban Island 溫水泳池與極致靜謐款待聞名"
   },
   {
     "id": 120,
@@ -2520,7 +2573,10 @@
     "openYear": 2005,
     "privateOnsen": false,
     "highlight": "Gangnam property with sleek contemporary rooms",
-    "website": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-seoul/selph"
+    "website": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-seoul/selph",
+    "nameZh": "首爾柏悅酒店 (Park Hyatt Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "座落江南三成洞的極簡設計奢華酒店，以 Super Potato 空間美學、24 樓無邊際泳池與 Timber House 聞名"
   },
   {
     "id": 121,
@@ -2541,7 +2597,10 @@
     "openYear": 1963,
     "privateOnsen": false,
     "highlight": "Iconic Seoul landmark connected to Lotte Department Store and City Hall with multiple dining options and shopping.",
-    "website": "https://www.lottehotel.com/seoul"
+    "website": "https://www.lottehotel.com/seoul",
+    "nameZh": "首爾樂天酒店 (Lotte Hotel Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "座落明洞與乙支路核心的傳奇五星地標，行政塔樓結合 Pierre Gagnaire 法餐、無窮花韓食與雪花秀芳療"
   },
   {
     "id": 122,
@@ -2562,7 +2621,10 @@
     "openYear": 1978,
     "privateOnsen": false,
     "highlight": "Hillside hotel near Namsan Tower with panoramic city views",
-    "website": "https://www.hyatt.com/en-US/hotel/south-korea/grand-hyatt-seoul/selgh"
+    "website": "https://www.hyatt.com/en-US/hotel/south-korea/grand-hyatt-seoul/selgh",
+    "nameZh": "首爾君悅酒店 (Grand Hyatt Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "盤踞南山半山腰的傳奇都會渡假地標，坐擁漢江與城市全景、冬季戶外浪漫滑冰場與多元星級餐飲"
   },
   {
     "id": 123,
@@ -2583,7 +2645,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Boutique Hyatt property in Gangnam with modern Korean design",
-    "website": "https://www.hyatt.com/en-US/hotel/south-korea/andaz-seoul-gangnam"
+    "website": "https://www.hyatt.com/en-US/hotel/south-korea/andaz-seoul-gangnam",
+    "nameZh": "首爾江南安達仕酒店 (Andaz Seoul Gangnam)",
+    "cityZh": "首爾",
+    "highlightZh": "座落狎鷗亭時尚核心的凱悅設計酒店，以韓國傳統褓姆布（Bojagi）色彩美學與多元當代餐飲著稱"
   },
   {
     "id": 124,
@@ -2604,7 +2669,10 @@
     "openYear": 2016,
     "privateOnsen": false,
     "highlight": "Haeundae Beachfront property with floor-to-ceiling ocean views",
-    "website": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-busan"
+    "website": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-busan",
+    "nameZh": "釜山柏悅酒店 (Park Hyatt Busan)",
+    "cityZh": "釜山",
+    "highlightZh": "座落海雲台海洋城水岸的流線玻璃建築地標，坐擁廣安大橋無遮蔽落地海景、32 樓 Dining Room 與 Lumi 水療"
   },
   {
     "id": 125,
@@ -2625,7 +2693,10 @@
     "openYear": 1966,
     "privateOnsen": false,
     "highlight": "Historic Seoul hotel near City Hall with classic elegance",
-    "website": "https://www.marriott.com/en-us/hotels/selak-the-plaza-seoul-autograph-collection/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/selak-the-plaza-seoul-autograph-collection/overview/",
+    "nameZh": "首爾廣場酒店 (The Plaza Hotel Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "座落首爾市廳廣場對面的經典傲途格精選名宿，坐擁德壽宮視野、桃源中餐廳與優雅都會地段"
   },
   {
     "id": 126,
@@ -2868,7 +2939,10 @@
     "openYear": 1876,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this 1876 riverside legend where Rudyard Kipling once resided",
-    "website": "https://www.mandarinoriental.com/bangkok"
+    "website": "https://www.mandarinoriental.com/bangkok",
+    "nameZh": "曼谷文華東方酒店 (Mandarin Oriental, Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林三星鑰的 1876 年昭披耶河傳奇殿堂，作家廊下午茶、Le Normandie 法餐與跨河芳療舉世聞名"
   },
   {
     "id": 137,
@@ -2890,7 +2964,10 @@
     "openYear": 2011,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this Art Deco-inspired riverside retreat with private pool villas and bespoke cultural experiences.",
-    "website": "https://www.thesiamhotel.com"
+    "website": "https://www.thesiamhotel.com",
+    "nameZh": "曼谷暹羅酒店 (The Siam)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林三星鑰的杜喜區河畔 Art Deco 傳奇行館，由 Bill Bensley 操刀並擁私人泳池別墅、泰拳館與私藏古董"
   },
   {
     "id": 138,
@@ -2913,7 +2990,10 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys on the Chao Phraya River with expansive river-view suites",
-    "website": "https://www.fourseasons.com/bangkok"
+    "website": "https://www.fourseasons.com/bangkok",
+    "nameZh": "曼谷昭披耶河四季酒店 (Four Seasons Hotel Bangkok at Chao Phraya River)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的現代河畔都會渡假殿堂，由 Jean-Michel Gathy 設計，匯聚御庭院粵菜、Riva del Fiume 與 BKK Social Club"
   },
   {
     "id": 139,
@@ -2935,7 +3015,10 @@
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Rajapri Road with butler service",
-    "website": "https://www.marriott.com/en-us/hotels/bkkxr-the-st-regis-bangkok/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/bkkxr-the-st-regis-bangkok/overview/",
+    "nameZh": "曼谷瑞吉酒店 (The St. Regis Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的拉查丹利路經典名門，俯瞰皇家曼谷體育會綠地，坐擁 24 小時管家服務與米其林一星 IGNIV"
   },
   {
     "id": 140,
@@ -2958,7 +3041,10 @@
     "openYear": 1988,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this 1988 Phuket beachfront resort that launched the Aman brand with private pool villas and Thai hospitality.",
-    "website": "https://www.aman.com/resorts/amanpuri"
+    "website": "https://www.aman.com/resorts/amanpuri",
+    "nameZh": "安縵璞瑞 (Amanpuri)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林三星鑰的 1988 年安縵傳奇創始首店，盤踞潘西海灘椰林岬角，由 Ed Tuttle 操刀並擁私人遊艇艦隊"
   },
   {
     "id": 141,
@@ -2980,7 +3066,10 @@
     "openYear": 1996,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this lush northern Thailand resort with teakwood villas",
-    "website": "https://www.fourseasons.com/chiangmai"
+    "website": "https://www.fourseasons.com/chiangmai",
+    "nameZh": "清邁四季酒店 (Four Seasons Resort Chiang Mai)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林三星鑰的湄林稻田梯田傳奇度假村，以蘭納柚木亭閣、農耕水牛體驗與北泰火烤美饌 KHAO 聞名"
   },
   {
     "id": 142,
@@ -3001,7 +3090,10 @@
     "openYear": 2006,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this Krabi beachfront reserve with private pool villas",
-    "website": "https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/overview/",
+    "nameZh": "普拉灣麗思卡爾頓隱世精品度假酒店 (Phulay Bay)",
+    "cityZh": "喀比",
+    "highlightZh": "榮獲米其林三星鑰的全球首座麗思卡爾頓隱世精品度假村，直面喀比石灰岩海島奇景，配備 24 小時私人管家與長尾船探島"
   },
   {
     "id": 143,
@@ -3022,7 +3114,10 @@
     "openYear": 2015,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this Koh Samui cliff-top villa estate with private infinity pools and panoramic Gulf of Thailand views.",
-    "website": "https://samujana.com/"
+    "website": "https://samujana.com/",
+    "nameZh": "蘇美島薩穆嘉納別墅 (Samujana Villas)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林三星鑰的蘇美島懸崖私人豪宅別墅莊園，由 Gary Fell 操刀巨幅無邊際泳池，配備私廚、電影院與全景海景"
   },
   {
     "id": 144,
@@ -3043,7 +3138,10 @@
     "openYear": 1998,
     "privateOnsen": false,
     "highlight": "Bangkok luxury hotel near BTS Ploen Chit with Thai contemporary design",
-    "website": "https://www.anantara.com/en/siam-bangkok"
+    "website": "https://www.anantara.com/en/siam-bangkok",
+    "nameZh": "曼谷暹羅安納塔拉酒店 (Anantara Siam Bangkok Hotel)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落拉查丹利大道的泰式宮廷經典奢華酒店，以手繪絲綢壁畫大廳、翠綠錦鯉中庭與多元頂級餐飲著稱"
   },
   {
     "id": 145,
@@ -3062,7 +3160,10 @@
     "openYear": 2005,
     "privateOnsen": false,
     "highlight": "Luxury Collection property in the diplomatic quarter with colonial-era architecture",
-    "website": "https://www.marriott.com/en-us/hotels/bkklc-the-athenee-hotel-a-luxury-collection-hotel-bangkok/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/bkklc-the-athenee-hotel-a-luxury-collection-hotel-bangkok/overview/",
+    "nameZh": "曼谷雅典娜豪華精選酒店 (The Athenee Hotel)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落無線電路外交使館區的萬豪豪華精選皇室地標，建於昔日坎達瓦宮舊址，融合泰式新古典美學與星級美饌"
   },
   {
     "id": 146,
@@ -3083,7 +3184,10 @@
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "Boutique teakwood mansion in Chiang Mai's Old City with individually designed suites and quiet garden setting.",
-    "website": "https://www.137pillars.com"
+    "website": "https://www.137pillars.com",
+    "nameZh": "清邁 137 柱之家 (137 Pillars House)",
+    "cityZh": "清邁",
+    "highlightZh": "座落清邁濱河東岸的 1889 年百年殖民柚木古宅名宿，僅設 30 間庭園套房並以巨幅綠牆泳池與經典午茶聞名"
   },
   {
     "id": 147,
@@ -3104,7 +3208,10 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Boutique riverside hotel with spacious suites",
-    "website": "https://www.137pillars.com/bangkok"
+    "website": "https://www.137pillars.com/bangkok",
+    "nameZh": "曼谷 137 柱套房酒店 (137 Pillars Suites Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落澎蓬與通羅核心的全套房奢華行館，以全曼谷最具指標性的 24 小時頂樓無邊際泳池與私人管家聞名"
   },
   {
     "id": 148,
@@ -3125,7 +3232,10 @@
     "openYear": 2016,
     "privateOnsen": false,
     "highlight": "Design resort in Phuket's north with bird-nest pool villas",
-    "website": "https://www.keemala.com"
+    "website": "https://www.keemala.com",
+    "nameZh": "普吉島基馬拉度假村 (Keemala)",
+    "cityZh": "普吉島",
+    "highlightZh": "隱身卡馬拉雨林山坡的奇幻鳥巢泳池別墅度假村，以泰國四大遠古部落神話建築、樹屋美學與整體養生療癒著稱"
   },
   {
     "id": 149,
@@ -3688,7 +3798,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key historic Taipei hotel with refined rooms",
-    "website": "https://www.grand-hotel.org/"
+    "website": "https://www.grand-hotel.org/",
+    "nameZh": "圓山大飯店 (The Grand Hotel)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林一星鑰的台北傳奇宮殿地標，以朱紅琉璃瓦建築、百年密道與經典江浙粵菜聞名"
   },
   {
     "id": 176,
@@ -3710,7 +3823,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Trendy Xinyi hotel with rooftop pool",
-    "website": "https://www.marriott.com/en-us/hotels/tpewh-w-taipei/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/tpewh-w-taipei/overview/",
+    "nameZh": "台北W飯店 (W Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "座落信義核心的潮流奢華地標，以 WET 高空戶外泳池、紫豔中餐廳與台北 101 絕景著稱"
   },
   {
     "id": 177,
@@ -3731,7 +3847,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Taipei luxury hotel near Songshou Park with multiple dining options",
-    "website": "https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh"
+    "website": "https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh",
+    "nameZh": "台北君悅酒店 (Grand Hyatt Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "緊鄰台北 101 與松壽公園的經典五星地標，匯聚多元星級餐飲、溫水泳池與從容都會風範"
   },
   {
     "id": 178,
@@ -3820,7 +3939,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys on the Chao Phraya River with colonial-era architecture",
-    "website": "https://www.capellahotels.com/bangkok"
+    "website": "https://www.capellahotels.com/bangkok",
+    "nameZh": "曼谷嘉佩樂酒店 (Capella Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林三星鑰與全球最佳酒店殊榮的昭披耶河全河景奢華殿堂，匯聚二星法餐 Côte、Phra Nakhon 與私人河畔別墅"
   },
   {
     "id": 182,
@@ -4142,7 +4264,8 @@
     "highlight": "Yokohama waterfront hotel at Pier 8 with bay views",
     "website": "https://www.ihg.com/intercontinental/hotels/jp/yokohama/yokpi/",
     "nameZh": "橫濱港未來8號洲際酒店 (InterContinental Yokohama Pier 8)",
-    "cityZh": "橫濱"
+    "cityZh": "橫濱",
+    "highlightZh": "座落橫濱新港 8 號碼頭的臨海酒店，三面環海盡覽橫濱港灣迷人水色"
   },
   {
     "id": 199,
@@ -4163,7 +4286,8 @@
     "highlight": "One MICHELIN Key highland ryokan in Karuizawa's forest with log-cabin suites",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakaruizawa/",
     "nameZh": "虹夕諾雅 輕井澤 (Hoshinoya Karuizawa)",
-    "cityZh": "輕井澤"
+    "cityZh": "輕井澤",
+    "highlightZh": "榮獲米其林一星鑰的輕井澤山谷秘境溫泉旅館，獨棟水岸木屋隱身靜謐森境之中"
   },
   {
     "id": 200,
@@ -4186,7 +4310,8 @@
     "highlight": "Opening June 2026 — Japan's first luxury hotel adapting a former prison",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyanarakangoku/",
     "nameZh": "虹夕諾雅 奈良監獄 (Hoshinoya Nara Prison)",
-    "cityZh": "奈良"
+    "cityZh": "奈良",
+    "highlightZh": "2026 年 6 月盛大開幕 — 日本首座由百年紅磚舊監獄古蹟活化改造的奢華酒店"
   },
   {
     "id": 201,
@@ -4209,7 +4334,8 @@
     "highlight": "Ryokan in Asuka",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaasuka/",
     "nameZh": "虹夕諾雅 飛鳥 (Hoshinoya Asuka)",
-    "cityZh": "明日香"
+    "cityZh": "明日香",
+    "highlightZh": "座落日本古文化發源地飛鳥地區的秘境旅宿，沉浸千年歷史田園詩意"
   },
   {
     "id": 202,
@@ -4234,7 +4360,8 @@
     "highlight": "One MICHELIN Key cliff-top resort on Okinawa's Cape Zanpa with infinity pools overlooking the East China Sea",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaokinawa/",
     "nameZh": "虹夕諾雅 沖繩 (Hoshinoya Okinawa)",
-    "cityZh": "恩納"
+    "cityZh": "恩納",
+    "highlightZh": "榮獲米其林一星鑰的沖繩殘波岬海岸懸崖度假村，坐擁面朝東海的無邊際恆溫泳池"
   },
   {
     "id": 203,
@@ -4255,7 +4382,10 @@
     "openYear": 2015,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key mountain resort in Guguan Valley with hot spring suites",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaguguan/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaguguan/",
+    "nameZh": "虹夕諾雅 谷關 (Hoshinoya Guguan)",
+    "cityZh": "台中",
+    "highlightZh": "榮獲米其林一星鑰的谷關山谷頂級溫泉渡假村，以水之庭園、樓中樓半露天美人湯與台日會席聞名"
   },
   {
     "id": 204,
@@ -4300,7 +4430,8 @@
     "highlight": "Sophisticated Unbound Collection property in Azabudai Hills with curated art installations",
     "website": "https://www.hyatt.com/unbound-collection/en-US/tyoub-hotel-toranomon-hills",
     "nameZh": "虎之門之丘凱悅臻選酒店 (Hotel Toranomon Hills)",
-    "cityZh": "東京"
+    "cityZh": "東京",
+    "highlightZh": "座落虎之門之丘的凱悅臻選精品酒店，融合精選當代藝術裝置與都會摩登格調"
   },
   {
     "id": 206,
@@ -4323,7 +4454,8 @@
     "highlight": "Modern Hyatt Centric in the heart of Ginza with contemporary rooms",
     "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza",
     "nameZh": "東京銀座凱悅尚萃酒店 (Hyatt Centric Ginza)",
-    "cityZh": "東京"
+    "cityZh": "東京",
+    "highlightZh": "座落銀座核心地段的時尚潮流酒店，以鮮明設計語彙詮釋東京都會活力"
   },
   {
     "id": 211,
@@ -4344,7 +4476,10 @@
     "openYear": 2021,
     "privateOnsen": true,
     "highlight": "Clifftop wellness resort on Koh Samui with hilltop pavilions",
-    "website": "https://www.sixsenses.com/samui"
+    "website": "https://www.sixsenses.com/samui",
+    "nameZh": "蘇美島六善酒店 (Six Senses Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "座落蘇美島最北端岬角的裸足奢華山坡別墅聖殿，以 270 度懸崖海景餐廳 Dining on the Rocks 與自然永續哲學聞名"
   },
   {
     "id": 212,
@@ -4365,7 +4500,10 @@
     "openYear": 2010,
     "privateOnsen": true,
     "highlight": "Private island resort in Phang Nga Bay with hilltop pool villas",
-    "website": "https://www.sixsenses.com/yaonoi"
+    "website": "https://www.sixsenses.com/yaonoi",
+    "nameZh": "閣遙島六善酒店 (Six Senses Yao Noi)",
+    "cityZh": "攀牙灣",
+    "highlightZh": "坐落攀牙灣秘境長島山坡的頂級永續裸足奢華別墅，全館木造私人泳池別墅坐擁舉世聞名的喀斯特石灰岩日出絕景"
   },
   {
     "id": 213,
@@ -4494,7 +4632,8 @@
     "highlight": "Intimate luxury hotel in the Marunouchi business district with palatial suites",
     "website": "https://www.fourseasons.com/marunouchi",
     "nameZh": "東京丸之內四季酒店 (Four Seasons Hotel Tokyo at Marunouchi)",
-    "cityZh": "東京"
+    "cityZh": "東京",
+    "highlightZh": "隱身東京丸之內核心的精品私密四季酒店，以寬敞典雅套房與細膩款待著稱"
   },
   {
     "id": 220,
@@ -4731,7 +4870,10 @@
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Songshan with contemporary design, dedicated butler service, and refined Chinese and Japanese dining.",
     "website": "https://www.capellahotels.com/taipei",
-    "id": 230
+    "id": 230,
+    "nameZh": "台北嘉佩樂酒店 (Capella Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林二星鑰的敦化北路都會奢華府邸，由 André Fu 操刀設計並匯聚榕居、水江與 Ember 28 美饌"
   },
   {
     "id": 231,
@@ -4778,7 +4920,8 @@
     "highlight": "Gora Kadan Fuji — Michelin 2 Key hotel in Japan.",
     "website": "https://www.gorakadan.com/fuji/",
     "nameZh": "強羅花壇 富士 (Gora Kadan Fuji)",
-    "cityZh": "小山"
+    "cityZh": "小山",
+    "highlightZh": "強羅花壇 富士 — 榮獲日本米其林二星鑰肯定的精品旅宿"
   },
   {
     "id": 233,
@@ -4849,7 +4992,8 @@
     "highlight": "Sansui Niseko — Michelin 1 Key hotel in Japan.",
     "website": "https://sansuiniseko.com/",
     "nameZh": "山翠二世古 (Sansui Niseko)",
-    "cityZh": "二世古"
+    "cityZh": "二世古",
+    "highlightZh": "山翠二世古 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 236,
@@ -4872,7 +5016,8 @@
     "highlight": "SHIGUCHI — Michelin 1 Key hotel in Japan.",
     "website": "https://shiguchi.com/",
     "nameZh": "SHIGUCHI",
-    "cityZh": "二世古"
+    "cityZh": "二世古",
+    "highlightZh": "SHIGUCHI — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 237,
@@ -4895,7 +5040,8 @@
     "highlight": "MUWA NISEKO — Michelin 1 Key hotel in Japan.",
     "website": "https://www.muwaniseko.com/",
     "nameZh": "MUWA NISEKO",
-    "cityZh": "二世古"
+    "cityZh": "二世古",
+    "highlightZh": "MUWA NISEKO — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 238,
@@ -4918,7 +5064,8 @@
     "highlight": "Setsu Niseko — Michelin 1 Key hotel in Japan.",
     "website": "https://setsuniseko.com/",
     "nameZh": "雪二世古 (Setsu Niseko)",
-    "cityZh": "二世古"
+    "cityZh": "二世古",
+    "highlightZh": "雪二世古 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 239,
@@ -4941,7 +5088,8 @@
     "highlight": "OSTERIA SINCERITA — Michelin 1 Key hotel in Japan.",
     "website": "https://osteria-sincerita.com/",
     "nameZh": "OSTERIA SINCERITA",
-    "cityZh": "山形"
+    "cityZh": "山形",
+    "highlightZh": "OSTERIA SINCERITA — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 240,
@@ -4964,7 +5112,8 @@
     "highlight": "Yamagata-za Takinami — Michelin 1 Key hotel in Japan.",
     "website": "https://yamagata-the-takinami.com/",
     "nameZh": "山形座 瀧波 (Yamagata-za Takinami)",
-    "cityZh": "山形"
+    "cityZh": "山形",
+    "highlightZh": "山形座 瀧波 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 241,
@@ -6578,7 +6727,10 @@
     "privateOnsen": true,
     "highlight": "Newly awarded 1-Key sanctuary in historic Suanbo Hot Springs; 16 contemporary Korean-inn suites each with a private garden and natural hot spring bath.",
     "website": "https://www.youonejae.com/eng/main/_index.html",
-    "id": 313
+    "id": 313,
+    "nameZh": "柳源齋 (YOUONEJAE)",
+    "cityZh": "忠州",
+    "highlightZh": "榮獲米其林一星鑰的水安堡頂級韓式溫泉旅宿，全館僅 16 間附私人庭園與 53°C 天然名湯套房並含美善全包美饌"
   },
   {
     "name": "Conrad Seoul",
@@ -6599,7 +6751,10 @@
     "privateOnsen": false,
     "highlight": "Sleek 434-room luxury skyscraper anchored in Yeouido's IFC complex with panoramic Han River views.",
     "website": "https://www.hilton.com/en/hotels/selcici-conrad-seoul/",
-    "id": 314
+    "id": 314,
+    "nameZh": "首爾康萊德酒店 (Conrad Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "座落汝矣島 IFC 金融核心的 434 間房現代摩天奢華酒店，坐擁壯闊漢江全景、37 Grill & Bar 與 Vertigo 露台"
   },
   {
     "name": "Grand InterContinental Seoul Parnas",
@@ -6621,7 +6776,10 @@
     "privateOnsen": false,
     "highlight": "Grand 550-room luxury business and leisure flagship directly connected to COEX Mall.",
     "website": "https://seoul.intercontinental.com/",
-    "id": 315
+    "id": 315,
+    "nameZh": "首爾帕納斯洲際大酒店 (Grand InterContinental Seoul Parnas)",
+    "cityZh": "首爾",
+    "highlightZh": "直通江南 COEX 商場與星空圖書館的傳奇五星旗艦，以寬敞典雅客房、箱根日料、味樓中餐與頂級行政酒廊聞名"
   },
   {
     "name": "Mondrian Seoul Itaewon",
@@ -6642,7 +6800,10 @@
     "privateOnsen": false,
     "highlight": "Bold, art-forward lifestyle boutique hotel in Itaewon featuring a rooftop bar and outdoor pool club.",
     "website": "https://mondrianhotels.com/seoul-itaewon/",
-    "id": 316
+    "id": 316,
+    "nameZh": "首爾梨泰院蒙德里安酒店 (Mondrian Seoul Itaewon)",
+    "cityZh": "首爾",
+    "highlightZh": "座落梨泰院與龍山核心的前衛藝術潮流酒店，以地中海餐廳 Cleo、Altitude 泳池俱樂部與 Privilege 高空酒吧著稱"
   },
   {
     "name": "Paradise Hotel Busan",
@@ -6663,7 +6824,10 @@
     "privateOnsen": false,
     "highlight": "Beloved beachfront resort directly on Haeundae Beach, famous for its ocean-view Cimer outdoor hot spring spa.",
     "website": "https://www.busanparadisehotel.co.kr/front?language=EN",
-    "id": 317
+    "id": 317,
+    "nameZh": "釜山百樂達斯酒店 (Paradise Hotel Busan)",
+    "cityZh": "釜山",
+    "highlightZh": "座落海雲台沙灘正前方的經典濱海度假傳奇，以四季皆宜的 Cimer 戶外海景溫泉水療與多元星級餐飲聞名"
   },
   {
     "name": "Aman Nai Lert Bangkok",
@@ -6685,7 +6849,10 @@
     "privateOnsen": false,
     "highlight": "52-suite urban sanctuary by Jean-Michel Gathy set inside the 7-acre heritage Nai Lert Park.",
     "website": "https://www.aman.com/hotels/aman-nai-lert-bangkok",
-    "id": 318
+    "id": 318,
+    "nameZh": "曼谷奈樂特安縵 (Aman Nai Lert Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的無線電路七英畝百年綠洲隱奢行館，由 Jean-Michel Gathy 設計並匯聚 Arva 與 Sesui 日料"
   },
   {
     "name": "Anantara Golden Triangle Elephant Camp & Resort",
@@ -6707,7 +6874,10 @@
     "privateOnsen": false,
     "highlight": "Ridge-top luxury jungle resort overlooking Thailand, Laos, and Myanmar, famed for its ethical elephant camp.",
     "website": "https://www.anantara.com/en/golden-triangle-chiang-rai",
-    "id": 319
+    "id": 319,
+    "nameZh": "清萊金三角象園安納塔拉度假村 (Anantara Golden Triangle Elephant Camp & Resort)",
+    "cityZh": "清萊",
+    "highlightZh": "榮獲米其林二星鑰的金三角山脊叢林度假村，俯瞰泰寮緬三國交界，以人道大象保育營與透明叢林泡泡屋聞名"
   },
   {
     "name": "Banyan Tree Krabi",
@@ -6730,7 +6900,10 @@
     "privateOnsen": false,
     "highlight": "72 all-pool-suite and villa beachfront resort backed by Naga Crest Mountain.",
     "website": "https://www.banyantree.com/thailand/krabi",
-    "id": 320
+    "id": 320,
+    "nameZh": "喀比悅榕莊 (Banyan Tree Krabi)",
+    "cityZh": "喀比",
+    "highlightZh": "榮獲米其林二星鑰的塔卡克白沙灘全泳池套房別墅度假村，背倚那伽峰雨林並以獨特鳥巢海景餐廳 Bird's Nest 聞名"
   },
   {
     "name": "Banyan Tree Samui",
@@ -6753,7 +6926,10 @@
     "privateOnsen": false,
     "highlight": "Cascading hillside all-pool-villa sanctuary overlooking private Lamai Bay.",
     "website": "https://www.banyantree.com/thailand/samui",
-    "id": 321
+    "id": 321,
+    "nameZh": "蘇美島悅榕莊 (Banyan Tree Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林二星鑰的拉邁私密海灣山坡全泳池別墅聖殿，坐擁階梯海景泳池、Saffron 懸崖泰菜與獨一無二雨林水療"
   },
   {
     "name": "Dusit Thani Bangkok",
@@ -6775,7 +6951,10 @@
     "privateOnsen": false,
     "highlight": "Reimagined Thai luxury icon overlooking Lumphini Park with Andre Fu interiors.",
     "website": "https://www.dusit.com/dusitthani-bangkok/",
-    "id": 322
+    "id": 322,
+    "nameZh": "曼谷都喜天麗酒店 (Dusit Thani Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的傳奇泰式奢華重生之作，由 André Fu 操刀設計，全館坐擁倫披尼公園全景與星級餐廳 Cannubi"
   },
   {
     "name": "Four Seasons Resort Koh Samui",
@@ -6798,7 +6977,10 @@
     "privateOnsen": false,
     "highlight": "Bill Bensley-designed tropical hillside paradise of 60 pool villas.",
     "website": "https://www.fourseasons.com/kohsamui/",
-    "id": 323
+    "id": 323,
+    "nameZh": "蘇美島四季酒店 (Four Seasons Resort Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林二星鑰的西北椰林山坡傳奇度假村，由 Bill Bensley 設計 60 棟全泳池別墅，以《白蓮花大飯店》取景與 KOH 泰菜聞名"
   },
   {
     "name": "Iniala Beach House",
@@ -6819,7 +7001,10 @@
     "privateOnsen": false,
     "highlight": "Avant-garde beachfront masterpiece crafted by 10 world-renowned designers.",
     "website": "https://www.iniala.com/iniala-beach-house",
-    "id": 324
+    "id": 324,
+    "nameZh": "伊尼亞拉海濱別墅酒店 (Iniala Beach House)",
+    "cityZh": "攀牙",
+    "highlightZh": "榮獲米其林二星鑰的納泰海灘前衛藝術海濱別墅殿堂，由十位國際建築設計大師聯手雕琢並坐擁一星餐廳 Aulis Phuket"
   },
   {
     "name": "InterContinental Phuket Resort",
@@ -6840,7 +7025,10 @@
     "privateOnsen": false,
     "highlight": "Heaven-and-earth themed beachfront and hillside luxury resort housing 1-star Thai restaurant Hom.",
     "website": "https://phuket.intercontinental.com/",
-    "id": 325
+    "id": 325,
+    "nameZh": "普吉島洲際度假酒店 (InterContinental Phuket Resort)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林二星鑰的卡馬拉天海雙境設計度假村，坐擁米其林一星發酵美學餐廳 Hom、純白天堂亭閣水療與雙面海灣景觀"
   },
   {
     "name": "Park Hyatt Bangkok",
@@ -6863,7 +7051,10 @@
     "privateOnsen": false,
     "highlight": "Sculptural luxury tower atop Central Embassy featuring a 40-meter saltwater infinity pool.",
     "website": "https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok",
-    "id": 326
+    "id": 326,
+    "nameZh": "曼谷柏悅酒店 (Park Hyatt Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的雕塑感高空奢華地標，盤踞中央大使館之巔，以 40 公尺鹽水無邊際泳池與 Penthouse Bar 聞名"
   },
   {
     "name": "Pimalai Resort & Spa",
@@ -6884,7 +7075,10 @@
     "privateOnsen": false,
     "highlight": "100-acre tropical hillside and beachfront luxury sanctuary overlooking pristine Ba Kan Tiang Bay.",
     "website": "https://www.pimalai.com/",
-    "id": 327
+    "id": 327,
+    "nameZh": "蘭塔島碧瑪萊度假村 (Pimalai Resort & Spa)",
+    "cityZh": "蘭塔島",
+    "highlightZh": "榮獲米其林二星鑰的蘭塔島百英畝熱帶秘境度假村，俯瞰絕美巴坎天海灣，結合純淨白沙灘、山坡無邊際泳池與絕佳潛水"
   },
   {
     "name": "Rachamankha",
@@ -6905,7 +7099,10 @@
     "privateOnsen": false,
     "highlight": "Relais & Chateaux architectural gem inspired by 11th-century Lanna temple courtyards.",
     "website": "https://www.rachamankha.com/",
-    "id": 328
+    "id": 328,
+    "nameZh": "清邁拉查曼卡酒店 (Rachamankha)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林二星鑰的古城內羅萊夏朵建築瑰寶，以 11 世紀蘭納佛寺庭院為靈感，靜謐典雅如東方美術館"
   },
   {
     "name": "Rosewood Bangkok",
@@ -6927,7 +7124,10 @@
     "privateOnsen": false,
     "highlight": "158-room architectural landmark shaped like the traditional Thai 'wai' greeting.",
     "website": "https://www.rosewoodhotels.com/en/bangkok",
-    "id": 329
+    "id": 329,
+    "nameZh": "曼谷瑰麗酒店 (Rosewood Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的泰式合十禮建築地標，直通奔集空鐵站，匯聚南貝中餐廳、Lennon's 黑膠酒吧與 Sense 水療"
   },
   {
     "name": "Rosewood Phuket",
@@ -6949,7 +7149,10 @@
     "privateOnsen": false,
     "highlight": "71-pavilion eco-conscious beachfront hideaway tucked into secluded Emerald Bay.",
     "website": "https://www.rosewoodhotels.com/en/phuket",
-    "id": 330
+    "id": 330,
+    "nameZh": "普吉島瑰麗酒店 (Rosewood Phuket)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林二星鑰的翡翠灣永續海濱秘境，71 間全泳池亭閣別墅隱身百年雨林，匯聚 Ta Khai 漁村泰菜與 Asaya 養生中心"
   },
   {
     "name": "The Sarojin",
@@ -6970,7 +7173,10 @@
     "privateOnsen": false,
     "highlight": "Intimate 56-residence boutique beachfront sanctuary famed for private jungle waterfall dinners.",
     "website": "https://www.sarojin.com/",
-    "id": 331
+    "id": 331,
+    "nameZh": "薩羅晉酒店 (The Sarojin)",
+    "cityZh": "攀牙",
+    "highlightZh": "榮獲米其林二星鑰的拷叻浪漫海濱私密行館，僅設 56 間寓所並以世界聞名的叢林瀑布燭光晚宴與全天香檳早餐聞名"
   },
   {
     "name": "The Sukhothai Bangkok",
@@ -6992,7 +7198,10 @@
     "privateOnsen": false,
     "highlight": "Timeless low-rise courtyard sanctuary set amid six acres of lotus ponds and gardens.",
     "website": "https://www.sukhothai.com/bangkok/en",
-    "id": 332
+    "id": 332,
+    "nameZh": "曼谷素可泰酒店 (The Sukhothai Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的沙吞區六英畝蓮花池低層建築傳奇，以傳奇泰菜 Celadon、La Scala 義餐與經典巧克力下午茶聞名"
   },
   {
     "name": "Trisara",
@@ -7014,7 +7223,10 @@
     "privateOnsen": false,
     "highlight": "Ultra-private all-pool-villa hillside sanctuary housing Thailand's first green-star fine-dining restaurant PRU.",
     "website": "https://trisara.com/",
-    "id": 333
+    "id": 333,
+    "nameZh": "普吉島特瑞薩拉度假村 (Trisara)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林二星鑰的西北岸全泳池海景別墅聖殿，坐擁全泰國首家米其林綠星兼一星餐廳 PRU 與私密海灣沙灘"
   },
   {
     "name": "GAJOEN (Myoken Onsen)",
@@ -7276,7 +7488,10 @@
     "privateOnsen": false,
     "highlight": "Coastal-inspired luxury high-rise in Kaohsiung's Asia New Bay Area.",
     "website": "https://ickaohsiung.com/en/",
-    "id": 344
+    "id": 344,
+    "nameZh": "高雄洲際酒店 (InterContinental Kaohsiung)",
+    "cityZh": "高雄",
+    "highlightZh": "榮獲米其林一星鑰的亞洲新灣區海洋美學地標，以湛露中餐廳、Hawker 南洋料理與高空港景著稱"
   },
   {
     "name": "Kimpton Da An Taipei",
@@ -7297,7 +7512,10 @@
     "privateOnsen": false,
     "highlight": "Neri&Hu-designed boutique urban sanctuary in Taipei's fashionable Da'an district.",
     "website": "https://www.ihg.com/kimptonhotels/hotels/us/en/taipei/tpeka/hoteldetail",
-    "id": 345
+    "id": 345,
+    "nameZh": "金普頓大安酒店 (Kimpton Da An Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林一星鑰的大安區靜謐精品寓所，由如恩設計操刀並以 12 樓 The Tavernist 創意料理聞名"
   },
   {
     "name": "Mandarin Oriental, Taipei",
@@ -7319,7 +7537,10 @@
     "privateOnsen": false,
     "highlight": "European-classical grand luxury hotel in Songshan celebrated for its spacious suites and Michelin-starred Cantonese restaurant Ya Ge.",
     "website": "https://www.mandarinoriental.com/en/taipei/songshan",
-    "id": 346
+    "id": 346,
+    "nameZh": "台北文華東方酒店 (Mandarin Oriental, Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林一星鑰的敦化北路歐式古典奢華殿堂，以寬敞套房、米其林一星雅閣粵菜與頂級芳療著稱"
   },
   {
     "name": "The Lalu, Sun Moon Lake",
@@ -7341,7 +7562,10 @@
     "privateOnsen": false,
     "highlight": "Kerry Hill-designed minimalist lakeside icon perched on the Lalu Peninsula overlooking Sun Moon Lake.",
     "website": "https://www.thelalu.com.tw/en/",
-    "id": 347
+    "id": 347,
+    "nameZh": "日月潭涵碧樓 (The Lalu, Sun Moon Lake)",
+    "cityZh": "南投",
+    "highlightZh": "榮獲米其林一星鑰的日月潭建築傳奇，由 Kerry Hill 操刀設計，盤踞涵碧半島坐擁極致無邊際湖景"
   },
   {
     "name": "The One Nanyuan",
@@ -7362,7 +7586,10 @@
     "privateOnsen": false,
     "highlight": "27-hectare mountainside cultural retreat combining Jiangnan gardens and Minnan cypress architecture.",
     "website": "https://nanyuan.theonestyle.com/",
-    "id": 348
+    "id": 348,
+    "nameZh": "The One 南園人文客棧 (The One Nanyuan)",
+    "cityZh": "新竹",
+    "highlightZh": "榮獲米其林一星鑰的 27 公頃山林文人莊園，由漢寶德大師融匯江南園林與閩南檜木建築美學打造"
   },
   {
     "name": "Villa 32",
@@ -7383,7 +7610,10 @@
     "privateOnsen": true,
     "highlight": "Ultra-exclusive 5-room Relais & Chateaux hot spring retreat framed by old trees and Beitou's Hell Valley.",
     "website": "https://www.villa32.com/en/",
-    "id": 349
+    "id": 349,
+    "nameZh": "三二行館 (Villa 32)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林一星鑰的北投五房極致隱奢溫泉行館，緊鄰地熱谷並結合白磺青磺名湯與義式星級餐飲"
   },
   {
     "name": "Gloria Manor",
@@ -7404,7 +7634,10 @@
     "privateOnsen": false,
     "highlight": "Design Hotels sanctuary inside Kenting National Park, converted from a former presidential guesthouse.",
     "website": "https://www.gloriamanor.com/en/",
-    "id": 350
+    "id": 350,
+    "nameZh": "華泰瑞苑 (Gloria Manor)",
+    "cityZh": "屏東",
+    "highlightZh": "座落墾丁國家公園內的 Design Hotels 秘境行館，由昔日蔣公行館蛻變而成，獨擁大尖山翠綠與無邊際泳池"
   },
   {
     "name": "Hotel Proverbs Taipei",
@@ -7426,7 +7659,10 @@
     "privateOnsen": false,
     "highlight": "42-room Design Hotels boutique property by Ray Chen featuring copper-and-oak interiors and Asia's 50 Best bar East End.",
     "website": "https://www.hotel-proverbs.com/en/",
-    "id": 351
+    "id": 351,
+    "nameZh": "賦樂旅居 (Hotel Proverbs Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "座落台北東區大安路的 42 間房設計旅宿，由陳瑞憲操刀紅銅橡木美學並擁有亞洲 50 最佳酒吧 East End"
   },
   {
     "name": "Regent Taipei",
@@ -7447,7 +7683,10 @@
     "privateOnsen": false,
     "highlight": "Iconic flagship luxury hotel in Zhongshan famed for its Wellspring Spa and extensive fine-dining portfolio.",
     "website": "https://www.regenttaiwan.com/",
-    "id": 352
+    "id": 352,
+    "nameZh": "台北晶華酒店 (Regent Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "座落中山北路精品商圈的傳奇五星旗艦，以沐蘭 SPA、晶華軒粵菜與全方位星級餐飲版圖聞名"
   },
   {
     "name": "Shangri-La Far Eastern, Taipei",
@@ -7468,7 +7707,10 @@
     "privateOnsen": false,
     "highlight": "Song Dynasty-inspired 43-story luxury tower boasting Taipei's highest rooftop heated pool.",
     "website": "https://www.shangri-la.com/taipei/fareasternplazashangrila/",
-    "id": 353
+    "id": 353,
+    "nameZh": "台北遠東香格里拉 (Shangri-La Far Eastern, Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "座落敦化南路林蔭大道的 43 層宋代美學奢華地標，坐擁全台北最高頂樓溫水泳池與台北 101 絕景"
   },
   {
     "name": "THE AMNIS, a Luxury Collection Hotel, Kaohsiung",
@@ -7489,7 +7731,10 @@
     "privateOnsen": false,
     "highlight": "Art-centric, all-suite luxury sanctuary in Qianzhen District featuring kinetic art installations.",
     "website": "https://www.theamnistlc.com/en",
-    "id": 354
+    "id": 354,
+    "nameZh": "高雄然一酒店 (THE AMNIS, a Luxury Collection Hotel, Kaohsiung)",
+    "cityZh": "高雄",
+    "highlightZh": "座落高雄前鎮亞洲新灣區的萬豪豪華精選全套房藝術行館，以動態雕塑、Ukai-tei 鐵板燒與獺祭酒吧聞名"
   },
   {
     "name": "Aleenta Hua Hin - Pranburi Resort & Spa",
@@ -7510,7 +7755,10 @@
     "privateOnsen": false,
     "highlight": "Original barefoot-luxury boutique resort featuring 25 unique suites steps from Pak Nam Pran Beach.",
     "website": "https://www.aleenta.com/huahin/",
-    "id": 355
+    "id": 355,
+    "nameZh": "華欣班布里艾琳塔度假村 (Aleenta Hua Hin - Pranburi Resort & Spa)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的班布里靜謐沙灘原創赤腳奢華秘境，僅設 25 間風格套房與別墅，主打永續慢旅與 Ayurah 水療"
   },
   {
     "name": "Aleenta Phuket - Phang Nga Resort & Spa",
@@ -7531,7 +7779,10 @@
     "privateOnsen": false,
     "highlight": "All-suite, all-private-pool beachfront wellness sanctuary on quiet Natai Beach.",
     "website": "https://www.aleenta.com/phuket/",
-    "id": 356
+    "id": 356,
+    "nameZh": "普吉攀牙艾琳塔度假村 (Aleenta Phuket - Phang Nga Resort & Spa)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的納泰海灘全泳池海濱養生度假村，主打零塑膠永續美學、Ayurah 水療與寧靜落日沙灘"
   },
   {
     "name": "Aleenta Retreat Chiang Mai",
@@ -7552,7 +7803,10 @@
     "privateOnsen": false,
     "highlight": "44-room holistic wellness retreat crafted from recovered golden teakwood at the foot of Doi Suthep.",
     "website": "https://www.aleenta.com/chiang-mai/",
-    "id": 357
+    "id": 357,
+    "nameZh": "清邁艾琳塔養生靜修度假村 (Aleenta Retreat Chiang Mai)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的素帖山麓全柚木養生靜修度假村，以再生古黃金柚木建築、Ayurah 水療與整體身心療程聞名"
   },
   {
     "name": "Anantara Hua Hin Resort",
@@ -7573,7 +7827,10 @@
     "privateOnsen": false,
     "highlight": "The first-ever Anantara resort; Bill Bensley-designed Thai-village beachfront sanctuary with lotus lagoons.",
     "website": "https://www.anantara.com/en/hua-hin",
-    "id": 358
+    "id": 358,
+    "nameZh": "華欣安納塔拉度假村 (Anantara Hua Hin Resort)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的全球首家安納塔拉品牌發源地，由 Bill Bensley 以傳統泰式村落、蓮花瀉湖與熱帶庭園精雕而成"
   },
   {
     "name": "Anantara Lawana Koh Samui Resort",
@@ -7594,7 +7851,10 @@
     "privateOnsen": false,
     "highlight": "Sino-Thai heritage-inspired beachfront resort home to Tree Tops Signature Dining.",
     "website": "https://www.anantara.com/en/lawana-koh-samui",
-    "id": 359
+    "id": 359,
+    "nameZh": "蘇美島拉瓦娜安納塔拉度假村 (Anantara Lawana Koh Samui Resort)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的中泰懷舊風格海濱度假村，坐落查汶北端靜謐沙灘並以百年大樹樹屋餐廳 Tree Tops 聞名"
   },
   {
     "name": "Anantara Rasananda Koh Phangan Villas",
@@ -7615,7 +7875,10 @@
     "privateOnsen": false,
     "highlight": "Barefoot-luxury 64-villa beachfront sanctuary tucked into a secluded bay on Koh Phangan.",
     "website": "https://www.anantara.com/en/rasananda-koh-phangan",
-    "id": 360
+    "id": 360,
+    "nameZh": "帕岸島拉薩南達安納塔拉別墅度假村 (Anantara Rasananda Koh Phangan Villas)",
+    "cityZh": "帕岸島",
+    "highlightZh": "榮獲米其林一星鑰的帕岸島通奈潘諾伊秘境海灣 64 棟全泳池別墅，遠離喧囂並以船行登島、沙灘美饌與赤腳奢華著稱"
   },
   {
     "name": "Andara Resort & Villas",
@@ -7636,7 +7899,10 @@
     "privateOnsen": false,
     "highlight": "Spacious hillside luxury suites and multi-bedroom pool villas overlooking Kamala Bay.",
     "website": "https://www.andaraphuket.com/",
-    "id": 361
+    "id": 361,
+    "nameZh": "普吉島安達拉度假村及別墅 (Andara Resort & Villas)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的卡馬拉山坡奢華全套房與多房別墅莊園，俯瞰安達曼海灣並以 SILK 泰菜與私人遊艇聞名"
   },
   {
     "name": "Andaz One Bangkok",
@@ -7657,7 +7923,10 @@
     "privateOnsen": false,
     "highlight": "Contemporary design-led luxury hotel within One Bangkok with floor-to-ceiling Lumphini Park views.",
     "website": "https://www.hyatt.com/andaz/en-US/bkkaz-andaz-one-bangkok",
-    "id": 362
+    "id": 362,
+    "nameZh": "曼谷 One Bangkok 安達仕酒店 (Andaz One Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的 One Bangkok 設計奢華酒店，落地窗直面倫披尼公園綠海，匯聚 Jǐng 中餐與 23 樓 Piscari 露台"
   },
   {
     "name": "Andaz Pattaya Jomtien Beach",
@@ -7678,7 +7947,10 @@
     "privateOnsen": false,
     "highlight": "Lush beachfront resort set on a heritage estate of ancient rain trees along quiet Tawanron Beach.",
     "website": "https://www.hyatt.com/andaz/en-US/utpaz-andaz-pattaya-jomtien-beach",
-    "id": 363
+    "id": 363,
+    "nameZh": "芭達雅喬木提恩海灘安達仕酒店 (Andaz Pattaya Jomtien Beach)",
+    "cityZh": "芭達雅",
+    "highlightZh": "榮獲米其林一星鑰的百年雨樹古莊園海濱度假村，座落靜謐達婉倫海灘，以當代泰式木構美學、六大餐廳與溫潤款待聞名"
   },
   {
     "name": "Cape Fahn Hotel, Koh Samui",
@@ -7699,7 +7971,10 @@
     "privateOnsen": false,
     "highlight": "Small Luxury Hotels private-island all-pool-villa resort just off Choeng Mon Beach.",
     "website": "https://www.capefahnhotel.com/",
-    "id": 364
+    "id": 364,
+    "nameZh": "蘇美島海角法恩私人島嶼酒店 (Cape Fahn Hotel, Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的曾蒙海灘對岸私人獨立小島全泳池別墅度假村，隸屬 SLH 並以星級主廚南泰餐廳 Long Dtai 聞名"
   },
   {
     "name": "Chakrabongse Villas",
@@ -7720,7 +7995,10 @@
     "privateOnsen": false,
     "highlight": "Intimate royal-heritage riverside boutique hideaway built by Prince Chakrabongse facing Wat Arun.",
     "website": "https://www.chakrabongsevillas.com/",
-    "id": 365
+    "id": 365,
+    "nameZh": "曼谷查克洛邦瑟別墅酒店 (Chakrabongse Villas)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的昭披耶河皇室古宅秘境，由拉瑪五世王子始建於 1908 年，僅設七房並正對鄭王廟絕景"
   },
   {
     "name": "Chiva-Som Hua Hin",
@@ -7741,7 +8019,10 @@
     "privateOnsen": false,
     "highlight": "World-renowned pioneering beachfront destination wellness sanctuary offering bespoke holistic health retreats.",
     "website": "https://www.chivasom.com/",
-    "id": 366
+    "id": 366,
+    "nameZh": "華欣奇瓦頌養生度假村 (Chiva-Som Hua Hin)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的全球頂級整合健康養生聖殿先驅，座落華欣海濱花園，提供量身訂製全方位身心靈療癒靜修計畫"
   },
   {
     "name": "COMO Metropolitan Bangkok",
@@ -7762,7 +8043,10 @@
     "privateOnsen": false,
     "highlight": "Minimalist urban wellness hotel housing COMO Shambhala Urban Escape and 1-star Thai restaurant Nahm.",
     "website": "https://www.comohotels.com/thailand/como-metropolitan-bangkok",
-    "id": 367
+    "id": 367,
+    "nameZh": "曼谷大都會 COMO 酒店 (COMO Metropolitan Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的沙吞極簡都會養生名宿，結合 COMO Shambhala 頂尖水療與米其林一星泰菜名店 Nahm"
   },
   {
     "name": "COMO Point Yamu",
@@ -7783,7 +8067,10 @@
     "privateOnsen": false,
     "highlight": "Paola Navone-designed contemporary luxury resort on the tip of Cape Yamu overlooking Phang Nga Bay.",
     "website": "https://www.comohotels.com/thailand/como-point-yamu",
-    "id": 368
+    "id": 368,
+    "nameZh": "普吉島雅姆角 COMO 酒店 (COMO Point Yamu)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的雅姆角半島設計度假村，由義大利大師 Paola Navone 以藍白美學操刀，坐擁 360 度攀牙灣絕景"
   },
   {
     "name": "Devasom Hua Hin Resort",
@@ -7804,7 +8091,10 @@
     "privateOnsen": false,
     "highlight": "Intimate 24-room Victorian-Thai seaside heritage boutique resort inspired by Hua Hin's 1920s royal summer villas.",
     "website": "https://www.devasom.com/huahin/",
-    "id": 369
+    "id": 369,
+    "nameZh": "華欣德瓦頌度假村 (Devasom Hua Hin Resort)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的 24 房維多利亞泰式皇室夏宮精品行館，重現 1920 年代華欣古典海濱風華並坐擁私密海景陽台"
   },
   {
     "name": "Devasom Khao Lak Beach Resort & Villas",
@@ -7825,7 +8115,10 @@
     "privateOnsen": false,
     "highlight": "69-key lagoon-and-beachfront sanctuary inspired by ancient southern Thai architecture.",
     "website": "https://www.devasom.com/khaolak/",
-    "id": 370
+    "id": 370,
+    "nameZh": "拷叻德瓦頌海灘度假村 (Devasom Khao Lak Beach Resort & Villas)",
+    "cityZh": "拷叻",
+    "highlightZh": "榮獲米其林一星鑰的拷叻瀉湖海灘交會秘境，重現古南泰文明建築美學，坐擁 Takola 必比登推薦泰菜與絕美夕陽沙灘"
   },
   {
     "name": "Garrya Tongsai Bay Samui",
@@ -7846,7 +8139,10 @@
     "privateOnsen": false,
     "highlight": "Pioneering eco-friendly bayfront sanctuary reimagined as a minimalist wellness resort.",
     "website": "https://www.garrya.com/en/destinations/samui",
-    "id": 371
+    "id": 371,
+    "nameZh": "蘇美島通賽灣悅柳度假村 (Garrya Tongsai Bay Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的蘇美島生態保育先驅海灣度假村，座落 28 英畝零開發私人海灣，主打極簡養生與海景泳池套房"
   },
   {
     "name": "InterContinental Khao Yai Resort",
@@ -7867,7 +8163,10 @@
     "privateOnsen": false,
     "highlight": "Bill Bensley's whimsical rail-heritage luxury resort featuring upcycled vintage train-carriage suites.",
     "website": "https://khaoyai.intercontinental.com/",
-    "id": 372
+    "id": 372,
+    "nameZh": "考艾洲際度假酒店 (InterContinental Khao Yai Resort)",
+    "cityZh": "考艾",
+    "highlightZh": "榮獲米其林一星鑰的 Bill Bensley 復古鐵道傳奇度假村，以 19 世紀鐵路黃金年代為題，打造百年火車車廂套房與車廂水療"
   },
   {
     "name": "Irene Pool Villa Resort, Koh Lipe",
@@ -7888,7 +8187,10 @@
     "privateOnsen": false,
     "highlight": "16-villa beachfront sanctuary directly on Sunrise Beach overlooking the turquoise Tarutao Marine Park.",
     "website": "https://www.ireneresort.com/",
-    "id": 373
+    "id": 373,
+    "nameZh": "麗貝島艾琳泳池別墅度假村 (Irene Pool Villa Resort, Koh Lipe)",
+    "cityZh": "麗貝島",
+    "highlightZh": "榮獲米其林一星鑰的麗貝島日出海灘 16 棟全泳池海濱別墅，直面達魯島海洋國家公園如馬爾地夫般的玻璃湛藍海域"
   },
   {
     "name": "Kerem Luxury Beachfront Villas",
@@ -7909,7 +8211,10 @@
     "privateOnsen": false,
     "highlight": "Intimate collection of ultra-sleek contemporary beachfront pool villas on Samui's quiet north coast.",
     "website": "https://www.keremvillas.com/",
-    "id": 374
+    "id": 374,
+    "nameZh": "蘇美島凱雷姆奢華海濱別墅 (Kerem Luxury Beachfront Villas)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的蘇美島北岸當代極簡全海濱泳池別墅，僅設極少數獨棟直通沙灘別墅，坐擁帕岸島絕美海景"
   },
   {
     "name": "Kimpton Kitalay Samui",
@@ -7932,7 +8237,10 @@
     "privateOnsen": false,
     "highlight": "Playful, village-inspired beachfront luxury resort with a massive lagoon pool and pet-friendly spirit.",
     "website": "https://www.kimptonkitalaysamui.com/",
-    "id": 375
+    "id": 375,
+    "nameZh": "蘇美島金普頓基塔蕾度假酒店 (Kimpton Kitalay Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的曾蒙海灘漁村風情奢華度假村，以巨型泳池瀉湖、寵物友善精神、FishHouse 海鮮與社交時光聞名"
   },
   {
     "name": "Kimpton Maa-Lai Bangkok",
@@ -7955,7 +8263,10 @@
     "privateOnsen": false,
     "highlight": "Pet-friendly, design-forward lifestyle luxury hotel in Sindhorn Village with lush gardens and Bar.Yard rooftop.",
     "website": "https://www.kimptonmaalaibangkok.com/",
-    "id": 376
+    "id": 376,
+    "nameZh": "曼谷玫蘭金普頓酒店 (Kimpton Maa-Lai Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的辛德霍恩綠意生活設計酒店，以寵物友善庭園、40 樓 Bar.Yard 派對露台與 Ms.Jigger 聞名"
   },
   {
     "name": "Maison Mystique Khao Yai",
@@ -7976,7 +8287,10 @@
     "privateOnsen": false,
     "highlight": "Striking white European-style boutique hotel offering a cinematic, storybook-inspired escape in Khao Yai.",
     "website": "https://maisonmystique.com/",
-    "id": 377
+    "id": 377,
+    "nameZh": "考艾秘境美宿 (Maison Mystique Khao Yai)",
+    "cityZh": "考艾",
+    "highlightZh": "榮獲米其林一星鑰的考艾純白歐風奇幻精品酒店，宛如南法莊園遇見童話劇場，坐擁雕塑花園與沉浸式藝術空間"
   },
   {
     "name": "MASON Pattaya",
@@ -7997,7 +8311,10 @@
     "privateOnsen": false,
     "highlight": "35-villa ultra-modern concrete-and-granite hillside luxury pool-villa resort designed by VaSLab.",
     "website": "https://www.masonpattaya.com/",
-    "id": 378
+    "id": 378,
+    "nameZh": "芭達雅美森設計泳池別墅酒店 (MASON Pattaya)",
+    "cityZh": "芭達雅",
+    "highlightZh": "榮獲米其林一星鑰的納喬木提恩 35 棟極簡花崗岩清水模懸崖泳池別墅，由 VaSLab 設計並以絕美無邊際落日泳池聞名"
   },
   {
     "name": "Onsen at Moncham",
@@ -8018,7 +8335,10 @@
     "privateOnsen": true,
     "highlight": "Japanese-inspired mountain ryokan-resort high in the misty hills of Moncham with mineral thermal baths.",
     "website": "https://www.onsenmoncham.com/",
-    "id": 379
+    "id": 379,
+    "nameZh": "蒙查溫泉旅館 (Onsen at Moncham)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的清邁蒙查高山日式溫泉旅宿，海拔逾千公尺坐擁終年涼爽山霧、天然礦物湯泉與懷石料理"
   },
   {
     "name": "Oriental Residence Bangkok",
@@ -8039,7 +8359,10 @@
     "privateOnsen": false,
     "highlight": "Elegant French-inspired residential-style luxury hotel tucked along tree-lined Wireless Road.",
     "website": "https://www.oriental-residence.com/",
-    "id": 380
+    "id": 380,
+    "nameZh": "曼谷東方公寓酒店 (Oriental Residence Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的無線電路法式古典靜奢寓所，以典雅全套房格局、Café Claire 法式午茶與綠蔭泳池著稱"
   },
   {
     "name": "Raya Heritage",
@@ -8060,7 +8383,10 @@
     "privateOnsen": false,
     "highlight": "38-suite riverside sanctuary celebrating northern Thai Lanna craft, woven textiles, and slow living.",
     "website": "https://www.rayaheritage.com/",
-    "id": 381
+    "id": 381,
+    "nameZh": "清邁瑞雅古跡酒店 (Raya Heritage)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的濱河畔 38 套房靜奢行館，極致致敬泰北蘭納織品工藝、慢活美學與 Khu Khao 創意泰北料理"
   },
   {
     "name": "Rayavadee",
@@ -8082,7 +8408,10 @@
     "privateOnsen": false,
     "highlight": "Boat-access luxury pavilion resort set among towering limestone cliffs and three beaches, home to The Grotto.",
     "website": "https://www.rayavadee.com/",
-    "id": 382
+    "id": 382,
+    "nameZh": "喀比瑞亞維德度假村 (Rayavadee)",
+    "cityZh": "喀比",
+    "highlightZh": "榮獲米其林一星鑰的萊利半島船行秘境度假村，環抱三座絕美沙灘與百米石灰岩絕壁，並擁有舉世聞名的岩洞餐廳 The Grotto"
   },
   {
     "name": "SALA Samui Choengmon Beach Resort",
@@ -8103,7 +8432,10 @@
     "privateOnsen": false,
     "highlight": "Timeless Thai-style beachfront boutique resort featuring private garden pool villas.",
     "website": "https://www.salahospitality.com/samui-choengmon/",
-    "id": 383
+    "id": 383,
+    "nameZh": "蘇美島薩拉曾蒙海灘度假村 (SALA Samui Choengmon Beach Resort)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的曾蒙海灘經典純白泰式海濱精品度假村，以高隱私花園泳池別墅、戶外露天浴室與浪漫沙灘晚宴聞名"
   },
   {
     "name": "Sela Chiangmai",
@@ -8124,7 +8456,10 @@
     "privateOnsen": false,
     "highlight": "Boutique luxury retreat blending colonial elegance with Lanna architectural roots in serene Hang Dong.",
     "website": "https://selachiangmai.com/",
-    "id": 384
+    "id": 384,
+    "nameZh": "清邁塞拉酒店 (Sela Chiangmai)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的杭東區靜謐殖民蘭納美學精品行館，融合優雅拱廊建築、靜謐庭園泳池與私密慢旅氛圍"
   },
   {
     "name": "Siri Sala Private Thai Villa",
@@ -8145,7 +8480,10 @@
     "privateOnsen": false,
     "highlight": "Exclusive-use restored traditional Thai teakwood riverside villa set along the historic Bangkok Noi canal.",
     "website": "https://www.sirisala.com/",
-    "id": 385
+    "id": 385,
+    "nameZh": "西麗薩拉私人別墅 (Siri Sala Private Thai Villa)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的曼谷諾伊百年運河獨棟柚木古宅，全棟包棟制並配備私廚、管家與長尾船碼頭"
   },
   {
     "name": "Tamarind Village",
@@ -8166,7 +8504,10 @@
     "privateOnsen": false,
     "highlight": "Intimate courtyard boutique hotel built around a 200-year-old tamarind tree in the heart of Chiang Mai.",
     "website": "https://www.tamarindvillage.com/",
-    "id": 386
+    "id": 386,
+    "nameZh": "清邁羅望鄉村酒店 (Tamarind Village)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的清邁古城心臟百年羅望子樹庭園旅宿，以白牆瓦頂蘭納民居美學與豐富在地文化導覽聞名"
   },
   {
     "name": "The Nai Harn Phuket",
@@ -8187,7 +8528,10 @@
     "privateOnsen": false,
     "highlight": "Cascading cliffside luxury resort overlooking Phuket's most scenic southern bay and Promthep Cape.",
     "website": "https://www.thenaiharn.com/",
-    "id": 387
+    "id": 387,
+    "nameZh": "普吉島奈涵酒店 (The Nai Harn Phuket)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的普吉最美南岸懸崖地標，階梯式海景陽台直面奈涵海灣與神仙半島，並以 Reflections 天台酒吧聞名"
   },
   {
     "name": "The Okura Prestige Bangkok",
@@ -8208,7 +8552,10 @@
     "privateOnsen": false,
     "highlight": "Japanese omotenashi luxury tower famed for its cantilevered 25th-floor infinity pool and 1-star Elements.",
     "website": "https://www.okurabangkok.com/",
-    "id": 388
+    "id": 388,
+    "nameZh": "曼谷大倉新頤酒店 (The Okura Prestige Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的日式款待高空地標，直通奔集空鐵站，以 25 樓懸臂無邊際泳池與米其林一星 Elements 聞名"
   },
   {
     "name": "The Pavilions, Phuket",
@@ -8229,7 +8576,10 @@
     "privateOnsen": false,
     "highlight": "Romantic hilltop all-villa and suite hideaway near Layan Beach famous for its 360-degree Bar.",
     "website": "https://www.pavilionshotels.com/phuket/",
-    "id": 389
+    "id": 389,
+    "nameZh": "普吉島帕維林酒店 (The Pavilions, Phuket)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的拉揚山頂浪漫全泳池別墅秘境，以標誌性 360° 高空落日酒吧、Firefly 餐酒與極致隱私聞名"
   },
   {
     "name": "The Peninsula Bangkok",
@@ -8252,7 +8602,10 @@
     "privateOnsen": false,
     "highlight": "Classic W-shaped west-bank riverside landmark ensuring Chao Phraya views from every room.",
     "website": "https://www.peninsula.com/en/bangkok/",
-    "id": 390
+    "id": 390,
+    "nameZh": "曼谷半島酒店 (The Peninsula Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的昭披耶河西岸 W 型建築傳奇，確保每間客房皆享壯闊河景，並以綠艇渡船與河畔泰菜聞名"
   },
   {
     "name": "The Racha",
@@ -8273,7 +8626,10 @@
     "privateOnsen": false,
     "highlight": "Minimalist white-sand island resort on Koh Racha Yai reached by private speedboat from Chalong Bay.",
     "website": "https://www.theracha.com/",
-    "id": 391
+    "id": 391,
+    "nameZh": "拉查島度假村 (The Racha)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的皇帝島純白極簡離島度假村，從查龍灣乘專屬快艇 35 分鐘即達，獨擁巴托海灣玻璃白沙與浮潛天堂"
   },
   {
     "name": "The Retreat Koh Chang",
@@ -8292,9 +8648,12 @@
     "michelinKeys": 1,
     "openYear": 2024,
     "privateOnsen": false,
-    "highlight": "Serene, design-led boutique beachfront sanctuary tucked into a quiet cove on Koh Chang.",
+    "highlight": "Adults-only (14+) 38-key MICHELIN Key & SLH cove sanctuary beside Kai Bae Beach, known for reclaimed-teak duplex pool villas, Ocean Terrace all-morning breakfast, and Zojima Gulf seafood.",
     "website": "https://www.theretreatkohchang.com/",
-    "id": 392
+    "id": 392,
+    "nameZh": "象島靜居飯店 (The Retreat Koh Chang)",
+    "cityZh": "象島",
+    "highlightZh": "榮獲米其林一星鑰與 SLH 肯定的象島 38 間房成人限定（14 歲以上）岩灣秘境，以老柚木雙層泳池別墅、The Ocean Terrace 晨間海景單點早餐與 Zojima 日亞海味聞名"
   },
   {
     "name": "The Ritz-Carlton, Bangkok",
@@ -8316,7 +8675,10 @@
     "privateOnsen": false,
     "highlight": "260-room luxury flagship inside One Bangkok overlooking Lumphini Park with Duet by David Toutain.",
     "website": "https://www.ritzcarlton.com/en/hotels/bkkrb-the-ritz-carlton-bangkok/overview/",
-    "id": 393
+    "id": 393,
+    "nameZh": "曼谷麗思卡爾頓酒店 (The Ritz-Carlton, Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的 One Bangkok 頂級旗艦，俯瞰倫披尼公園綠洲，坐擁法餐 Duet by David Toutain 與寬闊花園露台"
   },
   {
     "name": "The Slate",
@@ -8337,7 +8699,10 @@
     "privateOnsen": false,
     "highlight": "Bill Bensley's industrial-chic tin-mining-inspired beachfront design resort next to Sirinat National Park.",
     "website": "https://www.theslatephuket.com/",
-    "id": 394
+    "id": 394,
+    "nameZh": "普吉島斯萊特設計度假村 (The Slate)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的奈揚海灘 Bill Bensley 工業錫礦設計傳奇，毗鄰國家公園，以奇幻 Coqoon 鳥巢水療與黑薑水上餐廳聞名"
   },
   {
     "name": "V Villas Hua Hin - MGallery",
@@ -8358,7 +8723,10 @@
     "privateOnsen": false,
     "highlight": "Ultra-private 28-pool-villa beachfront sanctuary with 24-hour butler service and sunken dining.",
     "website": "https://www.vvillashuahin.com/",
-    "id": 395
+    "id": 395,
+    "nameZh": "華欣 V 別墅美憬閣精選酒店 (V Villas Hua Hin - MGallery)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的華欣 28 棟全泳池海濱別墅聖殿，配備 24 小時私人管家與標誌性水景下沉式沙灘餐廳 Villazzo"
   },
   {
     "name": "Villa Mahabhirom",
@@ -8379,7 +8747,10 @@
     "privateOnsen": false,
     "highlight": "14 authentic antique Thai teakwood houses relocated and curated with fine art and antiques.",
     "website": "https://www.villamahabhirom.com/",
-    "id": 396
+    "id": 396,
+    "nameZh": "清邁瑪哈比隆別墅酒店 (Villa Mahabhirom)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的素帖山腳 14 棟百年古董柚木高腳屋私藏行館，融合泰國傳統建築遺產與極致藝術品味"
   },
   {
     "name": "Banyan Tree Phuket",
@@ -8401,7 +8772,10 @@
     "privateOnsen": false,
     "highlight": "The original Banyan Tree flagship resort featuring private pool villas wrapped around a tranquil lagoon.",
     "website": "https://www.banyantree.com/thailand/phuket",
-    "id": 397
+    "id": 397,
+    "nameZh": "普吉島悅榕莊 (Banyan Tree Phuket)",
+    "cityZh": "普吉島",
+    "highlightZh": "全球悅榕莊品牌創始發源地，座落邦濤海灘樂古浪瀉湖畔，以經典雙泳池隱私別墅、Saffron 泰菜與傳奇悅榕芳療聞名"
   },
   {
     "name": "Conrad Koh Samui",
@@ -8422,7 +8796,10 @@
     "privateOnsen": false,
     "highlight": "Dramatic sunset-facing all-pool-villa hillside resort overlooking the Five Islands.",
     "website": "https://www.hilton.com/en/hotels/usmksci-conrad-koh-samui/",
-    "id": 398
+    "id": 398,
+    "nameZh": "蘇美島康萊德酒店 (Conrad Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "盤踞蘇美島西南角懸崖的全海景私人泳池別墅聖殿，坐擁全島最壯闊的五島（Five Islands）落日全景與 Jahn 高空泰菜"
   },
   {
     "name": "Four Seasons Tented Camp Golden Triangle",
@@ -8443,7 +8820,10 @@
     "privateOnsen": false,
     "highlight": "All-inclusive 15-tent luxury bamboo-jungle glamping expedition reachable only by longtail boat.",
     "website": "https://www.fourseasons.com/goldentriangle/",
-    "id": 399
+    "id": 399,
+    "nameZh": "清萊金三角四季帳篷營地 (Four Seasons Tented Camp Golden Triangle)",
+    "cityZh": "清萊",
+    "highlightZh": "僅設 15 座奢華竹林帳篷的傳奇全包式叢林探險營地，僅能乘長尾船抵達，結合大象同行、手錘銅浴缸與緬寮山谷絕景"
   },
   {
     "name": "Siam Kempinski Hotel Bangkok",
@@ -8464,7 +8844,10 @@
     "privateOnsen": false,
     "highlight": "Resort-style urban oasis directly behind Siam Paragon with sprawling saltwater lagoon pools and 1-star Sra Bua.",
     "website": "https://www.kempinski.com/en/siam-hotel",
-    "id": 400
+    "id": 400,
+    "nameZh": "曼谷暹羅凱賓斯基酒店 (Siam Kempinski Hotel Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "緊鄰暹羅百麗宮的都會渡假型五星宮殿，坐擁廣闊熱帶鹽水瀉湖泳池、泳池直通客房與米其林一星 Sra Bua 泰菜"
   },
   {
     "name": "Sindhorn Kempinski Hotel Bangkok",
@@ -8486,7 +8869,10 @@
     "privateOnsen": false,
     "highlight": "Biophilic wellness-centric luxury sanctuary with ultra-spacious rooms and a 4,000 sqm thermal spa.",
     "website": "https://www.kempinski.com/en/sindhorn-hotel",
-    "id": 401
+    "id": 401,
+    "nameZh": "曼谷辛德霍恩凱賓斯基酒店 (Sindhorn Kempinski Hotel Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落朗雙路綠意花園的生物親和養生奢華殿堂，全館 66 平方米起超大客房並擁有四千平方米頂級熱療水療中心"
   },
   {
     "name": "The Ritz-Carlton, Koh Samui",
@@ -8508,7 +8894,10 @@
     "privateOnsen": false,
     "highlight": "58-acre former coconut-plantation luxury resort featuring a unique swim reef and Spa Village.",
     "website": "https://www.ritzcarlton.com/en/hotels/usmrz-the-ritz-carlton-koh-samui/overview/",
-    "id": 402
+    "id": 402,
+    "nameZh": "蘇美島麗思卡爾頓酒店 (The Ritz-Carlton, Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "座落 58 英畝昔日椰子莊園的東北岬角奢華度假村，擁有東南亞獨一無二的海水浮潛游泳礁、Spa Village 與泰拳擂台"
   },
   {
     "name": "Vana Belle, a Luxury Collection Resort, Koh Samui",
@@ -8530,7 +8919,10 @@
     "privateOnsen": false,
     "highlight": "All-suite and pool-villa beachfront sanctuary tucked into secluded Chaweng Noi Cove.",
     "website": "https://www.marriott.com/en-us/hotels/usmvl-vana-belle-a-luxury-collection-resort-koh-samui/overview/",
-    "id": 403
+    "id": 403,
+    "nameZh": "蘇美島瓦納貝爾豪華精選度假酒店 (Vana Belle, a Luxury Collection Resort, Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "座落查汶諾伊私密海灣的全泳池套房與別墅奢華秘境，以粉白細沙、Kiree 泰式美饌與萬豪豪華精選管家款待聞名"
   },
   {
     "name": "Waldorf Astoria Bangkok",
@@ -8551,6 +8943,9 @@
     "privateOnsen": false,
     "highlight": "Andre Fu-designed luxury tower featuring the bronze-accented Peacock Alley and Loft rooftop bar.",
     "website": "https://www.hilton.com/en/hotels/bkkwawa-waldorf-astoria-bangkok/",
-    "id": 404
+    "id": 404,
+    "nameZh": "曼谷華爾道夫酒店 (Waldorf Astoria Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落拉查丹利大道的現代奢華高空地標，由 André Fu 操刀設計，以青銅孔雀廊、Bull & Bear 牛排館與 Loft 酒吧聞名"
   }
 ]
