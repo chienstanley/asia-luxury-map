@@ -45,7 +45,10 @@
     "openYear": 2012,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys on the former Imperial Hotel site",
-    "website": "https://en.palacehoteltokyo.com/"
+    "website": "https://en.palacehoteltokyo.com/",
+    "nameZh": "東京皇宮酒店 (Palace Hotel Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林三星鑰殊榮，座落於昔日帝國飯店原址"
   },
   {
     "id": 3,
@@ -68,7 +71,10 @@
     "openYear": 1994,
     "privateOnsen": false,
     "highlight": "Iconic Shinjuku skyscraper hotel made famous by Lost in Translation",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph",
+    "nameZh": "東京柏悅酒店 (Park Hyatt Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "因電影《愛情不用翻譯》聲名大噪的新宿指標性高空奢華酒店"
   },
   {
     "id": 4,
@@ -90,7 +96,10 @@
     "openYear": 2022,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for Italian luxury meets Japanese precision with rooftop spa",
-    "website": "https://www.bulgarihotels.com/en_US/tokyo"
+    "website": "https://www.bulgarihotels.com/en_US/tokyo",
+    "nameZh": "東京寶格麗酒店 (Bvlgari Hotel Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林三星鑰肯定，完美融合義式奢華美學與日式極致工藝，並設有高空水療中心"
   },
   {
     "id": 5,
@@ -113,7 +122,10 @@
     "openYear": 2022,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys overlooking the Imperial Palace gardens with serene suites",
-    "website": "https://www.fourseasons.com/otemachi"
+    "website": "https://www.fourseasons.com/otemachi",
+    "nameZh": "東京大手町四季酒店 (Four Seasons Hotel Tokyo at Otemachi)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林三星鑰，坐擁皇居御苑靜謐景致與雅致套房"
   },
   {
     "id": 6,
@@ -135,7 +147,10 @@
     "openYear": 2009,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Hibiya with Kengo Kuma's wooden lattice facade",
-    "website": "https://www.tokyuhotels.co.jp/en/global/capitol-h/index.html"
+    "website": "https://www.tokyuhotels.co.jp/en/global/capitol-h/index.html",
+    "nameZh": "東急凱彼德大飯店 (The Capitol Hotel Tokyu)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林二星鑰，位於日比谷，以隈研吾打造的木質格柵外觀聞名"
   },
   {
     "id": 7,
@@ -157,7 +172,10 @@
     "openYear": 2016,
     "privateOnsen": true,
     "highlight": "Urban onsen ryokan rising 34 stories above Otemachi with natural hot spring baths on the top floor and tatami-floored suites.",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/",
+    "nameZh": "虹夕諾雅 東京 (Hoshinoya Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "佇立於大手町的34層樓都會溫泉旅館，頂樓設有天然溫泉浴池，全館採榻榻米套房設計"
   },
   {
     "id": 8,
@@ -180,7 +198,10 @@
     "openYear": 2007,
     "privateOnsen": false,
     "highlight": "Top nine floors of Roppongi Hills Mori Tower with panoramic Tokyo skyline views and impeccable service.",
-    "website": "https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/overview/",
+    "nameZh": "東京麗思卡爾頓酒店 (The Ritz-Carlton Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "盤踞六本木新城森大廈頂部九個樓層，坐擁東京全景天際線與無可挑剔的尊榮服務"
   },
   {
     "id": 9,
@@ -203,7 +224,10 @@
     "openYear": 2014,
     "privateOnsen": false,
     "highlight": "Boutique-hotel concept on the 51st-52nd floors of Toranomon Hills with unobstructed views of Mt. Fuji and Tokyo Tower.",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota",
+    "nameZh": "東京虎之門之丘安達仕酒店 (Andaz Tokyo Toranomon Hills)",
+    "cityZh": "東京",
+    "highlightZh": "位於虎之門之丘51至52樓的精品風格酒店，飽覽富士山與東京鐵塔無遮蔽壯麗景致"
   },
   {
     "id": 10,
@@ -226,7 +250,10 @@
     "openYear": 2007,
     "privateOnsen": false,
     "highlight": "Timeless luxury opposite the Imperial Palace with Peter Marino-designed interiors",
-    "website": "https://www.peninsula.com/en/tokyo"
+    "website": "https://www.peninsula.com/en/tokyo",
+    "nameZh": "東京半島酒店 (The Peninsula Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "與皇居隔街相望的經典奢華殿堂，由大師 Peter Marino 操刀室內空間設計"
   },
   {
     "id": 11,
@@ -248,7 +275,10 @@
     "openYear": 2024,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Azabudai Hills",
-    "website": "https://www.janu.com/janu-tokyo/"
+    "website": "https://www.janu.com/janu-tokyo/",
+    "nameZh": "JANU Tokyo",
+    "cityZh": "東京",
+    "highlightZh": "座落於麻布台之丘，榮獲米其林二星鑰肯定"
   },
   {
     "id": 12,
@@ -269,7 +299,10 @@
     "openYear": 2022,
     "privateOnsen": false,
     "highlight": "Minimalist design hotel by Ian Schrager and Jean-Michel Gathy with a serene spa",
-    "website": "https://www.marriott.com/en-us/hotels/tyoet-the-tokyo-edition-toranomon/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/tyoet-the-tokyo-edition-toranomon/overview/",
+    "nameZh": "東京艾迪遜酒店 (The Tokyo EDITION)",
+    "cityZh": "東京",
+    "highlightZh": "由 Ian Schrager 與 Jean-Michel Gathy 聯手打造的極簡設計酒店，並設有靜謐水療中心"
   },
   {
     "id": 13,
@@ -290,7 +323,10 @@
     "openYear": 2004,
     "privateOnsen": false,
     "highlight": "Top two floors of Nihonbashi Mitsui Tower with Sky Lounge views",
-    "website": "https://www.mandarinoriental.com/tokyo"
+    "website": "https://www.mandarinoriental.com/tokyo",
+    "nameZh": "東京文華東方酒店 (Mandarin Oriental, Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "位居日本橋三井大廈頂端樓層，坐擁高空酒廊的絕美城市視野"
   },
   {
     "id": 14,
@@ -313,7 +349,10 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Rebuilt in 2019 after a 140-year legacy",
-    "website": "https://theokuratokyo.jp/en/"
+    "website": "https://theokuratokyo.jp/en/",
+    "nameZh": "東京大倉飯店 (The Okura Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "承襲140年傳奇底蘊，於2019年華麗重建新生"
   },
   {
     "id": 15,
@@ -336,7 +375,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Perched above the Imperial Palace with panoramic city views",
-    "website": "https://www.shangri-la.com/tokyo"
+    "website": "https://www.shangri-la.com/tokyo",
+    "nameZh": "東京香格里拉酒店 (Shangri-La Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "高居皇居之畔，盡覽東京全景都會風光"
   },
   {
     "id": 16,
@@ -359,7 +401,10 @@
     "openYear": 2023,
     "privateOnsen": false,
     "highlight": "Contemporary high-rise with sweeping Tokyo Bay and skyline views",
-    "website": "https://www.fairmont.com/tokyo"
+    "website": "https://www.fairmont.com/tokyo",
+    "nameZh": "東京費爾蒙酒店 (Fairmont Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "當代高樓層奢華酒店，坐擁東京灣與城市天際線的開闊景致"
   },
   {
     "id": 17,
@@ -382,7 +427,10 @@
     "openYear": 2021,
     "privateOnsen": false,
     "highlight": "Modern luxury in Kabukicho",
-    "website": "https://www.bellustartokyo.jp/"
+    "website": "https://www.bellustartokyo.jp/",
+    "nameZh": "東京泛太平洋驪星酒店 (Bellustar Tokyo, a Pan Pacific Hotel)",
+    "cityZh": "東京",
+    "highlightZh": "隱身於歌舞伎町的摩登奢華高空秘境"
   },
   {
     "id": 18,
@@ -404,7 +452,10 @@
     "openYear": 2003,
     "privateOnsen": false,
     "highlight": "Roppongi Hills flagship with six dining venues",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh",
+    "nameZh": "東京君悅酒店 (Grand Hyatt Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "六本木新城旗艦級酒店，匯聚六間風格獨具的頂級餐廳"
   },
   {
     "id": 19,
@@ -426,7 +477,10 @@
     "openYear": 2022,
     "privateOnsen": false,
     "highlight": "Sustainability-focused luxury in Shibuya with living walls",
-    "website": "https://www.1hotels.com/tokyo"
+    "website": "https://www.1hotels.com/tokyo",
+    "nameZh": "東京壹酒店 (1 Hotel Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "位於澀谷、主打永續理念的奢華酒店，以自然植生牆營造都會綠洲氛圍"
   },
   {
     "id": 20,
@@ -448,7 +502,10 @@
     "openYear": 2016,
     "privateOnsen": false,
     "highlight": "Luxury Collection property on the 32nd-36th floors with sky lobby Imperial Palace views",
-    "website": "https://www.marriott.com/en-us/hotels/tyolc-the-prince-gallery-tokyo-kioicho-a-luxury-collection-hotel/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/tyolc-the-prince-gallery-tokyo-kioicho-a-luxury-collection-hotel/overview/",
+    "nameZh": "東京紀尾井町王子畫廊豪華精選酒店 (The Prince Gallery Tokyo Kioicho)",
+    "cityZh": "東京",
+    "highlightZh": "座落於32至36樓的豪華精選酒店，高空大廳可俯瞰皇居壯闊景致"
   },
   {
     "id": 21,
@@ -470,7 +527,10 @@
     "openYear": 1990,
     "privateOnsen": false,
     "highlight": "Distinguished Marriott flagship in Akasaka with spacious rooms",
-    "website": "https://www.marriott.com/hotels/travel/tyojw-jw-marriott-hotel-tokyo"
+    "website": "https://www.marriott.com/hotels/travel/tyojw-jw-marriott-hotel-tokyo",
+    "nameZh": "東京JW萬豪酒店 (JW Marriott Hotel Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "位於赤坂的萬豪尊榮旗艦酒店，以寬敞雅致的客房空間著稱"
   },
   {
     "id": 22,
@@ -491,7 +551,10 @@
     "openYear": 2005,
     "privateOnsen": false,
     "highlight": "Shiodome waterfront hotel with panoramic Tokyo Bay views",
-    "website": "https://www.hilton.com/en/hotels/tyocici-conrad-tokyo"
+    "website": "https://www.hilton.com/en/hotels/tyocici-conrad-tokyo",
+    "nameZh": "東京康萊德酒店 (Conrad Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "座落於汐留水岸，盡覽東京灣無垠海景"
   },
   {
     "id": 23,
@@ -513,7 +576,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Exclusive wing within the legendary New Otani complex with 4",
-    "website": "https://www.newotani.co.jp"
+    "website": "https://www.newotani.co.jp",
+    "nameZh": "東京新大谷飯店 禪 (Hotel New Otani Tokyo Executive House Zen)",
+    "cityZh": "東京",
+    "highlightZh": "座落於傳奇新大谷飯店園區內的尊榮專屬館別"
   },
   {
     "id": 24,
@@ -535,7 +601,10 @@
     "openYear": 2015,
     "privateOnsen": false,
     "highlight": "Contemporary hotel at Shinagawa Station with sleek rooms",
-    "website": "https://www.intercontinental-strings.jp/en"
+    "website": "https://www.intercontinental-strings.jp/en",
+    "nameZh": "東京斯特林洲際酒店 (The Strings by InterContinental Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "直通品川站的當代質感酒店，打造俐落洗鍊的客房空間"
   },
   {
     "id": 25,
@@ -557,7 +626,10 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Boutique IHG property in Shinjuku with pet-friendly rooms",
-    "website": "https://www.ihg.com/kimpton/hotels/tokyo"
+    "website": "https://www.ihg.com/kimpton/hotels/tokyo",
+    "nameZh": "東京新宿金普頓酒店 (Kimpton Shinjuku Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "位於新宿的洲際集團精品設計酒店，提供貼心寵物友善客房"
   },
   {
     "id": 28,
@@ -580,7 +652,7 @@
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys nestled in the Arashiyama foothills with private gardens",
     "website": "https://www.aman.com/resorts/aman-kyoto",
-    "nameZh": "京都安縵",
+    "nameZh": "京都安縵 (Aman Kyoto)",
     "cityZh": "京都",
     "highlightZh": "榮獲米其林二星鑰，隱身於嵐山山麓並擁有私人庭園"
   },
@@ -604,7 +676,7 @@
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys on the former Mitsui family residence site with restored machiya aesthetics and private gardens.",
     "website": "https://www.hotelthemitsui.com/",
-    "nameZh": "京都三井豪華精選酒店及水療中心",
+    "nameZh": "京都三井豪華精選酒店 (Hotel The Mitsui Kyoto)",
     "cityZh": "京都",
     "highlightZh": "榮獲米其林三星鑰，坐落於三井家族舊宅原址，融合修復町家美學與私人庭園。"
   },
@@ -630,7 +702,7 @@
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys perched on a Higashiyama hillside with rooftop onsen and panoramic views of Yasaka Pagoda.",
     "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk",
-    "nameZh": "京都柏悅酒店",
+    "nameZh": "京都柏悅酒店 (Park Hyatt Kyoto)",
     "cityZh": "京都",
     "highlightZh": "榮獲米其林二星鑰，座落於東山山坡，設有屋頂溫泉並可飽覽八坂塔全景。"
   },
@@ -654,7 +726,7 @@
     "privateOnsen": false,
     "highlight": "Hilton's LXR brand in Kyoto with forest-inspired design",
     "website": "https://www.hilton.com/en/hotels/rokukl-roku-kyoto",
-    "nameZh": "京都 ROKU 酒店（LXR 酒店及度假村）",
+    "nameZh": "京都 ROKU 酒店 (ROKU KYOTO, LXR Hotels & Resorts)",
     "cityZh": "京都",
     "highlightZh": "希爾頓旗下 LXR 品牌京都據點，以森林為靈感打造建築設計"
   },
@@ -679,7 +751,7 @@
     "privateOnsen": false,
     "highlight": "IHG's luxury wellness brand in Kyoto with sustainability-focused design",
     "website": "https://www.sixsenses.com/kyoto",
-    "nameZh": "京都六善酒店",
+    "nameZh": "京都六善酒店 (Six Senses Kyoto)",
     "cityZh": "京都",
     "highlightZh": "洲際酒店集團旗下京都奢華養生品牌，主打永續環保設計理念"
   },
@@ -705,7 +777,7 @@
     "privateOnsen": false,
     "highlight": "Kamo River-side property channeling Heian-era elegance with a rooftop terrace",
     "website": "https://www.ritzcarlton.com/en/hotels/ukyrz-the-ritz-carlton-kyoto/overview/",
-    "nameZh": "京都麗思卡爾頓酒店",
+    "nameZh": "京都麗思卡爾頓酒店 (The Ritz-Carlton, Kyoto)",
     "cityZh": "京都",
     "highlightZh": "坐落於鴨川畔，體現平安時代優雅風韻並設有屋頂露台"
   },
@@ -730,7 +802,7 @@
     "privateOnsen": false,
     "highlight": "Set within a 4",
     "website": "https://www.fourseasons.com/kyoto",
-    "nameZh": "京都四季酒店",
+    "nameZh": "京都四季酒店 (Four Seasons Hotel Kyoto)",
     "cityZh": "京都",
     "highlightZh": "坐落於一座4"
   },
@@ -756,7 +828,7 @@
     "privateOnsen": false,
     "highlight": "Hillside retreat beside Kiyomizu-dera with bamboo forest setting",
     "website": "https://www.banyantree.com/japan/kyoto",
-    "nameZh": "京都東山悅榕莊",
+    "nameZh": "京都東山悅榕莊 (Banyan Tree Higashiyama Kyoto)",
     "cityZh": "京都",
     "highlightZh": "毗鄰清水寺的山坡靜謐度假勝地，環繞於翠綠竹林之中"
   },
@@ -780,7 +852,7 @@
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys on a quiet Gion lane near Yasaka Shrine with just 19 rooms",
     "website": "https://www.theshinmonzen.com/",
-    "nameZh": "京都新門前酒店",
+    "nameZh": "京都新門前酒店 (The Shinmonzen)",
     "cityZh": "京都",
     "highlightZh": "榮獲米其林二星鑰，隱身於八坂神社旁的祇園靜巷，僅設 19 間客房"
   },
@@ -805,7 +877,7 @@
     "privateOnsen": true,
     "highlight": "Accessible only by private boat along the Hozu River in Arashiyama with riverside villas",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/",
-    "nameZh": "虹夕諾雅 京都",
+    "nameZh": "虹夕諾雅 京都 (Hoshinoya Kyoto)",
     "cityZh": "京都",
     "highlightZh": "僅能搭乘私人遊船沿嵐山保津川抵達的河畔別墅度假村"
   },
@@ -830,7 +902,7 @@
     "privateOnsen": false,
     "highlight": "Riverside Luxury Collection resort in Arashiyama with private river-facing onsen baths",
     "website": "https://www.marriott.com/hotels/travel/tyolc-suiran",
-    "nameZh": "京都嵐山翠嵐豪華精選酒店",
+    "nameZh": "京都嵐山翠嵐豪華精選酒店 (Suiran, a Luxury Collection Hotel, Kyoto)",
     "cityZh": "京都",
     "highlightZh": "位於嵐山河畔的豪華精選度假酒店，設有面向溪谷的私人溫泉浴池"
   },
@@ -856,7 +928,7 @@
     "privateOnsen": false,
     "highlight": "Creative boutique hotel in downtown Kyoto with rooftop bar",
     "website": "https://www.acehotel.com/kyoto",
-    "nameZh": "京都 Ace 酒店",
+    "nameZh": "京都 Ace 酒店 (Ace Hotel Kyoto)",
     "cityZh": "京都",
     "highlightZh": "位於京都市中心的創意精品酒店，設有屋頂酒吧"
   },
@@ -882,7 +954,7 @@
     "privateOnsen": false,
     "highlight": "Boutique hotel steps from Nijo Castle with design rooms inspired by Kyoto merchant houses and curated local art.",
     "website": "https://www.garrya.com/en/destinations/kyoto",
-    "nameZh": "京都二條城悅柳酒店",
+    "nameZh": "京都二條城悅柳酒店 (Garrya Nijo Castle Kyoto)",
     "cityZh": "京都",
     "highlightZh": "距離二條城僅幾步之遙的精品酒店，客房設計靈感源自京都町家並精選在地藝術品。"
   },
@@ -907,7 +979,7 @@
     "privateOnsen": true,
     "highlight": "Boutique luxury ryokan in central Kyoto with rooftop onsen city views",
     "website": "https://sowaka.com/",
-    "nameZh": "京都蘇和卡酒店",
+    "nameZh": "京都蘇和卡酒店 (Sowaka)",
     "cityZh": "京都",
     "highlightZh": "位於京都市中心的奢華精品旅館，設有可俯瞰市景的屋頂溫泉"
   },
@@ -932,7 +1004,7 @@
     "privateOnsen": false,
     "highlight": "Historic Kyoto hotel with refined Western-style rooms",
     "website": "https://www.imperialhotel.co.jp/kyoto/",
-    "nameZh": "京都帝國飯店",
+    "nameZh": "京都帝國飯店 (Imperial Hotel, Kyoto)",
     "cityZh": "京都",
     "highlightZh": "歷史悠久的京都名門酒店，提供典雅精緻的西式客房"
   },
@@ -956,7 +1028,10 @@
     "openYear": 2023,
     "privateOnsen": false,
     "highlight": "Floors 38-45 of Grand Front Tower with panoramic city views",
-    "website": "https://www.hilton.com/en/hotels/osakcn-conrad-osaka"
+    "website": "https://www.hilton.com/en/hotels/osakcn-conrad-osaka",
+    "nameZh": "大阪康萊德酒店 (Conrad Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "位於 Grand Front 大廈38至45樓，坐擁大阪360度高空全景"
   },
   {
     "id": 49,
@@ -978,7 +1053,10 @@
     "openYear": 2004,
     "privateOnsen": false,
     "highlight": "Umeda landmark with refined rooms",
-    "website": "https://www.ritzcarlton.com/en/hotels/osarz-the-ritz-carlton-osaka/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/osarz-the-ritz-carlton-osaka/overview/",
+    "nameZh": "大阪麗思卡爾頓酒店 (The Ritz-Carlton, Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "梅田核心區的經典地標酒店，以典雅細膩的客房著稱"
   },
   {
     "id": 50,
@@ -1001,7 +1079,10 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Trendsetting Namba property with bold design",
-    "website": "https://www.marriott.com/en-us/hotels/osaow-w-osaka/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/osaow-w-osaka/overview/",
+    "nameZh": "大阪W酒店 (W Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "引領潮流的難波設計酒店，以大膽前衛的空間美學驚豔旅人"
   },
   {
     "id": 51,
@@ -1022,7 +1103,10 @@
     "openYear": 2025,
     "privateOnsen": false,
     "highlight": "Opulent Umekita district hotel with grand proportions",
-    "website": "https://www.hilton.com/en/hotels/osawa-waldorf-astoria-osaka"
+    "website": "https://www.hilton.com/en/hotels/osawa-waldorf-astoria-osaka",
+    "nameZh": "大阪華爾道夫酒店 (Waldorf Astoria Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "座落於梅北特區的華貴酒店，展現恢弘大器的空間尺度"
   },
   {
     "id": 52,
@@ -1043,7 +1127,10 @@
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "Butler-serviced luxury in Chuo-ku with the iconic St. Regis ritual",
-    "website": "https://www.marriott.com/hotels/travel/osaks-the-st-regis-osaka"
+    "website": "https://www.marriott.com/hotels/travel/osaks-the-st-regis-osaka",
+    "nameZh": "大阪瑞吉酒店 (The St. Regis Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "位於中央區的尊榮管家服務酒店，完美演繹瑞吉品牌經典儀式"
   },
   {
     "id": 53,
@@ -1066,7 +1153,10 @@
     "openYear": 2024,
     "privateOnsen": false,
     "highlight": "Modern luxury tower in Dojima with expansive river-view suites",
-    "website": "https://www.fourseasons.com/osaka"
+    "website": "https://www.fourseasons.com/osaka",
+    "nameZh": "大阪四季酒店 (Four Seasons Hotel Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "佇立於堂島的現代奢華高樓酒店，打造開闊的河景套房"
   },
   {
     "id": 54,
@@ -1089,7 +1179,10 @@
     "openYear": 2014,
     "privateOnsen": false,
     "highlight": "Umeda landmark with panoramic upper-floor views",
-    "website": "https://www.ihg.com/intercontinental/hotels/osaka"
+    "website": "https://www.ihg.com/intercontinental/hotels/osaka",
+    "nameZh": "大阪洲際飯店 (InterContinental Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "梅田指標性奢華酒店，坐擁高樓層全景城市風光"
   },
   {
     "id": 55,
@@ -1111,7 +1204,10 @@
     "openYear": 2022,
     "privateOnsen": false,
     "highlight": "Boutique Osaka hotel with contemporary design",
-    "website": "https://patinahotels.com/osaka/"
+    "website": "https://patinahotels.com/osaka/",
+    "nameZh": "大阪柏典酒店 (Patina Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "融合當代美學設計的大阪精品奢華酒店"
   },
   {
     "id": 57,
@@ -1132,7 +1228,10 @@
     "openYear": 1996,
     "privateOnsen": false,
     "highlight": "Waterfront hotel near Osaka Port with bay-view rooms and access to the cosmopolitan Tempozan area.",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-regency-osaka/osare"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-regency-osaka/osare",
+    "nameZh": "大阪凱悅酒店（現為大阪灣格蘭王子大飯店） (Hyatt Regency Osaka (now Grand Prince Hotel Osaka Bay))",
+    "cityZh": "大阪",
+    "highlightZh": "鄰近大阪港的水岸酒店，擁有迷人海灣景觀客房，並可輕鬆暢遊充滿都會風情的天保山地區"
   },
   {
     "id": 59,
@@ -1153,7 +1252,10 @@
     "openYear": 2007,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key ski-in/ski-out luxury lodge at the base of Mt. Yotei with private hot spring villas and butler service.",
-    "website": "https://www.ritzcarlton.com/en/hotels/ctsrz-higashiyama-niseko-village-a-ritz-carlton-reserve/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/ctsrz-higashiyama-niseko-village-a-ritz-carlton-reserve/overview/",
+    "nameZh": "東山二世古麗思卡爾頓隱世酒店 (Higashiyama Niseko Village, a Ritz-Carlton Reserve)",
+    "cityZh": "二世古",
+    "highlightZh": "榮獲米其林一星鑰，座落於羊蹄山腳下的頂級滑雪度假村，可直達雪道並享有私人溫泉別墅與專屬管家服務"
   },
   {
     "id": 60,
@@ -1176,7 +1278,10 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key sloped alpine architecture with direct ski access",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-niseko-hanazono"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-niseko-hanazono",
+    "nameZh": "二世古花園柏悅酒店 (Park Hyatt Niseko Hanazono)",
+    "cityZh": "二世古",
+    "highlightZh": "榮獲米其林一星鑰，以順應山勢的高山建築美學打造，並可直通雪道"
   },
   {
     "id": 61,
@@ -1197,7 +1302,10 @@
     "openYear": 2023,
     "privateOnsen": false,
     "highlight": "Central Sapporo hotel with panoramic city views",
-    "website": "https://www.ihg.com/intercontinental/hotels/jp/sapporo/sphjc/"
+    "website": "https://www.ihg.com/intercontinental/hotels/jp/sapporo/sphjc/",
+    "nameZh": "札幌洲際酒店 (InterContinental Sapporo)",
+    "cityZh": "札幌",
+    "highlightZh": "位於札幌市中心的都會奢華酒店，盡覽全景城市景致"
   },
   {
     "id": 62,
@@ -1218,7 +1326,10 @@
     "openYear": 2008,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key alpine lodge with ski-in/ski-out access",
-    "website": "https://hoshinoresorts.com/en/hotels/risonare-tomamu/"
+    "website": "https://hoshinoresorts.com/en/hotels/risonare-tomamu/",
+    "nameZh": "星野集團 RISONARE Tomamu (Hoshino Resorts RISONARE Tomamu)",
+    "cityZh": "占冠",
+    "highlightZh": "榮獲米其林一星鑰的高山度假酒店，享有滑進滑出的絕佳雪道便利性"
   },
   {
     "id": 63,
@@ -1239,7 +1350,10 @@
     "openYear": 2015,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys in Noboribetsu's Jigokudani valley with riverside open-air baths",
-    "website": "https://www.zaborin.com/"
+    "website": "https://www.zaborin.com/",
+    "nameZh": "坐忘林 (Zaborin)",
+    "cityZh": "二世古",
+    "highlightZh": "榮獲米其林二星鑰，隱身於登別地獄谷山谷間，坐擁溪畔露天風呂"
   },
   {
     "id": 64,
@@ -1260,7 +1374,10 @@
     "openYear": 1300,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys in Kinosaki Onsen",
-    "website": "https://www.nishimuraya.jp/"
+    "website": "https://www.nishimuraya.jp/",
+    "nameZh": "西村屋本館 (Nishimuraya Honkan)",
+    "cityZh": "城崎",
+    "highlightZh": "座落於城崎溫泉的百年名宿，榮獲米其林二星鑰肯定"
   },
   {
     "id": 65,
@@ -1282,7 +1399,10 @@
     "openYear": 1928,
     "privateOnsen": true,
     "highlight": "Three MICHELIN Keys former imperial retreat with 33 rooms and private open-air onsen baths fed by natural hot springs.",
-    "website": "https://www.gorakadan.com/en/"
+    "website": "https://www.gorakadan.com/en/",
+    "nameZh": "強羅花壇 (Gora Kadan)",
+    "cityZh": "箱根",
+    "highlightZh": "榮獲米其林三星鑰的昔日皇室別邸，僅設33間客房，皆配備引入天然湧泉的私人露天風呂"
   },
   {
     "id": 66,
@@ -1304,7 +1424,10 @@
     "openYear": 2020,
     "privateOnsen": true,
     "highlight": "Elegant Hakone ryokan with mountain-view onsen baths",
-    "website": "https://houoh.jp/"
+    "website": "https://houoh.jp/",
+    "nameZh": "ESPACIO 箱根迎賓館麟鳳龜龍 (ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu)",
+    "cityZh": "箱根",
+    "highlightZh": "典雅極致的箱根溫泉旅館，坐擁壯麗山景露天浴池"
   },
   {
     "id": 67,
@@ -1325,7 +1448,10 @@
     "openYear": 2010,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key ryokan in Hakone's Gora district with intimate rooms",
-    "website": "https://gora-karaku.orixhotelsandresorts.com/"
+    "website": "https://gora-karaku.orixhotelsandresorts.com/",
+    "nameZh": "箱根強羅佳久 (Hakone Gora Karaku)",
+    "cityZh": "箱根",
+    "highlightZh": "榮獲米其林一星鑰，位於箱根強羅地區，打造私密靜謐的客房空間"
   },
   {
     "id": 68,
@@ -1346,7 +1472,10 @@
     "openYear": 2018,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key ryokan with modern onsen luxury",
-    "website": "https://www.fufuhakone.jp/"
+    "website": "https://www.fufuhakone.jp/",
+    "nameZh": "馥府 箱根 (Fufu Hakone)",
+    "cityZh": "箱根",
+    "highlightZh": "榮獲米其林一星鑰，以當代語彙詮釋奢華溫泉體驗的箱根名宿"
   },
   {
     "id": 69,
@@ -1367,7 +1496,10 @@
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key resort in Hakone's Sengokuhara highlands with pampas grass gardens",
-    "website": "https://global.hiramatsuhotels.com/sengokuhara/"
+    "website": "https://global.hiramatsuhotels.com/sengokuhara/",
+    "nameZh": "平松酒店及度假村 仙石原 (The Hiramatsu Hotels & Resorts Sengokuhara)",
+    "cityZh": "箱根",
+    "highlightZh": "榮獲米其林一星鑰，座落於箱根仙石原高原，坐擁迷人的芒草庭園景致"
   },
   {
     "id": 70,
@@ -1388,7 +1520,9 @@
     "openYear": 2017,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key clifftop lodge at Mt. Fuji's base with glass-domed cabins",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyafuji/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyafuji/",
+    "nameZh": "虹夕諾雅 富士 (Hoshinoya Fuji)",
+    "cityZh": "富士河口湖"
   },
   {
     "id": 71,
@@ -1409,7 +1543,9 @@
     "openYear": 2017,
     "privateOnsen": true,
     "highlight": "Ultra-exclusive 17-room ryokan on the Izu Peninsula coast with private infinity onsen pools and dedicated butler service.",
-    "website": "https://asaba.jp/"
+    "website": "https://asaba.jp/",
+    "nameZh": "淺羽樓 (Asaba)",
+    "cityZh": "伊豆"
   },
   {
     "id": 72,
@@ -1431,7 +1567,9 @@
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys overlooking Lake Kawaguchiko with Mt. Fuji backdrop",
-    "website": "https://www.fufukawaguchiko.jp/"
+    "website": "https://www.fufukawaguchiko.jp/",
+    "nameZh": "馥府 河口湖 (Fufu Kawaguchiko)",
+    "cityZh": "富士河口湖"
   },
   {
     "id": 74,
@@ -1452,7 +1590,9 @@
     "openYear": 2021,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key clifftop ryokan on the Izu Peninsula with infinity onsen pools overlooking the Pacific and design-forward suites.",
-    "website": "https://www.arcanaresorts.com/"
+    "website": "https://www.arcanaresorts.com/",
+    "nameZh": "Arcana Izu (Arcana Izu)",
+    "cityZh": "伊豆"
   },
   {
     "id": 77,
@@ -1474,7 +1614,9 @@
     "openYear": 2017,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys bringing Hawaiian luxury to Okinawa with oceanfront rooms and the 'House Befitting Heaven' philosophy.",
-    "website": "https://www.okinawa.halekulani.com/en/"
+    "website": "https://www.okinawa.halekulani.com/en/",
+    "nameZh": "沖繩海麗客蘭尼度假村 (Halekulani Okinawa)",
+    "cityZh": "恩納"
   },
   {
     "id": 78,
@@ -1496,7 +1638,9 @@
     "openYear": 2025,
     "privateOnsen": false,
     "highlight": "Opened March 2025 on an untouched peninsula with overwater villas",
-    "website": "https://www.rosewoodhotels.com/miyakojima"
+    "website": "https://www.rosewoodhotels.com/miyakojima",
+    "nameZh": "宮古島瑰麗酒店 (Rosewood Miyakojima)",
+    "cityZh": "宮古島"
   },
   {
     "id": 79,
@@ -1517,7 +1661,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Luxury Collection resort on Irabu Island with overwater bungalows",
-    "website": "https://www.marriott.com/en-us/hotels/okalc-iraph-sui-a-luxury-collection-hotel-miyako-okinawa/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/okalc-iraph-sui-a-luxury-collection-hotel-miyako-okinawa/overview/",
+    "nameZh": "伊良部島翠豪華精選酒店 (IRAPH SUI)",
+    "cityZh": "宮古島"
   },
   {
     "id": 80,
@@ -1539,7 +1685,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Tropical resort on Zanpa Misaki cape with two lagoons",
-    "website": "https://www.ritzcarlton.com/en/hotels/okarz-the-ritz-carlton-okinawa/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/okarz-the-ritz-carlton-okinawa/overview/",
+    "nameZh": "沖繩麗思卡爾頓酒店 (The Ritz-Carlton Okinawa)",
+    "cityZh": "沖繩"
   },
   {
     "id": 81,
@@ -1561,7 +1709,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Oceanfront resort on Cape Zanpa with cliff-edge infinity pools",
-    "website": "https://www.fourseasons.com/okinawa"
+    "website": "https://www.fourseasons.com/okinawa",
+    "nameZh": "沖繩四季酒店 (Four Seasons Resort Okinawa)",
+    "cityZh": "恩納"
   },
   {
     "id": 82,
@@ -1582,7 +1732,9 @@
     "openYear": 2021,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys boutique ryokan on Ishigaki Island with private infinity onsen pools overlooking the coral reef.",
-    "website": "https://jusandi.com/"
+    "website": "https://jusandi.com/",
+    "nameZh": "喬珊蒂私人別墅 (Jusandi)",
+    "cityZh": "石垣島"
   },
   {
     "id": 83,
@@ -1603,7 +1755,9 @@
     "openYear": 2010,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key beachfront island retreat in the Yaeyama archipelago with coral-stone bungalows and turquoise water access.",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyataketomi/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyataketomi/",
+    "nameZh": "虹夕諾雅 竹富島 (Hoshino Resorts Hoshinoya Taketomi Island)",
+    "cityZh": "竹富"
   },
   {
     "id": 84,
@@ -1624,7 +1778,9 @@
     "openYear": 2015,
     "privateOnsen": false,
     "highlight": "Resort on Ishigaki's western coast with infinity pools facing the East China Sea and coral reef activities.",
-    "website": "https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/"
+    "website": "https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/",
+    "nameZh": "ANA石垣島洲際渡假酒店 (ANA InterContinental Ishigaki Resort)",
+    "cityZh": "石垣島"
   },
   {
     "id": 85,
@@ -1645,7 +1801,9 @@
     "openYear": 2000,
     "privateOnsen": false,
     "highlight": "Clifftop Okinawa resort with infinity pools overlooking the East China Sea",
-    "website": "https://www.ihg.com/intercontinental/hotels/okinawa"
+    "website": "https://www.ihg.com/intercontinental/hotels/okinawa",
+    "nameZh": "ANA洲際萬座海灘度假酒店 (ANA InterContinental Manza Beach Resort)",
+    "cityZh": "恩納"
   },
   {
     "id": 87,
@@ -1669,7 +1827,8 @@
     "highlight": "One MICHELIN Key clifftop onsen resort overlooking Beppu's volcanic landscape with 12 types of natural hot spring baths.",
     "website": "https://www.ihg.com/intercontinental/hotels/beppu",
     "nameZh": "別府全日空洲際度假酒店 (ANA InterContinental Beppu Resort & Spa)",
-    "cityZh": "別府"
+    "cityZh": "別府",
+    "highlightZh": "榮獲米其林一星鑰，雄踞懸崖之巔俯瞰別府火山地貌，擁有 12 種天然溫泉浴池。"
   },
   {
     "id": 88,
@@ -1692,8 +1851,9 @@
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Hakata Bay with Fukuoka Tower views",
     "website": "https://www.ritzcarlton.com/en/hotels/fukrz-the-ritz-carlton-fukuoka/overview/",
-    "nameZh": "福岡麗思卡爾頓酒店 (The Ritz-Carlton, Fukuoka)",
-    "cityZh": "福岡"
+    "nameZh": "福岡麗思卡爾頓酒店 (The Ritz-Carlton Fukuoka)",
+    "cityZh": "福岡",
+    "highlightZh": "榮獲米其林一星鑰，坐擁博多灣景致並可遠眺福岡塔"
   },
   {
     "id": 89,
@@ -1716,7 +1876,8 @@
     "highlight": "Canal City Hakata complex with direct mall access",
     "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh",
     "nameZh": "福岡君悅酒店 (Grand Hyatt Fukuoka)",
-    "cityZh": "福岡"
+    "cityZh": "福岡",
+    "highlightZh": "與博多運河城無縫相連，直通大型購物商場"
   },
   {
     "id": 90,
@@ -1739,7 +1900,8 @@
     "highlight": "Two MICHELIN Keys in Yufuin's art village with contemporary onsen suites",
     "website": "https://www.enowa.jp/",
     "nameZh": "由布院 ENOWA (ENOWA Yufu)",
-    "cityZh": "由布院"
+    "cityZh": "由布院",
+    "highlightZh": "榮獲米其林二星鑰，隱身於由布院藝術聚落並設有當代溫泉套房"
   },
   {
     "id": 91,
@@ -1762,7 +1924,8 @@
     "highlight": "Two MICHELIN Keys historic Yufuin inn dating to 1896 with wood-paneled interiors and natural onsen flowing from the source.",
     "website": "https://www.kamenoi.jp/",
     "nameZh": "龜之井別莊 (Kamenoi Besso)",
-    "cityZh": "由布院"
+    "cityZh": "由布院",
+    "highlightZh": "榮獲米其林二星鑰，始建於 1896 年的由布院傳奇名宿，擁有溫潤原木空間與源泉掛流天然溫泉。"
   },
   {
     "id": 93,
@@ -1785,7 +1948,8 @@
     "highlight": "One MICHELIN Key remote island retreat in the Goto Archipelago with beachfront bungalows and slow-paced island living.",
     "website": "https://goto.by-onko-chishin.com/",
     "nameZh": "五島 溫故知新 Retreat ray (Goto Retreat ray by Onko Chishin)",
-    "cityZh": "五島"
+    "cityZh": "五島",
+    "highlightZh": "榮獲米其林一星鑰，座落於五島列島的遺世離島秘境，設有海濱獨棟空間並演繹慢活海島生活。"
   },
   {
     "id": 94,
@@ -1807,7 +1971,9 @@
     "openYear": 2016,
     "privateOnsen": true,
     "highlight": "Three MICHELIN Keys overlooking Ago Bay in Ise-Shima with private onsen suites and pearl farming excursions.",
-    "website": "https://www.aman.com/resorts/amanemu"
+    "website": "https://www.aman.com/resorts/amanemu",
+    "nameZh": "安縵伊沐 (Amanemu)",
+    "cityZh": "志摩"
   },
   {
     "id": 95,
@@ -1830,7 +1996,9 @@
     "openYear": 2017,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys at Nikko National Park's entrance with private hot spring baths and kaiseki near Toshogu Shrine.",
-    "website": "https://www.ritzcarlton.com/en/hotels/tyonz-the-ritz-carlton-nikko/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/tyonz-the-ritz-carlton-nikko/overview/",
+    "nameZh": "日光麗思卡爾頓酒店 (The Ritz-Carlton Nikko)",
+    "cityZh": "日光"
   },
   {
     "id": 96,
@@ -1851,7 +2019,9 @@
     "openYear": 2019,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys in the Nikko highlands with forest-immersed onsen baths and seasonal kaiseki using Tochigi produce.",
-    "website": "https://www.fufunikko.jp/"
+    "website": "https://www.fufunikko.jp/",
+    "nameZh": "馥府 日光 (Fufu Nikko)",
+    "cityZh": "日光"
   },
   {
     "id": 97,
@@ -1873,7 +2043,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Modern luxury hotel near Nara Park with Todai-ji Temple views and access to Japan's first permanent capital's ancient temples.",
-    "website": "https://www.marriott.com/en-us/hotels/osajw-jw-marriott-hotel-nara/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/osajw-jw-marriott-hotel-nara/overview/",
+    "nameZh": "奈良JW萬豪酒店 (JW Marriott Hotel Nara)",
+    "cityZh": "奈良"
   },
   {
     "id": 99,
@@ -1895,7 +2067,9 @@
     "openYear": 2018,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key ski resort in Tohoku's Appi Kogen with powder-snow access",
-    "website": "https://www.ihg.com/intercontinental/hotels/jp/hachimantai/appic/"
+    "website": "https://www.ihg.com/intercontinental/hotels/jp/hachimantai/appic/",
+    "nameZh": "安比高原全日空洲際度假酒店 (ANA InterContinental Appi Kogen Resort)",
+    "cityZh": "八幡平"
   },
   {
     "id": 100,
@@ -1916,7 +2090,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Nagoya luxury hotel with panoramic city views",
-    "website": "https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/"
+    "website": "https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/",
+    "nameZh": "名古屋康萊德酒店 (Conrad Nagoya)",
+    "cityZh": "名古屋"
   },
   {
     "id": 101,
@@ -1937,7 +2113,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Nagoya hotel near Nagoya Castle with contemporary rooms and easy access to the historic fortress and city attractions.",
-    "website": "https://www.espacio.world/"
+    "website": "https://www.espacio.world/",
+    "nameZh": "ESPACIO 名古屋城 (Espacio Nagoya Castle)",
+    "cityZh": "名古屋"
   },
   {
     "id": 102,
@@ -1958,7 +2136,9 @@
     "openYear": 2015,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key onsen ryokan overlooking Sagami Bay in Atami with ocean-view baths and storied onsen tradition.",
-    "website": "https://izusan-karaku.orixhotelsandresorts.com/"
+    "website": "https://izusan-karaku.orixhotelsandresorts.com/",
+    "nameZh": "熱海・伊豆山 佳ら久 (Atami Izusan Karaku)",
+    "cityZh": "熱海"
   },
   {
     "id": 103,
@@ -1979,7 +2159,9 @@
     "openYear": 2020,
     "privateOnsen": true,
     "highlight": "Luxury onsen resort at Mt. Fuji's foot overlooking Suruga Bay with infinity baths and tea-themed dining.",
-    "website": "https://kukuna.jp/"
+    "website": "https://kukuna.jp/",
+    "nameZh": "THE KUKUNA",
+    "cityZh": "富士河口湖"
   },
   {
     "id": 104,
@@ -2000,7 +2182,9 @@
     "openYear": 2015,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys on Miyajima Island near Itsukushima Shrine with private onsen torii gate views and Setouchi seafood kaiseki.",
-    "website": "https://www.sekitei.to/en/"
+    "website": "https://www.sekitei.to/en/",
+    "nameZh": "庭園之宿 石亭 (Sekitei)",
+    "cityZh": "廿日市"
   },
   {
     "id": 105,
@@ -2021,7 +2205,9 @@
     "openYear": 1992,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys art hotel on Naoshima Island where rooms double as exhibition spaces within Tadao Ando's architecture.",
-    "website": "https://benesse-artsite.jp/stay/"
+    "website": "https://benesse-artsite.jp/stay/",
+    "nameZh": "倍樂生之家 (Benesse House)",
+    "cityZh": "直島"
   },
   {
     "id": 106,
@@ -2043,7 +2229,9 @@
     "openYear": 2020,
     "privateOnsen": true,
     "highlight": "Setouchi island ryokan with Seto Inland Sea views",
-    "website": "https://www.azumisetoda.com/"
+    "website": "https://www.azumisetoda.com/",
+    "nameZh": "Azumi Setoda",
+    "cityZh": "瀨戶田"
   },
   {
     "id": 107,
@@ -2064,7 +2252,9 @@
     "openYear": 2020,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key highland resort in Karuizawa with forest-immersed design",
-    "website": "https://global.hiramatsuhotels.com/miyota/"
+    "website": "https://global.hiramatsuhotels.com/miyota/",
+    "nameZh": "THE HIRAMATSU 輕井澤 御代田 (THE HIRAMATSU Karuizawa Miyota)",
+    "cityZh": "輕井澤"
   },
   {
     "id": 108,
@@ -2086,7 +2276,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Yokohama bayfront resort with Hawaiian-inspired luxury",
-    "website": "https://thekahala.jp/yokohama/"
+    "website": "https://thekahala.jp/yokohama/",
+    "nameZh": "橫濱卡哈拉度假飯店 (The Kahala Hotel & Resort Yokohama)",
+    "cityZh": "橫濱"
   },
   {
     "id": 109,
@@ -2108,7 +2300,9 @@
     "openYear": 2021,
     "privateOnsen": false,
     "highlight": "Trackside hotel at Fuji Speedway with motorsport-themed suites",
-    "website": "https://www.hyatt.com/unbound-collection/en-US/fswub-fuji-speedway-hotel"
+    "website": "https://www.hyatt.com/unbound-collection/en-US/fswub-fuji-speedway-hotel",
+    "nameZh": "富士賽道酒店 (Fuji Speedway Hotel)",
+    "cityZh": "富士"
   },
   {
     "id": 110,
@@ -2130,7 +2324,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Marriott Autograph Collection property in Nagoya with contemporary design rooms and curated local experiences.",
-    "website": "https://hotel-tiad.com/"
+    "website": "https://hotel-tiad.com/",
+    "nameZh": "TIAD 傲途格精選酒店 (TIAD Autograph Collection)",
+    "cityZh": "名古屋"
   },
   {
     "id": 111,
@@ -3944,7 +4140,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Yokohama waterfront hotel at Pier 8 with bay views",
-    "website": "https://www.ihg.com/intercontinental/hotels/jp/yokohama/yokpi/"
+    "website": "https://www.ihg.com/intercontinental/hotels/jp/yokohama/yokpi/",
+    "nameZh": "橫濱港未來8號洲際酒店 (InterContinental Yokohama Pier 8)",
+    "cityZh": "橫濱"
   },
   {
     "id": 199,
@@ -3963,7 +4161,9 @@
     "openYear": 2005,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key highland ryokan in Karuizawa's forest with log-cabin suites",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakaruizawa/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakaruizawa/",
+    "nameZh": "虹夕諾雅 輕井澤 (Hoshinoya Karuizawa)",
+    "cityZh": "輕井澤"
   },
   {
     "id": 200,
@@ -3984,7 +4184,9 @@
     "openYear": 2026,
     "privateOnsen": true,
     "highlight": "Opening June 2026 — Japan's first luxury hotel adapting a former prison",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyanarakangoku/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyanarakangoku/",
+    "nameZh": "虹夕諾雅 奈良監獄 (Hoshinoya Nara Prison)",
+    "cityZh": "奈良"
   },
   {
     "id": 201,
@@ -4005,7 +4207,9 @@
     "openYear": 2025,
     "privateOnsen": true,
     "highlight": "Ryokan in Asuka",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaasuka/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaasuka/",
+    "nameZh": "虹夕諾雅 飛鳥 (Hoshinoya Asuka)",
+    "cityZh": "明日香"
   },
   {
     "id": 202,
@@ -4028,7 +4232,9 @@
     "openYear": 2023,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key cliff-top resort on Okinawa's Cape Zanpa with infinity pools overlooking the East China Sea",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaokinawa/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaokinawa/",
+    "nameZh": "虹夕諾雅 沖繩 (Hoshinoya Okinawa)",
+    "cityZh": "恩納"
   },
   {
     "id": 203,
@@ -4092,7 +4298,9 @@
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Sophisticated Unbound Collection property in Azabudai Hills with curated art installations",
-    "website": "https://www.hyatt.com/unbound-collection/en-US/tyoub-hotel-toranomon-hills"
+    "website": "https://www.hyatt.com/unbound-collection/en-US/tyoub-hotel-toranomon-hills",
+    "nameZh": "虎之門之丘凱悅臻選酒店 (Hotel Toranomon Hills)",
+    "cityZh": "東京"
   },
   {
     "id": 206,
@@ -4113,7 +4321,9 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Modern Hyatt Centric in the heart of Ginza with contemporary rooms",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza"
+    "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza",
+    "nameZh": "東京銀座凱悅尚萃酒店 (Hyatt Centric Ginza)",
+    "cityZh": "東京"
   },
   {
     "id": 211,
@@ -4282,7 +4492,9 @@
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "Intimate luxury hotel in the Marunouchi business district with palatial suites",
-    "website": "https://www.fourseasons.com/marunouchi"
+    "website": "https://www.fourseasons.com/marunouchi",
+    "nameZh": "東京丸之內四季酒店 (Four Seasons Hotel Tokyo at Marunouchi)",
+    "cityZh": "東京"
   },
   {
     "id": 220,
@@ -4305,7 +4517,8 @@
     "highlight": "Brand new (April 2025) luxury hotel directly connected to Tenjin Station on floors 18-19",
     "website": "https://onefukuokahotel.jp/en/",
     "nameZh": "ONE FUKUOKA 酒店 (ONE FUKUOKA HOTEL)",
-    "cityZh": "福岡"
+    "cityZh": "福岡",
+    "highlightZh": "2025 年 4 月全新開幕的奢華酒店，座落於 18 至 19 樓並直通天神站"
   },
   {
     "id": 221,
@@ -4328,7 +4541,8 @@
     "highlight": "Renovated July 2024",
     "website": "https://www.kamigakure.jp/",
     "nameZh": "高千穗 離れ之宿 神隱 (Takachiho Hanare no Yado Kamigakure)",
-    "cityZh": "高千穗"
+    "cityZh": "高千穗",
+    "highlightZh": "2024 年 7 月全新翻修"
   },
   {
     "id": 222,
@@ -4351,7 +4565,8 @@
     "highlight": "Traditional Takachiho kaiseki ryokan with the 2019-built 'Bettei Kaminya' annex and the 100-tsubo independent 'Hanare Korogi no Shō'",
     "website": "https://www.takachiho-shinsen.co.jp/",
     "nameZh": "高千穗 旅館 神仙 (Ryokan Shinsen)",
-    "cityZh": "高千穗"
+    "cityZh": "高千穗",
+    "highlightZh": "高千穗傳統懷石名宿，擁有 2019 年落成的「別邸 神彌」與佔地百坪的獨棟「離れ 神呂木之莊」"
   },
   {
     "id": 223,
@@ -4374,7 +4589,8 @@
     "highlight": "Kyushu's 'Gora Kadan-level' ultra-luxury bamboo forest secret onsen",
     "website": "https://www.takefue.com/",
     "nameZh": "竹楓庵 (Takefue)",
-    "cityZh": "黑川溫泉"
+    "cityZh": "黑川溫泉",
+    "highlightZh": "九州媲美「強羅花壇」等級的超奢華竹林秘境溫泉旅館"
   },
   {
     "id": 224,
@@ -4397,7 +4613,8 @@
     "highlight": "Perched on a private hilltop with only 8 detached villas",
     "website": "https://gekkoujyu.com/",
     "nameZh": "黑川溫泉 月光樹 (Gekkoju Kurokawa)",
-    "cityZh": "黑川溫泉"
+    "cityZh": "黑川溫泉",
+    "highlightZh": "雄踞私密山丘之巔，全館僅設 8 棟獨棟離館"
   },
   {
     "id": 225,
@@ -4420,7 +4637,8 @@
     "highlight": "Brand new (April 2026) private villa-style inn facing Mt. Yufu",
     "website": "https://www.angel-hotels.com/agv-yufuin/",
     "nameZh": "由布院天使格蘭別墅 (Angel Gran Villa Yufuin)",
-    "cityZh": "由布院"
+    "cityZh": "由布院",
+    "highlightZh": "2026 年 4 月全新開幕，正對由布岳的私密獨棟別墅式旅館"
   },
   {
     "id": 226,
@@ -4443,7 +4661,8 @@
     "highlight": "Classic Yufuin ryokan known for its artistic interiors",
     "website": "https://www.sansou-murata.com/",
     "nameZh": "山莊 無量塔 (Sanso Murata)",
-    "cityZh": "由布院"
+    "cityZh": "由布院",
+    "highlightZh": "以極具藝術底蘊的空間美學聞名的由布院經典名宿"
   },
   {
     "id": 227,
@@ -4466,7 +4685,8 @@
     "highlight": "Hoshino Resorts' KAI brand in Yufuin with curated local experiences",
     "website": "https://hoshinoresorts.com/en/hotels/kai-yufuin/",
     "nameZh": "界 由布院 (KAI Yufuin)",
-    "cityZh": "由布院"
+    "cityZh": "由布院",
+    "highlightZh": "星野集團旗下「界」品牌由布院據點，提供精心策劃的在地文化體驗"
   },
   {
     "id": 228,
@@ -4489,7 +4709,8 @@
     "highlight": "Opening February 2027 — 1",
     "website": "https://www.beppu-shinsen.jp/",
     "nameZh": "別府 神仙 (Beppu Shinsen)",
-    "cityZh": "別府"
+    "cityZh": "別府",
+    "highlightZh": "預計 2027 年 2 月開幕 — 1"
   },
   {
     "name": "Capella Taipei",
@@ -4533,7 +4754,8 @@
     "highlight": "Oyado Chikurintei — Michelin 2 Key hotel in Japan.",
     "website": "https://www.chikurintei.jp/",
     "nameZh": "御宿 竹林亭 (Onyado Chikurintei)",
-    "cityZh": "武雄"
+    "cityZh": "武雄",
+    "highlightZh": "御宿 竹林亭 — 日本米其林二星鑰酒店。"
   },
   {
     "id": 232,
@@ -4554,7 +4776,9 @@
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Gora Kadan Fuji — Michelin 2 Key hotel in Japan.",
-    "website": "https://www.gorakadan.com/fuji/"
+    "website": "https://www.gorakadan.com/fuji/",
+    "nameZh": "強羅花壇 富士 (Gora Kadan Fuji)",
+    "cityZh": "小山"
   },
   {
     "id": 233,
@@ -4576,7 +4800,7 @@
     "privateOnsen": true,
     "highlight": "Capella Kyoto — Michelin 2 Key hotel in Japan.",
     "website": "https://capellahotels.com/jp/capella-kyoto",
-    "nameZh": "京都嘉佩樂酒店",
+    "nameZh": "京都嘉佩樂酒店 (Capella Kyoto)",
     "cityZh": "京都",
     "highlightZh": "京都嘉佩樂酒店 — 日本米其林二星鑰酒店。"
   },
@@ -4600,7 +4824,7 @@
     "privateOnsen": true,
     "highlight": "Yoan Nishitomiya — Michelin 2 Key hotel in Japan.",
     "website": "https://www.kanamean.co.jp/",
-    "nameZh": "要庵西富家",
+    "nameZh": "要庵西富家 (Kanamean Nishitomiya)",
     "cityZh": "京都",
     "highlightZh": "要庵西富家 — 日本米其林二星鑰酒店。"
   },
@@ -4623,7 +4847,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Sansui Niseko — Michelin 1 Key hotel in Japan.",
-    "website": "https://sansuiniseko.com/"
+    "website": "https://sansuiniseko.com/",
+    "nameZh": "山翠二世古 (Sansui Niseko)",
+    "cityZh": "二世古"
   },
   {
     "id": 236,
@@ -4644,7 +4870,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "SHIGUCHI — Michelin 1 Key hotel in Japan.",
-    "website": "https://shiguchi.com/"
+    "website": "https://shiguchi.com/",
+    "nameZh": "SHIGUCHI",
+    "cityZh": "二世古"
   },
   {
     "id": 237,
@@ -4665,7 +4893,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "MUWA NISEKO — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.muwaniseko.com/"
+    "website": "https://www.muwaniseko.com/",
+    "nameZh": "MUWA NISEKO",
+    "cityZh": "二世古"
   },
   {
     "id": 238,
@@ -4686,7 +4916,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Setsu Niseko — Michelin 1 Key hotel in Japan.",
-    "website": "https://setsuniseko.com/"
+    "website": "https://setsuniseko.com/",
+    "nameZh": "雪二世古 (Setsu Niseko)",
+    "cityZh": "二世古"
   },
   {
     "id": 239,
@@ -4707,7 +4939,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "OSTERIA SINCERITA — Michelin 1 Key hotel in Japan.",
-    "website": "https://osteria-sincerita.com/"
+    "website": "https://osteria-sincerita.com/",
+    "nameZh": "OSTERIA SINCERITA",
+    "cityZh": "山形"
   },
   {
     "id": 240,
@@ -4728,7 +4962,9 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Yamagata-za Takinami — Michelin 1 Key hotel in Japan.",
-    "website": "https://yamagata-the-takinami.com/"
+    "website": "https://yamagata-the-takinami.com/",
+    "nameZh": "山形座 瀧波 (Yamagata-za Takinami)",
+    "cityZh": "山形"
   },
   {
     "id": 241,
@@ -4749,7 +4985,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Kinugawa Keisui — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.resorthotels109.com/kinugawa-keisui/"
+    "website": "https://www.resorthotels109.com/kinugawa-keisui/",
+    "nameZh": "鬼怒川溪翠 (Kinugawa Keisui)",
+    "cityZh": "鬼怒川溫泉",
+    "highlightZh": "鬼怒川溪翠 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 242,
@@ -4770,7 +5009,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Bettei Senjuan — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.senjyuan.jp/"
+    "website": "https://www.senjyuan.jp/",
+    "nameZh": "別邸 仙壽庵 (Bettei Senjuan)",
+    "cityZh": "水上",
+    "highlightZh": "別邸 仙壽庵 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 243,
@@ -4791,7 +5033,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Auberge Tokito — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.aubergetokito.com/"
+    "website": "https://www.aubergetokito.com/",
+    "nameZh": "Auberge Tokito",
+    "cityZh": "立川",
+    "highlightZh": "Auberge Tokito — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 244,
@@ -4812,7 +5057,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "K5 — Michelin 1 Key hotel in Japan.",
-    "website": "https://k5-tokyo.com/"
+    "website": "https://k5-tokyo.com/",
+    "nameZh": "K5",
+    "cityZh": "東京",
+    "highlightZh": "K5 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 245,
@@ -4833,7 +5081,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "The Aoyama Grand Hotel — Michelin 1 Key hotel in Japan.",
-    "website": "https://aoyamagrand.com/"
+    "website": "https://aoyamagrand.com/",
+    "nameZh": "東京青山格蘭德飯店 (The Aoyama Grand Hotel)",
+    "cityZh": "東京",
+    "highlightZh": "東京青山格蘭德飯店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 246,
@@ -4854,7 +5105,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "The Tokyo Station Hotel — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.thetokyostationhotel.jp/"
+    "website": "https://www.thetokyostationhotel.jp/",
+    "nameZh": "東京車站飯店 (The Tokyo Station Hotel)",
+    "cityZh": "東京",
+    "highlightZh": "東京車站飯店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 247,
@@ -4875,7 +5129,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "TRUNK(HOTEL) YOYOGI PARK — Michelin 1 Key hotel in Japan.",
-    "website": "https://yoyogipark.trunk-hotel.com/"
+    "website": "https://yoyogipark.trunk-hotel.com/",
+    "nameZh": "TRUNK(HOTEL) YOYOGI PARK",
+    "cityZh": "東京",
+    "highlightZh": "TRUNK(HOTEL) YOYOGI PARK — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 249,
@@ -4896,7 +5153,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Satoyama Jujo — Michelin 1 Key hotel in Japan.",
-    "website": "https://en.satoyama-jujo.com/"
+    "website": "https://en.satoyama-jujo.com/",
+    "nameZh": "里山十帖 (Satoyama Jujo)",
+    "cityZh": "南魚沼",
+    "highlightZh": "里山十帖 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 250,
@@ -4917,7 +5177,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Araya Totoan — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.araya-totoan.com/en/"
+    "website": "https://www.araya-totoan.com/en/",
+    "nameZh": "荒屋滔滔庵 (Araya Totoan)",
+    "cityZh": "加賀",
+    "highlightZh": "荒屋滔滔庵 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 251,
@@ -4938,7 +5201,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Hitoshi Notojima — Michelin 1 Key hotel in Japan.",
-    "website": "https://hitotsu-notojima.com/"
+    "website": "https://hitotsu-notojima.com/",
+    "nameZh": "一能登島 (Hitotsu Notojima)",
+    "cityZh": "七尾",
+    "highlightZh": "一能登島 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 252,
@@ -4959,7 +5225,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Beniya Mukayu — Michelin 1 Key hotel in Japan.",
-    "website": "https://mukayu.com/"
+    "website": "https://mukayu.com/",
+    "nameZh": "紅屋無何有 (Beniya Mukayu)",
+    "cityZh": "加賀",
+    "highlightZh": "紅屋無何有 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 253,
@@ -4980,7 +5249,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Kofuyupo Beniya — Michelin 1 Key hotel in Japan.",
-    "website": "https://awara.co.jp/en/"
+    "website": "https://awara.co.jp/en/",
+    "nameZh": "紅屋 古楓湯殿 (Beniya Kofuyuden)",
+    "cityZh": "蘆原",
+    "highlightZh": "紅屋 古楓湯殿 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 254,
@@ -5001,7 +5273,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Shishi-Iwa House Karuizawa — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.shishiiwahouse.jp/"
+    "website": "https://www.shishiiwahouse.jp/",
+    "nameZh": "石岩之家旅館 (Shishi-Iwa House Karuizawa)",
+    "cityZh": "輕井澤",
+    "highlightZh": "石岩之家旅館 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 255,
@@ -5022,7 +5297,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Shoraiso — Michelin 1 Key hotel in Japan.",
-    "website": "https://shoraiso.com/"
+    "website": "https://shoraiso.com/",
+    "nameZh": "湯田中溫泉清風莊 (Shoraiso)",
+    "cityZh": "山之內",
+    "highlightZh": "湯田中溫泉清風莊 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 256,
@@ -5043,7 +5321,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "BYAKU Narai — Michelin 1 Key hotel in Japan.",
-    "website": "https://byaku.site/"
+    "website": "https://byaku.site/",
+    "nameZh": "BYAKU Narai",
+    "cityZh": "奈良井",
+    "highlightZh": "BYAKU Narai — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 257,
@@ -5064,7 +5345,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Fufu Karuizawa Yoko no Kaze — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.fufukaruizawa.jp/"
+    "website": "https://www.fufukaruizawa.jp/",
+    "nameZh": "馥府 輕井澤陽光之風 (Fufu Karuizawa Yoko no Kaze)",
+    "cityZh": "輕井澤",
+    "highlightZh": "馥府 輕井澤陽光之風 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 258,
@@ -5085,7 +5369,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Fufu Kyu-Karuizawa Seiyo no Mori — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.fufukyukaruizawa.jp/"
+    "website": "https://www.fufukyukaruizawa.jp/",
+    "nameZh": "馥府 舊輕井澤靜養之森 (Fufu Kyu-Karuizawa Seiyo no Mori)",
+    "cityZh": "輕井澤",
+    "highlightZh": "馥府 舊輕井澤靜養之森 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 259,
@@ -5106,7 +5393,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Yamanosato — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.wanosato.com/en/"
+    "website": "https://www.wanosato.com/en/",
+    "nameZh": "飛驒高山倭乃里 (Wanosato)",
+    "cityZh": "高山",
+    "highlightZh": "飛驒高山倭乃里 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 260,
@@ -5127,7 +5417,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Numazu Club — Michelin 1 Key hotel in Japan.",
-    "website": "https://numazu-club.com/"
+    "website": "https://numazu-club.com/",
+    "nameZh": "沼津俱樂部 (Numazu Club)",
+    "cityZh": "沼津",
+    "highlightZh": "沼津俱樂部 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 261,
@@ -5148,7 +5441,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Fugaku Gunjo — Michelin 1 Key hotel in Japan.",
-    "website": "https://fugakugunjo.jp/"
+    "website": "https://fugakugunjo.jp/",
+    "nameZh": "富岳群青 (Fugaku Gunjo)",
+    "cityZh": "伊豆",
+    "highlightZh": "富岳群青 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 262,
@@ -5169,7 +5465,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "The Tower Hotel Nagoya — Michelin 1 Key hotel in Japan.",
-    "website": "https://thetowerhotel.jp/"
+    "website": "https://thetowerhotel.jp/",
+    "nameZh": "名古屋塔樓酒店 (The Tower Hotel Nagoya)",
+    "cityZh": "名古屋",
+    "highlightZh": "名古屋塔樓酒店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 263,
@@ -5190,7 +5489,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Oyado The Earth — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.the-earth.in/"
+    "website": "https://www.the-earth.in/",
+    "nameZh": "御宿 The Earth (Oyado The Earth)",
+    "cityZh": "鳥羽",
+    "highlightZh": "御宿 The Earth — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 264,
@@ -5211,7 +5513,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "THE HIRAMATSU HOTELS & RESORTS Kashikojima — Michelin 1 Key hotel in Japan.",
-    "website": "https://global.hiramatsuhotels.com/kashikojima/"
+    "website": "https://global.hiramatsuhotels.com/kashikojima/",
+    "nameZh": "平松酒店及度假村 賢島 (THE HIRAMATSU HOTELS & RESORTS Kashikojima)",
+    "cityZh": "志摩",
+    "highlightZh": "平松酒店及度假村 賢島 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 265,
@@ -5233,7 +5538,7 @@
     "privateOnsen": false,
     "highlight": "Kifune Ugenta — Michelin 1 Key hotel in Japan.",
     "website": "https://www.ugenta.co.jp/",
-    "nameZh": "貴船右源太",
+    "nameZh": "貴船右源太 (Kifune Ugenta)",
     "cityZh": "京都",
     "highlightZh": "貴船右源太 — 日本米其林一星鑰酒店。"
   },
@@ -5257,7 +5562,7 @@
     "privateOnsen": false,
     "highlight": "Genji Kyoto — Michelin 1 Key hotel in Japan.",
     "website": "https://www.genjikyoto.com/",
-    "nameZh": "京都源氏酒店",
+    "nameZh": "京都源氏酒店 (Genji Kyoto)",
     "cityZh": "京都",
     "highlightZh": "京都源氏酒店 — 日本米其林一星鑰酒店。"
   },
@@ -5281,7 +5586,7 @@
     "privateOnsen": false,
     "highlight": "The Hotel Seiryu Kyoto Kiyomizu — Michelin 1 Key hotel in Japan.",
     "website": "https://www.princehotels.com/seiryu-kiyomizu/",
-    "nameZh": "京都清水青龍酒店",
+    "nameZh": "京都清水青龍酒店 (The Hotel Seiryu Kyoto Kiyomizu)",
     "cityZh": "京都",
     "highlightZh": "京都清水青龍酒店 — 日本米其林一星鑰酒店。"
   },
@@ -5305,7 +5610,7 @@
     "privateOnsen": false,
     "highlight": "Dusit Thani Kyoto — Michelin 1 Key hotel in Japan.",
     "website": "https://www.dusit.com/dusitthani-kyoto/",
-    "nameZh": "京都都喜天麗酒店",
+    "nameZh": "京都都喜天麗酒店 (Dusit Thani Kyoto)",
     "cityZh": "京都",
     "highlightZh": "京都都喜天麗酒店 — 日本米其林一星鑰酒店。"
   },
@@ -5329,7 +5634,7 @@
     "privateOnsen": false,
     "highlight": "Hiiragiya — Michelin 1 Key hotel in Japan.",
     "website": "https://www.hiiragiya.co.jp/en/",
-    "nameZh": "柊家旅館",
+    "nameZh": "柊家旅館 (Hiiragiya)",
     "cityZh": "京都",
     "highlightZh": "柊家旅館 — 日本米其林一星鑰酒店。"
   },
@@ -5353,7 +5658,7 @@
     "privateOnsen": false,
     "highlight": "Fufu Kyoto — Michelin 1 Key hotel in Japan.",
     "website": "https://www.fufukyoto.jp/",
-    "nameZh": "馥府 京都",
+    "nameZh": "馥府 京都 (Fufu Kyoto)",
     "cityZh": "京都",
     "highlightZh": "馥府 京都 — 日本米其林一星鑰酒店。"
   },
@@ -5377,7 +5682,7 @@
     "privateOnsen": false,
     "highlight": "Hotel The Celestine Kyoto Gion — Michelin 1 Key hotel in Japan.",
     "website": "https://www.celestinehotels.jp/kyoto-gion/",
-    "nameZh": "京都祇園塞萊斯廷酒店",
+    "nameZh": "京都祇園塞萊斯廷酒店 (Hotel The Celestine Kyoto Gion)",
     "cityZh": "京都",
     "highlightZh": "京都祇園塞萊斯廷酒店 — 日本米其林一星鑰酒店。"
   },
@@ -5400,7 +5705,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Fufu Nara — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.fufunara.jp/"
+    "website": "https://www.fufunara.jp/",
+    "nameZh": "馥府 奈良 (Fufu Nara)",
+    "cityZh": "奈良",
+    "highlightZh": "馥府 奈良 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 274,
@@ -5421,7 +5729,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Izumo Hotel The Cliff — Michelin 1 Key hotel in Japan.",
-    "website": "https://hotel-the-cliff.jp/"
+    "website": "https://hotel-the-cliff.jp/",
+    "nameZh": "出雲絕壁酒店 (Izumo Hotel The Cliff)",
+    "cityZh": "出雲",
+    "highlightZh": "出雲絕壁酒店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 275,
@@ -5442,7 +5753,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "SIMOSE ART GARDEN VILLA — Michelin 1 Key hotel in Japan.",
-    "website": "https://artsimose.jp/"
+    "website": "https://artsimose.jp/",
+    "nameZh": "SIMOSE ART GARDEN VILLA",
+    "cityZh": "大竹",
+    "highlightZh": "SIMOSE ART GARDEN VILLA — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 276,
@@ -5463,7 +5777,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Ryokan Onomichi Nishiyama — Michelin 1 Key hotel in Japan.",
-    "website": "https://o-nishiyama.co.jp/"
+    "website": "https://o-nishiyama.co.jp/",
+    "nameZh": "尾道西山旅館 (Ryokan Onomichi Nishiyama)",
+    "cityZh": "尾道",
+    "highlightZh": "尾道西山旅館 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 277,
@@ -5484,7 +5801,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Bettei Otozure — Michelin 1 Key hotel in Japan.",
-    "website": "https://otozure.jp/"
+    "website": "https://otozure.jp/",
+    "nameZh": "別邸 音信 (Bettei Otozure)",
+    "cityZh": "長門",
+    "highlightZh": "別邸 音信 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 278,
@@ -5505,7 +5825,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Naoshima Ryokan Roka — Michelin 1 Key hotel in Japan.",
-    "website": "https://roka.voyage/en/"
+    "website": "https://roka.voyage/en/",
+    "nameZh": "直島旅館 ろ霞 (Naoshima Ryokan Roka)",
+    "cityZh": "直島",
+    "highlightZh": "直島旅館 ろ霞 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 279,
@@ -5526,7 +5849,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Setouchi Retreat Aonagi by Onko Chishin — Michelin 1 Key hotel in Japan.",
-    "website": "https://setouchi.by-onko-chishin.com/"
+    "website": "https://setouchi.by-onko-chishin.com/",
+    "nameZh": "瀨戶內蒼凪退避酒店 (Setouchi Retreat Aonagi by Onko Chishin)",
+    "cityZh": "松山",
+    "highlightZh": "瀨戶內蒼凪退避酒店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 281,
@@ -5549,7 +5875,8 @@
     "highlight": "Ryotei Hansuiro — Michelin 1 Key hotel in Japan.",
     "website": "https://hanzuiryo-unzen.jp/",
     "nameZh": "旅亭 半水盧 (Ryotei Hansuiro)",
-    "cityZh": "雲仙"
+    "cityZh": "雲仙",
+    "highlightZh": "旅亭 半水盧 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 282,
@@ -5572,7 +5899,8 @@
     "highlight": "TAYUTA — Michelin 1 Key hotel in Japan.",
     "website": "https://amakusa-tayuta.com/",
     "nameZh": "天草 TAYUTA (TAYUTA)",
-    "cityZh": "天草"
+    "cityZh": "上天草",
+    "highlightZh": "天草 TAYUTA — 日本米其林一星鑰酒店。"
   },
   {
     "id": 283,
@@ -5595,7 +5923,8 @@
     "highlight": "Yufuin Tamanoyu — Michelin 1 Key hotel in Japan.",
     "website": "https://tamanoyu.co.jp/",
     "nameZh": "由布院 玉之湯 (Yufuin Tamanoyu)",
-    "cityZh": "由布院"
+    "cityZh": "由布院",
+    "highlightZh": "由布院 玉之湯 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 284,
@@ -5618,7 +5947,8 @@
     "highlight": "sankara hotel & spa Yakushima — Michelin 1 Key hotel in Japan.",
     "website": "https://www.sankarahotel-spa.com/",
     "nameZh": "屋久島 sankara 酒店及水療中心 (sankara hotel & spa Yakushima)",
-    "cityZh": "屋久島"
+    "cityZh": "屋久島",
+    "highlightZh": "屋久島 sankara 酒店及水療中心 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 285,
@@ -5641,7 +5971,8 @@
     "highlight": "Myoken Ishiharaso — Michelin 1 Key hotel in Japan.",
     "website": "https://www.m-ishiharaso.com/en/",
     "nameZh": "妙見石原莊 (Myoken Ishiharaso)",
-    "cityZh": "霧島"
+    "cityZh": "霧島",
+    "highlightZh": "妙見石原莊 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 286,
@@ -5662,7 +5993,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "THE HIRAMATSU HOTELS & RESORTS Ginoza — Michelin 1 Key hotel in Japan.",
-    "website": "https://global.hiramatsuhotels.com/ginoza/"
+    "website": "https://global.hiramatsuhotels.com/ginoza/",
+    "nameZh": "平松酒店及度假村 宜野座 (THE HIRAMATSU HOTELS & RESORTS Ginoza)",
+    "cityZh": "宜野座",
+    "highlightZh": "平松酒店及度假村 宜野座 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 287,
@@ -5683,7 +6017,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "Hyakuna Garan — Michelin 1 Key hotel in Japan.",
-    "website": "https://www.hyakunagaran.com/intl/"
+    "website": "https://www.hyakunagaran.com/intl/",
+    "nameZh": "百名伽藍 (Hyakuna Garan)",
+    "cityZh": "南城",
+    "highlightZh": "百名伽藍 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 288,
@@ -5704,7 +6041,10 @@
     "openYear": null,
     "privateOnsen": false,
     "highlight": "One Suite The Grand — Michelin 1 Key hotel in Japan.",
-    "website": "https://onesuite.thegrand.jp/"
+    "website": "https://onesuite.thegrand.jp/",
+    "nameZh": "One Suite THE GRAND (One Suite The Grand)",
+    "cityZh": "今歸仁",
+    "highlightZh": "One Suite THE GRAND — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 289,
@@ -5725,7 +6065,10 @@
     "openYear": null,
     "privateOnsen": true,
     "highlight": "Michelin 1 Key ryokan on the Izu Peninsula with ocean-view onsen suites and deeply personal hospitality.",
-    "website": "https://www.ochiairo.co.jp/"
+    "website": "https://www.ochiairo.co.jp/",
+    "nameZh": "落合樓 村上 (Ochiairo)",
+    "cityZh": "伊豆",
+    "highlightZh": "榮獲米其林一星鑰的伊豆半島溫泉名宿，坐擁海景溫泉套房與無微不至的貼心款待"
   },
   {
     "name": "Four Seasons Resort Langkawi",
@@ -6694,7 +7037,8 @@
     "website": "https://gajoen.jp/",
     "id": 334,
     "nameZh": "忘之里 雅敘苑 (GAJOEN (Myoken Onsen))",
-    "cityZh": "霧島"
+    "cityZh": "霧島",
+    "highlightZh": "享譽盛名的天降川畔茅草屋鄉土旅館，主打自有有機農園料理。"
   },
   {
     "name": "AZUMA FARM Koiwai",
@@ -6715,7 +7059,10 @@
     "privateOnsen": false,
     "highlight": "New pastoral luxury farm stay set in the scenic Koiwai highlands.",
     "website": "https://azumafarms.com/",
-    "id": 335
+    "id": 335,
+    "nameZh": "AZUMA FARM Koiwai",
+    "cityZh": "雫石",
+    "highlightZh": "座落於風景如畫的小岩井高原，全新打造的田園奢華莊園旅宿"
   },
   {
     "name": "Casa CABaN HAYAMA",
@@ -6736,7 +7083,10 @@
     "privateOnsen": false,
     "highlight": "New coastal design retreat by Tomorrowland's CABaN brand along Sagami Bay.",
     "website": "https://casacaban-hayama.com/",
-    "id": 336
+    "id": 336,
+    "nameZh": "Casa CABaN HAYAMA",
+    "cityZh": "葉山",
+    "highlightZh": "由 Tomorrowland 旗下品牌 CABaN 操刀，沿相模灣而建的全新海岸設計秘境"
   },
   {
     "name": "FUFU Tokyo Ginza",
@@ -6757,7 +7107,10 @@
     "privateOnsen": true,
     "highlight": "Urban Japanese luxury ryokan-resort set in historic Ginza-itchome.",
     "website": "https://www.fufutokyo.jp/",
-    "id": 337
+    "id": 337,
+    "nameZh": "馥府 東京 銀座 (FUFU Tokyo Ginza)",
+    "cityZh": "東京",
+    "highlightZh": "隱身於歷史悠久的銀座一丁目，在繁華都會中演繹極致日式奢華溫泉度假體驗"
   },
   {
     "name": "Hacienda Vison Hotel",
@@ -6778,7 +7131,10 @@
     "privateOnsen": false,
     "highlight": "Design-forward 6-room boutique hotel within Mie's VISON culinary complex.",
     "website": "https://vison-hotels.com",
-    "id": 338
+    "id": 338,
+    "nameZh": "Hacienda Vison Hotel",
+    "cityZh": "多氣",
+    "highlightZh": "座落於三重縣 VISON 美食度假園區內，僅設6間客房的前衛設計精品酒店"
   },
   {
     "name": "Hotel Biaclyn Hakodate",
@@ -6799,7 +7155,10 @@
     "privateOnsen": false,
     "highlight": "New boutique luxury stay in historic port city Hakodate.",
     "website": "https://www.biaclyn.com/",
-    "id": 339
+    "id": 339,
+    "nameZh": "函館白林酒店 (Hotel Biaclyn Hakodate)",
+    "cityZh": "函館",
+    "highlightZh": "座落於歷史名港函館的全新精品奢華旅宿"
   },
   {
     "name": "JIVANA Miyakojima",
@@ -6820,7 +7179,10 @@
     "privateOnsen": false,
     "highlight": "Newly awarded boutique luxury retreat on Miyakojima Island.",
     "website": "https://www.jivana-miyako.com/",
-    "id": 340
+    "id": 340,
+    "nameZh": "JIVANA 宮古島 (JIVANA Miyakojima)",
+    "cityZh": "宮古島",
+    "highlightZh": "最新獲獎肯定的宮古島精品奢華度假秘境"
   },
   {
     "name": "Tobira Onsen Myojinkan",
@@ -6841,7 +7203,10 @@
     "privateOnsen": true,
     "highlight": "Relais & Chateaux mountain valley ryokan deep in Yatsugatake-Chushin Kogen Quasi-National Park.",
     "website": "https://tobira-group.com",
-    "id": 341
+    "id": 341,
+    "nameZh": "扉溫泉明神館 (Tobira Onsen Myojinkan)",
+    "cityZh": "松本",
+    "highlightZh": "深藏於八岳中信高原國定公園溪谷間的羅萊夏朵（Relais & Châteaux）頂級溫泉旅館"
   },
   {
     "name": "Tsuruko",
@@ -6862,7 +7227,10 @@
     "privateOnsen": true,
     "highlight": "Intimate 4-room luxury hotel with open-air baths and a restaurant led by a former Mizai/Aman Kyoto chef.",
     "website": "https://www.tsuruko.net/",
-    "id": 342
+    "id": 342,
+    "nameZh": "鶴幸 (Tsuruko)",
+    "cityZh": "金澤",
+    "highlightZh": "僅設4間客房的極致私密奢華酒店，配備露天風呂，並由前「未在」及安縵京都主廚掌杓美饌"
   },
   {
     "name": "SHISUI, a Luxury Collection Hotel, Nara",
@@ -6883,7 +7251,10 @@
     "privateOnsen": true,
     "highlight": "Kengo Kuma-designed 43-room boutique luxury hotel incorporating the former Nara Governor's residence.",
     "website": "https://www.marriott.com/en-us/hotels/osanl-shisui-a-luxury-collection-hotel-nara/overview/",
-    "id": 343
+    "id": 343,
+    "nameZh": "紫翠豪華精選酒店 奈良 (SHISUI, a Luxury Collection Hotel, Nara)",
+    "cityZh": "奈良",
+    "highlightZh": "由建築大師隈研吾操刀、融合昔日奈良縣知事公舍的43間客房精品奢華酒店"
   },
   {
     "name": "InterContinental Kaohsiung",
