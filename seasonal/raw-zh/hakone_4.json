@@ -1,0 +1,717 @@
+[
+  {
+    "hotelId": 260,
+    "hotelName": "沼津俱樂部 (Numazu Club)",
+    "city": "沼津",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "隱身於歷史悠久的千本松原松林後方、距駿河灣僅約兩分鐘步程，沼津俱樂部（Numazu Club）將1913年大正時代茶屋呈獻的細緻時令中華料理，與建築師渡邊明打造的私密8間客房別墅相結合。其沿海微氣候在冬日擁有溫和澄澈的空氣，可隔灣眺望富士山，春秋兩季則展現蓬勃美食魅力；夏季梅雨則帶來更為清幽、著重水療的住宿節奏。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "2～11°C溫和沿海冬日伴隨低降雨，自千本濱海灘隔駿河灣眺望富士山格外清晰，水療與餐飲亦較為從容。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "乾燥冬日空氣讓白雪覆頂的富士山矗立於千本松原松林上方；1913年歷史茶屋獻上暖心冬季中華品嚐套餐，嚴選駿河灣深海魚鮮、伊勢龍蝦與冬日根菜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "千本濱冬晨遠眺富士山散步",
+            "scope": "nearby-cultural",
+            "detail": "步行約兩分鐘穿過海岸松林，於日出時分隔著駿河灣欣賞無遮蔽的冬日富士山景。"
+          },
+          {
+            "title": "uka 監修水療與加斯坦岩盤桑拿",
+            "scope": "on-property",
+            "detail": "於遠紅外線岩盤桑拿、光明石礦物浴與有機 uka 身體護理中暖透身心。"
+          },
+          {
+            "title": "歷史茶屋冬季中華晚宴",
+            "scope": "on-property",
+            "detail": "於登錄有形文化財大正茶屋內，以駿河灣冬鮮打造多道式精緻中華料理。"
+          }
+        ],
+        "insiderTip": "若住宿方案含晚餐，請務必於下午6:00前辦理入住，餐廳對晚間用餐時間設有嚴格截止規範。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "3～12°C清冽晴朗的沿海天候维持優異富士山能見度，並便於前往伊豆欣賞早開梅花與河津櫻。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "festivals"],
+        "seasonalHighlights": "車程約10分鐘往南的沼津御用邸紀念公園梅花綻放清香，沼津港冬季漁獲如深海金目鯛與甜蝦亦在茶屋餐桌上展現最佳風味。",
+        "oneTimeEvents": [
+          {
+            "title": "沼津仲見世商店街亞洲春節祭典 (Asian Lunar New Year Festival in NUMAZU Nakamise Shopping Street)",
+            "startDate": "2027-02-07",
+            "endDate": "2027-02-07",
+            "note": "於距飯店約10分鐘車程的沼津市中心舉行舞獅與川劇變臉等節慶演出。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "沼津御用邸紀念公園賞梅散步",
+            "scope": "nearby-cultural",
+            "detail": "走訪昔日海濱御用邸，於海岸松林旁欣賞初綻梅花。"
+          },
+          {
+            "title": "檜木浴池與富士山湧泉水盤景致",
+            "scope": "on-property",
+            "detail": "於客房清香檜木浴池中浸泡，凝望由富士山伏流水滋養的鏡面水盤。"
+          }
+        ],
+        "insiderTip": "若希望擁有面向松林的私人陽台浴池，建議優先選擇沼津套房或高級陽台客房。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "6～15°C溫和氣溫伴隨駿河灣春季櫻花蝦漁季開跑，是兼顧美食與建築美學的迷人時節。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "art-design"],
+        "seasonalHighlights": "駿河灣春季漁撈展開，晶瑩剔透的櫻花蝦與生吻仔魚登上沼津港與飯店春季中華菜單；晴朗早晨仍可見白雪覆頂的富士山。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春季駿河灣中華品嚐饗宴",
+            "scope": "on-property",
+            "detail": "於1913年茶屋品味春筍與剛上岸的駿河灣海味。"
+          },
+          {
+            "title": "沼津港晨間市場與港邊散步",
+            "scope": "nearby-cultural",
+            "detail": "前往鄰近漁港選購手工魚乾、在地烘焙點心與深海魚水族館。"
+          }
+        ],
+        "insiderTip": "若適逢紀念日或重要慶祝行程，預訂時可洽詢安排歷史茶屋內的私人包廂用餐。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "10～19°C宜人春日帶來狩野川沿岸櫻花與當令春鮮，海岸松林氛圍清幽。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "art-design"],
+        "seasonalHighlights": "四月上旬狩野川河畔與沼津御用邸周邊櫻花盛開，溫和春夜讓人得以在現代別墅與點燈大正茶屋之間自在漫步。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "狩野川與御用邸賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "在駿河灣海風吹拂下，於人潮較少的海岸櫻花樹下散步。"
+          },
+          {
+            "title": "海濱黃昏日落散步",
+            "scope": "on-property",
+            "detail": "傍晚走至千本濱海灘，欣賞金色餘暉與雲隙光照耀海面。"
+          }
+        ],
+        "insiderTip": "全館僅設8間客房，四月週末建議至少提前3個月預訂。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "15～23°C溫暖清爽的海風在黃金週後格外宜人，富士山湧泉水盤亦為庭院增添清涼。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "wellness-retreat"],
+        "seasonalHighlights": "鮮活海岸綠意環繞別墅，靜岡首批新茶陸續上市，海風輕拂下陽台休憩十分愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "新茶品茗與海岸松林休憩",
+            "scope": "on-property",
+            "detail": "於陽台聆聽駿河灣浪聲，細品靜岡當季新茶。"
+          },
+          {
+            "title": "uka 乾式頭部水療與身體護理",
+            "scope": "on-property",
+            "detail": "預約60分鐘客製化有機精油按摩與劍山頭皮護理。"
+          }
+        ],
+        "insiderTip": "建議避開五月一日至六日黃金週，改選五月月中旬至下旬平日以享靜謐氛圍。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "18～25°C梅雨與高濕度常遮蔽對岸富士山，適合以室內水療與美食為主的靜休行程。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "雨滴落入富士山湧泉水盤，映襯渡邊明沉靜的木構與玻璃建築；六月較少住客讓水療與桑拿宛如私享空間。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日桑拿與礦物浴巡禮",
+            "scope": "on-property",
+            "detail": "於加斯坦岩盤桑拿、蒸氣桑拿與光明石礦物浴之間交替放鬆。"
+          },
+          {
+            "title": "從容房內亞洲風味早餐",
+            "scope": "on-property",
+            "detail": "俯瞰雨中松林，悠閒享用晨間餐點。"
+          }
+        ],
+        "insiderTip": "館內浴池採用光明石礦物水而非天然火山溫泉，雨天可多加體驗 uka 水療療程。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "22～29°C高溫潮濕使富士山視野多雲，但七月新登場的夏季中華菜單與狩野川煙火增添夏意。",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "餐廳於七月推出夏季中華菜單，包含冰鎮前菜與當令駿河灣海味；七月下旬則有熱鬧的沼津夏祭與狩野川煙火。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏季中華品嚐套餐",
+            "scope": "on-property",
+            "detail": "於空調1913年茶屋內品味七月新推出的夏季菜色。"
+          },
+          {
+            "title": "沼津夏祭與煙火大會",
+            "scope": "nearby-cultural",
+            "detail": "於沼津代表性夏祭中欣賞萬發煙火照亮狩野川。"
+          }
+        ],
+        "insiderTip": "建議利用上午9:00前較涼爽的時段前往千本濱海灘與沼津港散步。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "23～31°C海濱暑氣、盂蘭盆節人潮與颱風風險限制正午戶外舒適度。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "富士山湧泉水盤為客房周邊帶來天然涼意，晚間海風吹拂松林，晚餐則可搭配冰鎮紹興酒或香檳。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "傍晚松林與海灘散步",
+            "scope": "nearby-cultural",
+            "detail": "日落後海風吹涼海岸，適合漫步至千本濱海灘。"
+          },
+          {
+            "title": "私人別墅酒廊與水療避暑",
+            "scope": "on-property",
+            "detail": "於室內享用迷你吧飲品並安排午後水療放鬆。"
+          }
+        ],
+        "insiderTip": "若攜帶12歲以下兒童同行，建議預訂豪華榻榻米客房或樓中樓套房等指定親子友善房型。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "20～27°C處於颱風季且仍有餘溫，但九月下旬人潮較少且初秋海味陸續回歸。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "九月下旬暑氣漸退，駿河灣秋鮮與伊豆伊勢龍蝦逐步重回餐桌，雨後灣上夕照亦常顯壯麗。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋中華品嚐晚宴",
+            "scope": "on-property",
+            "detail": "於歷史茶屋品味漸趨醇厚的秋旬菜色與新鮮駿河灣海味。"
+          },
+          {
+            "title": "清幽平日建築靜休",
+            "scope": "on-property",
+            "detail": "在較少住客的氛圍中細細感受渡邊明的極簡木構空間。"
+          }
+        ],
+        "insiderTip": "九月請留意颱風預報，豪雨可能使鄰近三島站的東海道新幹線暫時調整班次。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～22°C清爽舒適的沿海秋氣重現清晰富士山景，並迎來秋旬海味。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "art-design"],
+        "seasonalHighlights": "駿河灣秋季櫻花蝦漁季重啟，十月清冽晨光亦常讓富士山初雪現身於千本松原上方。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋季駿河灣美食饗宴",
+            "scope": "on-property",
+            "detail": "以細緻中華烹調呈現秋旬櫻花蝦、伊勢龍蝦與時令菇蕈。"
+          },
+          {
+            "title": "千本松原黃昏散步",
+            "scope": "nearby-cultural",
+            "detail": "當秋陽將駿河灣染成金色時，沿著松林海岸步道漫步。"
+          }
+        ],
+        "insiderTip": "可將兩晚沼津俱樂部住宿與約30分鐘車程外的伊豆半島賞楓行程串聯。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "9～18°C乾爽晴朗的天氣帶來清晰富士山視野與秋旬美食，人潮較內陸箱根或京都更為從容。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wellness-retreat"],
+        "seasonalHighlights": "十一月晴空隔灣框出白雪覆頂的富士山，沼津御用邸庭園亦呈現柔和海濱秋色；水療岩盤桑拿與礦物浴在微涼海風中格外舒暢。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晴空海岸健行或騎行",
+            "scope": "nearby-cultural",
+            "detail": "沿千本濱海岸線前往沼津港，在清晰山景相伴下漫步。"
+          },
+          {
+            "title": "私人檜木泡湯與秋日茶屋晚宴",
+            "scope": "on-property",
+            "detail": "於清香木質浴池泡湯後，享用私密秋季中華品嚐套餐。"
+          }
+        ],
+        "insiderTip": "建議搭乘新幹線至三島站後轉乘約20分鐘計程車前往，可避開十一月週末高速公路車流。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "4～13°C晴朗乾燥的冬日擁有清晰富士山景與安靜年末氛圍，人潮至年底最後一週才攀升。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "溫暖冬陽映照富士山湧泉水盤，四周松林常綠如昔；十二月節慶菜單主打駿河灣冬鮮與美酒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬至水療與桑拿儀式",
+            "scope": "on-property",
+            "detail": "透過 uka 全身護理與加斯坦岩盤桑拿為身心充電。"
+          },
+          {
+            "title": "節慶大正茶屋晚宴",
+            "scope": "on-property",
+            "detail": "在1913年茶屋燈火中，以當令中華美饌歡慶冬日假期。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬擁有極佳的冬日富士山能見度與較平穩房價，適合避開跨年週。"
+      }
+    }
+  },
+  {
+    "hotelId": 289,
+    "hotelName": "落合樓 村上 (Ochiairo)",
+    "city": "伊豆",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "創業於1874年並座落於湯島兩條山川交會處，落合樓 村上（Ochiairo）為登錄有形文化財，設有16間歷史客房、全包式款待，以及包含榮獲 SAUNACHELIN 肯定的茶室桑拿在內的五座特色桑拿；山谷景致在春日花木與十一月紅葉最盛，清冽冬日則讓溪畔溫泉與桑拿格外迷人。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "0～9°C清冽晴朗的山谷空氣，讓五座桑拿、冰涼溪水降溫與熱氣洞窟溫泉體驗格外痛快，且冬日人潮較少。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "寒冽晨間凸顯茶室桑拿、戶外星空桑拿與天然溫泉的冷熱對比；全包式冬季懷石料理聚焦駿河灣海味、伊豆伊勢龍蝦與天城山葵。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "SAUNACHELIN 茶室桑拿與星空桑拿巡禮",
+            "scope": "on-property",
+            "detail": "在茶香桑拿、森林星空桑拿與清涼山間空氣之間自在交替。"
+          },
+          {
+            "title": "洞窟風呂溫泉泡湯",
+            "scope": "on-property",
+            "detail": "於引流湯島天然泉水的石造洞窟浴池中放鬆。"
+          },
+          {
+            "title": "全包式壁爐酒廊與冬季懷石",
+            "scope": "on-property",
+            "detail": "享用免費在地清酒與手工飲品後，品味多道式伊豆冬旬晚餐。"
+          }
+        ],
+        "insiderTip": "冬季建議預約自修善寺站提供的免費接駁專車，免去山區蜿蜒道路自駕顧慮。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "1～10°C涼爽乾燥天氣結合歷史溫泉與桑拿奢華，並便於前往伊豆欣賞早開河津櫻。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "翻越天城山隘往南約35分鐘的河津，自二月中旬起迎來八千株深粉紅河津櫻盛開；回到館內則可細賞150年組子格柵工藝並於天狗桑拿暖身。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "河津櫻早春賞花行程",
+            "scope": "nearby-cultural",
+            "detail": "南下造訪日本最具代表性的早開河畔櫻花祭典。"
+          },
+          {
+            "title": "歷史建築與酒廊導覽",
+            "scope": "on-property",
+            "detail": "搭配免費下午茶，欣賞明治時期木作工藝與歷史留言簿。"
+          }
+        ],
+        "insiderTip": "建議於下午3:00辦理入住時準時抵達，以便在晚餐前充分享用全包式酒廊、五座桑拿與溪畔浴池。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "4～14°C溫和春日與初萌山谷綠意，讓戶外桑拿降溫與歷史旅宿體驗恰到好處。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "春筍、山菜與駿河灣海味為懷石料理帶來春意；溫和空氣讓桑拿間歇於溪畔露台休息格外舒暢。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "早春山菜懷石與清酒佐餐",
+            "scope": "on-property",
+            "detail": "搭配全包式清酒，品味當令伊豆山菜與現磨天城山葵。"
+          },
+          {
+            "title": "淨蓮瀑布與山葵梯田散步",
+            "scope": "nearby-cultural",
+            "detail": "前往約10分鐘車程外，走訪25公尺玄武岩瀑布與湧泉石砌山葵田。"
+          }
+        ],
+        "insiderTip": "若希望在房內聆聽雙溪交會的潺潺水聲入眠，可優先挑選面向河川交會處的歷史客房。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "8～18°C舒適春日帶來狩野川沿岸山櫻綻放與當令春旬雅韻。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "四月上旬至中旬，野生山櫻點綴落合樓四周陡峭林岸，鄰近修善寺桂川亦見枝垂櫻綻放。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春花相伴的溪畔露天風呂",
+            "scope": "on-property",
+            "detail": "在奔流溪水旁泡湯，看著春瓣隨山谷微風飄落。"
+          },
+          {
+            "title": "修善寺竹林與賞櫻行程",
+            "scope": "nearby-cultural",
+            "detail": "驅車約20分鐘北上，走訪修善寺歷史寺院與櫻花橋樑。"
+          }
+        ],
+        "insiderTip": "全館僅16間客房，四月週末建議提前4至6個月預訂。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "13～22°C明亮新綠與溫和氣溫，在五月黃金週過後化為蔥蘢森林秘境。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "wellness-retreat"],
+        "seasonalHighlights": "五月新綠環抱歷史木造屋簷與戶外星空桑拿，清澈山澗亦迎來狩野川香魚季開跑。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "森林星空桑拿與新綠泡湯",
+            "scope": "on-property",
+            "detail": "在翠綠楓葉與鳥鳴簇擁下享受林間桑拿與泡湯。"
+          },
+          {
+            "title": "天城舊隧道杉木健行",
+            "scope": "nearby-cultural",
+            "detail": "漫步於《伊豆的舞孃》場景所在的青苔歷史步道。"
+          }
+        ],
+        "insiderTip": "建議避開五月一日至六日黃金週，改選五月月中旬平日以享較清幽的桑拿時光。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "16～24°C梅雨限制日間戶外行程，但六月晚間溪畔螢火蟲祭典頗具詩意。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "festivals"],
+        "seasonalHighlights": "六月上旬至中旬，鄰近出合橋一帶舉行天城螢火蟲祭，晚餐後可見成千上萬源氏螢火蟲於河畔飛舞。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "出合橋源氏螢火蟲散步",
+            "scope": "nearby-cultural",
+            "detail": "晚餐後步行至河川交會處，欣賞六月發光的螢火蟲。"
+          },
+          {
+            "title": "雨日洞窟浴池與茶室桑拿",
+            "scope": "on-property",
+            "detail": "在室內茶室桑拿與洞窟溫泉的暖意中感受山谷雨霧。"
+          }
+        ],
+        "insiderTip": "潮濕河畔賞螢步道請穿著防水鞋履，雨天午後亦可於寬敞酒廊從容休憩。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "20～28°C高濕度與夏雨使正午外出略顯悶熱，但林蔭河谷仍較東京涼爽。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "夏季懷石料理呈現炭烤狩野川香魚、冰涼高湯與爽脆山蔬，桑拿後跳入清涼溪水或冷水降溫尤為暢快。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏季香魚與精釀啤酒懷石",
+            "scope": "on-property",
+            "detail": "搭配全包式冰涼清酒或啤酒，品味現烤狩野川香魚。"
+          },
+          {
+            "title": "桑拿與清涼山泉降溫",
+            "scope": "on-property",
+            "detail": "於林蔭間透過冷熱交替舒緩夏日時光。"
+          }
+        ],
+        "insiderTip": "夏季入夜後請隨手關緊拉門與紗門，避免溪谷昆蟲飛入。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "21～29°C暑氣、盂蘭盆節人潮與颱風風險限制日間舒適度，適合以林間靜休為主。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "濃密山林與奔流溪水為湯島帶來天然蔭涼，入夜後可在溪畔酒廊享用免費睡前飲品並於星光下泡湯。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "星光露天風呂與睡前小酌",
+            "scope": "on-property",
+            "detail": "待入夜山風吹涼山谷後泡湯，隨後於歷史酒廊享用飲品。"
+          },
+          {
+            "title": "淨蓮瀑布晨間水霧散步",
+            "scope": "nearby-cultural",
+            "detail": "趁正午暑氣升起前，在25公尺瀑布水霧中感受涼意。"
+          }
+        ],
+        "insiderTip": "八月盂蘭盆節檔期建議提前6個月預訂，並可搭「踊子號」特急至修善寺站避開海岸公路塞車。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "18～25°C處於颱風季且降雨機率高，但人潮較少且九月下旬迎來初秋旬味。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "九月下旬山夜漸涼，河川交會處可迎來秋月倒影，懷石料理亦逐步加入松茸、栗子與駿河灣秋魚。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋懷石料理晚宴",
+            "scope": "on-property",
+            "detail": "品味轉向松茸、栗子與駿河灣秋鮮的季節菜色。"
+          },
+          {
+            "title": "清幽平日五座桑拿巡禮",
+            "scope": "on-property",
+            "detail": "於九月平日幾乎無須等候即可體驗五座特色桑拿。"
+          }
+        ],
+        "insiderTip": "出發前三日請留意颱風預報，豪雨可能使露天浴池旁的溪流水位暫時升高。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "12～20°C清爽舒適的秋氣帶來極致秋旬料理與理想桑拿泡湯天氣，並避開十一月高峰人潮。",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十月懷石料理以當令伊豆伊勢龍蝦、香氣松茸高湯與在地野味為亮點，涼爽夜晚在天狗桑拿與熱氣露天浴池間移動格外暢快。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "極致秋旬伊豆懷石與清酒佐餐",
+            "scope": "on-property",
+            "detail": "搭配全包式酒飲，細品秋旬伊勢龍蝦、野菇與現磨山葵。"
+          },
+          {
+            "title": "天城森林秋日健行",
+            "scope": "nearby-cultural",
+            "detail": "於高處山稜開始轉黃之際，走訪天城山隘周邊清爽杉木徑。"
+          }
+        ],
+        "insiderTip": "十月兼顧知名秋旬菜單、桑拿體驗與較十一月從容的賞楓人潮。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "7～16°C乾爽秋日搭配火紅楓葉，讓150年歷史木造建築沉浸於絢麗秋色之中。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "art-design"],
+        "seasonalHighlights": "紅黃楓葉於河川交會處窗外綻放，鄰近修善寺自然公園約千株楓樹亦於十一月中旬至十二月上旬迎來盛景。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "紅葉溪畔溫泉與桑拿體驗",
+            "scope": "on-property",
+            "detail": "在火紅楓葉環繞中泡湯，並於星空桑拿露台小憩。"
+          },
+          {
+            "title": "修善寺紅葉林行程",
+            "scope": "nearby-cultural",
+            "detail": "驅車約20分鐘北上，漫步於點燈的千株紅楓步道。"
+          }
+        ],
+        "insiderTip": "十一月中旬至下旬建議提前6個月預約，並盡量安排平日以避開國道414號週末車流。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "2～11°C乾爽冬日讓十二月初仍留有河畔殘楓，並帶來清幽的桑拿與泡湯假期。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "autumn-foliage", "wellness-retreat"],
+        "seasonalHighlights": "十二月上旬避風河畔常仍見秋葉餘韻，隨後迎來清冽冬寂；冬至時節有暖心季節懷石與冷熱桑拿療癒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬日茶室桑拿與洞窟浴池",
+            "scope": "on-property",
+            "detail": "於茶香桑拿暖身後，浸入幽靜石造洞窟溫泉。"
+          },
+          {
+            "title": "全包式冬日壁爐酒廊夜話",
+            "scope": "on-property",
+            "detail": "於明治時期酒廊享用免費清酒與當令點心。"
+          }
+        ],
+        "insiderTip": "十二月一日至十五日兼具殘留秋色、清爽桑拿氣候與較平穩房價，適合避開跨年週。"
+      }
+    }
+  }
+]

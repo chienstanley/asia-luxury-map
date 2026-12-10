@@ -1,0 +1,1078 @@
+[
+  {
+    "hotelId": 71,
+    "hotelName": "Asaba",
+    "city": "Izu",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 11, 12],
+    "shoulderMonths": [1, 2, 5, 10],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "A legendary 500-year-old Relais & Châteaux ryokan in Shuzenji Onsen, Asaba centers on its 19th-century Gekkeiden Noh stage floating over a spring-fed pond framed by towering bamboo. Its cultural peak spans spring's Asaba Cultural Journey performances and late autumn's fiery Shuzenji maple foliage, while humid summer rains bring quieter, misty stillness.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny winter days (1 to 10°C, low rain) deliver serene open-air onsen soaking and winter Suruga Bay kaiseki with minimal crowds after New Year's week.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Shuzenji's mild Izu climate avoids heavy snow while keeping the air crisp enough for steaming baths in the Nozomi-no-Yu open-air cypress pool. Winter kaiseki celebrates Izu spiny lobster (ise-ebi), golden-eye snapper (kinmedai), and freshly grated Amagi wasabi.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nozomi-no-Yu Pondside Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak in the iconic outdoor cypress bath gazing across the misty pond toward the Gekkeiden Noh stage."
+          },
+          {
+            "title": "Winter Suruga Bay Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Savor peak-season Izu spiny lobster, sweet winter radish, and local sake served privately in your tatami suite."
+          },
+          {
+            "title": "Shuzenji Temple Hatsumode Visit",
+            "scope": "nearby-cultural",
+            "detail": "Walk 3 minutes to the 1,200-year-old Zen temple for quiet winter prayers along the Katsura River."
+          }
+        ],
+        "insiderTip": "Mid-to-late January is one of the easiest times to secure a pond-facing suite overlooking the Noh stage without booking 6 months ahead."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cool, dry weather (2 to 11°C, low rain) coincides with the Izu Peninsula's famous early Kawazu cherry blossoms and Shuzenji's blooming plum groves.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "While central Japan remains wintry, Shuzenji Plum Grove blooms with 1,000 fragrant plum trees and nearby Kawazu bursts into early-blooming deep-pink sakura from mid-February. Asaba's kitchen pairs late-winter seafood with the first hints of spring.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shuzenji Plum Grove Morning Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll through hillside red and white plum blossoms with views toward snow-capped Mt. Fuji on clear mornings."
+          },
+          {
+            "title": "Kawazu-zakura Private Chauffeur Excursion",
+            "scope": "concierge-access",
+            "detail": "Arrange a private car south to see 8,000 early-blooming Kawazu cherry trees lining the riverbanks."
+          }
+        ],
+        "insiderTip": "Request the private reservable family bath (Kashi-kiri) at dusk for an intimate soak before your in-room kaiseki dinner."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild spring temperatures (5 to 14°C, moderate rain) launch Asaba's revered Cultural Journey performances alongside emerging mountain greenery.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Asaba's annual Cultural Journey season opens on the torchlit Gekkeiden stage, featuring Living National Treasures in traditional Noh, Kyogen, and Buyo dance. Spring bamboo shoots (takenoko) and wild mountain vegetables anchor the seasonal kaiseki.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Torchlit Gekkeiden Stage Performance",
+            "scope": "on-property",
+            "detail": "Watch classical Japanese performing arts unfold across the water directly from your tatami room or gallery."
+          },
+          {
+            "title": "Bamboo Path (Chikurin no Komichi) Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Walk Shuzenji's tranquil riverside bamboo grove in crisp morning air before day-trippers arrive."
+          }
+        ],
+        "insiderTip": "Asaba Cultural Journey nights require advance registration via OMAKASE; monitor official announcements in early February to secure performance-night stays."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant spring days (9 to 19°C, moderate rain) bring peak cherry blossoms along the Katsura River and marquee Noh and Shinnai performances at the ryokan.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "onsen-season"],
+        "seasonalHighlights": "Somei Yoshino cherry trees bloom around Shuzenji Temple and the vermilion Katsura Bridge in early April, while Asaba's pond reflects fresh green maples and spring performances by master Noh and Shinnai artists.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Katsura River Sakura & Bridge Walk",
+            "scope": "nearby-cultural",
+            "detail": "Cross Shuzenji's five red bridges beneath drifting cherry petals just steps from Asaba's gate."
+          },
+          {
+            "title": "Spring Kaiseki & Salon Afternoon",
+            "scope": "on-property",
+            "detail": "Enjoy tea and seasonal wagashi in the minimalist architectural salon overlooking the bamboo hillside."
+          }
+        ],
+        "insiderTip": "Book 6 months in advance for April stays, and request a second-floor room (such as Hagi or Asagi) for elevated perspectives of the Noh stage."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Vibrant fresh greenery and comfortable temperatures (14 to 22°C, moderate rain) shine after Golden Week, with late-spring Kyogen and Kyomai recitals.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Lush emerald bamboo and young maple leaves surround the Gekkeiden stage. Late-spring cultural performances continue on select dates, and local Amagi sweetfish (ayu) begin appearing on the kaiseki menu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Lush Forest Onsen & Salon Reading",
+            "scope": "on-property",
+            "detail": "Unwind between open-air baths with art books and green tea in Asaba's serene modernist lounge."
+          },
+          {
+            "title": "Izu Wasabi Terrace Excursion",
+            "scope": "concierge-access",
+            "detail": "Visit historic spring-fed wasabi fields in nearby Amagi, a UNESCO Globally Important Agricultural Heritage System."
+          }
+        ],
+        "insiderTip": "Skip May 1–6 (Golden Week) and aim for mid-to-late May weekdays for tranquil ryokan pacing."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy tsuyu rains and rising humidity (17 to 25°C, high rain) limit outdoor sightseeing, though rain-slicked bamboo and evening fireflies create quiet magic.",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "wellness-retreat"],
+        "seasonalHighlights": "Raindrops ripple across Asaba's pond beneath mist-veiled bamboo, while Genji fireflies glow along Shuzenji's clean mountain streams in early-to-mid June. Chilled summer dashi and river sweetfish refresh the evening menu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Evening Firefly Viewing Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll along the quiet riverside paths after dinner to spot glowing June fireflies."
+          },
+          {
+            "title": "Rainy-Day Indoor Cypress Bathing",
+            "scope": "on-property",
+            "detail": "Listen to steady rain on the eaves while soaking in the fragrant indoor cypress bath."
+          }
+        ],
+        "insiderTip": "June is ideal if you seek pure ryokan stillness and easier last-minute availability rather than dry sightseeing weather."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "High heat and humidity (21 to 29°C, high rain) make midday exploration uncomfortable, though Asaba's shaded bamboo valley offers a cool architectural refuge.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "Summer kaiseki peaks with charcoal-grilled local ayu (sweetfish), chilled abalone, and crisp summer vegetables served on antique glass and lacquerware.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Ayu & Abalone Kaiseki",
+            "scope": "on-property",
+            "detail": "Enjoy delicate summer delicacies plated on cool seasonal ceramics in your air-conditioned suite."
+          },
+          {
+            "title": "Early-Morning Shuzenji Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Explore the shaded bamboo path at 7:00 AM before midday humidity builds."
+          }
+        ],
+        "insiderTip": "Reserve the Tenko-no-Ma suite if you want a spacious private deck and indoor-outdoor flow during warm summer evenings."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering temperatures (22 to 30°C, high rain), Obon holiday crowds, and typhoon risk reduce comfort, despite festive Shuzenji summer fireworks.",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "Shuzenji hosts its annual Kobodaishi Summer Festival and fireworks on August 20–21, illuminating the temple valley with traditional lanterns and river reflections.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shuzenji Summer Festival Fireworks",
+            "scope": "nearby-cultural",
+            "detail": "Watch fireworks echo off the surrounding hills during the late-August temple festival."
+          },
+          {
+            "title": "Midnight Open-Air Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak after dark when mountain breezes cool the valley and cicadas quiet down."
+          }
+        ],
+        "insiderTip": "Take the Odoriko Limited Express directly from Tokyo Station to Shuzenji Station (2 hours 10 minutes) to avoid summer coastal highway traffic."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Peak typhoon season brings heavy rain risk and lingering warmth (19 to 26°C, high rain), though autumn harvest flavors begin emerging late in the month.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "As summer heat fades in late September, Otsukimi (harvest moon viewing) reflects off Asaba's pond, and early autumn mushrooms and chestnuts enter the kaiseki menu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Harvest Moon Pond Viewing",
+            "scope": "on-property",
+            "detail": "Admire the autumn full moon reflected beside the Gekkeiden Noh stage with evening sake."
+          },
+          {
+            "title": "Early-Autumn Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Taste the first matsutake mushrooms and autumn Suruga Bay fish prepared with minimalist precision."
+          }
+        ],
+        "insiderTip": "Keep travel plans flexible around typhoon forecasts, as Izu railway lines can pause during severe storms."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Pleasant, cooling days (13 to 21°C, moderate rain) offer ideal walking weather and rich autumn gastronomy before November's peak foliage surge.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Shuzenji's forested hillsides stay verdant through October while kaiseki reaches peak autumn richness with matsutake dobin-mushi, Izu spiny lobster (season opens in autumn), and grilled autumn fish.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Peak Autumn Matsutake & Ise-Ebi Kaiseki",
+            "scope": "on-property",
+            "detail": "Celebrate Izu's autumn harvest with freshly caught spiny lobster and aromatic matsutake broth."
+          },
+          {
+            "title": "Shuzenji Onsen Town Craft Walk",
+            "scope": "nearby-cultural",
+            "detail": "Browse local soba shops, bamboo artisans, and historic Tokko-no-Yu footbath in mild autumn air."
+          }
+        ],
+        "insiderTip": "October is the sweet spot for dining-focused travelers who want prime autumn ingredients without November's peak foliage crowds."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Crisp, dry autumn weather (8 to 16°C, low rain) ignites Shuzenji's famous crimson maple groves and frames the Noh stage in blazing red and gold.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 16,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "art-design"],
+        "seasonalHighlights": "The Shuzenji Nature Park Momiji Autumn Foliage Festival runs from mid-November through early December, illuminating 1,000 crimson maple trees and the riverside Bamboo Path nightly until 11:00 PM.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shuzenji Nature Park Momiji Forest",
+            "scope": "nearby-cultural",
+            "detail": "Walk beneath 1,000 blazing red maples just 10 minutes by taxi from Asaba."
+          },
+          {
+            "title": "Illuminated Bamboo Path Evening Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll the softly lit Katsura River bamboo grove after dinner in crisp autumn air."
+          }
+        ],
+        "insiderTip": "Reserve late-November dates the moment booking opens (6 months ahead), as Shuzenji's foliage peaks later than Kyoto and Tokyo."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Dry, sunny early-winter days (3 to 12°C, low rain) extend Shuzenji's late autumn foliage into the first week, followed by tranquil, crystal-clear onsen weather.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Early December catches the grand finale of Shuzenji's late-turning crimson maples (through December 7). Mid-December brings peaceful winter stillness, yuzu-scented solstice traditions, and rich winter kaiseki.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Late-Foliage Pondside Bathing",
+            "scope": "on-property",
+            "detail": "Soak in Nozomi-no-Yu during the first week of December as crimson leaves drift onto the pond."
+          },
+          {
+            "title": "Winter Solstice Kaiseki",
+            "scope": "on-property",
+            "detail": "Enjoy warming winter broths, Suruga Bay seafood, and freshly cooked clay-pot rice."
+          }
+        ],
+        "insiderTip": "Target December 1–15 for lingering autumn color, low crowds, and significantly easier availability than late November."
+      }
+    }
+  },
+  {
+    "hotelId": 72,
+    "hotelName": "Fufu Kawaguchiko",
+    "city": "Fujikawaguchiko",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 11, 12],
+    "shoulderMonths": [3, 4, 5, 10],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Tucked into a fragrant pine forest on the north shore of Lake Kawaguchi, Fufu Kawaguchiko offers 32 wood-and-stone suites—every one with a direct Mt. Fuji view and private volcanic-stone onsen bath. Because dry winter and late-autumn skies maximize Mt. Fuji visibility, crisp cold-weather stays outperform cloud-prone summer months.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, crystal-clear skies (-6 to 5°C, low rain) deliver the year's highest Mt. Fuji visibility alongside private volcanic-stone onsen soaking and weekend lakeside fireworks.",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 5,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "Snow-draped Mt. Fuji stands razor-sharp above Lake Kawaguchi most mornings. Restaurant Yamanoha serves wood-fired winter kaiseki featuring Koshu beef and warming broths, while Kawaguchiko Winter Fireworks light up weekend skies starting late January.",
+        "oneTimeEvents": [
+          {
+            "title": "2027 Kawaguchiko Winter Fireworks",
+            "startDate": "2027-01-23",
+            "endDate": "2027-02-23",
+            "note": "Weekend 8:00 PM fireworks over Lake Kawaguchi, easily viewed from the north shore."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Private Mt. Fuji View Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak in your suite's lava-stone bath at dawn as pink alpenglow hits snow-capped Mt. Fuji."
+          },
+          {
+            "title": "Winter Morning Canoeing on Lake Kawaguchi",
+            "scope": "concierge-access",
+            "detail": "Glide across mirror-still 7:00 AM waters for inverted Mt. Fuji reflections and lakeside tea."
+          },
+          {
+            "title": "Fufu Kawaguchiko Aroma Water Workshop",
+            "scope": "on-property",
+            "detail": "Distill local forest botanicals into a custom room mist capturing the scent of Lake Kawaguchi."
+          }
+        ],
+        "insiderTip": "Request a 3rd or 4th-floor suite for elevated Mt. Fuji views above the pine treetops, and use snow tires if driving."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "Frigid, dry air (-5 to 6°C, low rain) ensures peak Mt. Fuji clarity, paired with weekend winter fireworks and peaceful, uncrowded luxury.",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 6,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "Kawaguchiko Winter Fireworks continue every Saturday and Sunday, culminating on February 23 (Mt. Fuji Day). After dark, guests gather around Fufu's outdoor bio-ethanol fireplaces with complimentary Yamanashi wines.",
+        "oneTimeEvents": [
+          {
+            "title": "2027 Kawaguchiko Winter Fireworks",
+            "startDate": "2027-01-23",
+            "endDate": "2027-02-23",
+            "note": "Weekend lakeside fireworks culminating on Mt. Fuji Day (February 23)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Yamanoha Wood-Fired Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Dine at the counter or in a private booth on lava-stone-grilled Koshu beef and winter delicacies."
+          },
+          {
+            "title": "Mt. Fuji Day Lakeside Fireworks",
+            "scope": "nearby-cultural",
+            "detail": "Watch the February 23 celebratory fireworks reflect across the icy north shore."
+          }
+        ],
+        "insiderTip": "Book the hotel's complimentary shuttle from Kawaguchiko Station in advance, as local taxis can be scarce during winter evenings."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp mornings and mild afternoons (-1 to 10°C, moderate rain) maintain strong Mt. Fuji visibility while transitioning into early-spring outdoor excursions.",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "Early-morning canoeing shifts to 6:00 AM starts on March 1 as daylight lengthens. Clear March mornings still frame snow-heavy Mt. Fuji before spring haze arrives in the afternoon.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Guided Jukai Forest Stroll & Tea",
+            "scope": "concierge-access",
+            "detail": "Walk through the mossy Aokigahara lava forest followed by lakeside tea time."
+          },
+          {
+            "title": "Morning Bath & Forest Terrace Coffee",
+            "scope": "on-property",
+            "detail": "Enjoy a steaming soak on your private balcony while watching morning light clear the valley."
+          }
+        ],
+        "insiderTip": "Stay at least two nights in March to double your odds of waking up to a completely cloudless Mt. Fuji."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "Mild temperatures (4 to 15°C, moderate rain) bring iconic lakeside cherry blossoms and exclusive sakura canoeing, though peak crowds and spring haze require early starts.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "wildlife-nature"],
+        "seasonalHighlights": "The Fuji-Kawaguchiko Cherry Blossom Festival blooms along the north shore in early-to-mid April, right near the hotel. Fufu's concierge offers special Cherry Blossom Canoeing tours with coffee breaks on uninhabited Unoshima Island.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Sakura & Unoshima Island Canoe Tour",
+            "scope": "concierge-access",
+            "detail": "Paddle past blooming lakeside cherry trees and land on Unoshima Island for coffee (early–mid April)."
+          },
+          {
+            "title": "Chureito Pagoda Dawn Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Arrive by 6:30 AM to capture the iconic five-story pagoda framed by sakura and Mt. Fuji."
+          }
+        ],
+        "insiderTip": "Reserve JR Fuji Excursion train seats 30 days ahead for April weekends to bypass severe expressway bus delays."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Pleasant temperatures (9 to 20°C, moderate rain) and lush forest greenery shine after Golden Week, with Mt. Fuji 5th-station trekking open and shibazakura in bloom.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "The Fuji Shibazakura Festival carpets the Motosu foothills in pink moss phlox through late May, while Fufu's guided Mt. Fuji 5th-station alpine treks showcase fresh greenery and seas of clouds.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Mt. Fuji 5th Station Alpine Trek",
+            "scope": "concierge-access",
+            "detail": "Hike above the clouds with a private guide to spot alpine flora and Southern Alps vistas."
+          },
+          {
+            "title": "Spring Sansai & Lava-Grill Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste freshly foraged mountain vegetables and wood-fired dishes at Restaurant Yamanoha."
+          }
+        ],
+        "insiderTip": "Avoid Golden Week (May 1–6); mid-to-late May weekdays offer calm lakeside roads and lush forest air."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Rainy-season clouds and high humidity (13 to 22°C, high rain) frequently hide Mt. Fuji, making this best for quiet indoor onsen soaking and late-June lavender.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "wildlife-nature"],
+        "seasonalHighlights": "Fragrant purple lavender begins blooming at nearby Oishi Park in late June for the Kawaguchiko Herb Festival. Rainy forest mists enhance the quiet, wood-scented ambiance of Fufu's spa and suites.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spa by Sisley Forest Treatment",
+            "scope": "on-property",
+            "detail": "Retreat indoors during June rainstorms for botanical facials and massages."
+          },
+          {
+            "title": "Oishi Park Lavender Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll the lakeside herb gardens in late June as purple lavender reaches early bloom."
+          }
+        ],
+        "insiderTip": "If Mt. Fuji stays hidden in June clouds, take advantage of the resort's Aroma Water workshop and Kubota Itchiku Art Museum nearby."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Summer humidity and cloud cover (17 to 26°C, high rain) yield the year's lowest Mt. Fuji visibility, though highland temperatures stay cooler than Tokyo.",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "Mt. Fuji's official climbing season opens July 1, and Oishi Park's lavender peaks in early-to-mid July. Yamanashi's celebrated summer peach harvest arrives on Yamanoha's dessert and breakfast menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Sunrise Canoeing Before Clouds Form",
+            "scope": "concierge-access",
+            "detail": "Head onto Lake Kawaguchi at 6:00 AM for the best summer chance of glimpsing Mt. Fuji."
+          },
+          {
+            "title": "Yamanashi Peach & Summer Kaiseki",
+            "scope": "on-property",
+            "detail": "Enjoy chilled summer courses and juicy local peaches at Restaurant Yamanoha."
+          }
+        ],
+        "insiderTip": "Note that Mt. Fuji 5th-station trekking incurs a high-season surcharge from July 1 to September 10."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "Peak domestic summer crowds, afternoon storms, and heavy haze (18 to 27°C, high rain) obscure Mt. Fuji, though lakeside fireworks add festive energy.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "Lake Kawaguchi celebrates summer with the Kawaguchiko Lake Festival (August 5) and Oku-Kawaguchiko Furusato Festival (August 15). Shaded pine groves keep Fufu's grounds refreshingly cooler than Tokyo.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kawaguchiko Lake Festival Fireworks",
+            "scope": "nearby-cultural",
+            "detail": "Watch 10,000 fireworks illuminate the lake on August 5 from the nearby northern shoreline."
+          },
+          {
+            "title": "Evening Balcony Onsen & Wine",
+            "scope": "on-property",
+            "detail": "Unwind in your private bath after dark with chilled Yamanashi Koshu white wine."
+          }
+        ],
+        "insiderTip": "Keep sliding terrace doors closed at night in August to keep summer forest insects out of your suite."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Peak typhoon season and lingering clouds (14 to 23°C, high rain) make visibility unpredictable, though Yamanashi's grape harvest shines at the table.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Yamanashi's prized Shine Muscat and Kyoho grapes peak in September, paired with local wines at Yamanoha. Guided Mt. Fuji 5th-station autumn treks resume after September 10 once summer climbing crowds depart.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yamanashi Harvest Wine & Kaiseki",
+            "scope": "on-property",
+            "detail": "Pair wood-fired autumn dishes with freshly released local wines and Shine Muscat desserts."
+          },
+          {
+            "title": "Sunset Lakeside Canoeing",
+            "scope": "concierge-access",
+            "detail": "Paddle at dusk as golden-hour light reflects off Lake Kawaguchi."
+          }
+        ],
+        "insiderTip": "Monitor typhoon forecasts closely and book refundable transit if traveling in mid-September."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Crisper autumn air (8 to 17°C, moderate rain) sharply improves Mt. Fuji visibility, while Oishi Park's crimson kochia and early maples brighten the lakeshore.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Mt. Fuji typically receives its first snowcap in October, contrasting dramatically with Oishi Park's glowing red kochia bushes. Yamanoha's autumn menu highlights matsutake mushrooms, chestnuts, and Koshu beef.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Foliage Mt. Fuji 5th-Station Trek",
+            "scope": "concierge-access",
+            "detail": "Hike among red-and-gold alpine larch trees with crisp views across the Five Lakes."
+          },
+          {
+            "title": "Fireside Lounge & Autumn Sake",
+            "scope": "on-property",
+            "detail": "Sip local Yamanashi sake by the outdoor fire pits as cool autumn air settles into the pines."
+          }
+        ],
+        "insiderTip": "Target late October to catch the opening days of the Fujikawaguchiko Autumn Leaves Festival (starting October 31) before peak November crowds."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Dry, crisp air (2 to 12°C, low rain) combines the illuminated Maple Corridor right down the road with razor-sharp, snow-capped Mt. Fuji views.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "The Fujikawaguchiko Autumn Leaves Festival (Oct 31–Nov 23) illuminates the iconic Momiji Corridor just minutes from Fufu. Clear, low-humidity mornings offer some of the year's finest Mt. Fuji panoramas from every suite.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Momiji Corridor Dawn & Night Walks",
+            "scope": "nearby-cultural",
+            "detail": "Walk beneath glowing crimson maples minutes from the hotel—at dawn for solitude or evening for illuminations."
+          },
+          {
+            "title": "Private Onsen & Autumn Kaiseki",
+            "scope": "on-property",
+            "detail": "Soak in hot lava-stone spring water overlooking autumn pines before Yamanoha's wood-fired dinner."
+          }
+        ],
+        "insiderTip": "Book 6 months ahead for November stays, and visit the Kubota Itchiku Art Museum (5 minutes away) to see its moss-and-maple garden."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny winter skies (-3 to 7°C, low rain) deliver extraordinary Mt. Fuji clarity and cozy private-onsen luxury with calm crowds until year-end.",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 7,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "Early-to-mid December offers crystalline winter views of snow-covered Mt. Fuji without New Year's traffic. Outdoor fire pits glow nightly in the pine forest, and Yamanoha shifts to hearty winter kaiseki.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Clear-Sky Sunrise Onsen Soak",
+            "scope": "on-property",
+            "detail": "Watch the sun rise over a crystal-clear, snow-clad Mt. Fuji from your steaming balcony bath."
+          },
+          {
+            "title": "Winter Jukai Forest Walk",
+            "scope": "concierge-access",
+            "detail": "Explore the hushed, frost-dusted lava forest with a private naturalist guide."
+          }
+        ],
+        "insiderTip": "Early-to-mid December is the ultimate insider window for guaranteed winter Mt. Fuji clarity at calmer rates."
+      }
+    }
+  },
+  {
+    "hotelId": 74,
+    "hotelName": "Arcana Izu",
+    "city": "Izu",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "A Michelin-Key, 16-suite luxury auberge nestled along the rushing Kano River in Yugashima, Arcana Izu pairs open-air private onsen baths in every suite with theatrical 'Emotional French' cuisine crafted from Izu's forests and bays. Its lush valley setting peaks during spring blossoms and fiery autumn foliage, while humid summer rains create a secluded, misty sanctuary.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny valley air (0 to 9°C, low rain) is ideal for riverside open-air onsen soaking and rich winter French gastronomy with very low crowds.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Arcana's open-kitchen counter restaurant showcases winter Suruga Bay seafood, Izu citrus, and Amagi game meats (gibier) paired with cellar-aged French wines. The Kano River flows briskly beneath steaming private cypress baths.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Open-Kitchen Emotional French Dinner",
+            "scope": "on-property",
+            "detail": "Watch chefs plate intricate winter Izu-French courses live at the sleek riverside counter."
+          },
+          {
+            "title": "Riverside Open-Air Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak in natural Yugashima hot spring water while listening to the Kano River rush past."
+          },
+          {
+            "title": "Joren Falls Winter Walk",
+            "scope": "nearby-cultural",
+            "detail": "Visit the dramatic 25-meter basalt waterfall and nearby spring-fed wasabi terraces 10 minutes away."
+          }
+        ],
+        "insiderTip": "Note that Arcana Izu is adults-oriented and intentionally omits TVs and clocks; bring a good book for slow winter afternoons."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cool, dry days (1 to 10°C, low rain) combine serene riverside bathing with easy access to the Izu Peninsula's early Kawazu cherry blossoms.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Just 35 minutes south, Kawazu's 8,000 early-blooming sakura burst into deep pink from mid-February. Back at Arcana, winter truffles, sweet root vegetables, and local venison anchor the French tasting menu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kawazu Cherry Blossom Day Trip",
+            "scope": "nearby-cultural",
+            "detail": "Drive south over Amagi Pass to see Japan's earliest major cherry blossom festival."
+          },
+          {
+            "title": "Private Suite Spa & Onsen Afternoon",
+            "scope": "on-property",
+            "detail": "Pair a soothing in-suite aromatherapy massage with a long soak overlooking the quiet forest."
+          }
+        ],
+        "insiderTip": "Online reservations open 3 months in advance, while phone/email bookings open 6 months ahead—email early for February Kawazu-sakura weekends."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild temperatures (4 to 14°C, moderate rain) and emerging spring forest greens make March a tranquil, gastronomy-focused sweet spot before April peak.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Spring bamboo shoots, wild herbs, and Suruga Bay sakura shrimp inspire vibrant new French tasting courses. Mild mornings invite unhurried riverfront breakfasts featuring freshly baked pastries and local produce.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spring Izu-French Tasting & Wine Pairing",
+            "scope": "on-property",
+            "detail": "Experience delicate spring herbs, fresh wasabi, and Suruga Bay seafood prepared with French technique."
+          },
+          {
+            "title": "Amagi Old Tunnel & Forest Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk the historic stone tunnel and mossy cedar trails made famous by Yasunari Kawabata's 'The Izu Dancer'."
+          }
+        ],
+        "insiderTip": "Request a River View Suite for the most immersive sightlines and soothing sound of the Kano River from your open-air bath."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Comfortable spring weather (8 to 18°C, moderate rain) brings blooming mountain cherry trees along the Kano River and vibrant seasonal French cuisine.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "Wild mountain cherry blossoms dot the Yugashima valley and nearby Shuzenji in early-to-mid April. Arcana's riverside dining room opens wide to the fresh spring breeze.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Riverside Breakfast Picnic & Pastries",
+            "scope": "on-property",
+            "detail": "Start the morning with Arcana's signature multi-course French breakfast overlooking blooming forest slopes."
+          },
+          {
+            "title": "Shuzenji Sakura & Bamboo Path Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Take a 20-minute drive north to stroll Shuzenji's cherry-lined Katsura River."
+          }
+        ],
+        "insiderTip": "Take the Shinkansen to Mishima, transfer to the Izu-Hakone Railway to Shuzenji, and take a 20-minute taxi to Arcana."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Brilliant emerald greenery and mild temperatures (13 to 22°C, moderate rain) create a lush forest sanctuary once Golden Week traffic clears.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "wellness-retreat"],
+        "seasonalHighlights": "The Amagi mountains glow with fresh May greenery (shinryoku), and the Kano River runs crystal-clear for early sweetfish season. Outdoor deck lounging and open-air bathing feel effortless.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Verdant Forest Deck Bathing",
+            "scope": "on-property",
+            "detail": "Soak surrounded by a wall of vibrant May greenery and birdsong along the river."
+          },
+          {
+            "title": "Izu Wasabi Terrace Visit",
+            "scope": "nearby-cultural",
+            "detail": "Explore Yugashima's spring-fed stone wasabi terraces at the peak of spring foliage."
+          }
+        ],
+        "insiderTip": "Avoid Golden Week (May 1–6); mid-May weekdays offer maximum privacy and easy dining reservations."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy rainy-season downpours (16 to 24°C, high rain) dampen outdoor excursions, though Yugashima's famous Genji firefly festival illuminates June nights.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "festivals"],
+        "seasonalHighlights": "Yugashima's Deai-bashi bridge—minutes from Arcana—hosts the Amagi Firefly Festival in early-to-mid June, when thousands of Genji fireflies dance over the Kano River.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Amagi Firefly Viewing at Deai-bashi",
+            "scope": "nearby-cultural",
+            "detail": "Walk to the nearby river confluence after dinner to witness glowing June fireflies."
+          },
+          {
+            "title": "Misty Rain-Forest Onsen Retreat",
+            "scope": "on-property",
+            "detail": "Relax under the covered bath deck watching rain-drenched foliage and rising river mist."
+          }
+        ],
+        "insiderTip": "Bring waterproof shoes if planning to walk to the firefly viewing areas along the damp riverside trails."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "High humidity and lingering summer rains (20 to 28°C, high rain) make midday exploring muggy, though the shaded river valley stays noticeably cooler than Tokyo.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Summer French menus highlight sweet Kano River ayu (sweetfish), chilled local vegetable consommés, and bright Izu seafood paired with crisp white wines.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Ayu & Suruga Bay French Dinner",
+            "scope": "on-property",
+            "detail": "Savor refreshing summer French courses crafted from river sweetfish and local produce."
+          },
+          {
+            "title": "Shaded Waterfall Cooling Walk",
+            "scope": "nearby-cultural",
+            "detail": "Feel the cool mist of Joren Falls on a warm July morning."
+          }
+        ],
+        "insiderTip": "Keep terrace screens closed at dusk to prevent summer river insects from gathering near suite lights."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Peak summer heat (21 to 29°C, high rain), Obon holiday traffic, and typhoon risk limit daytime comfort, making this strictly an indoor-outdoor forest hideaway.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "Lush forest canopy and rushing river waters provide natural cooling in Yugashima. Evenings bring starry skies and leisurely multi-course French dinners.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Starlit Riverside Onsen Soak",
+            "scope": "on-property",
+            "detail": "Unwind in your private bath after sunset as cool mountain air descends the valley."
+          },
+          {
+            "title": "Sommelier Champagne & Summer Tasting",
+            "scope": "on-property",
+            "detail": "Pair vibrant summer Izu ingredients with chilled Champagne at the open kitchen counter."
+          }
+        ],
+        "insiderTip": "Because Arcana Izu has only 16 suites, book August Obon dates 6 months ahead via email."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Peak typhoon season brings heavy rain risk (18 to 25°C, high rain), though quieter occupancy and early autumn mushrooms reward flexible gastronomy travelers.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "As temperatures cool in late September, Arcana's kitchen transitions to early autumn mushrooms, figs, and richer sauces alongside Izu's reopening spiny lobster season.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn French Degustation",
+            "scope": "on-property",
+            "detail": "Enjoy the shift to autumn forest mushrooms and freshly caught Izu spiny lobster."
+          },
+          {
+            "title": "Slow-Paced Spa & Reading Stay",
+            "scope": "on-property",
+            "detail": "Disconnect completely in your TV-free riverside suite during quiet September weekdays."
+          }
+        ],
+        "insiderTip": "Check Izu weather advisories 3 days ahead, as heavy typhoon rains can temporarily swell the Kano River."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, comfortable autumn air (12 to 20°C, moderate rain) delivers peak autumn gastronomy and ideal open-air bathing before November's foliage rush.",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "October brings peak autumn ingredients—Izu spiny lobster, wild mushrooms, chestnuts, and Amagi game—into Arcana's open kitchen. Cool evenings make steaming riverside baths irresistible.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Harvest Counter Dinner",
+            "scope": "on-property",
+            "detail": "Watch chefs prepare peak-season Izu spiny lobster and autumn mushrooms with Burgundy pairings."
+          },
+          {
+            "title": "Amagi Forest Hiking",
+            "scope": "nearby-cultural",
+            "detail": "Explore crisp cedar trails around the historic Amagi Pass in mild autumn weather."
+          }
+        ],
+        "insiderTip": "October offers the best balance of prime autumn cuisine, crisp onsen weather, and uncrowded Izu roads."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Fiery red and gold maples and dry, cool days (7 to 16°C, low rain) transform the Kano River valley into a breathtaking autumn canvas.",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Crimson maples blaze along the Kano River and at nearby Shuzenji Nature Park (mid-November to early December). Arcana's glass-walled dining room and open-air baths frame vivid autumn colors.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Foliage Riverside Soak",
+            "scope": "on-property",
+            "detail": "Soak in hot spring water while red and gold maple leaves drift down the Kano River."
+          },
+          {
+            "title": "Shuzenji Momiji Forest Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Drive 20 minutes north to walk among 1,000 blazing crimson maples."
+          }
+        ],
+        "insiderTip": "Book 6 months ahead by email for mid-to-late November, and stay midweek to avoid weekend traffic on Route 414."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Dry, sunny early-winter days (2 to 11°C, low rain) catch late-lingering maples in the first week and offer festive French dining in a hushed forest setting.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "autumn-foliage"],
+        "seasonalHighlights": "Early December retains late autumn foliage along the sheltered riverbanks before settling into crisp winter stillness. Festive December menus spotlight winter seafood, truffles, and celebratory wines.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Festive Winter French Degustation",
+            "scope": "on-property",
+            "detail": "Celebrate the season with winter Suruga Bay seafood, truffles, and curated French vintages."
+          },
+          {
+            "title": "Crisp Morning Onsen & Breakfast",
+            "scope": "on-property",
+            "detail": "Warm up in your steaming open-air bath before a leisurely riverside French breakfast."
+          }
+        ],
+        "insiderTip": "Early-to-mid December is a serene, high-value window before holiday rates surge in the final week of the year."
+      }
+    }
+  }
+]

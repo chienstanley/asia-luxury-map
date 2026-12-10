@@ -1,0 +1,1118 @@
+[
+  {
+    "hotelId": 239,
+    "hotelName": "OSTERIA SINCERITA",
+    "city": "山形",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 6, 9, 12],
+    "avoidMonths": [3, 7, 8],
+    "annualOverview": "作為赤湯溫泉名宿「山形座 瀧波」的極致隱密別館，OSTERIA SINCERITA 僅設三間 135 至 150 平方公尺的寬敞套房（Grano、Monte、Alba），將擁有 930 年歷史的源泉掛流天然溫泉，與以置賜盆地風土打造的義式饗宴完美融合。其豐饒盆地節奏於四月烏帽子山賞櫻、六月山形櫻桃採收與十月紅葉及葡萄釀造季步入巔峰，而大雪紛飛的隆冬則以米澤雪燈籠祭與蒸氣溫泉最為迷人。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "大雪紛飛的零下置賜冬日（-5至2°C，降雪豐沛）帶來夢幻的赤湯雪見溫泉、藏王樹冰一日遊與暖心冬日義式美饌。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "深厚冬雪覆蓋置賜盆地，向北 50 分鐘車程的藏王溫泉點亮著名的「藏王樹冰（Juhyo）」（2026年12月26日至2027年2月23日）；館內廚房則以米澤和牛、冬季根莖時蔬與山形在地葡萄酒譜寫暖胃義式套餐。",
+        "oneTimeEvents": [
+          {
+            "title": "藏王樹冰祭（Zao Juhyo Festival）",
+            "startDate": "2026-12-26",
+            "endDate": "2027-02-23",
+            "note": "於向北 50 分鐘車程的藏王連峰夜間點亮壯觀的霧冰樹冰奇景。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "置賜風土冬日義式品鑑晚宴",
+            "scope": "on-property",
+            "detail": "細品以米澤牛、冬季鮮蔬與南陽在地佳釀演繹的季節義式套餐。"
+          },
+          {
+            "title": "套房專屬赤湯源泉雪見露天風呂",
+            "scope": "on-property",
+            "detail": "沉浸於純淨源泉掛流的赤湯天然溫泉，靜賞細雪飄落靜謐中庭。"
+          },
+          {
+            "title": "藏王纜車樹冰點燈專程之旅",
+            "scope": "nearby-cultural",
+            "detail": "搭乘藏王纜車登高，於暮色後親睹點燈照耀的巨型霧冰針葉林。"
+          }
+        ],
+        "insiderTip": "冬季建議自東京站搭乘山形新幹線直達赤湯站（約 2 小時 20 分鐘），免去雪中行駛東北山道的風險。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "深厚高山積雪（-5至3°C，降雪豐沛）適逢米澤浪漫的「上杉雪燈籠祭」（2027年2月13日至14日）與藏王樹冰最盛期。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 3,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "festivals", "onsen-season"],
+        "seasonalHighlights": "向南 25 分鐘車程的米澤市於 2027 年 2 月 13 至 14 日在上杉神社點亮 300 座高聳雪燈籠與 1,000 座雪洞燭火，藏王樹冰亦達全年最大規模。",
+        "oneTimeEvents": [
+          {
+            "title": "上杉雪燈籠祭（Uesugi Snow Lantern Festival）",
+            "startDate": "2027-02-13",
+            "endDate": "2027-02-14",
+            "note": "於車程 25 分鐘的米澤上杉神社點亮 300 座雪燈籠與 1,000 盞雪燭。"
+          },
+          {
+            "title": "藏王樹冰祭（Zao Juhyo Festival）",
+            "startDate": "2026-12-26",
+            "endDate": "2027-02-23",
+            "note": "向北 50 分鐘車程的藏王連峰樹冰最盛期與夜間點燈。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "米澤上杉雪燈籠祭冬夜巡禮",
+            "scope": "nearby-cultural",
+            "detail": "於 2 月 13 至 14 日漫步在上杉神社數百座手作雕鑿的搖曳雪燈籠之間。"
+          },
+          {
+            "title": "三間套房極致私密靜養假期",
+            "scope": "on-property",
+            "detail": "於 150 平方公尺寬敞的 Monte 或 Alba 套房中，享受從容早餐與天然礦物泡湯。"
+          }
+        ],
+        "insiderTip": "全館僅設三間套房（Grano、Monte、Alba），2027 年 2 月 13 至 14 日上杉雪燈籠祭週末極易售罄，請務必提早預訂。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "融雪與泥濘的換季步道（-2至8°C，降雨適中）使三月成為最靜謐的淡季，最適合純粹的美食與溫泉靜養。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "南陽葡萄園與稻田積雪漸融，初春野生蜂斗菜芽（蕗之薹）等山菜亦陸續點綴館內義式品鑑套餐。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "靜謐溫泉與置賜美酒佐餐假期",
+            "scope": "on-property",
+            "detail": "於山形最寧靜的月份，獨享三間套房的極致隱私與精品在地葡萄酒。"
+          },
+          {
+            "title": "赤湯百年酒莊品飲漫步",
+            "scope": "nearby-cultural",
+            "detail": "走訪距旅宿僅數分鐘路程的南陽歷史酒莊（包含著名的酒井酒莊）。"
+          }
+        ],
+        "insiderTip": "三月是全年最容易於臨近日期訂到這三間 135 至 150 平方公尺頂級套房的週末時段。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清朗晴朗的春日（4至16°C，降雨適中）點燃鄰近烏帽子山公園 1,000 株百年古櫻——日本賞櫻名所百選之一。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "四月中下旬，車程僅 5 分鐘的烏帽子山公園綻放 1,000 株江戶彼岸櫻、垂枝櫻與染井吉野櫻，館內亦推出春季野生山菜義式菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "烏帽子山公園千株古櫻賞花散步",
+            "scope": "nearby-cultural",
+            "detail": "漫步於俯瞰整座置賜盆地的百年江戶彼岸櫻與垂枝櫻花海之下。"
+          },
+          {
+            "title": "春季野生山菜義式品鑑晚宴",
+            "scope": "on-property",
+            "detail": "品嚐鮮採山形山菜，佐以清爽在地白酒感受東北春日甦醒。"
+          }
+        ],
+        "insiderTip": "山形櫻花花期比東京晚約兩週，提供絕佳的二度賞櫻機會，四月中下旬住宿請務必提前 4 至 6 個月預訂。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和陽光明媚的盆地氣候（10至22°C，降雨適中）在黃金週過後，展現水鏡稻田與滿山新綠。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "注滿春水的稻田在五月暖陽下如鏡面般倒映藏王與吾妻群峰，春季香草與清流溪魚亦成為晚宴餐桌主角。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "置賜葡萄園與田園鄉村兜風",
+            "scope": "nearby-cultural",
+            "detail": "於舒爽 20°C 空氣中，探索南陽陽光山坡葡萄園與歷史武家小鎮。"
+          },
+          {
+            "title": "露天風呂與美酒佐餐之夜",
+            "scope": "on-property",
+            "detail": "浸泡於礦物溫泉徹底舒展後，悠閒享用置賜風土義式晚宴。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日整座置賜盆地皆洋溢極致寧靜。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "暖濕且偶有梅雨陣雨（15至25°C，降雨偏高），卻因日本第一的山形「佐藤錦」櫻桃盛產季而格外迷人。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "onsen-season"],
+        "seasonalHighlights": "六月是宛如紅寶石般的山形「佐藤錦」櫻桃產季巔峰（佔全日本產量七成），不僅入菜季節甜點，亦可就近造訪果園現採品嚐。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "佐藤錦櫻桃果園現採品鑑",
+            "scope": "nearby-cultural",
+            "detail": "六月中下旬造訪鄰近置賜果園，直接從枝頭摘下晶瑩鮮甜的紅寶石佐藤錦櫻桃。"
+          },
+          {
+            "title": "雨日私人溫泉與山形義式美饌",
+            "scope": "on-property",
+            "detail": "趁六月陣雨空檔，享受從容泡湯與山形在地季節料理。"
+          }
+        ],
+        "insiderTip": "鎖定 6 月 15 日至 28 日前往，正值佐藤錦櫻桃甜度最極致的黃金旬期。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "炎熱潮濕的內陸盆地午後（19至29°C，降雨偏高）使日間觀光略顯悶熱，但林蔭葡萄園與沁涼夏季義式料理仍具魅力。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "七月正值置賜夏季番茄、甜玉米與鮮蔬盛產，激發出明亮清爽的冷義大利麵與海鮮料理，佐以冰鎮白酒格外消暑。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "盛夏置賜豐收義式晚宴",
+            "scope": "on-property",
+            "detail": "入夜後以鮮甜夏季傳統蔬菜與冰鎮山形葡萄酒消暑解熱。"
+          },
+          {
+            "title": "熊野大社晨間古杉參拜",
+            "scope": "nearby-cultural",
+            "detail": "趁正午盆地暑氣攀升前，走訪南陽擁有 1,200 年歷史的森林古社。"
+          }
+        ],
+        "insiderTip": "七月任何戶外行程皆請安排於上午 9:30 前，避開置賜盆地正午酷熱。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "酷暑盆地高溫（20至31°C，降雨偏高）與盂蘭盆節人潮降低日間舒適度，但八月初熱鬧的山形花笠祭為盛夏增添亮點。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "向北 45 分鐘車程的山形市於 8 月 5 至 7 日盛大舉辦東北四大夏祭之一「山形花笠祭」，萬名舞者揮舞紅花笠遊行，山形甜桃亦正值盛產。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "山形花笠祭夏夜遊行之旅",
+            "scope": "nearby-cultural",
+            "detail": "於 8 月 5 至 7 日北上親身感受東北四大祭典之一的熱血鼓聲與舞陣。"
+          },
+          {
+            "title": "深夜套房赤湯溫泉靜泡",
+            "scope": "on-property",
+            "detail": "待入夜涼風降臨盆地後，於寬敞套房的私人湯池徹底放鬆。"
+          }
+        ],
+        "insiderTip": "8 月 5 至 7 日與盂蘭盆節檔期請提前數月預訂，並搭乘山形新幹線以避開夏季公路塞車。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "轉涼舒適的氣溫（15至25°C，降雨適中）迎來南陽著名的葡萄採收季與山形芋煮鍋時節，惟偶有颱風風險。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "赤湯山坡葡萄園掛滿成熟的德拉瓦、麝香葡萄與釀酒葡萄，山形深受喜愛的秋季「芋煮（芋頭牛肉鍋）」季節亦同步展開。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "赤湯葡萄採收與酒莊品飲巡禮",
+            "scope": "nearby-cultural",
+            "detail": "造訪數分鐘路程外的歷史家族酒莊，品嚐新鮮壓榨葡萄汁與精品年份佳釀。"
+          },
+          {
+            "title": "初秋義式品鑑晚宴",
+            "scope": "on-property",
+            "detail": "品嚐山形野生菇蕈、無花果與醇厚紅酒交織的初秋轉換。"
+          }
+        ],
+        "insiderTip": "九月安排山形新幹線銜接時，請密切留意初秋颱風預報。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的晴朗秋日（9至19°C，降雨偏低）展現藏王與山寺的巔峰紅葉，並迎來新米「艷姬（Tsuyahime）」與野生菇蕈豐收。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "金黃稻田與藏王、懸崖古剎山寺的火紅楓葉交相輝映，OSTERIA SINCERITA 則以深秋野菇、米澤牛與新釀葡萄酒歡慶豐收。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "深秋野菇與米澤牛義式品鑑晚宴",
+            "scope": "on-property",
+            "detail": "細品展現置賜盆地全年最豐饒秋收的頂級義式料理。"
+          },
+          {
+            "title": "山寺懸崖古剎秋日登高賞楓",
+            "scope": "nearby-cultural",
+            "detail": "攀登千級石階，在紅金交織的楓海環抱下俯瞰壯闊山谷。"
+          }
+        ],
+        "insiderTip": "深秋是置賜盆地最迷人的美食與賞楓季節，十月住宿請務必提前 4 至 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽乾爽的晚秋（3至13°C，降雨偏低）於十一月初捕捉南陽與米澤的巔峰紅葉，搭配蒸氣露天風呂格外舒心。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月上旬至中旬烏帽子山公園與米澤古寺染上火紅楓色，微寒清冽的空氣讓赤湯源泉泡湯倍感療癒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晚秋溫泉與山形新酒品飲之夜",
+            "scope": "on-property",
+            "detail": "先於私人湯池徹底暖身，再品嚐剛裝瓶上市的山形秋季新釀葡萄酒。"
+          },
+          {
+            "title": "南陽菊花祭百年人偶特展",
+            "scope": "nearby-cultural",
+            "detail": "十一月初造訪南陽市中心，欣賞全日本歷史最悠久的菊花人偶展。"
+          }
+        ],
+        "insiderTip": "十一月中旬住房清幽且山景澄澈，是大雪降臨前的靜謐黃金窗口。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "寒峭飄雪的初冬（-2至6°C，降雪豐沛）帶來溫馨節慶義式晚宴、蒸氣私人湯屋與十二月下旬開幕的藏王樹冰。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "初冬大雪將赤湯溫泉化為寂靜銀白世界，藏王連峰的樹冰祭亦於 2026 年 12 月 26 日盛大揭幕。",
+        "oneTimeEvents": [
+          {
+            "title": "藏王樹冰祭（Zao Juhyo Festival）",
+            "startDate": "2026-12-26",
+            "endDate": "2027-02-23",
+            "note": "十二月下旬於向北 50 分鐘車程的藏王連峰展開夜間點燈霧冰奇景。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "節慶冬日義式品鑑晚宴",
+            "scope": "on-property",
+            "detail": "於三間套房的極致隱私中，以米澤牛、冬季海鮮與年份佳釀歡度十二月。"
+          },
+          {
+            "title": "雪夜赤湯源泉私人風呂泡湯",
+            "scope": "on-property",
+            "detail": "在初冬細雪輕落中，沉浸於純淨礦物溫泉徹底放鬆。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬雪景靜謐且房價平緩，能避開跨年週的搶房潮。"
+      }
+    }
+  },
+  {
+    "hotelId": 240,
+    "hotelName": "山形座 瀧波 (Yamagata-za Takinami)",
+    "city": "山形",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 6, 9, 12],
+    "avoidMonths": [3, 7, 8],
+    "annualOverview": "坐落於開湯 930 年的赤湯溫泉、由 350 年歷史移築古木造莊園改建而成的 19 間客房傳奇溫泉旅館，山形座 瀧波在每間 KURA、SAKURA 與 YAMAGATA 客房皆配備源泉掛流私人露天風呂，並結合主餐廳 ukitomam 的有機置賜風土料理與北歐日本混搭風格酒廊。其四季節奏於四月櫻花、六月佐藤錦櫻桃與十月紅葉步入巔峰，而大雪隆冬更讓富含湯花的溫泉倍添魅力。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "大雪紛飛的零下冬日（-5至2°C，降雪豐沛）帶來富含湯花的赤湯雪見溫泉與百年木造酒廊的溫馨微醺之夜。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "未經稀釋、漂浮著天然硫磺「湯花」的純粹赤湯源泉 24 小時注入全館 19 間私人露天風呂與大浴場；ukitomam 冬季懷石則以有機置賜根莖時蔬、米澤牛與珍稀山形地酒暖胃。",
+        "oneTimeEvents": [
+          {
+            "title": "藏王樹冰祭（Zao Juhyo Festival）",
+            "startDate": "2026-12-26",
+            "endDate": "2027-02-23",
+            "note": "於向北 50 分鐘車程的藏王連峰點亮壯觀霧冰樹冰奇景。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "ukitomam 有機置賜風土懷石晚宴",
+            "scope": "on-property",
+            "detail": "細品無農藥栽培的山形傳統蔬菜、晶瑩在地米飯與精選山形地酒。"
+          },
+          {
+            "title": "百年木造酒廊夜間自助酒吧時光",
+            "scope": "on-property",
+            "detail": "於北歐名家家具與 350 年古樑交織的空間裡，自由品飲山形清酒與葡萄酒。"
+          },
+          {
+            "title": "藏王樹冰冬日纜車專程之旅",
+            "scope": "nearby-cultural",
+            "detail": "向北 50 分鐘搭乘藏王纜車，俯瞰夜間點燈的壯觀霧冰樹林。"
+          }
+        ],
+        "insiderTip": "自東京搭乘山形新幹線至赤湯站（約 2 小時 20 分鐘），再預約搭乘瀧波每日兩班接駁車或 5 分鐘計程車即可抵達。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "深厚高山積雪（-5至3°C，降雪豐沛）完美結合米澤浪漫的「上杉雪燈籠祭」（2027年2月13日至14日）與蒸氣私人露天風呂。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 3,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "festivals", "onsen-season"],
+        "seasonalHighlights": "鄰近米澤於 2027 年 2 月 13 至 14 日在上杉神社點亮 300 座高聳雪燈籠，而瀧波由古藏修復而成的 KURA 套房則提供溫潤雋永的冬日庇護。",
+        "oneTimeEvents": [
+          {
+            "title": "上杉雪燈籠祭（Uesugi Snow Lantern Festival）",
+            "startDate": "2027-02-13",
+            "endDate": "2027-02-14",
+            "note": "於向南 25 分鐘車程的米澤上杉神社點亮 300 座雪燈籠與 1,000 盞雪燭。"
+          },
+          {
+            "title": "藏王樹冰祭（Zao Juhyo Festival）",
+            "startDate": "2026-12-26",
+            "endDate": "2027-02-23",
+            "note": "向北 50 分鐘車程的藏王連峰樹冰最盛期。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "米澤上杉雪燈籠祭冬夜巡禮",
+            "scope": "nearby-cultural",
+            "detail": "於 2 月 13 至 14 日漫步米澤數百座手作雕鑿的發光雪燈籠之間。"
+          },
+          {
+            "title": "KURA 古藏套房私人露天溫泉泡湯",
+            "scope": "on-property",
+            "detail": "於手斧雕琢的百年巨樑下休憩，沉浸於源泉掛流的溫潤硫磺泉。"
+          }
+        ],
+        "insiderTip": "推薦預訂「KURA01」或「KURA02」古藏套房，體驗移築歷史土藏建築與極致冬日隱私。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "融雪換季期（-2至8°C，降雨適中）使周遭稻田略顯蕭瑟，最適合純粹的館內溫泉與山形地酒沉浸假期。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "隨著赤湯山坡葡萄園積雪漸退，初春野生山菜亦開始點綴 ukitomam 的季節餐桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "19 間客房靜謐溫泉與地酒靜養",
+            "scope": "on-property",
+            "detail": "在極致清幽中享用寬敞大浴場（開放時間 15:00 至翌日 10:00）與天童木工打造的溫潤酒廊。"
+          },
+          {
+            "title": "赤湯在地百年酒莊巡禮",
+            "scope": "nearby-cultural",
+            "detail": "造訪鄰近歷史酒窖，品鑑南陽精品在地葡萄酒。"
+          }
+        ],
+        "insiderTip": "三月是全年最容易預訂配備經典天童木工家具的「YAMAGATA」房型的清幽月份。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清朗晴朗的春日（4至16°C，降雨適中）點燃六間 SAKURA 客房窗外的自家庭園櫻花，並可順遊烏帽子山公園千株古櫻。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "四月中下旬是山形座 瀧波最具代表性的視覺巔峰：由舊木造小學改建而成的六間「SAKURA」客房正對盛開的庭園櫻花樹，距烏帽子山公園千株古櫻亦僅 10 分鐘步程。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "SAKURA 客房花見私人露天風呂",
+            "scope": "on-property",
+            "detail": "浸泡於專屬露天溫泉中，抬頭即見如雲似霞的庭園櫻花樹冠。"
+          },
+          {
+            "title": "烏帽子山公園千株古櫻漫步",
+            "scope": "nearby-cultural",
+            "detail": "步行 10 分鐘抵達日本賞櫻名所百選，俯瞰整座置賜盆地春景。"
+          }
+        ],
+        "insiderTip": "四月中下旬務必提前 6 個月搶訂「SAKURA」房型，親身體驗於私人露天溫泉直接賞櫻的絕美享受。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和陽光明媚的盆地氣候（10至22°C，降雨適中）在黃金週過後展現翠綠稻田、ukitomam 春季山菜與愜意露天泡湯。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "五月新綠環抱歷史木造屋簷，ukitomam 則以鮮嫩春季野生山菜與鮮採置賜香草展現極致旬味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "ukitomam 春季山菜與山形地酒晚宴",
+            "scope": "on-property",
+            "detail": "以珍稀小批次山形清酒，細膩襯托鮮採野生山菜的清香微苦。"
+          },
+          {
+            "title": "置賜田園與熊野大社單車騎行",
+            "scope": "nearby-cultural",
+            "detail": "於舒爽 20°C 暖陽下騎行經過水鏡稻田與千年古社熊野大社。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日旅館氛圍格外從容靜謐。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "暖濕且偶有梅雨陣雨（15至25°C，降雨偏高），卻因山形引以為傲的「佐藤錦」櫻桃盛產季而充滿甜蜜驚喜。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "onsen-season"],
+        "seasonalHighlights": "六月中下旬鄰近果園的紅寶石佐藤錦櫻桃步入盛產，雨潤的庭園綠意更讓私人露天風呂泡湯倍添詩意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "置賜果園佐藤錦櫻桃採果體驗",
+            "scope": "nearby-cultural",
+            "detail": "於數分鐘路程外的在地果園，現採品嚐日本最頂級的香甜櫻桃。"
+          },
+          {
+            "title": "雨日木造酒廊與大浴場靜養",
+            "scope": "on-property",
+            "detail": "於溫潤木質酒廊靜聽雨聲，享用免費午後茶點並悠閒泡湯。"
+          }
+        ],
+        "insiderTip": "請留意山形座 瀧波主要接待 10 歲以上貴賓，若攜帶幼童同行請務必事先直接聯繫旅館洽詢。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "炎熱潮濕的內陸盆地午後（19至29°C，降雨偏高）使日間出遊略顯悶熱，最適合陰涼木造酒廊與夏季有機蔬菜料理。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "置賜農園的夏季有機傳統蔬菜於 ukitomam 邁入美味巔峰，佐以冰鎮山形夏酒格外沁涼。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冰鎮山形夏酒與置賜有機晚宴",
+            "scope": "on-property",
+            "detail": "入夜後以鮮甜夏季蔬菜、溪流鮮魚與冰鎮清酒消暑解熱。"
+          },
+          {
+            "title": "晨曦赤湯私人露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "趁正午盆地暑氣來臨前，於清晨獨享套房專屬露天溫泉。"
+          }
+        ],
+        "insiderTip": "夏季黃昏後請關閉障子與紗門，避免鄉間昆蟲飛入室內。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "酷暑盆地高溫（20至31°C，降雨偏高）與盂蘭盆節人潮降低日間舒適度，但八月初山形花笠祭為盛夏增添熱鬧魅力。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "山形市於 8 月 5 至 7 日盛大舉辦花笠祭，香甜在地水蜜桃與西瓜亦成為 ukitomam 夏季甜點主角。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "山形花笠祭夏夜遊行之旅",
+            "scope": "nearby-cultural",
+            "detail": "8 月 5 至 7 日向北 45 分鐘車程，觀賞萬名舞者手持紅花笠的盛大遊行。"
+          },
+          {
+            "title": "深夜星空私人露天風呂",
+            "scope": "on-property",
+            "detail": "待入夜盆地氣溫降涼後，於星光下享受清幽泡湯。"
+          }
+        ],
+        "insiderTip": "8 月 5 至 7 日與盂蘭盆節請提前數月預訂，並搭乘山形新幹線以避開高速公路塞車。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "轉涼舒適的氣溫（15至25°C，降雨適中）迎來赤湯葡萄採收季與山形芋煮鍋時節，惟偶有颱風風險。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "赤湯周遭山坡葡萄園果實纍纍，ukitomam 亦端出初秋野菇與傳統山形「芋煮」暖心湯品。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "赤湯葡萄園與酒莊秋收漫步",
+            "scope": "nearby-cultural",
+            "detail": "於九月採收高峰漫步鄰近葡萄園與歷史家族酒莊。"
+          },
+          {
+            "title": "ukitomam 初秋豐收懷石晚宴",
+            "scope": "on-property",
+            "detail": "品嚐鮮採置賜秋蔬與濃郁暖胃的秋季高湯料理。"
+          }
+        ],
+        "insiderTip": "出發前請留意颱風預報，強風豪雨期間新幹線班次可能彈性調整。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的晴朗秋日（9至19°C，降雨偏低）展現藏王與山寺的巔峰紅葉，並於 ukitomam 歡慶新米「艷姬」與野生菇蕈豐收。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "剛收成炊煮至晶瑩剔透的山形新米「艷姬（Tsuyahime）」領銜 ukitomam 秋季菜單，搭配野生菇蕈與米澤牛，佐以滿山火紅楓葉令人陶醉。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "ukitomam 新米「艷姬」與深秋饗宴",
+            "scope": "on-property",
+            "detail": "細品新收山形名米、野生秋蕈與陳年在地清酒的極致絕配。"
+          },
+          {
+            "title": "山寺懸崖古剎秋日登高賞楓",
+            "scope": "nearby-cultural",
+            "detail": "攀登千級石階，在紅金交織的楓海環抱下俯瞰壯闊山谷。"
+          }
+        ],
+        "insiderTip": "十月是山形最頂級的美食與賞楓季節，請務必提前 4 至 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽乾爽的晚秋（3至13°C，降雨偏低）於十一月初捕捉赤湯與米澤的火紅楓葉，搭配蒸氣私人露天風呂格外療癒。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月上旬至中旬烏帽子山公園與南陽庭園染上火紅楓色，清冽秋夜更讓富含硫磺湯花的溫泉倍感舒心。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "清冽秋夜私人露天風呂與大浴場巡禮",
+            "scope": "on-property",
+            "detail": "在清澈的十一月星空下，悠然交替體驗客房露台湯池與寬敞大浴場。"
+          },
+          {
+            "title": "南陽菊花祭百年人偶特展",
+            "scope": "nearby-cultural",
+            "detail": "十一月初造訪南陽市中心，欣賞全日本最古老的菊花人偶展。"
+          }
+        ],
+        "insiderTip": "十一月中旬住房清幽且山景澄澈，是大雪來臨前的靜謐好時機。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "寒峭飄雪的初冬（-2至6°C，降雪豐沛）帶來夢幻雪見溫泉、冬至柚子湯傳統與十二月下旬開幕的藏王樹冰。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十二月新雪輕覆 350 年古木屋簷，ukitomam 換上暖心冬季懷石，藏王樹冰祭亦於 2026 年 12 月 26 日盛大開幕。",
+        "oneTimeEvents": [
+          {
+            "title": "藏王樹冰祭（Zao Juhyo Festival）",
+            "startDate": "2026-12-26",
+            "endDate": "2027-02-23",
+            "note": "十二月下旬於藏王連峰展開夜間點燈霧冰奇景。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "雪夜赤湯源泉露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於初冬無聲飄雪中，浸泡在富含湯花的純淨溫泉徹底放鬆。"
+          },
+          {
+            "title": "ukitomam 歲末地酒與懷石晚宴",
+            "scope": "on-property",
+            "detail": "以有機置賜冬日佳餚與珍稀山形名酒歡慶歲末。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬雪韻靜謐且房價平緩，能避開跨年週的搶房高峰。"
+      }
+    }
+  },
+  {
+    "hotelId": 241,
+    "hotelName": "鬼怒川溪翠 (Kinugawa Keisui)",
+    "city": "鬼怒川溫泉",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 3, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "隸屬東急 Harvest Club VIALA 系列（同時開放會員與一般旅客預訂）、雄踞於翡翠色鬼怒川溪谷之上的 48 間客房摩登溫泉聖殿，鬼怒川溪翠全館每間客房（57 平方公尺起）皆配備私人露天風呂，並以餐廳「炅（Kei）」的薪火與發酵料理（含 HINOHO 主廚板前）聞名。其森林峽谷節奏於春日櫻花與十一月火紅楓海步入巔峰。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽晴朗的峽谷冬日（-4至6°C，降雨偏低）帶來蒸氣溪谷私人露天風呂與餐廳「炅」薪火冬日美饌，年後人潮亦格外清幽。",
+        "weather": {
+          "tempMinC": -4,
+          "tempMaxC": 6,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "熱氣自俯瞰寂靜冬日溪谷的鹼性露天風呂嬝嬝升起；餐廳「炅（Kei）」的 HINOHO 主廚板前則以柴火與備長炭直烤櫪木及東北冬季食材，溫暖每個寒夜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「炅（Kei）」HINOHO 主廚板前薪火晚宴",
+            "scope": "on-property",
+            "detail": "近距離欣賞主廚以火焰與發酵工藝演繹櫪木及東北冬日豐收，佐以精選餐酒。"
+          },
+          {
+            "title": "溪谷全景陽台私人露天風呂",
+            "scope": "on-property",
+            "detail": "浸泡於滑順鬼怒川天然溫泉中，聆聽翡翠色溪水在腳下峽谷潺潺流過。"
+          },
+          {
+            "title": "日光東照宮冬日清幽參拜",
+            "scope": "nearby-cultural",
+            "detail": "向西驅車 30 分鐘，於清冽冬日空氣中細賞白雪點綴的世界文化遺產。"
+          }
+        ],
+        "insiderTip": "自東京淺草搭乘東武特急 Spacia X 至東武世界廣場站，步行僅 3 分鐘即達鬼怒川溪翠。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷清朗的日子（-3至7°C，降雨偏低）結合靜謐溪谷泡湯、櫪木草莓朝食，以及順遊湯西川雪屋祭的絕佳便利性。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 7,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "wellness-retreat"],
+        "seasonalHighlights": "向北 45 分鐘車程的湯西川溫泉於二月週末沿河岸點亮數百座迷你燭光雪屋（鎌倉），館內「炅」的晨間半自助早餐則以香甜櫪木冬季草莓驚豔味蕾。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "湯西川溫泉雪屋祭（鎌倉祭）冬夜巡禮",
+            "scope": "nearby-cultural",
+            "detail": "冬日週末黃昏北上，欣賞數百座點著燭火的迷你雪屋沿河岸閃耀。"
+          },
+          {
+            "title": "溪谷展望大浴場與桑拿",
+            "scope": "on-property",
+            "detail": "於俯瞰壯麗峽谷的寬敞溫泉大浴場與明亮桑拿中徹底暖身。"
+          }
+        ],
+        "insiderTip": "推薦預訂 117 至 152 平方公尺的樓中樓「招牌套房（Signature Suite）」，享有雙層開闊空間與私人露天風呂的無敵溪谷全景。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽早春日子（0至11°C，降雨適中）住房從容，最適合趁四月賞櫻人潮前享受峽谷漫步與薪火美饌。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 11,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "春季融雪令腳下的翡翠色鬼怒川奔流不息，餐廳「炅」亦推出初春櫪木野生山菜與發酵調味料理。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「炅（Kei）」KUNUGI 全席薪火套餐",
+            "scope": "on-property",
+            "detail": "品嚐以直火柴燒與炭烤昇華的北關東季節旬味。"
+          },
+          {
+            "title": "江戶奇幻樂園・日光江戶村參訪",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 5 分鐘，於清幽淡季暖陽下漫步重現江戶風華的武士街區。"
+          }
+        ],
+        "insiderTip": "餐廳「炅」的 HINOHO 主廚板前與 KUNUGI 套餐（晚間 5:30 起）極易客滿，請務必於入住前提早預約。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人春光（5至16°C，降雨適中）為鬼怒川溪谷與護國神社帶來櫻花盛放，並揭開傳統木船泛舟季序幕。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "四月中旬點燃鬼怒川溫泉櫻花（花期晚於東京），並開啟穿越奇岩絕壁的傳統木船「鬼怒川順流泛舟（Kinugawa Line Kudari）」。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鬼怒川傳統木船順流泛舟",
+            "scope": "nearby-cultural",
+            "detail": "乘木船順翡翠色溪谷漂流 40 分鐘，仰望高聳奇岩與岸邊盛開春櫻。"
+          },
+          {
+            "title": "春日陽台溫泉與手作布里歐朝食",
+            "scope": "on-property",
+            "detail": "於花開峽谷上空泡湯後，享用「炅」的晨間半自助餐與館內現烤招牌布里歐。"
+          }
+        ],
+        "insiderTip": "東急會員常提早鎖定春季週末，四月中旬住宿請務必提前 3 至 4 個月預訂。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和晴朗的日子（10至21°C，降雨適中）在黃金週過後，將鬼怒川峽谷化作一片耀眼翠綠新綠之牆。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "onsen-season"],
+        "seasonalHighlights": "五月新綠鋪滿每間客房私人露天風呂正對的陡峭峽壁，鄰近日光東照宮亦於 5 月 17 至 18 日舉行春季例大祭。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鬼怒楯岩大吊橋新綠漫步",
+            "scope": "nearby-cultural",
+            "detail": "漫步全長 140 公尺的行人吊橋，居高臨下俯瞰蔥鬱翡翠溪谷。"
+          },
+          {
+            "title": "日光東照宮春季例大祭",
+            "scope": "nearby-cultural",
+            "detail": "5 月 17 至 18 日向西 30 分鐘車程，觀賞震撼的千人武士古裝遊行。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日溪谷靜謐且晚餐極易預訂。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與濕氣（14至24°C，降雨偏高）影響戶外峽谷步行，但自私人露天風呂遠望霧鎖溪谷別具詩意。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "低垂的六月山嵐穿梭於深邃鬼怒川峽谷之間，賓客可於館內從容享受薪火料理與私人露天泡湯。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日溪谷私人露天風呂靜養",
+            "scope": "on-property",
+            "detail": "於有頂私人溫泉中，靜聽雨聲與下方奔流溪水交織的自然白噪音。"
+          },
+          {
+            "title": "Kei 選物店與職人午茶時光",
+            "scope": "on-property",
+            "detail": "細賞精選在地器皿、發酵調味品與館內手作磅蛋糕。"
+          }
+        ],
+        "insiderTip": "六月較平緩的住房率，讓 82 平方公尺家庭套房或寵物友善客房容易預訂許多。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "暖濕峽谷午後與山區雷陣雨（18至28°C，降雨偏高）使日間步行略顯悶熱，但溪谷泛舟與沁涼夏季晚宴仍具魅力。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "清涼山溪使鬼怒川泛舟在七月大受歡迎，餐廳「炅」亦主打櫪木夏季香魚與鮮甜高原時蔬。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鬼怒川晨間激流泛舟探險",
+            "scope": "nearby-cultural",
+            "detail": "趁午間濕氣攀升前，投入翡翠色峽谷急流盡情消暑。"
+          },
+          {
+            "title": "「炅」盛夏薪火香魚與冰鎮地酒",
+            "scope": "on-property",
+            "detail": "品嚐炭火直烤夏季香魚，佐以冰鎮櫪木清酒。"
+          }
+        ],
+        "insiderTip": "夏季黃昏後請關閉陽台紗門，避免溪谷昆蟲飛入客房。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "暖濕天氣（19至29°C，降雨偏高）、暑期家庭人潮與颱風風險降低日間舒適度，但週六夏夜煙火點亮鬼怒川夜空。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "onsen-season"],
+        "seasonalHighlights": "八月每逢週六夜晚，鬼怒川溫泉於溪谷上空施放精巧的夏季煙火，為夏夜增添節慶火花。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏夜陽台溫泉與溪谷涼風",
+            "scope": "on-property",
+            "detail": "待入夜涼爽山風沿鬼怒川峽谷吹拂時，於私人露天風呂徹底放鬆。"
+          },
+          {
+            "title": "「炅」TOCHI 輕盈夏季晚間套餐",
+            "scope": "on-property",
+            "detail": "選擇精巧流暢的季節套餐，佐以清爽櫪木白酒。"
+          }
+        ],
+        "insiderTip": "八月盂蘭盆節請提前數月預訂，並自東京搭乘東武特急 Spacia X 避開假期高速公路塞車。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "颱風旺季帶來較高降雨風險（15至25°C，降雨偏高），惟轉涼的秋夜與初秋薪火菜單仍令彈性旅人流連。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "隨著九月下旬夏意漸褪，餐廳「炅」陸續端出北關東野生菇蕈、秋栗與更顯醇厚的發酵醬汁料理。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「炅」初秋薪火與發酵晚宴",
+            "scope": "on-property",
+            "detail": "搶先品味秋季野菇與櫪木山野食材交織的季節轉換。"
+          },
+          {
+            "title": "清幽平日溪谷溫泉靜養",
+            "scope": "on-property",
+            "detail": "於暑期過後的極致寧靜中，俯瞰薄霧繚繞的翡翠峽谷。"
+          }
+        ],
+        "insiderTip": "出發前請留意颱風預報，大雨期間鬼怒川傳統木船順流泛舟可能暫停營運。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清朗舒適的秋氣（9至19°C，降雨適中）結合鄰近龍王峽與中禪寺湖的巔峰紅葉，以及鬼怒川週末秋季煙火。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十月下旬向北 15 分鐘的龍王峽染上火紅與金黃，鬼怒川溫泉亦舉辦秋季週末「百華繚亂煙火」。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "龍王峽秋日奇岩紅葉健行",
+            "scope": "nearby-cultural",
+            "detail": "沿著壯觀火山奇岩與翡翠急流漫步，欣賞初染秋色的峽谷步道。"
+          },
+          {
+            "title": "「炅」HINOHO 主廚板前深秋晚宴",
+            "scope": "on-property",
+            "detail": "於板前品嚐柴火直烤櫪木和牛與香氣四溢的秋季野菇。"
+          }
+        ],
+        "insiderTip": "十月最適合將鬼怒川溪翠的靜謐峽谷與上山造訪日光中禪寺湖紅葉的一日遊完美結合。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "乾爽清冽的秋日（4至14°C，降雨偏低）將每間客房私人露天風呂正對的整座鬼怒川峽谷染成火紅與金黃。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月上旬至中旬是鬼怒川溫泉的視覺巔峰：火紅楓葉與金黃山毛櫸鋪滿門外陡峭的兩岸峽壁。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "紅葉景觀陽台私人露天風呂",
+            "scope": "on-property",
+            "detail": "浸泡於溫熱鹼性溫泉中，正面凝望燃燒般的紅金河流峽谷。"
+          },
+          {
+            "title": "鬼怒川傳統木船秋楓順流泛舟",
+            "scope": "nearby-cultural",
+            "detail": "把握十一月下旬停航前，乘木船滑行於高聳火紅峽壁之間。"
+          }
+        ],
+        "insiderTip": "十一月住宿請提前 4 至 6 個月預訂，並建議選擇平日入住以避開週末賞楓車潮。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾冷清冽的初冬（-1至8°C，降雨偏低）帶來靜謐溪谷溫泉泡湯與跨年週前溫馨的薪火節慶晚宴。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 8,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "清冽冬日空氣讓峽谷景致分外銳利，餐廳「炅」亦以暖心薪火櫪木和牛、冬季根莖時蔬與精選清酒歡慶歲末。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬至溪谷溫泉與薪火節慶晚宴",
+            "scope": "on-property",
+            "detail": "先於私人溪谷風呂暖身，再享用餐廳「炅」的十二月節慶佳餚。"
+          },
+          {
+            "title": "歲末假期前日光東照宮清幽參拜",
+            "scope": "nearby-cultural",
+            "detail": "向西 30 分鐘造訪日光東照宮，享受難得的冬日靜謐。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬冬韻靜謐且房價平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季加價。"
+      }
+    }
+  }
+]

@@ -1,0 +1,1390 @@
+{
+  "SingleThread Inn|California|United States": {
+    "lat": 36.70146,
+    "lng": -118.756,
+    "city": "California",
+    "website": ""
+  },
+  "Sage Lodge|Montana|United States": {
+    "lat": 45.35506,
+    "lng": -110.727,
+    "city": "Park County",
+    "website": ""
+  },
+  "Crosby Street Hotel, Firmdale Hotels|New York|United States": {
+    "lat": 40.72301,
+    "lng": -73.99741,
+    "city": "New York",
+    "website": "https://www.firmdalehotels.com/hotels/new-york/crosby-street-hotel/"
+  },
+  "Stillpoint Lodge|Alaska|United States": {
+    "lat": 59.5928,
+    "lng": -151.23165,
+    "city": "Kenai Peninsula Borough",
+    "website": "https://stillpointlodge.com/halibut-cove"
+  },
+  "Ambiente, A Landscape Hotel|Arizona|United States": {
+    "lat": 34.39534,
+    "lng": -111.76327,
+    "city": "Arizona",
+    "website": ""
+  },
+  "The Hornibrook Mansion Empress of Little Rock|Arkansas|United States": {
+    "lat": 35.20489,
+    "lng": -92.44791,
+    "city": "Arkansas",
+    "website": ""
+  },
+  "Beverly Wilshire, Beverly Hills (A Four Seasons Hotel)|Los Angeles Area|United States": {
+    "lat": 34.0664,
+    "lng": -118.40082,
+    "city": "Beverly Hills",
+    "website": ""
+  },
+  "L’Ermitage Beverly Hills|Los Angeles Area|United States": {
+    "lat": 34.07264,
+    "lng": -118.39542,
+    "city": "Beverly Hills",
+    "website": "https://www.lermitagebeverlyhills.com/"
+  },
+  "Solage, Auberge Collection|Napa / Sonoma Valleys|United States": {
+    "lat": 38.58439,
+    "lng": -122.57079,
+    "city": "Calistoga",
+    "website": ""
+  },
+  "Bernardus Lodge & Spa|Carmel Valley|United States": {
+    "lat": 36.50101,
+    "lng": -121.75335,
+    "city": "Carmel Valley",
+    "website": ""
+  },
+  "The Stavrand|Guerneville|United States": {
+    "lat": 38.5179,
+    "lng": -122.97819,
+    "city": "Guerneville",
+    "website": ""
+  },
+  "Milliken Creek Inn|Napa|United States": {
+    "lat": 38.31522,
+    "lng": -122.2765,
+    "city": "Napa",
+    "website": ""
+  },
+  "The Battery|San Francisco|United States": {
+    "lat": 37.79793,
+    "lng": -122.40114,
+    "city": "San Francisco",
+    "website": ""
+  },
+  "Cavallo Point Lodge|Sausalito|United States": {
+    "lat": 37.83768,
+    "lng": -122.4794,
+    "city": "Sausalito",
+    "website": "https://www.cavallopoint.com/"
+  },
+  "Chateau Marmont|West Hollywood|United States": {
+    "lat": 34.09825,
+    "lng": -118.3684,
+    "city": "Los Angeles",
+    "website": "https://chateaumarmont.com/"
+  },
+  "North Block|Yountville|United States": {
+    "lat": 37.93932,
+    "lng": -122.48822,
+    "city": "San Quentin",
+    "website": ""
+  },
+  "Rosewood Washington, D.C.|District of Columbia|United States": {
+    "lat": 38.90399,
+    "lng": -77.06146,
+    "city": "Washington",
+    "website": "https://www.rosewoodhotels.com/en/washington-dc"
+  },
+  "The Marquesa Hotel|Key West|United States": {
+    "lat": 24.55483,
+    "lng": -81.80207,
+    "city": "Key West",
+    "website": "https://www.cityofkeywest-fl.gov/"
+  },
+  "Four Seasons Hotel at The Surf Club|Miami Beach|United States": {
+    "lat": 25.87732,
+    "lng": -80.12117,
+    "city": "Surfside",
+    "website": "https://www.fourseasons.com/surfside/"
+  },
+  "The Vineta Hotel|Palm Beach|United States": {
+    "lat": 26.62798,
+    "lng": -80.44942,
+    "city": "Palm Beach County",
+    "website": "https://discover.pbc.gov/"
+  },
+  "The Breakers|Palm Beach|United States": {
+    "lat": 26.71493,
+    "lng": -80.03353,
+    "city": "Palm Beach",
+    "website": "https://www.thebreakers.com/"
+  },
+  "TOURISTS|Massachusetts|United States": {
+    "lat": 42.70078,
+    "lng": -73.16665,
+    "city": "North Adams",
+    "website": ""
+  },
+  "Triple Creek Ranch|Montana|United States": {
+    "lat": 45.88069,
+    "lng": -114.20816,
+    "city": "Ravalli County",
+    "website": ""
+  },
+  "Alpine Falls Ranch|Montana|United States": {
+    "lat": 47.37527,
+    "lng": -109.63876,
+    "city": "Montana",
+    "website": "https://mt.gov/"
+  },
+  "Los Poblanos Historic Inn & Organic Farm|New Mexico|United States": {
+    "lat": 34.58021,
+    "lng": -105.99605,
+    "city": "New Mexico",
+    "website": ""
+  },
+  "Wildflower Farms, Auberge Collection|Gardiner|United States": {
+    "lat": 41.69065,
+    "lng": -74.18102,
+    "city": "Town of Gardiner",
+    "website": ""
+  },
+  "Hotel Barrière Fouquet's New York|New York City|United States": {
+    "lat": 40.71273,
+    "lng": -74.00602,
+    "city": "New York",
+    "website": "https://www.nyc.gov"
+  },
+  "Cataloochee Ranch|North Carolina|United States": {
+    "lat": 35.56491,
+    "lng": -83.10017,
+    "city": "Haywood County",
+    "website": ""
+  },
+  "The Swag|North Carolina|United States": {
+    "lat": 35.57345,
+    "lng": -83.0946,
+    "city": "Waynesville",
+    "website": "https://www.theswag.com/"
+  },
+  "The Chanler at Cliff Walk|Rhode Island|United States": {
+    "lat": 41.48476,
+    "lng": -71.29785,
+    "city": "Newport",
+    "website": ""
+  },
+  "The Loutrel|South Carolina|United States": {
+    "lat": 32.78024,
+    "lng": -79.92872,
+    "city": "Charleston",
+    "website": "https://www.theloutrel.com"
+  },
+  "Blackberry Farm|Tennessee|United States": {
+    "lat": 35.10641,
+    "lng": -89.80956,
+    "city": "Germantown",
+    "website": ""
+  },
+  "Hotel Emma|Texas|United States": {
+    "lat": 29.44273,
+    "lng": -98.48121,
+    "city": "San Antonio",
+    "website": "https://www.thehotelemma.com/"
+  },
+  "Bowie House, Auberge Collection|Texas|United States": {
+    "lat": 32.74679,
+    "lng": -97.37288,
+    "city": "Fort Worth",
+    "website": "https://auberge.com/bowie-house"
+  },
+  "Washington School House Hotel|Utah|United States": {
+    "lat": 40.64459,
+    "lng": -111.49741,
+    "city": "Park City",
+    "website": ""
+  },
+  "The Lodge at Primland, Auberge Collection|Virginia|United States": {
+    "lat": 37.12322,
+    "lng": -78.49277,
+    "city": "Virginia",
+    "website": ""
+  },
+  "The Inn at Little Washington|Virginia|United States": {
+    "lat": 38.71363,
+    "lng": -78.15963,
+    "city": "Washington",
+    "website": ""
+  },
+  "El Portal|Arizona|United States": {
+    "lat": 35.33394,
+    "lng": -113.08776,
+    "city": "Yavapai County",
+    "website": ""
+  },
+  "Downtown LA Proper Hotel|Los Angeles Area|United States": {
+    "lat": 34.04142,
+    "lng": -118.17684,
+    "city": "Los Angeles County",
+    "website": ""
+  },
+  "The Aster|Los Angeles Area|United States": {
+    "lat": 34.10239,
+    "lng": -118.32714,
+    "city": "Los Angeles",
+    "website": "https://www.theasterla.com/"
+  },
+  "The Prospect Hollywood|Los Angeles Area|United States": {
+    "lat": 34.1028,
+    "lng": -118.28084,
+    "city": "Los Angeles",
+    "website": "https://studioservices.go.com/prospectstudios/index.html"
+  },
+  "Le Petit Pali Brentwood|Los Angeles Area|United States": {
+    "lat": 34.04142,
+    "lng": -118.17684,
+    "city": "Los Angeles County",
+    "website": ""
+  },
+  "Le Petit Pali St Helena|Napa / Sonoma Valleys|United States": null,
+  "The Cottages at Little Saint|Napa / Sonoma Valleys|United States": null,
+  "Stanly Ranch, Auberge Collection|Napa / Sonoma Valleys|United States": {
+    "lat": 38.24416,
+    "lng": -122.29917,
+    "city": "Napa",
+    "website": "https://aubergeresorts.com/stanlyranch/"
+  },
+  "The Francis House|Napa / Sonoma Valleys|United States": null,
+  "Rancho Caymus Inn|Napa / Sonoma Valleys|United States": {
+    "lat": 38.46006,
+    "lng": -122.42124,
+    "city": "Napa County",
+    "website": ""
+  },
+  "Villa Mara Carmel|Carmel / Monterey|United States": {
+    "lat": 36.53848,
+    "lng": -121.90543,
+    "city": "Carmel-by-the-Sea",
+    "website": "https://tools.usps.com/locations/details/1357052"
+  },
+  "Harbor House|Elk|United States": {
+    "lat": 39.13574,
+    "lng": -123.71965,
+    "city": "Elk",
+    "website": "https://www.theharborhouseinn.com/"
+  },
+  "Dive Palm Springs|Palm Springs Area|United States": {
+    "lat": 32.86317,
+    "lng": -116.22717,
+    "city": "San Diego County",
+    "website": ""
+  },
+  "Holiday House Palm Springs|Palm Springs Area|United States": {
+    "lat": 33.82154,
+    "lng": -116.54845,
+    "city": "Palm Springs",
+    "website": ""
+  },
+  "La Serena Villas|Palm Springs Area|United States": {
+    "lat": 32.86317,
+    "lng": -116.22717,
+    "city": "San Diego County",
+    "website": ""
+  },
+  "Sparrows Lodge|Palm Springs Area|United States": {
+    "lat": 33.80188,
+    "lng": -116.53229,
+    "city": "Palm Springs",
+    "website": ""
+  },
+  "Orli La Jolla|San Diego / La Jolla Area|United States": {
+    "lat": 32.84378,
+    "lng": -117.27708,
+    "city": "San Diego",
+    "website": ""
+  },
+  "The LaFayette Hotel and Club|San Diego / La Jolla Area|United States": null,
+  "Hotel Drisco|San Francisco|United States": {
+    "lat": 37.78794,
+    "lng": -122.40752,
+    "city": "San Francisco",
+    "website": "https://www.sf.gov/"
+  },
+  "Hotel San Luis Obispo|San Luis Obispo|United States": {
+    "lat": 35.2442,
+    "lng": -120.68518,
+    "city": "San Luis Obispo",
+    "website": ""
+  },
+  "San Luis Creek Lodge|San Luis Obispo|United States": {
+    "lat": 35.28934,
+    "lng": -120.65027,
+    "city": "San Luis Obispo",
+    "website": ""
+  },
+  "La Bahia Hotel & Spa|Santa Cruz|United States": {
+    "lat": 37.0501,
+    "lng": -121.99059,
+    "city": "Santa Cruz County",
+    "website": "https://www.santacruzcountyca.gov/"
+  },
+  "Santa Monica Proper Hotel|Santa Monica|United States": {
+    "lat": 34.01947,
+    "lng": -118.49123,
+    "city": "Santa Monica",
+    "website": "https://www.santamonica.gov/"
+  },
+  "The Inn at Mattei's Tavern, Auberge Collection|Santa Ynez Valley|United States": {
+    "lat": 33.69172,
+    "lng": -117.97417,
+    "city": "Fountain Valley",
+    "website": ""
+  },
+  "The Sea Ranch Lodge|Sea Ranch|United States": {
+    "lat": 38.68011,
+    "lng": -123.42851,
+    "city": "Sonoma County",
+    "website": ""
+  },
+  "The Sun Rose|West Hollywood|United States": {
+    "lat": 34.09403,
+    "lng": -118.37359,
+    "city": "West Hollywood",
+    "website": ""
+  },
+  "Chamberlain West Hollywood|West Hollywood|United States": {
+    "lat": 34.08983,
+    "lng": -118.37902,
+    "city": "West Hollywood",
+    "website": "https://www.chamberlainwesthollywood.com/"
+  },
+  "Hotel 850 SVB|West Hollywood|United States": {
+    "lat": 34.0923,
+    "lng": -118.36929,
+    "city": "West Hollywood",
+    "website": ""
+  },
+  "Palihouse West Hollywood|West Hollywood|United States": {
+    "lat": 34.07272,
+    "lng": -118.37283,
+    "city": "Los Angeles",
+    "website": "http://www.palihousewesthollywood.com/"
+  },
+  "Soho House Holloway|West Hollywood|United States": {
+    "lat": 34.09096,
+    "lng": -118.37548,
+    "city": "West Hollywood",
+    "website": ""
+  },
+  "The Charlie|West Hollywood|United States": {
+    "lat": 34.03511,
+    "lng": -118.47153,
+    "city": "Santa Monica",
+    "website": ""
+  },
+  "Hotel Jerome, Auberge Collection|Aspen|United States": {
+    "lat": 39.19103,
+    "lng": -106.81943,
+    "city": "Aspen",
+    "website": ""
+  },
+  "The Broadmoor|Colorado Springs|United States": {
+    "lat": 38.79104,
+    "lng": -104.85139,
+    "city": "Colorado Springs",
+    "website": "https://www.broadmoor.com/"
+  },
+  "The Mining Exchange|Colorado Springs|United States": {
+    "lat": 38.83336,
+    "lng": -104.82212,
+    "city": "Colorado Springs",
+    "website": "https://www.wyndhamhotels.com/en-uk/registry-collection/colorado-springs-colorado/the-mining-exchange-a-registry-collection-hotel/overview"
+  },
+  "Clayton Hotel & Members Club|Denver|United States": {
+    "lat": 39.73924,
+    "lng": -104.98486,
+    "city": "Denver",
+    "website": "https://www.denvergov.org/"
+  },
+  "Populus|Denver|United States": {
+    "lat": 39.74035,
+    "lng": -104.99112,
+    "city": "Denver",
+    "website": "https://populusdenver.com/"
+  },
+  "The Armstrong Hotel|Fort Collins|United States": {
+    "lat": 40.58718,
+    "lng": -105.07701,
+    "city": "Fort Collins",
+    "website": "https://www.fcgov.com/"
+  },
+  "The Elizabeth Hotel, Autograph Collection|Fort Collins|United States": {
+    "lat": 40.58765,
+    "lng": -105.0743,
+    "city": "Fort Collins",
+    "website": "https://www.theelizabethcolorado.com/"
+  },
+  "Madeline Hotel & Residences, Auberge Collection|Telluride|United States": {
+    "lat": 37.93674,
+    "lng": -107.84744,
+    "city": "Mountain Village",
+    "website": ""
+  },
+  "Belden House & Mews|Connecticut|United States": {
+    "lat": 41.65002,
+    "lng": -72.73422,
+    "city": "Connecticut",
+    "website": "https://portal.ct.gov/"
+  },
+  "Fairmont Washington DC Gold Experience|District of Columbia|United States": {
+    "lat": 38.8951,
+    "lng": -77.03638,
+    "city": "Washington",
+    "website": "https://dc.gov/"
+  },
+  "Pendry Washington DC – The Wharf|District of Columbia|United States": {
+    "lat": 38.87737,
+    "lng": -77.0223,
+    "city": "Washington",
+    "website": "https://www.pendry.com/washington-dc/"
+  },
+  "Mayfair House Hotel & Garden|Miami|United States": {
+    "lat": 25.72868,
+    "lng": -80.24081,
+    "city": "Miami",
+    "website": "https://www.mayfairhousemiami.com/"
+  },
+  "The Moore|Miami|United States": {
+    "lat": 27.89122,
+    "lng": -82.27091,
+    "city": "Brandon",
+    "website": "https://www.benjaminmoore.com/en-us/store-locator/10006965/the-paint-store-etc-inc"
+  },
+  "Betsy - South Beach|Miami Beach|United States": {
+    "lat": 25.78646,
+    "lng": -80.12977,
+    "city": "Miami Beach",
+    "website": "https://www.thebetsyhotel.com/"
+  },
+  "Hotel Greystone|Miami Beach|United States": {
+    "lat": 25.79559,
+    "lng": -80.12951,
+    "city": "Miami Beach",
+    "website": ""
+  },
+  "Ette Hotel|Orlando|United States": {
+    "lat": 28.33689,
+    "lng": -81.5901,
+    "city": "Kissimmee",
+    "website": "https://ettehotels.com/"
+  },
+  "Lake Nona Wave Hotel|Orlando|United States": {
+    "lat": 28.54212,
+    "lng": -81.37905,
+    "city": "Orlando",
+    "website": "https://www.orlando.gov/Home"
+  },
+  "The Colony Hotel|Palm Beach|United States": {
+    "lat": 26.69986,
+    "lng": -80.03518,
+    "city": "Palm Beach",
+    "website": ""
+  },
+  "Palm House|Palm Beach|United States": {
+    "lat": 26.70517,
+    "lng": -80.03539,
+    "city": "Palm Beach",
+    "website": ""
+  },
+  "The White Elephant Palm Beach|Palm Beach|United States": {
+    "lat": 26.62798,
+    "lng": -80.44942,
+    "city": "Palm Beach County",
+    "website": "https://discover.pbc.gov/"
+  },
+  "The Collector - Luxury Inn & Gardens|St. Augustine|United States": {
+    "lat": 29.88984,
+    "lng": -81.31251,
+    "city": "Saint Augustine",
+    "website": ""
+  },
+  "Palihouse Hyde Park Village|Tampa|United States": {
+    "lat": 27.93752,
+    "lng": -82.4753,
+    "city": "Tampa",
+    "website": "https://www.palisociety.com/hotels/tampa"
+  },
+  "Hotel Clermont|Atlanta|United States": {
+    "lat": 33.77353,
+    "lng": -84.36134,
+    "city": "Atlanta",
+    "website": "https://www.hotelclermont.com/"
+  },
+  "Stonehurst Place Atlanta|Atlanta|United States": {
+    "lat": 33.77985,
+    "lng": -84.38057,
+    "city": "Atlanta",
+    "website": "https://www.stonehurstplace.com/"
+  },
+  "Quercus|Gay|United States": {
+    "lat": 33.09288,
+    "lng": -84.55618,
+    "city": "Meriwether County",
+    "website": ""
+  },
+  "The Douglas|Savannah|United States": {
+    "lat": 32.07901,
+    "lng": -81.09213,
+    "city": "Savannah",
+    "website": "https://www.savannahga.gov/"
+  },
+  "Bellwether House|Savannah|United States": {
+    "lat": 32.07901,
+    "lng": -81.09213,
+    "city": "Savannah",
+    "website": "https://www.savannahga.gov/"
+  },
+  "Mauna Lani, Auberge Collection|Kohala Coast|United States": {
+    "lat": 19.94219,
+    "lng": -155.87257,
+    "city": "Hawaiʻi County",
+    "website": ""
+  },
+  "Four Seasons Resort Lana'i|Lanai City|United States": {
+    "lat": 20.82608,
+    "lng": -156.91978,
+    "city": "Lānaʻi City",
+    "website": ""
+  },
+  "Timbers Kauai Ocean Club & Residences|Lihue|United States": {
+    "lat": 21.95898,
+    "lng": -159.34517,
+    "city": "Lihue",
+    "website": ""
+  },
+  "The Gwen, a Luxury Collection Hotel, Michigan Avenue Chicago|Chicago|United States": {
+    "lat": 41.89128,
+    "lng": -87.62519,
+    "city": "Chicago",
+    "website": ""
+  },
+  "Bottleworks Hotel Indianapolis|Indiana|United States": {
+    "lat": 39.77919,
+    "lng": -86.14331,
+    "city": "Indianapolis",
+    "website": ""
+  },
+  "Ironworks Hotel Indy|Indiana|United States": {
+    "lat": 39.91133,
+    "lng": -86.11808,
+    "city": "Indianapolis",
+    "website": ""
+  },
+  "The Manchester Hotel|Kentucky|United States": {
+    "lat": 38.05328,
+    "lng": -84.51006,
+    "city": "Lexington",
+    "website": ""
+  },
+  "Columns|New Orleans|United States": {
+    "lat": 30.07111,
+    "lng": -90.47456,
+    "city": "LaPlace",
+    "website": ""
+  },
+  "Hotel Henrietta|New Orleans|United States": {
+    "lat": 29.9274,
+    "lng": -90.09286,
+    "city": "New Orleans",
+    "website": "https://hotelhenrietta.com/"
+  },
+  "Hotel Peter and Paul|New Orleans|United States": {
+    "lat": 29.95747,
+    "lng": -90.06295,
+    "city": "New Orleans",
+    "website": "https://nola.gov/"
+  },
+  "Hotel Saint Vincent|New Orleans|United States": {
+    "lat": 29.93423,
+    "lng": -90.07283,
+    "city": "New Orleans",
+    "website": ""
+  },
+  "The Celestine New Orleans|New Orleans|United States": {
+    "lat": 29.95747,
+    "lng": -90.06295,
+    "city": "New Orleans",
+    "website": "https://nola.gov/"
+  },
+  "The Lincoln Hotel|Biddeford|United States": {
+    "lat": 43.49258,
+    "lng": -70.45338,
+    "city": "Biddeford",
+    "website": ""
+  },
+  "Camden Harbour Inn|Camden|United States": {
+    "lat": 44.20582,
+    "lng": -69.06165,
+    "city": "Camden",
+    "website": ""
+  },
+  "The Norumbega Inn|Camden|United States": {
+    "lat": 39.94409,
+    "lng": -75.11919,
+    "city": "Camden",
+    "website": "https://www.camdennj.gov/"
+  },
+  "Cliff House Maine|Cape Neddick|United States": {
+    "lat": 43.22073,
+    "lng": -70.57954,
+    "city": "York",
+    "website": "https://www.cliffhousemaine.com/"
+  },
+  "AWOL Kennebunkport|Kennebunkport|United States": {
+    "lat": 43.3615,
+    "lng": -70.47711,
+    "city": "Kennebunkport",
+    "website": "https://www.kennebunkportme.gov/"
+  },
+  "Kennebunkport Captains Collection|Kennebunkport|United States": {
+    "lat": 43.3615,
+    "lng": -70.47711,
+    "city": "Kennebunkport",
+    "website": "https://www.kennebunkportme.gov/"
+  },
+  "Blind Tiger Portland – Carleton Street|Portland|United States": {
+    "lat": 45.52025,
+    "lng": -122.67419,
+    "city": "Portland",
+    "website": "https://www.portland.gov/"
+  },
+  "Blind Tiger Portland – Danforth Street|Portland|United States": {
+    "lat": 45.52025,
+    "lng": -122.67419,
+    "city": "Portland",
+    "website": "https://www.portland.gov/"
+  },
+  "Pendry Baltimore|Maryland|United States": {
+    "lat": 39.28111,
+    "lng": -76.59191,
+    "city": "Baltimore",
+    "website": "https://www.pendry.com/baltimore/"
+  },
+  "The Whitney Hotel Boston|Boston|United States": {
+    "lat": 42.36064,
+    "lng": -71.07107,
+    "city": "Boston",
+    "website": "https://www.whitneyhotelboston.com/"
+  },
+  "Faraway Martha's Vineyard|Edgartown|United States": {
+    "lat": 41.38942,
+    "lng": -70.51297,
+    "city": "Edgartown",
+    "website": "https://www.edgartown-ma.us/"
+  },
+  "Hob Knob|Edgartown|United States": {
+    "lat": 42.18141,
+    "lng": -71.5029,
+    "city": "Milford",
+    "website": ""
+  },
+  "Prospect Berkshires|Egremont|United States": {
+    "lat": 42.19537,
+    "lng": -73.45074,
+    "city": "Egremont",
+    "website": "https://prospectberkshires.com"
+  },
+  "Granville House|Great Barrington|United States": {
+    "lat": 42.19394,
+    "lng": -73.36277,
+    "city": "Great Barrington",
+    "website": "https://www.townofgb.org/"
+  },
+  "The Inn at Hastings Park|Lexington|United States": {
+    "lat": 42.44955,
+    "lng": -71.23648,
+    "city": "Lexington",
+    "website": ""
+  },
+  "The Brant|Nantucket|United States": {
+    "lat": 41.28444,
+    "lng": -70.09842,
+    "city": "Nantucket",
+    "website": "https://www.nantucket-ma.gov/"
+  },
+  "Nobnocket Boutique Inn|Vineyard Haven|United States": {
+    "lat": 41.44923,
+    "lng": -70.60466,
+    "city": "Tisbury",
+    "website": "https://www.nobnocket.com/"
+  },
+  "The Townsend Hotel|Michigan|United States": {
+    "lat": 42.54491,
+    "lng": -83.21547,
+    "city": "Birmingham",
+    "website": "https://www.townsendhotel.com/"
+  },
+  "Crossroads Hotel|Missouri|United States": {
+    "lat": 39.08806,
+    "lng": -94.58722,
+    "city": "Kansas City",
+    "website": "https://crossroadshotelkc.com/"
+  },
+  "Inn at Thorn Hill|New Hampshire|United States": {
+    "lat": 44.1418,
+    "lng": -71.17944,
+    "city": "Jackson",
+    "website": ""
+  },
+  "Hotel Albatross|New Jersey|United States": {
+    "lat": 40.07574,
+    "lng": -74.40416,
+    "city": "New Jersey",
+    "website": ""
+  },
+  "Inns of Aurora|Aurora|United States": {
+    "lat": 41.75717,
+    "lng": -88.31475,
+    "city": "Aurora",
+    "website": "https://www.aurora-il.org/"
+  },
+  "Seminary Hill Orchard & Cidery|Callicoon|United States": {
+    "lat": 41.76508,
+    "lng": -75.05418,
+    "city": "Callicoon",
+    "website": ""
+  },
+  "The Maker Hotel|Catskills & Hudson Valley|United States": {
+    "lat": 41.31793,
+    "lng": -74.12541,
+    "city": "Village of Woodbury",
+    "website": ""
+  },
+  "The Menhaden|Greenport|United States": {
+    "lat": 41.10162,
+    "lng": -72.36257,
+    "city": "Village of Greenport",
+    "website": ""
+  },
+  "The Mirror Lake Inn Resort and Spa|Lake Placid|United States": {
+    "lat": 44.28312,
+    "lng": -73.98283,
+    "city": "Village of Lake Placid",
+    "website": ""
+  },
+  "The Whiteface Lodge|Lake Placid|United States": {
+    "lat": 44.28312,
+    "lng": -73.98283,
+    "city": "Village of Lake Placid",
+    "website": ""
+  },
+  "Faena New York|New York City|United States": {
+    "lat": 40.74472,
+    "lng": -74.00735,
+    "city": "New York",
+    "website": ""
+  },
+  "1 Hotel Central Park|New York City|United States": {
+    "lat": 40.76471,
+    "lng": -73.97651,
+    "city": "New York",
+    "website": "https://www.1hotels.com/central-park"
+  },
+  "Baccarat Hotel & Residences|New York City|United States": {
+    "lat": 40.71273,
+    "lng": -74.00602,
+    "city": "New York",
+    "website": "https://www.nyc.gov"
+  },
+  "The Bowery Hotel|New York City|United States": {
+    "lat": 40.72604,
+    "lng": -73.99144,
+    "city": "New York",
+    "website": "https://www.theboweryhotel.com"
+  },
+  "The Hotel Chelsea|New York City|United States": {
+    "lat": 40.74465,
+    "lng": -73.99938,
+    "city": "New York",
+    "website": "https://www.thegemhotel.com/chelsea/"
+  },
+  "The Ludlow Hotel|New York City|United States": {
+    "lat": 40.72183,
+    "lng": -73.9872,
+    "city": "New York",
+    "website": "https://ludlowhotel.com/"
+  },
+  "The Mercer|New York City|United States": {
+    "lat": 40.72594,
+    "lng": -73.99699,
+    "city": "New York",
+    "website": ""
+  },
+  "Six Bells Countryside Inn|Rosendale|United States": {
+    "lat": 41.84972,
+    "lng": -74.07485,
+    "city": "Tillson",
+    "website": ""
+  },
+  "The Adelphi Hotel|Saratoga Springs|United States": {
+    "lat": 43.08223,
+    "lng": -73.78537,
+    "city": "City of Saratoga Springs",
+    "website": "https://www.saratoga-springs.org/"
+  },
+  "Faraway Sag Harbor|The Hamptons / Montauk|United States": {
+    "lat": 40.95431,
+    "lng": -72.19828,
+    "city": "Village of East Hampton",
+    "website": ""
+  },
+  "Blind Tiger Asheville|Asheville|United States": {
+    "lat": 35.59536,
+    "lng": -82.55084,
+    "city": "Asheville",
+    "website": "https://www.ashevillenc.gov/"
+  },
+  "Proximity Hotel|Greensboro|United States": {
+    "lat": 36.0891,
+    "lng": -79.82112,
+    "city": "Greensboro",
+    "website": "https://www.proximityhotel.com/"
+  },
+  "The Fearrington House Inn|Pittsboro|United States": {
+    "lat": 35.80064,
+    "lng": -79.09239,
+    "city": "Chatham County",
+    "website": ""
+  },
+  "Heights House Hotel|Raleigh|United States": {
+    "lat": 35.7804,
+    "lng": -78.6391,
+    "city": "Raleigh",
+    "website": "https://www.raleighnc.gov/"
+  },
+  "ARRIVE Wilmington|Wilmington|United States": {
+    "lat": 34.23418,
+    "lng": -77.94702,
+    "city": "Wilmington",
+    "website": ""
+  },
+  "Dreamers BnB|Wilmington|United States": {
+    "lat": 39.73833,
+    "lng": -75.55275,
+    "city": "Wilmington",
+    "website": "https://www.wilmingtonde.gov/"
+  },
+  "Fidelity Hotel Cleveland|Ohio|United States": {
+    "lat": 41.50054,
+    "lng": -81.68969,
+    "city": "Cleveland",
+    "website": ""
+  },
+  "Citizen House Hotel|Oklahoma|United States": {
+    "lat": 34.95508,
+    "lng": -97.26841,
+    "city": "Oklahoma",
+    "website": ""
+  },
+  "Tu Tu' Tun Lodge|Oregon|United States": {
+    "lat": 43.97928,
+    "lng": -120.73726,
+    "city": "Oregon",
+    "website": ""
+  },
+  "Atticus Hotel|Oregon|United States": {
+    "lat": 45.21057,
+    "lng": -123.19367,
+    "city": "McMinnville",
+    "website": "https://www.atticushotel.com/"
+  },
+  "Woodlark|Oregon|United States": {
+    "lat": 42.34681,
+    "lng": -122.90471,
+    "city": "Medford",
+    "website": ""
+  },
+  "Carversville Inn|Pennsylvania|United States": {
+    "lat": 40.38682,
+    "lng": -75.06294,
+    "city": "Solebury Township",
+    "website": ""
+  },
+  "Anna and Bel|Pennsylvania|United States": {
+    "lat": 40.96999,
+    "lng": -77.72788,
+    "city": "Pennsylvania",
+    "website": ""
+  },
+  "Guild House Philadelphia|Pennsylvania|United States": {
+    "lat": 39.96179,
+    "lng": -75.15078,
+    "city": "Philadelphia",
+    "website": ""
+  },
+  "The Cliffside Inn|Rhode Island|United States": {
+    "lat": 41.79624,
+    "lng": -71.59924,
+    "city": "Rhode Island",
+    "website": ""
+  },
+  "The Nickel Hotel|Charleston|United States": {
+    "lat": 32.79075,
+    "lng": -79.94013,
+    "city": "Charleston",
+    "website": "https://nickelhotel.com"
+  },
+  "86 Cannon Charleston|Charleston|United States": {
+    "lat": 32.7897,
+    "lng": -79.94601,
+    "city": "Charleston",
+    "website": "https://www.86cannon.com"
+  },
+  "Post House|Charleston|United States": {
+    "lat": 32.78716,
+    "lng": -79.87681,
+    "city": "Mount Pleasant",
+    "website": "https://www.theposthouseinn.com/"
+  },
+  "The Spectator Hotel|Charleston|United States": {
+    "lat": 32.78057,
+    "lng": -79.92864,
+    "city": "Charleston",
+    "website": "https://www.thespectatorhotel.com"
+  },
+  "The Dunlin, Auberge Collection|Johns Island|United States": {
+    "lat": 32.62189,
+    "lng": -80.1226,
+    "city": "Charleston County",
+    "website": ""
+  },
+  "The Hotel Chalet|Chattanooga|United States": {
+    "lat": 35.04572,
+    "lng": -85.30949,
+    "city": "Chattanooga",
+    "website": "https://chattanooga.gov/"
+  },
+  "The Tennessean Hotel|Knoxville|United States": {
+    "lat": 35.96239,
+    "lng": -83.92312,
+    "city": "Knoxville",
+    "website": "https://thetennesseanhotel.com"
+  },
+  "ARRIVE Memphis|Memphis|United States": {
+    "lat": 35.13439,
+    "lng": -90.05935,
+    "city": "Memphis",
+    "website": ""
+  },
+  "Soho House Nashville|Nashville|United States": {
+    "lat": 36.16228,
+    "lng": -86.7743,
+    "city": "Nashville",
+    "website": "https://www.nashville.gov/"
+  },
+  "The Frances Modern Inn|Austin|United States": {
+    "lat": 30.26871,
+    "lng": -97.72841,
+    "city": "Austin",
+    "website": ""
+  },
+  "ARRIVE Austin|Austin|United States": {
+    "lat": 30.26147,
+    "lng": -97.72288,
+    "city": "Austin",
+    "website": "https://www.arrivehotels.com/hotels/austin"
+  },
+  "Austin Proper Hotel|Austin|United States": {
+    "lat": 30.26613,
+    "lng": -97.75015,
+    "city": "Austin",
+    "website": "https://www.properhotel.com/austin/"
+  },
+  "Fairmont Austin Gold Experience|Austin|United States": {
+    "lat": 30.26493,
+    "lng": -97.74741,
+    "city": "Austin",
+    "website": "https://www.austintexas.gov/"
+  },
+  "Hotel Saint Cecilia|Austin|United States": {
+    "lat": 30.25217,
+    "lng": -97.74671,
+    "city": "Austin",
+    "website": ""
+  },
+  "Hotel ZaZa Austin|Austin|United States": {
+    "lat": 30.26729,
+    "lng": -97.74625,
+    "city": "Austin",
+    "website": "https://www.hotelzaza.com/austin/"
+  },
+  "Soho House Austin|Austin|United States": {
+    "lat": 30.26493,
+    "lng": -97.74741,
+    "city": "Austin",
+    "website": "https://www.austintexas.gov/"
+  },
+  "The Heywood Hotel|Austin|United States": {
+    "lat": 30.26493,
+    "lng": -97.74741,
+    "city": "Austin",
+    "website": "https://www.austintexas.gov/"
+  },
+  "Casa Duro|Dallas|United States": {
+    "lat": 32.77627,
+    "lng": -96.79686,
+    "city": "Dallas",
+    "website": "https://dallascityhall.com/"
+  },
+  "Hotel ZaZa Dallas|Dallas|United States": {
+    "lat": 32.79413,
+    "lng": -96.8011,
+    "city": "Dallas",
+    "website": ""
+  },
+  "The Plaza Hotel Pioneer Park|El Paso|United States": {
+    "lat": 31.7601,
+    "lng": -106.48705,
+    "city": "El Paso",
+    "website": "https://www.elpasotexas.gov/"
+  },
+  "Hotel Drover, Autograph Collection|Fort Worth|United States": {
+    "lat": 32.78694,
+    "lng": -97.34759,
+    "city": "Fort Worth",
+    "website": "https://hoteldrover.com/"
+  },
+  "Carr Mansion|Galveston|United States": {
+    "lat": 29.38723,
+    "lng": -94.99274,
+    "city": "Galveston County",
+    "website": "https://www.galvestoncountytx.gov/"
+  },
+  "Missing Hotel|Hill Country|United States": {
+    "lat": 36.57983,
+    "lng": -82.2643,
+    "city": "Walnut Hill",
+    "website": ""
+  },
+  "Hotel Daphne|Houston|United States": {
+    "lat": 29.75894,
+    "lng": -95.3677,
+    "city": "Houston",
+    "website": "https://www.houstontx.gov/"
+  },
+  "Hotel ZaZa Memorial City|Houston|United States": {
+    "lat": 29.78266,
+    "lng": -95.53424,
+    "city": "Houston",
+    "website": ""
+  },
+  "Hotel ZaZa Museum District|Houston|United States": {
+    "lat": 29.72424,
+    "lng": -95.39013,
+    "city": "Houston",
+    "website": "https://hotelzaza.com/houston-museum-district"
+  },
+  "The Post Oak Hotel|Houston|United States": {
+    "lat": 29.75164,
+    "lng": -95.4573,
+    "city": "Houston",
+    "website": "https://www.thepostoakhotel.com/"
+  },
+  "Sophie's Gasthaus|San Antonio|United States": {
+    "lat": 29.69922,
+    "lng": -98.12718,
+    "city": "New Braunfels",
+    "website": ""
+  },
+  "Hotel 1928|Waco|United States": {
+    "lat": 31.55628,
+    "lng": -97.13509,
+    "city": "Waco",
+    "website": "https://www.hotel1928.com/"
+  },
+  "ULUM Moab|Moab|United States": {
+    "lat": 38.27508,
+    "lng": -109.39634,
+    "city": "San Juan County",
+    "website": ""
+  },
+  "Goldener Hirsch, Auberge Collection|Park City|United States": {
+    "lat": 40.6225,
+    "lng": -111.48889,
+    "city": "Park City",
+    "website": ""
+  },
+  "Sundance Resort|Sundance|United States": {
+    "lat": 40.39135,
+    "lng": -111.57836,
+    "city": "Utah County",
+    "website": ""
+  },
+  "Blind Tiger Burlington|Vermont|United States": {
+    "lat": 44.59907,
+    "lng": -72.50026,
+    "city": "Vermont",
+    "website": ""
+  },
+  "The Boulevard Inn|Virginia|United States": {
+    "lat": 37.12322,
+    "lng": -78.49277,
+    "city": "Virginia",
+    "website": ""
+  },
+  "Hotel Burg|Virginia|United States": {
+    "lat": 37.12322,
+    "lng": -78.49277,
+    "city": "Virginia",
+    "website": ""
+  },
+  "Salamander Resort & Spa|Virginia|United States": {
+    "lat": 38.97438,
+    "lng": -77.74299,
+    "city": "Middleburg",
+    "website": "https://www.salamanderresort.com/"
+  },
+  "The Lodge at St Edward State Park|Washington|United States": {
+    "lat": 47.73268,
+    "lng": -122.25725,
+    "city": "Bothell",
+    "website": "https://www.thelodgeatstedward.com"
+  },
+  "Populus Seattle|Washington|United States": null,
+  "Hotel Goodwin|Wisconsin|United States": null,
+  "The Charmant Hotel|Wisconsin|United States": null,
+  "Hotel Jackson|Wyoming|United States": null,
+  "Xinalani|Quimixto|Mexico": null,
+  "Chileno Bay Resort & Residences, Auberge Resorts Collection|Cabo San Lucas|Mexico": null,
+  "Esperanza, Auberge Resorts Collection|Cabo San Lucas|Mexico": null,
+  "Las Alamandas|Costalegre|Mexico": null,
+  "Playa Viva|Juluchuca|Mexico": null,
+  "Palmaïa-The House of AïA: All Inclusive Wellness Resort|Playa del Carmen|Mexico": {
+    "lat": 20.64628,
+    "lng": -87.08079,
+    "city": "Playa del Carmen",
+    "website": ""
+  },
+  "Wakax Hacienda - Cenote & Boutique Hotel|Tulum|Mexico": null,
+  "Boca de Agua Bacalar|Bacalar|Mexico": null,
+  "Casa Hormiga|Bacalar|Mexico": null,
+  "Our Habitas Bacalar|Bacalar|Mexico": null,
+  "Bungalows & Casitas de las Flores in Careyes|Careyes|Mexico": null,
+  "Central Hotel Boutique|Chihuahua|Mexico": null,
+  "Anticavilla Hotel|Cuernavaca|Mexico": {
+    "lat": 18.93313,
+    "lng": -99.25996,
+    "city": "Cuernavaca",
+    "website": ""
+  },
+  "Las Casas B+B Hotel|Cuernavaca|Mexico": null,
+  "El Cielo Resort Valle de Guadalupe|Ensenada|Mexico": null,
+  "Nueve 25 Hotel Boutique|Guanajuato|Mexico": null,
+  "Casa Las Tortugas Petit Beach Hotel & Spa|Holbox|Mexico": null,
+  "Nomade Holbox|Holbox|Mexico": null,
+  "Zoa Hotel|Mazunte|Mexico": {
+    "lat": 15.66759,
+    "lng": -96.55366,
+    "city": "Santa María Tonameca",
+    "website": ""
+  },
+  "Decu Downtown|Mérida|Mexico": null,
+  "Diez Diez Collection|Mérida|Mexico": null,
+  "Galopina|Mérida|Mexico": null,
+  "Hotel CIGNO|Mérida|Mexico": null,
+  "Hotel Sevilla|Mérida|Mexico": null,
+  "Hotel Sureño|Mérida|Mexico": null,
+  "TreeHouse Boutique Hotel|Mérida|Mexico": {
+    "lat": 20.97799,
+    "lng": -89.62037,
+    "city": "Mérida",
+    "website": "https://treehouseboutiquehotel.com/"
+  },
+  "Brick Hotel|Mexico City|Mexico": null,
+  "Campos Polanco|Mexico City|Mexico": {
+    "lat": 19.42741,
+    "lng": -99.19286,
+    "city": "Ciudad de México",
+    "website": ""
+  },
+  "Casona Roma Norte|Mexico City|Mexico": null,
+  "Colima 71 - Casa de Arte Hotel|Mexico City|Mexico": null,
+  "Hacienda Peña Pobre|Mexico City|Mexico": null,
+  "Ignacia Guest House|Mexico City|Mexico": null,
+  "La Valise Mexico City|Mexico City|Mexico": null,
+  "Maison Celeste|Mexico City|Mexico": null,
+  "Nima Local House Hotel|Mexico City|Mexico": null,
+  "Octavia Casa|Mexico City|Mexico": null,
+  "Pug Seal Allan Poe|Mexico City|Mexico": null,
+  "Pug Seal Anatole France|Mexico City|Mexico": null,
+  "The Wild Oscar|Mexico City|Mexico": null,
+  "UMA Casa|Mexico City|Mexico": null,
+  "VOLGA|Mexico City|Mexico": null,
+  "Grana B&B|Oaxaca City|Mexico": null,
+  "Hotel Casa Santo Origen|Oaxaca City|Mexico": null,
+  "Pug Seal Oaxaca|Oaxaca City|Mexico": null,
+  "Viceroy Riviera Maya, a Luxury Villa Resort|Playa del Carmen|Mexico": {
+    "lat": 20.66348,
+    "lng": -87.03203,
+    "city": "Playa del Carmen",
+    "website": ""
+  },
+  "Casona Sforza|Puerto Escondido|Mexico": null,
+  "BellView Boutique Hotel|Puerto Vallarta|Mexico": null,
+  "Casa Kimberly|Puerto Vallarta|Mexico": null,
+  "Hacienda San Angel|Puerto Vallarta|Mexico": null,
+  "Hotel Bo|San Cristobal de las Casas|Mexico": null,
+  "Casa 1810 Hotel Boutique|San Miguel de Allende|Mexico": null,
+  "Casa Hoyos - Hotel Boutique|San Miguel de Allende|Mexico": {
+    "lat": 20.91305,
+    "lng": -100.73566,
+    "city": "San Miguel de Allende",
+    "website": ""
+  },
+  "Hotel Amatte|San Miguel de Allende|Mexico": null,
+  "Hotel Casa Blanca 7|San Miguel de Allende|Mexico": null,
+  "Hotel Matilda|San Miguel de Allende|Mexico": null,
+  "L'Ôtel - Casa Arca|San Miguel de Allende|Mexico": null,
+  "Maison Mexique|San Miguel de Allende|Mexico": null,
+  "Amomoxtli|Tepoztlán|Mexico": null,
+  "Desierto Azul|Todos Santos|Mexico": null,
+  "Paradero Todos Santos – Exclusive Experiences|Todos Santos|Mexico": null,
+  "Todos Santos Boutique Hotel|Todos Santos|Mexico": null,
+  "Villa Santa Cruz|Todos Santos|Mexico": null,
+  "La Zebra, a Small Luxury Hotel|Tulum|Mexico": null,
+  "NABOA Hotel Tulum|Tulum|Mexico": null,
+  "Sana Tulum|Tulum|Mexico": null,
+  "MILAM|Tulum|Mexico": null,
+  "Le Germain Charlevoix Hotel & Spa|Baie-St-Paul|Canada": null,
+  "The Dorian, Autograph Collection|Calgary|Canada": {
+    "lat": 51.04837,
+    "lng": -114.07295,
+    "city": "Calgary",
+    "website": "https://thedorian.ca/"
+  },
+  "Fairmont Hotel MacDonald|Edmonton|Canada": {
+    "lat": 53.5403,
+    "lng": -113.48942,
+    "city": "Edmonton",
+    "website": "https://www.fairmont.com/macdonald-edmonton/"
+  },
+  "Belvedere Hotel - Kingston|Kingston|Canada": {
+    "lat": 44.22525,
+    "lng": -76.48551,
+    "city": "Kingston",
+    "website": "https://hotelbelvedere.com/"
+  },
+  "The Smith Hotel|Kingston|Canada": {
+    "lat": 44.30542,
+    "lng": -76.42838,
+    "city": "Kingston",
+    "website": "https://www.cityofkingston.ca/"
+  },
+  "Post Hotel & Spa|Lake Louise|Canada": {
+    "lat": 51.42681,
+    "lng": -116.18126,
+    "city": "Improvement District No. 9",
+    "website": "https://posthotel.com/"
+  },
+  "The Lodge at Bow Lake|Lake Louise|Canada": {
+    "lat": 51.42497,
+    "lng": -116.17754,
+    "city": "Improvement District No. 9",
+    "website": "https://www.discoverlakelouise.com/"
+  },
+  "Hotel Quintessence|Mont Tremblant|Canada": {
+    "lat": 46.21282,
+    "lng": -74.5889,
+    "city": "Mont-Tremblant",
+    "website": ""
+  },
+  "Hôtel William Gray|Montreal|Canada": {
+    "lat": 45.50744,
+    "lng": -73.55328,
+    "city": "Montréal",
+    "website": ""
+  },
+  "Le Mount Stephen|Montreal|Canada": {
+    "lat": 45.50318,
+    "lng": -73.56981,
+    "city": "Montréal",
+    "website": "https://montreal.ca"
+  },
+  "Le Place d'Armes Hotel & Suites|Montreal|Canada": {
+    "lat": 45.50318,
+    "lng": -73.56981,
+    "city": "Montréal",
+    "website": "https://montreal.ca"
+  },
+  "Fairmont Chateau Laurier Gold Experience|Ottawa|Canada": {
+    "lat": 45.42088,
+    "lng": -75.69011,
+    "city": "Ottawa",
+    "website": "https://ottawa.ca/"
+  },
+  "Merrill House|Picton|Canada": {
+    "lat": 44.0107,
+    "lng": -77.13924,
+    "city": "Picton",
+    "website": "https://www.merrill-house.com/index.html"
+  },
+  "The Royal Hotel|Picton|Canada": {
+    "lat": 44.00809,
+    "lng": -77.14081,
+    "city": "Picton",
+    "website": "https://www.theroyalhotel.ca/"
+  },
+  "Fairmont Le Manoir Richelieu|Quebec|Canada": {
+    "lat": 47.62044,
+    "lng": -70.14567,
+    "city": "La Malbaie",
+    "website": ""
+  },
+  "Wickaninnish Inn|Tofino|Canada": {
+    "lat": 49.12309,
+    "lng": -125.9014,
+    "city": "Tofino",
+    "website": ""
+  },
+  "Ace Hotel Toronto|Toronto|Canada": {
+    "lat": 43.64678,
+    "lng": -79.39816,
+    "city": "Toronto",
+    "website": "https://acehotel.com/toronto/"
+  },
+  "Bisha Hotel Toronto|Toronto|Canada": {
+    "lat": 43.64532,
+    "lng": -79.39242,
+    "city": "Toronto",
+    "website": ""
+  },
+  "Loden Hotel|Vancouver|Canada": {
+    "lat": 49.28758,
+    "lng": -123.12316,
+    "city": "Vancouver",
+    "website": "https://theloden.com/"
+  },
+  "Wedgewood Hotel|Vancouver|Canada": {
+    "lat": 49.28237,
+    "lng": -123.12278,
+    "city": "Vancouver",
+    "website": "https://www.wedgewoodhotel.com/"
+  },
+  "Magnolia Hotel & Spa|Victoria|Canada": {
+    "lat": 48.42324,
+    "lng": -123.36714,
+    "city": "Victoria",
+    "website": "https://magnoliahotel.com/"
+  },
+  "Nita Lake Lodge|Whistler|Canada": {
+    "lat": 50.09635,
+    "lng": -122.99619,
+    "city": "Whistler Resort Municipality",
+    "website": "https://www.nitalakelodge.com/"
+  }
+}

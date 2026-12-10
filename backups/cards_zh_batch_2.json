@@ -1,0 +1,266 @@
+[
+  {
+    "id": 70,
+    "name": "Hoshinoya Fuji",
+    "nameZh": "虹夕諾雅 富士 (Hoshinoya Fuji)",
+    "highlight": "One MICHELIN Key clifftop lodge at Mt. Fuji's base with glass-domed cabins"
+  },
+  {
+    "id": 71,
+    "name": "Asaba",
+    "nameZh": "淺羽樓 (Asaba)",
+    "highlight": "Ultra-exclusive 17-room ryokan on the Izu Peninsula coast with private infinity onsen pools and dedicated butler service."
+  },
+  {
+    "id": 72,
+    "name": "Fufu Kawaguchiko",
+    "nameZh": "馥府 河口湖 (Fufu Kawaguchiko)",
+    "highlight": "Two MICHELIN Keys overlooking Lake Kawaguchiko with Mt. Fuji backdrop"
+  },
+  {
+    "id": 74,
+    "name": "Arcana Izu",
+    "nameZh": "Arcana Izu (Arcana Izu)",
+    "highlight": "One MICHELIN Key clifftop ryokan on the Izu Peninsula with infinity onsen pools overlooking the Pacific and design-forward suites."
+  },
+  {
+    "id": 77,
+    "name": "Halekulani Okinawa",
+    "nameZh": "沖繩海麗客蘭尼度假村 (Halekulani Okinawa)",
+    "highlight": "Two MICHELIN Keys bringing Hawaiian luxury to Okinawa with oceanfront rooms and the 'House Befitting Heaven' philosophy."
+  },
+  {
+    "id": 78,
+    "name": "Rosewood Miyakojima",
+    "nameZh": "宮古島瑰麗酒店 (Rosewood Miyakojima)",
+    "highlight": "Opened March 2025 on an untouched peninsula with overwater villas"
+  },
+  {
+    "id": 79,
+    "name": "IRAPH SUI",
+    "nameZh": "伊良部島翠豪華精選酒店 (IRAPH SUI)",
+    "highlight": "Luxury Collection resort on Irabu Island with overwater bungalows"
+  },
+  {
+    "id": 80,
+    "name": "The Ritz-Carlton Okinawa",
+    "nameZh": "沖繩麗思卡爾頓酒店 (The Ritz-Carlton Okinawa)",
+    "highlight": "Tropical resort on Zanpa Misaki cape with two lagoons"
+  },
+  {
+    "id": 81,
+    "name": "Four Seasons Resort Okinawa",
+    "nameZh": "沖繩四季酒店 (Four Seasons Resort Okinawa)",
+    "highlight": "Oceanfront resort on Cape Zanpa with cliff-edge infinity pools"
+  },
+  {
+    "id": 82,
+    "name": "Jusandi",
+    "nameZh": "喬珊蒂私人別墅 (Jusandi)",
+    "highlight": "Two MICHELIN Keys boutique ryokan on Ishigaki Island with private infinity onsen pools overlooking the coral reef."
+  },
+  {
+    "id": 83,
+    "name": "Hoshino Resorts Hoshinoya Taketomi Island",
+    "nameZh": "虹夕諾雅 竹富島 (Hoshino Resorts Hoshinoya Taketomi Island)",
+    "highlight": "One MICHELIN Key beachfront island retreat in the Yaeyama archipelago with coral-stone bungalows and turquoise water access."
+  },
+  {
+    "id": 84,
+    "name": "ANA InterContinental Ishigaki Resort",
+    "nameZh": "ANA石垣島洲際渡假酒店 (ANA InterContinental Ishigaki Resort)",
+    "highlight": "Resort on Ishigaki's western coast with infinity pools facing the East China Sea and coral reef activities."
+  },
+  {
+    "id": 85,
+    "name": "ANA InterContinental Manza Beach Resort",
+    "nameZh": "ANA洲際萬座海灘度假酒店 (ANA InterContinental Manza Beach Resort)",
+    "highlight": "Clifftop Okinawa resort with infinity pools overlooking the East China Sea"
+  },
+  {
+    "id": 94,
+    "name": "Amanemu",
+    "nameZh": "安縵伊沐 (Amanemu)",
+    "highlight": "Three MICHELIN Keys overlooking Ago Bay in Ise-Shima with private onsen suites and pearl farming excursions."
+  },
+  {
+    "id": 95,
+    "name": "The Ritz-Carlton Nikko",
+    "nameZh": "日光麗思卡爾頓酒店 (The Ritz-Carlton Nikko)",
+    "highlight": "Two MICHELIN Keys at Nikko National Park's entrance with private hot spring baths and kaiseki near Toshogu Shrine."
+  },
+  {
+    "id": 96,
+    "name": "Fufu Nikko",
+    "nameZh": "馥府 日光 (Fufu Nikko)",
+    "highlight": "Two MICHELIN Keys in the Nikko highlands with forest-immersed onsen baths and seasonal kaiseki using Tochigi produce."
+  },
+  {
+    "id": 97,
+    "name": "JW Marriott Hotel Nara",
+    "nameZh": "奈良JW萬豪酒店 (JW Marriott Hotel Nara)",
+    "highlight": "Modern luxury hotel near Nara Park with Todai-ji Temple views and access to Japan's first permanent capital's ancient temples."
+  },
+  {
+    "id": 99,
+    "name": "ANA InterContinental Appi Kogen Resort",
+    "nameZh": "安比高原全日空洲際度假酒店 (ANA InterContinental Appi Kogen Resort)",
+    "highlight": "One MICHELIN Key ski resort in Tohoku's Appi Kogen with powder-snow access"
+  },
+  {
+    "id": 100,
+    "name": "Conrad Nagoya",
+    "nameZh": "名古屋康萊德酒店 (Conrad Nagoya)",
+    "highlight": "Nagoya luxury hotel with panoramic city views"
+  },
+  {
+    "id": 101,
+    "name": "Espacio Nagoya Castle",
+    "nameZh": "ESPACIO 名古屋城 (Espacio Nagoya Castle)",
+    "highlight": "Nagoya hotel near Nagoya Castle with contemporary rooms and easy access to the historic fortress and city attractions."
+  },
+  {
+    "id": 102,
+    "name": "Atami Izusan Karaku",
+    "nameZh": "熱海・伊豆山 佳ら久 (Atami Izusan Karaku)",
+    "highlight": "One MICHELIN Key onsen ryokan overlooking Sagami Bay in Atami with ocean-view baths and storied onsen tradition."
+  },
+  {
+    "id": 103,
+    "name": "THE KUKUNA",
+    "nameZh": "THE KUKUNA",
+    "highlight": "Luxury onsen resort at Mt. Fuji's foot overlooking Suruga Bay with infinity baths and tea-themed dining."
+  },
+  {
+    "id": 104,
+    "name": "Sekitei",
+    "nameZh": "庭園之宿 石亭 (Sekitei)",
+    "highlight": "Two MICHELIN Keys on Miyajima Island near Itsukushima Shrine with private onsen torii gate views and Setouchi seafood kaiseki."
+  },
+  {
+    "id": 105,
+    "name": "Benesse House",
+    "nameZh": "倍樂生之家 (Benesse House)",
+    "highlight": "Two MICHELIN Keys art hotel on Naoshima Island where rooms double as exhibition spaces within Tadao Ando's architecture."
+  },
+  {
+    "id": 106,
+    "name": "Azumi Setoda",
+    "nameZh": "Azumi Setoda",
+    "highlight": "Setouchi island ryokan with Seto Inland Sea views"
+  },
+  {
+    "id": 107,
+    "name": "THE HIRAMATSU Karuizawa Miyota",
+    "nameZh": "THE HIRAMATSU 輕井澤 御代田 (THE HIRAMATSU Karuizawa Miyota)",
+    "highlight": "One MICHELIN Key highland resort in Karuizawa with forest-immersed design"
+  },
+  {
+    "id": 108,
+    "name": "The Kahala Hotel & Resort Yokohama",
+    "nameZh": "橫濱卡哈拉度假飯店 (The Kahala Hotel & Resort Yokohama)",
+    "highlight": "Yokohama bayfront resort with Hawaiian-inspired luxury"
+  },
+  {
+    "id": 109,
+    "name": "Fuji Speedway Hotel",
+    "nameZh": "富士賽道酒店 (Fuji Speedway Hotel)",
+    "highlight": "Trackside hotel at Fuji Speedway with motorsport-themed suites"
+  },
+  {
+    "id": 110,
+    "name": "TIAD Autograph Collection",
+    "nameZh": "TIAD 傲途格精選酒店 (TIAD Autograph Collection)",
+    "highlight": "Marriott Autograph Collection property in Nagoya with contemporary design rooms and curated local experiences."
+  },
+  {
+    "id": 197,
+    "name": "InterContinental Yokohama Pier 8",
+    "nameZh": "橫濱港未來8號洲際酒店 (InterContinental Yokohama Pier 8)",
+    "highlight": "Yokohama waterfront hotel at Pier 8 with bay views"
+  },
+  {
+    "id": 199,
+    "name": "Hoshinoya Karuizawa",
+    "nameZh": "虹夕諾雅 輕井澤 (Hoshinoya Karuizawa)",
+    "highlight": "One MICHELIN Key highland ryokan in Karuizawa's forest with log-cabin suites"
+  },
+  {
+    "id": 200,
+    "name": "Hoshinoya Nara Prison",
+    "nameZh": "虹夕諾雅 奈良監獄 (Hoshinoya Nara Prison)",
+    "highlight": "Opening June 2026 — Japan's first luxury hotel adapting a former prison"
+  },
+  {
+    "id": 201,
+    "name": "Hoshinoya Asuka",
+    "nameZh": "虹夕諾雅 飛鳥 (Hoshinoya Asuka)",
+    "highlight": "Ryokan in Asuka"
+  },
+  {
+    "id": 202,
+    "name": "Hoshinoya Okinawa",
+    "nameZh": "虹夕諾雅 沖繩 (Hoshinoya Okinawa)",
+    "highlight": "One MICHELIN Key cliff-top resort on Okinawa's Cape Zanpa with infinity pools overlooking the East China Sea"
+  },
+  {
+    "id": 205,
+    "name": "Hotel Toranomon Hills",
+    "nameZh": "虎之門之丘凱悅臻選酒店 (Hotel Toranomon Hills)",
+    "highlight": "Sophisticated Unbound Collection property in Azabudai Hills with curated art installations"
+  },
+  {
+    "id": 206,
+    "name": "Hyatt Centric Ginza",
+    "nameZh": "東京銀座凱悅尚萃酒店 (Hyatt Centric Ginza)",
+    "highlight": "Modern Hyatt Centric in the heart of Ginza with contemporary rooms"
+  },
+  {
+    "id": 219,
+    "name": "Four Seasons Hotel Tokyo at Marunouchi",
+    "nameZh": "東京丸之內四季酒店 (Four Seasons Hotel Tokyo at Marunouchi)",
+    "highlight": "Intimate luxury hotel in the Marunouchi business district with palatial suites"
+  },
+  {
+    "id": 232,
+    "name": "Gora Kadan Fuji",
+    "nameZh": "強羅花壇 富士 (Gora Kadan Fuji)",
+    "highlight": "Gora Kadan Fuji — Michelin 2 Key hotel in Japan."
+  },
+  {
+    "id": 235,
+    "name": "Sansui Niseko",
+    "nameZh": "山翠二世古 (Sansui Niseko)",
+    "highlight": "Sansui Niseko — Michelin 1 Key hotel in Japan."
+  },
+  {
+    "id": 236,
+    "name": "SHIGUCHI",
+    "nameZh": "SHIGUCHI",
+    "highlight": "SHIGUCHI — Michelin 1 Key hotel in Japan."
+  },
+  {
+    "id": 237,
+    "name": "MUWA NISEKO",
+    "nameZh": "MUWA NISEKO",
+    "highlight": "MUWA NISEKO — Michelin 1 Key hotel in Japan."
+  },
+  {
+    "id": 238,
+    "name": "Setsu Niseko",
+    "nameZh": "雪二世古 (Setsu Niseko)",
+    "highlight": "Setsu Niseko — Michelin 1 Key hotel in Japan."
+  },
+  {
+    "id": 239,
+    "name": "OSTERIA SINCERITA",
+    "nameZh": "OSTERIA SINCERITA",
+    "highlight": "OSTERIA SINCERITA — Michelin 1 Key hotel in Japan."
+  },
+  {
+    "id": 240,
+    "name": "Yamagata-za Takinami",
+    "nameZh": "山形座 瀧波 (Yamagata-za Takinami)",
+    "highlight": "Yamagata-za Takinami — Michelin 1 Key hotel in Japan."
+  }
+]

@@ -1,0 +1,1199 @@
+[
+  {
+    "hotelId": 59,
+    "hotelName": "東山二世古麗思卡爾頓隱世酒店 (Higashiyama Niseko Village, a Ritz-Carlton Reserve)",
+    "city": "二世古",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 7, 8],
+    "shoulderMonths": [3, 6, 9, 10, 12],
+    "avoidMonths": [4, 5, 11],
+    "annualOverview": "隱身於二世古安努普利山腳、坐擁羊蹄山無遮蔽壯麗景致的日本首間麗思卡爾頓隱世酒店，結合滑進滑出（Ski-in/Ski-out）頂級粉雪體驗、富含礦物質的露天風呂，以及 Yukibana 產地直送料理與 Sushi Nagi 壽司無菜單饗宴。隆冬深厚粉雪與北海道涼爽翠綠的盛夏構成其雙重黃金季節，而融雪泥濘的春末與降雪前的十一月則建議避開。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "零下低溫（-10至-2°C，降雪豐沛）帶來二世古最乾爽深厚的粉雪，以及雪景環繞的夢幻露天風呂體驗。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "來自西伯利亞的冷氣團源源不絕帶來及腰粉雪，覆蓋二世古村的樹林雪道；館內 Yukibana 與 Sushi Nagi 晚宴則以當令北海道毛蟹、海膽與白老和牛揭開冬日味蕾序幕。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "頭班車野雪與樹林滑雪體驗",
+            "scope": "concierge-access",
+            "detail": "由私人山岳嚮導帶領，直接從滑雪管家中心出發，在二世古村的白樺林間馳騁一月未經觸碰的極致粉雪。"
+          },
+          {
+            "title": "雪景礦物露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "沉浸於熱氣氤氳的鹼性天然溫泉中，靜賞飄落於羊蹄山麓的細緻新雪。"
+          },
+          {
+            "title": "Sushi Nagi 冬日板前無菜單料理",
+            "scope": "on-property",
+            "detail": "預約席次稀少的板前座位，品嚐北海道當季貝類、油脂豐腴的黑鮪魚大腹與在地二世古清酒。"
+          }
+        ],
+        "insiderTip": "一月住宿、私人滑雪嚮導與 Sushi Nagi（週三及週日公休）請務必提前至少 6 個月預訂；二世古冬季易遇暴風雪白化現象，切勿自駕，建議預約酒店私人專車接駁。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "清冽多雪的氣候（-10至-1°C，降雪豐沛）兼具深厚粉雪與較高晴朗機率，能清晰遠眺羊蹄山絕景。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "festivals"],
+        "seasonalHighlights": "每日持續降下的乾爽粉雪讓雪況維持巔峰，農曆新年更為山谷增添節慶氣息；鄰近的札幌雪祭（2月4日至11日）與小樽雪燈之路亦點亮北海道中部的冬夜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "白樺林雪鞋健行導覽",
+            "scope": "concierge-access",
+            "detail": "跟隨東山自然生態嚮導深入靜謐積雪的山林秘境，歸來後以香濃熱可可暖身。"
+          },
+          {
+            "title": "Ume Lounge 滑雪後高山調酒時光",
+            "scope": "on-property",
+            "detail": "在熊熊燃燒的壁爐旁，啜飲以北海道植物特製的創意調酒與珍稀日本威士忌。"
+          },
+          {
+            "title": "Spa Chasi 溫泉水療舒緩修復",
+            "scope": "on-property",
+            "detail": "以在地白樺與艾草精油進行深層組織按摩，徹底釋放滑雪後的肌肉疲勞。"
+          }
+        ],
+        "insiderTip": "建議指定高樓層的「羊蹄山隱世客房（Yotei Reserve Room）」，在清冽的二月清晨欣賞羊蹄山從冬雲中緩緩現身的絕美瞬間。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "氣溫回暖且陽光露臉（-6至3°C，降雪適中），適合在晴空下遠眺羊蹄山並享受較少排隊人潮的春季滑雪。",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 3,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "日照時間拉長加上頻繁的晴朗清晨，使三月成為冬季拍攝羊蹄山的最佳月份，高海拔雪碗仍有細雪持續補充。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "二世古聯合雪場晴空春季滑雪",
+            "scope": "on-property",
+            "detail": "在明媚的三月暖陽下暢滑寬敞平整的雪道，享受極短的纜車排隊時間。"
+          },
+          {
+            "title": "二世古清酒與威士忌酒廠私人巡禮",
+            "scope": "concierge-access",
+            "detail": "午後驅車短程造訪二世古蒸餾所（工藝琴酒與威士忌）及二世古酒造清酒廠。"
+          },
+          {
+            "title": "Yukibana 產地直送景觀午餐",
+            "scope": "on-property",
+            "detail": "佐著陽光灑落的羊蹄山景致，細品北海道乳製品、冬季根莖時蔬與炭烤海鮮。"
+          }
+        ],
+        "insiderTip": "三月上旬至中旬能完美兼顧清晨粉雪與午後暖陽，避開月底低海拔雪道轉趨濕軟的時期。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "融雪與泥濘步道（-1至9°C，降雨適中）適逢二世古村滑雪纜車於四月初關閉，周邊餐飲亦多進入休季。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 9,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "seasonal-closure"],
+        "seasonalHighlights": "二世古村滑雪纜車通常於四月初結束營運，山谷進入融雪期，隱世酒店也迎來全年最靜謐的純粹泡湯與水療時光。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "靜謐溫泉與 Spa Chasi 療癒假期",
+            "scope": "on-property",
+            "detail": "在春季最寧靜的數週間，幾乎獨享富含礦物質的室內外溫泉浴池與芳療服務。"
+          },
+          {
+            "title": "Yukibana 春季懷石與海鮮料理",
+            "scope": "on-property",
+            "detail": "避開旺季人潮，從容品嚐初春北海道蘆筍與沿岸鮮甜貝類。"
+          }
+        ],
+        "insiderTip": "此時二世古村多數纜車及比羅夫季節性餐廳皆已休館；若計畫探訪小樽海岸或洞爺湖，建議租車自駕。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "涼爽的換季氣候（4至15°C，降雨適中）迎來山谷晚櫻綻放，但高海拔山岳步道仍被積雪覆蓋。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "北海道的晚櫻於五月初至中旬在俱知安與真狩一帶綻放，隨著山谷積雪消退，二世古村高爾夫球場也正式揭開綠季序幕。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "羊蹄山麓晚春賞櫻自駕巡禮",
+            "scope": "concierge-access",
+            "detail": "於五月初穿梭綻放的櫻花林，捕捉粉嫩花海與白雪皚皚羊蹄山同框的絕美畫面。"
+          },
+          {
+            "title": "二世古村高爾夫球場開季揮桿",
+            "scope": "nearby-cultural",
+            "detail": "在緊鄰酒店的阿諾帕瑪（Arnold Palmer）設計球場開球，感受初醒的翠綠果嶺。"
+          }
+        ],
+        "insiderTip": "多數高山健行步道至六月前仍泥濘或積雪未融，建議將行程聚焦於景觀兜風、高爾夫與溫泉療癒。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和乾爽的氣候（9至20°C，降雨偏低）避開日本本州梅雨季，迎來綠季高爾夫、泛舟與鮮甜蘆筍盛產期。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "low"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "北海道幾乎不受梅雨季影響，六月空氣清朗，魯冰花盛開、二世古綠蘆筍正值巔峰，尻別川更迎來春季融雪泛舟的絕佳水位。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "尻別川春季融雪泛舟",
+            "scope": "concierge-access",
+            "detail": "由私人河流嚮導帶領，划行於清澈見底的融雪溪流，穿梭蔥鬱的白樺林谷。"
+          },
+          {
+            "title": "東山產地直送農園市集之旅",
+            "scope": "concierge-access",
+            "detail": "走訪二世古在地乳牛牧場與蘆筍農園，晚間再於 Yukibana 品嚐當日鮮採的豐收滋味。"
+          },
+          {
+            "title": "Ume Lounge 暮色壁爐微醺時光",
+            "scope": "on-property",
+            "detail": "在涼爽的六月黃昏遠眺羊蹄山，啜飲冰涼的北海道工藝琴通寧。"
+          }
+        ],
+        "insiderTip": "六月是避開東京與京都梅雨濕熱的私房秘境時節，且房價僅為冬季旺季的一小部分。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的山間氣候（14至24°C，降雨適中）是避開本州酷暑的清涼避暑勝地，正值夏季物產與戶外探險高峰。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "七月迎來羊蹄山高山野花綻放與積丹半島傳奇的夏季海膽解禁，二世古村的 Pure 戶外探險樂園亦在明亮的夏夜充滿活力。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "積丹半島海膽與絕美海岸私人之旅",
+            "scope": "concierge-access",
+            "detail": "向西北驅車 75 分鐘，品嚐當令極品夏季海膽並飽覽鈷藍色的懸崖海景。"
+          },
+          {
+            "title": "Sushi Nagi 盛夏無菜單壽司饗宴",
+            "scope": "on-property",
+            "detail": "於檜木板前細品甘甜綿密的北海道夏海膽與在地現流白身魚。"
+          },
+          {
+            "title": "二世古田園電動單車導覽",
+            "scope": "concierge-access",
+            "detail": "在 22°C 的宜人陽光下，騎行穿越馬鈴薯花田、職人烘焙坊與羊蹄山全景道路。"
+          }
+        ],
+        "insiderTip": "山區入夜微涼，建議攜帶輕薄刷毛外套；若前往神仙沼林間步道健行，請備妥防蚊液。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "舒爽宜人的山間暖意（15至25°C，降雨適中）使東山成為健行、高爾夫與品嚐北海道哈密瓜的頂級避暑殿堂。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "盛夏甜玉米、夕張哈密瓜與二世古番茄躍上 Yukibana 餐桌；驅車 45 分鐘向南即可欣賞洞爺湖每晚施放的夏季煙火與澄澈星空。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "神仙沼與安努普利山健行導覽",
+            "scope": "concierge-access",
+            "detail": "漫步高架木棧道，深入火山群峰環抱的靜謐亞高山濕原。"
+          },
+          {
+            "title": "二世古村錦標賽級高爾夫揮桿",
+            "scope": "nearby-cultural",
+            "detail": "在毫無本州悶熱濕氣的清涼高山空氣中，暢打 18 洞山林球道。"
+          },
+          {
+            "title": "洞爺湖夕陽與夜間煙火專車之旅",
+            "scope": "concierge-access",
+            "detail": "午後預約私人專車前往火山口湖洞爺湖，享受湖畔晚宴與夜空煙火。"
+          }
+        ],
+        "insiderTip": "避開日本盂蘭盆節週（八月中旬）可享有更從容的高爾夫開球時段；八月初與八月底皆極為寧靜。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "秋高氣爽的舒適天氣（10至20°C，降雨適中）迎來初秋豐收、澄澈山氣與楓紅前夕的靜謐步道。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "北海道秋收序幕揭開，新採馬鈴薯、南瓜、鮭魚卵以及余市果園的葡萄與蘋果陸續上市，高海拔山脊也悄然染上第一抹金黃。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "余市葡萄酒莊與 Nikka 威士忌私人巡禮",
+            "scope": "concierge-access",
+            "detail": "向北驅車 60 分鐘，品鑑北海道精品黑皮諾酒莊與歷史悠久的 Nikka 余市蒸餾所。"
+          },
+          {
+            "title": "Yukibana 秋季豐收饗宴",
+            "scope": "on-property",
+            "detail": "以爐烤南瓜、秋鮭與在地起司，慶賀北海道九月的豐饒物產。"
+          },
+          {
+            "title": "晨間礦物露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "在 12°C 的清冽晨風中，於靜謐白樺林環繞的熱氣溫泉裡甦醒身心。"
+          }
+        ],
+        "insiderTip": "九月是美食美酒旅人的理想季節，既能暢遊余市酒莊，也能避開夏季家庭人潮悠閒揮桿。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽爽朗的秋日（3至14°C，降雨適中）為二世古火山山坡染上燦爛的金黃白樺與火紅楓葉。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "十月初至中旬，紅葉美景自安努普利山與神仙沼一路蔓延至山谷，羊蹄山頂亦常在此時迎來初雪覆冠。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "二世古全景線賞楓兜風",
+            "scope": "concierge-access",
+            "detail": "蜿蜒穿越山嶺公路，飽覽金黃白樺、赤紅花楸與白煙裊裊的火山噴氣孔。"
+          },
+          {
+            "title": "紅葉露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "在漸涼的秋風中浸泡於溫熱礦物泉水，靜看金黃落葉隨風飄散。"
+          },
+          {
+            "title": "Sushi Nagi 秋季清酒與壽司佐餐",
+            "scope": "on-property",
+            "detail": "於私密板前品嚐肥美秋刀魚、鮮甜鮭魚卵與熟成北海道清酒。"
+          }
+        ],
+        "insiderTip": "賞楓黃金期鎖定 10 月 5 日至 20 日；請留意二世古全景線在十月下旬初雪降臨後即會進行冬季封路。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "濕冷雨雪交加的初冬氣候（-3至6°C，雨雪偏多），紅葉已落而滑雪纜車尚未開放至十一月底或十二月初。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "seasonal-closure"],
+        "seasonalHighlights": "高爾夫球場與山區公路均已冬季封閉，雪道積雪仍在累積中，使十一月成為純粹適合水療與溫泉靜養的過渡季節。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spa Chasi 與溫泉療癒避世之旅",
+            "scope": "on-property",
+            "detail": "在入冬前最寧靜的日子裡，悠閒穿梭於溫熱礦物浴池、乾蒸桑拿與客製化按摩療程之間。"
+          },
+          {
+            "title": "Ume Lounge 壁爐威士忌與暖心美饌",
+            "scope": "on-property",
+            "detail": "依偎在酒廊壁爐旁，靜賞初冬細雪掠過山谷。"
+          }
+        ],
+        "insiderTip": "若以滑雪或健行為目的建議避開十一月；本月起北海道所有租賃車輛皆強制規定配備冬季雪胎。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "白雪紛飛的節慶時節（-8至0°C，降雪豐沛）揭開二世古滑雪季序幕，十二月下旬更洋溢濃厚的聖誕與跨年氛圍。",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 0,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "festivals"],
+        "seasonalHighlights": "二世古村滑雪纜車於十二月初開放，至聖誕節前已累積完整地形雪況；館內則以節慶高山晚宴、Ume Lounge 香檳祝酒與跨年慶典點亮冬夜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "早季粉雪滑雪與滑雪管家服務",
+            "scope": "on-property",
+            "detail": "穿上預先烘暖的雪靴直接滑入雪道，體驗十二月暴雪堆疊出的傳奇粉雪基底。"
+          },
+          {
+            "title": "Yukibana 節慶北海道饗宴",
+            "scope": "on-property",
+            "detail": "以北海道螃蟹、頂級和牛與年份香檳，歡慶聖誕與跨年夜。"
+          },
+          {
+            "title": "雪夜露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "在新雪覆蓋白樺林的冬日星空下，浸泡於溫暖溫泉中徹底放鬆。"
+          }
+        ],
+        "insiderTip": "十二月上旬（12月1日至15日）雪道人潮較少且房價相對親民；聖誕節至跨年期間則須提前 6 至 9 個月預訂。"
+      }
+    }
+  },
+  {
+    "hotelId": 60,
+    "hotelName": "二世古花園柏悅酒店 (Park Hyatt Niseko Hanazono)",
+    "city": "二世古",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 7, 8],
+    "shoulderMonths": [3, 6, 9, 10, 12],
+    "avoidMonths": [4, 5, 11],
+    "annualOverview": "坐落於二世古花園度假村山腳、直通雪道並坐擁羊蹄山全景的二世古花園柏悅酒店，以 11 間風格獨具的餐飲空間——包含 Molière Montagne、Sushi Mitsukawa、Robata 與 China Kitchen——以及 25 公尺室內泳池與私人溫泉套房，重新定義高山奢華。深冬粉雪與藝術光影點亮的涼爽盛夏是其最迷人的季節。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "零下低溫（-10至-2°C，降雪豐沛）帶來及腰的花園粉雪、熱絡的滑雪後社交氛圍與北海道冬季美食巔峰。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "連綿不斷的粉雪每日刷新花園著名的樹林雪道與 10 人座加熱 Symphony 纜車；Molière Montagne、Robata 與 China Kitchen 則以冬蟹、海膽與和牛領銜餐桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "滑進滑出粉雪與私人雪具管家服務",
+            "scope": "on-property",
+            "detail": "從酒店專屬雪具管家中心直接滑上花園加熱纜車，搶先馳騁一月未經觸碰的極致粉雪。"
+          },
+          {
+            "title": "Sushi Mitsukawa 金澤流冬季無菜單壽司",
+            "scope": "on-property",
+            "detail": "品嚐擁有米其林血統的冬季壽司饗宴，嚴選北海道與北陸當季極品海鮮。"
+          },
+          {
+            "title": "Robata 土佐備長炭爐端燒",
+            "scope": "on-property",
+            "detail": "在滋滋作響的北海道和牛丁骨牛排、鮮甜貝類與精選在地清酒中驅散寒意。"
+          }
+        ],
+        "insiderTip": "建議預訂附設室內天然礦物溫泉的「尊邸套房（Residence Suite）」獨享滑雪後私密泡湯，並留意各餐廳冬季每週公休日（如 China Kitchen 一月每週三公休）。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "清冽多雪的日子（-10至-1°C，降雪豐沛）結合深厚粉雪、農曆新年團圓饗宴與 Pierre Hermé 下午茶。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "culinary-peak", "festivals"],
+        "seasonalHighlights": "積雪深度達全年高峰，館內 China Kitchen 推出農曆新年佳餚與週末港點早午餐，鄰近的札幌雪祭（2月4日至11日）亦正熱烈展開。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "China Kitchen 週末港式點心早午餐",
+            "scope": "on-property",
+            "detail": "滑雪空檔享用現點現做的粵川精緻點心饗宴，迅速補充能量。"
+          },
+          {
+            "title": "The Lounge Pierre Hermé Paris 下午茶",
+            "scope": "on-property",
+            "detail": "在落地窗前的雪峰景致下，細品經典馬卡龍與冬季限定法式甜點。"
+          },
+          {
+            "title": "The Bar & Cigar Lounge 珍稀威士忌與雪茄之夜",
+            "scope": "on-property",
+            "detail": "入夜後於低調摩登的高山酒吧，細細品飲年份日本單一麥芽威士忌。"
+          }
+        ],
+        "insiderTip": "二月適逢農曆新年與寒假高峰，Molière Montagne、Sushi Mitsukawa 與私人滑雪教練務必提前 6 個月預約。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "回暖晴朗的滑雪天氣（-6至3°C，降雪適中）帶來藍天下的羊蹄山全景，花園雪道人潮亦明顯減少。",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 3,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "明媚春陽照亮花園雪地公園與寬闊雪道，Molière Montagne 的北海道法式無菜單料理則以細膩風味驚豔味蕾。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Molière Montagne 北海道法式星級饗宴",
+            "scope": "on-property",
+            "detail": "體驗米其林三星名廚中道博（Hiroshi Nakamichi）的高山據點，細品北海道季節物產。"
+          },
+          {
+            "title": "花園高海拔雪碗晴空暢滑",
+            "scope": "on-property",
+            "detail": "享受清晨人煙稀少的壓雪道與纜車頂端的羊蹄山全景。"
+          },
+          {
+            "title": "25 公尺室內泳池與天然溫泉舒緩",
+            "scope": "on-property",
+            "detail": "在陽光灑落的室內泳池暢游後，轉往富含礦物質的天然溫泉放鬆身心。"
+          }
+        ],
+        "insiderTip": "預訂三月行程時請確認餐廳公休日：三月期間 Robata 每週四、五公休，China Kitchen 每週二、三公休。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "融雪與泥濘地面（-1至9°C，降雨適中）適逢花園滑雪纜車於四月初關閉，部分季節性餐廳亦縮減營業時間。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 9,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "seasonal-closure"],
+        "seasonalHighlights": "花園冬季纜車於四月初結束營運，度假村進入靜謐的淡季休整期，適合純粹享受水療與不受打擾的泡湯時光。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "客製化水療與溫泉聖殿靜養日",
+            "scope": "on-property",
+            "detail": "在春季融雪期幾乎獨享天然礦物溫泉、桑拿與水療芳療室。"
+          },
+          {
+            "title": "Olivio 義式暖心料理",
+            "scope": "on-property",
+            "detail": "面向靜謐融雪的山坡，品嚐柴燒窯烤披薩與北海道時令義大利麵。"
+          }
+        ],
+        "insiderTip": "四月淡季期間多間特色餐廳會調整營業日，預訂前請先確認 Molière Montagne 與 Sushi Mitsukawa 的開放時間。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "涼爽的過渡氣候（4至15°C，降雨適中）迎來山谷櫻花綻放，但高山步道仍被積雪覆蓋。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "北海道晚櫻於五月初至中旬在俱知安綻放，花園高爾夫球場正式迎接綠季，而藝術家布魯斯・曼羅（Bruce Munro）的「Mountain Lights」夜間光影裝置亦多自晚春起點亮山坡。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "花園高爾夫球場開季揮桿",
+            "scope": "nearby-cultural",
+            "detail": "在白雪猶存的羊蹄山映襯下，於初綠的 18 洞景觀球道優雅開球。"
+          },
+          {
+            "title": "晚春櫻花景觀兜風之旅",
+            "scope": "concierge-access",
+            "detail": "巡遊俱知安與真狩的櫻花林，欣賞粉嫩花海與雪白火山交織的壯麗畫面。"
+          }
+        ],
+        "insiderTip": "五月入住柏悅可享極具吸引力的淡季套房優惠，建議租車自駕串聯小樽、積丹與洞爺湖。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和乾爽的山間氣候（9至20°C，降雨偏低）避開本州梅雨季，揭開泛舟、單車與北海道鮮嫩蘆筍的季節。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "low"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "乾爽微風的六月全面啟動花園夏季戶外活動——泛舟、高空滑索與高爾夫——香甜綠蘆筍與新鮮乳製品亦成為館內各餐廳的主角。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "花園高空滑索與樹林探險",
+            "scope": "nearby-cultural",
+            "detail": "就在酒店門外飛越亞洲最長的雙人高空滑索，俯瞰蔥鬱白樺林海。"
+          },
+          {
+            "title": "尻別川融雪泛舟探險",
+            "scope": "concierge-access",
+            "detail": "由私人嚮導帶領，在清澈見底的融雪溪流中穿梭靜謐山谷。"
+          },
+          {
+            "title": "Teppan 鐵板燒晚宴",
+            "scope": "on-property",
+            "detail": "在私密鐵板煎台前，欣賞主廚現煎北海道和牛與六月當令鮮嫩蘆筍。"
+          }
+        ],
+        "insiderTip": "六月是入住二世古花園柏悅酒店的超高性價比窗口，房價較冬季大幅回落，氣候卻清朗宜人。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的日子（14至24°C，降雨適中）讓花園成為涼爽的高山避暑勝地，集結夏季海膽、Mountain Lights 光影藝術與戶外冒險。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "art-design", "culinary-peak"],
+        "seasonalHighlights": "布魯斯・曼羅的「Mountain Lights」於暮色後以超過 18 萬盞光纖點亮整片滑雪坡，積丹半島的夏季海膽與甜玉米亦正值盛產。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夜間纜車俯瞰 Mountain Lights 光影藝術",
+            "scope": "nearby-cultural",
+            "detail": "暮色降臨時搭乘纜車靜靜滑過花園山坡，從高空欣賞如夢似幻的光纖大地藝術。"
+          },
+          {
+            "title": "積丹半島夏季海膽私人專車之旅",
+            "scope": "concierge-access",
+            "detail": "向西北驅車 70 分鐘，品嚐北海道著名的夏季海膽並飽覽翡翠色海崖。"
+          },
+          {
+            "title": "The Lounge 盛夏下午茶",
+            "scope": "on-property",
+            "detail": "面對陽光灑落的翠綠山坡，享用 Pierre Hermé 以當令哈密瓜與莓果打造的法式甜點。"
+          }
+        ],
+        "insiderTip": "夜間搭乘纜車欣賞 Mountain Lights 時，山區氣溫會降至 14°C 左右，請務必攜帶輕薄外套。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "舒爽的山間暖意（15至25°C，降雨適中）提供健行、高爾夫、單車與親子高山奢華度假的絕佳條件。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "art-design"],
+        "seasonalHighlights": "花園夏季盛事達到高潮，包含 Mountain Lights、週六限定夏季煙火、夕張哈密瓜，以及遠離東京酷暑的涼爽高山高爾夫。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "羊蹄山麓單車導覽騎行",
+            "scope": "concierge-access",
+            "detail": "在舒爽的 23°C 空氣中，沿著田園公路經過馬鈴薯花田與職人義式冰淇淋牧場。"
+          },
+          {
+            "title": "花園高爾夫球場錦標賽級揮桿",
+            "scope": "nearby-cultural",
+            "detail": "就在酒店不遠處，暢打白樺林與火山群峰環抱的 18 洞精緻球道。"
+          },
+          {
+            "title": "Robata 煙火夜炭火燒烤晚宴",
+            "scope": "on-property",
+            "detail": "欣賞完週六夏季煙火後，品嚐北海道甜玉米、炭烤干貝與頂級和牛。"
+          }
+        ],
+        "insiderTip": "若計畫於日本盂蘭盆節週（八月中旬）造訪，請提早預訂，此時北海道深受日本在地家庭旅客青睞。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "秋高氣爽的舒適日子（10至20°C，降雨適中）帶來秋收菜單、余市酒莊巡禮與靜謐的綠季步道。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "秋鮭、鮮甜鮭魚卵、南瓜與余市果園豐收陸續躍上餐桌，Mountain Lights 亦在清澈星空下步入年度最後數週。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "余市酒鄉與 Nikka 蒸餾所巡禮",
+            "scope": "concierge-access",
+            "detail": "預約私人司機北上，品鑑備受推崇的北海道黑皮諾葡萄酒與單一麥芽威士忌。"
+          },
+          {
+            "title": "Molière Montagne 秋季品鑑菜單",
+            "scope": "on-property",
+            "detail": "以根莖時蔬與野生菇蕈入菜的精緻法式料理，頌讚北海道九月豐收。"
+          },
+          {
+            "title": "靜謐晨間溫泉與泳池時光",
+            "scope": "on-property",
+            "detail": "隨著夏季人潮散去，悠閒獨享寬敞溫泉浴池與山景。"
+          }
+        ],
+        "insiderTip": "九月不僅能輕鬆預約 Molière Montagne 與 Sushi Mitsukawa，更是造訪余市葡萄酒採收季的絕佳時機。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽晴朗的秋日（3至14°C，降雨適中）為花園山坡披上燦爛的金黃白樺與火紅楓葉。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "十月初至中旬紅葉席捲安努普利山與神仙沼，羊蹄山頂常飄落初雪，Mountain Lights 亦於此時劃下年度句點。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "二世古全景線與神仙沼賞楓兜風",
+            "scope": "concierge-access",
+            "detail": "馳騁於火紅秋色的山嶺公路，漫步於金紅交織的神仙沼木棧道。"
+          },
+          {
+            "title": "Sushi Mitsukawa 秋季壽司與清酒佐餐",
+            "scope": "on-property",
+            "detail": "以北海道當令鮭魚卵、干貝與秋魚，佐以清爽在地清酒。"
+          },
+          {
+            "title": "The Bar & Cigar Lounge 壁爐微醺調酒",
+            "scope": "on-property",
+            "detail": "在 5°C 的清涼十月夜晚，以泥煤煙燻風味的日本威士忌溫暖身心。"
+          }
+        ],
+        "insiderTip": "建議鎖定十月上半月前往，在花園高爾夫球場與山區公路冬季封閉前捕捉最盛紅葉。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "濕冷雨雪交加的初冬氣候（-3至6°C，雨雪偏多），紅葉已落而滑雪纜車須待十一月底或十二月初才開放。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "seasonal-closure"],
+        "seasonalHighlights": "初雪陣陣灑落群峰，度假村正為十二月的滑雪管家服務與完整冬季餐飲陣容緊鑼密鼓籌備，呈現寧靜的入冬過渡氛圍。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "入冬前水療與天然溫泉靜養",
+            "scope": "on-property",
+            "detail": "在蒸氣裊裊的礦物溫泉、乾蒸桑拿與 25 公尺室內溫水泳池中徹底放鬆。"
+          },
+          {
+            "title": "Olivio 義式料理與法式甜點巡禮",
+            "scope": "on-property",
+            "detail": "望著窗外紛飛初雪，從容享用 Olivio 佳餚與 Deli 的 Pierre Hermé 甜點。"
+          }
+        ],
+        "insiderTip": "若以滑雪為目標請避開十一月；十一月初起北海道自駕已強制規定使用雪胎。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "白雪皚皚的節慶日子（-8至0°C，降雪豐沛）於十二月初開啟花園滑雪季，至聖誕節前洋溢滿滿過節氣氛。",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 0,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "festivals"],
+        "seasonalHighlights": "花園滑雪纜車與加熱吊廂於十二月初啟用，下旬則以聖誕晚宴、軍刀開香檳儀式與雪坡跨年煙火將節慶氣氛推向最高點。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "早季粉雪滑雪與纜車直達體驗",
+            "scope": "on-property",
+            "detail": "透過流暢的滑進滑出管家服務，搶先馳騁十二月新降的豐厚粉雪。"
+          },
+          {
+            "title": "Molière Montagne 節慶晚宴",
+            "scope": "on-property",
+            "detail": "以北海道冬季松露、鮮蟹與年份香檳歡慶聖誕與歲末佳節。"
+          },
+          {
+            "title": "跨年夜火把滑雪遊行與煙火秀",
+            "scope": "on-property",
+            "detail": "在大廳門外直擊滑雪者手持火把滑下花園雪道，隨即迎接璀璨午夜煙火。"
+          }
+        ],
+        "insiderTip": "請留意十二月各餐廳錯開的公休日（如 China Kitchen 除節慶週二外，每週二、三公休），聖誕與跨年住宿務必提前 6 至 9 個月預訂。"
+      }
+    }
+  },
+  {
+    "hotelId": 61,
+    "hotelName": "札幌洲際酒店 (InterContinental Sapporo)",
+    "city": "札幌",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [2, 6, 7, 8, 10],
+    "shoulderMonths": [1, 5, 9, 12],
+    "avoidMonths": [3, 4, 11],
+    "annualOverview": "俯瞰中島公園靜謐池畔與林蔭步道的札幌旗艦奢華酒店，將優雅的公園建築美學與 AuBlanc 法式風味料理、SAWAKA 當代北海道懷石饗宴，以及 Norva 的 Nikka 威士忌品飲儀式完美融合。二月札幌雪祭、乾爽涼夏與十月火紅公園紅葉是其全年最璀璨的篇章。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽多雪的冬日（-7至-1°C，降雪豐沛）將中島公園化為靜謐銀白仙境，適合漫步藝廊與暖心美饌。",
+        "weather": {
+          "tempMinC": -7,
+          "tempMaxC": -1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "culinary-peak", "art-design"],
+        "seasonalHighlights": "酒店門外的中島公園積雪步道開放免費越野滑雪體驗，館內 Norva 推出「SNOWFALL 純白下午茶」（至1月14日），SAWAKA 則迎來北海道冬蟹巔峰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Norva「SNOWFALL」純白下午茶",
+            "scope": "on-property",
+            "detail": "於 1 月 14 日前俯瞰白雪覆蓋的中島公園，細品以北海道冬雪為靈感的純白甜點與茗茶。"
+          },
+          {
+            "title": "SAWAKA 當代北海道冬季懷石套餐",
+            "scope": "on-property",
+            "detail": "品嚐「緣」、「匠」或「雅」三款主廚套餐，盡享北海道冬季鮮蟹與海味。"
+          },
+          {
+            "title": "中島公園越野滑雪體驗",
+            "scope": "nearby-cultural",
+            "detail": "步出酒店大門即可沿著環繞菖蒲池的壓雪林道，優雅滑行於都會雪林間。"
+          }
+        ],
+        "insiderTip": "請留意 SAWAKA 每週二、三公休（含 2027 年 1 月 7 日）；推薦預訂洲際行政俱樂部客房，在雪景陪伴下享受傍晚雞尾酒與睡前微醺時光。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "深冬清冽雪景（-7至0°C，降雪豐沛）迎來舉世聞名的札幌雪祭，距酒店僅兩站地鐵之遙。",
+        "weather": {
+          "tempMinC": -7,
+          "tempMaxC": 0,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "札幌雪祭（2027年2月4日至11日）以巨型雪雕與冰雕點亮大通公園及鄰近薄野，搭火車短程即可順遊浪漫的小樽雪燈之路。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "札幌雪祭大通與薄野夜間散步",
+            "scope": "nearby-cultural",
+            "detail": "向北步行 10 分鐘即可欣賞薄野璀璨冰雕，並一路漫步至大通公園的壯觀雪雕群。"
+          },
+          {
+            "title": "Norva Lounge & Bar「NIKKA Highball 樂園」",
+            "scope": "on-property",
+            "detail": "在寒夜賞冰雕歸來後，體驗量身打造的北海道 Nikka 威士忌 Highball 調酒。"
+          },
+          {
+            "title": "小樽雪燈之路私人一日遊",
+            "scope": "concierge-access",
+            "detail": "向西北驅車 45 分鐘，欣賞點點玻璃浮球燭光漂浮於小樽歷史運河之上。"
+          }
+        ],
+        "insiderTip": "2 月 4 日至 11 日雪祭期間務必提前至少 6 個月訂房；建議攜帶套入式簡易冰爪，以便在中島公園與薄野間的結冰人行道安心行走。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "融雪泥濘與結冰路面（-3至4°C，雨雪適中）正值冬季祭典與春季花季之間的尷尬空窗期。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 4,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "隨著雪祭人潮散去與積雪消融，緊鄰中島公園的札幌音樂廳 Kitara 與酒店室內餐廳迎來無比從容的靜謐時光。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "札幌音樂廳 Kitara 交響樂之夜",
+            "scope": "nearby-cultural",
+            "detail": "步行 3 分鐘進入中島公園，在日本頂尖聲學殿堂聆賞世界級古典樂演出。"
+          },
+          {
+            "title": "AuBlanc 主廚精選晚間套餐",
+            "scope": "on-property",
+            "detail": "在溫暖室內細品北海道法式時令佳餚與 Wenz 烤爐新鮮出爐的手工麵包。"
+          },
+          {
+            "title": "札幌手稻滑雪場季末一日暢滑",
+            "scope": "concierge-access",
+            "detail": "預約 40 分鐘專車直達手稻奧運級雪道，無須離開札幌也能享受晴空春滑。"
+          }
+        ],
+        "insiderTip": "三月白天融雪、夜間結冰易形成濕滑泥濘路面，務必穿著具強效防滑底紋的防水靴。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "微寒陰鬱的換季氣候（3至12°C，降雨適中）介於融雪與五月櫻花之間，中島公園樹梢尚顯蕭瑟。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "art-design", "wellness-retreat"],
+        "seasonalHighlights": "中島公園與 1880 年明治時期迎賓館「豐平館」的積雪終於消融，四月下旬起初春北海道海鮮與蘆筍陸續登場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "歷史名勝豐平館與日本庭園漫步",
+            "scope": "nearby-cultural",
+            "detail": "走訪中島公園內這座群青與純白交織的明治木造洋館。"
+          },
+          {
+            "title": "AuBlanc 不限時午間自助饗宴",
+            "scope": "on-property",
+            "detail": "俯瞰初醒的公園景致，從容品嚐北海道起司、爐烤肉類與手工烘焙麵包。"
+          },
+          {
+            "title": "莫埃來沼公園野口勇建築藝術之旅",
+            "scope": "concierge-access",
+            "detail": "向東北搭車 25 分鐘，朝聖雕塑大師野口勇打造的玻璃金字塔與大地藝術。"
+          }
+        ],
+        "insiderTip": "四月擁有札幌全年最親民的奢華房價，若行程重心在美食、威士忌酒吧與美術館而非賞花，實為高性價比之選。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清朗明媚的春光（8至17°C，降雨偏低）迎來北海道晚櫻盛開與芬芳的札幌紫丁香祭。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "festivals", "shoulder-sweet-spot"],
+        "seasonalHighlights": "五月初中島公園與圓山公園的櫻花步入滿開，緊接著五月中下旬札幌紫丁香祭登場，逾 400 株紫丁香綻放並伴隨北海道葡萄酒品飲會。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "中島公園晨間賞櫻漫步",
+            "scope": "nearby-cultural",
+            "detail": "步出大廳即能漫步垂櫻樹下，欣賞粉嫩花影倒映於菖蒲池面。"
+          },
+          {
+            "title": "札幌紫丁香祭與葡萄酒花園",
+            "scope": "nearby-cultural",
+            "detail": "五月中旬前往大通公園，在盛開的紫色丁香花海下品嚐北海道葡萄酒與戶外爵士樂。"
+          },
+          {
+            "title": "SAWAKA 春季旬味懷石",
+            "scope": "on-property",
+            "detail": "以鮮甜綠蘆筍、毛蟹與細緻時令生魚片，慶賀北海道的晚春來臨。"
+          }
+        ],
+        "insiderTip": "五月初賞櫻請留意黃金週提早訂房；五月下旬則可享受紫丁香花季與明顯清幽的街道氛圍。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "晴朗乾爽且氣候宜人（13至22°C，降雨偏低），札幌避開本州梅雨季，洋溢 YOSAKOI 索朗祭的熱力。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "六月初熱血沸騰的 YOSAKOI 索朗祭與歷史悠久的北海道神宮例祭（札幌祭，6月14日至16日）接力登場，熱鬧的祭典屋台就設在酒店門外的中島公園內。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "北海道神宮例祭與中島公園燈籠夜",
+            "scope": "nearby-cultural",
+            "detail": "於 6 月 14 至 16 日步出大門，親身感受札幌百年神轎遊行與熱鬧的公園祭典。"
+          },
+          {
+            "title": "YOSAKOI 索朗祭舞蹈大遊行",
+            "scope": "nearby-cultural",
+            "detail": "六月初於大通公園欣賞數千名盛裝舞者充滿爆發力的傳統民謠舞陣。"
+          },
+          {
+            "title": "Norva Lounge & Bar 暮色微醺調酒",
+            "scope": "on-property",
+            "detail": "俯瞰蔥鬱公園綠意，以北海道植物特製調酒敬乾爽悠長的六月夏夜。"
+          }
+        ],
+        "insiderTip": "6 月 14 至 16 日中島公園內人潮熱絡、氣氛歡騰，建議指定高樓層客房以居高臨下享受寧靜視野。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫暖微風且低濕度的天氣（17至25°C，降雨適中）使札幌成為理想避暑地，並結合大通啤酒節與富良野薰衣草。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "札幌夏祭（七月中旬至八月中旬）將大通公園化作全日本最大的露天啤酒花園；富良野薰衣草花海與積丹夏季海膽亦皆在當日來回車程內。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "富良野與美瑛薰衣草私人包車一日遊",
+            "scope": "concierge-access",
+            "detail": "預約專車司機前往富良野，在七月盛花期飽覽紫色薰衣草丘陵與美瑛青池。"
+          },
+          {
+            "title": "大通公園夏季露天啤酒花園之夜",
+            "scope": "nearby-cultural",
+            "detail": "在晴朗夏夜下大口暢飲冰涼的 Sapporo Classic 生啤酒與北海道成吉思汗烤羊肉。"
+          },
+          {
+            "title": "SAWAKA 夏季海鮮與海膽饗宴",
+            "scope": "on-property",
+            "detail": "在清涼優雅的空間裡，細品鮮甜的積丹海膽與沁涼夏季懷石料理。"
+          }
+        ],
+        "insiderTip": "七月中旬前往富良野賞薰衣草建議預約私人專車，並於上午 7:30 前出發以避開午間高速公路車潮。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的夏日暖意（19至26°C，降雨適中）避開本州酷暑，以薄野祭、盆舞大會與夏季哈密瓜點亮城市。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "八月初的薄野祭在酒店向北步行 10 分鐘處上演華麗花魁道中與神轎遊行，大通公園則響起北海盆舞鼓聲，夕張哈密瓜亦正值顛峰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "薄野祭與夜色美食漫步",
+            "scope": "nearby-cultural",
+            "detail": "向北步行欣賞熱力四射的夏季神轎遊行，隨後前往禮賓部代訂的薄野名店居酒屋。"
+          },
+          {
+            "title": "札幌藝術之森戶外雕塑散步",
+            "scope": "concierge-access",
+            "detail": "向南搭車 25 分鐘，漫步林間步道欣賞 74 件氣勢磅礴的戶外雕塑作品。"
+          },
+          {
+            "title": "AuBlanc 週末晚間自助饗宴",
+            "scope": "on-property",
+            "detail": "盡情品嚐當令北海道甜玉米、哈密瓜與現烤季節美饌。"
+          }
+        ],
+        "insiderTip": "札幌八月入夜後氣溫降至舒適的 19 至 20°C，非常適合從薄野沿著中島公園林蔭漫步回酒店。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的舒適日子（14至22°C，降雨適中）迎來為期近一個月的札幌秋季豐收節，盡享北海道美食。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "festivals", "shoulder-sweet-spot"],
+        "seasonalHighlights": "札幌秋季豐收節（Sapporo Autumn Fest）於九月進駐大通公園長達三週，集結全北海道最頂級的拉麵、葡萄酒、牡蠣與和牛，館內 AuBlanc 與 SAWAKA 亦同步推出秋季新菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "札幌秋季豐收節美食巡禮",
+            "scope": "nearby-cultural",
+            "detail": "橫跨八個街區大快朵頤北海道各地鄉土佳餚、精釀啤酒與余市葡萄酒。"
+          },
+          {
+            "title": "余市酒莊與 Nikka 威士忌私人之旅",
+            "scope": "concierge-access",
+            "detail": "於葡萄採收季向西北驅車 60 分鐘，品鑑北海道精品酒莊與單一麥芽威士忌。"
+          },
+          {
+            "title": "AuBlanc 秋季品鑑晚宴",
+            "scope": "on-property",
+            "detail": "細品地中海結合北海道風味的秋季小酒館料理與 Wenz 烤爐現烤麵包。"
+          }
+        ],
+        "insiderTip": "建議於平日上午（10:00至11:30）造訪札幌秋季豐收節，免去週末排隊即可從容品嚐北海道極品牡蠣與美酒。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清朗微涼的晴日（7至16°C，降雨適中）將門外的中島公園化為札幌最耀眼的賞楓勝地之一。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "art-design"],
+        "seasonalHighlights": "十月中下旬中島公園的垂柳、火紅楓樹與金黃銀杏步入巔峰，倒映於酒店正前方的菖蒲池面，北海道大學著名的銀杏並木亦同步轉金。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "中島公園晨曦賞楓散步",
+            "scope": "nearby-cultural",
+            "detail": "日出時分步出大廳，捕捉火紅楓葉倒映於鏡面般池水的絕美晨景。"
+          },
+          {
+            "title": "定山溪溫泉峽谷賞楓專車之旅",
+            "scope": "concierge-access",
+            "detail": "向南搭乘 50 分鐘專車，漫步紅葉環繞的吊橋並體驗溫暖的溫泉足湯。"
+          },
+          {
+            "title": "SAWAKA 秋季懷石晚宴",
+            "scope": "on-property",
+            "detail": "以北海道松茸、鮮甜鮭魚卵與時令清酒佐餐，頌讚深秋味覺巔峰。"
+          }
+        ],
+        "insiderTip": "建議指定 10 樓以上面向公園的客房，將中島公園十月如火燃燒的秋色樹冠盡收眼底。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "濕冷雨雪的初冬氣候（1至8°C，雨雪適中），秋葉已盡而積雪未深，但下旬起冬日點燈陸續展開。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "札幌白色燈樹節與慕尼黑聖誕市集於十一月下旬在大通公園浪漫揭幕，館內 Norva 亦搶先推出冬季「SNOWFALL 純白下午茶」。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "札幌白色燈樹節與慕尼黑聖誕市集",
+            "scope": "nearby-cultural",
+            "detail": "十一月下旬起於閃耀的大通公園燈海下，逛德國聖誕飾品攤位並啜飲溫熱香料紅酒。"
+          },
+          {
+            "title": "Norva 冬季純白下午茶",
+            "scope": "on-property",
+            "detail": "在溫暖室內細品以初雪為題的北海道精緻甜點與珍稀茗茶。"
+          },
+          {
+            "title": "洲際行政酒廊傍晚調酒與睡前小酌",
+            "scope": "on-property",
+            "detail": "望著初冬細雪飄過公園，悠閒享用免費晚間美酒與北海道點心。"
+          }
+        ],
+        "insiderTip": "若於十一月造訪，建議鎖定最後一週以趕上札幌白色燈樹節與慕尼黑聖誕市集開幕。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "白雪點綴的節慶冬日（-4至2°C，降雪豐沛）閃耀著札幌白色燈樹節、聖誕市集與溫馨威士忌酒廊。",
+        "weather": {
+          "tempMinC": -4,
+          "tempMaxC": 2,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "札幌白色燈樹節與慕尼黑聖誕市集（至12月25日）點亮大通公園，SAWAKA 特於節慶期間加開營業日（12月23日與30日），冬蟹亦正值肥美巔峰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "慕尼黑聖誕市集與白色燈樹節漫步",
+            "scope": "nearby-cultural",
+            "detail": "於大通公園感受濃郁德式節慶攤位、糖炒杏仁香氣與雪中璀璨燈飾。"
+          },
+          {
+            "title": "AuBlanc 或 SAWAKA 節慶晚宴",
+            "scope": "on-property",
+            "detail": "以北海道冬季海鮮、頂級和牛與香檳，歡度聖誕與歲末佳節。"
+          },
+          {
+            "title": "Norva 跨年夜 Nikka 威士忌祝酒",
+            "scope": "on-property",
+            "detail": "俯瞰白雪覆蓋的中島公園，以珍稀北海道威士忌與創意調酒迎接新年。"
+          }
+        ],
+        "insiderTip": "SAWAKA 的節慶特別營業日（12月23日與30日）及 AuBlanc 聖誕晚宴請務必於十一月中旬前完成預訂。"
+      }
+    }
+  }
+]

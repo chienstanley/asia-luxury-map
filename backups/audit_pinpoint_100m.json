@@ -1,0 +1,2667 @@
+{
+  "ref_mismatches": [
+    {
+      "id": 347,
+      "name": "The Lalu, Sun Moon Lake",
+      "city": "Nantou",
+      "country": "Taiwan",
+      "stored": [
+        23.8644,
+        120.9108
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Wyndham Sun Moon Lake",
+      "ref_coord": [
+        39.90657,
+        116.3876
+      ],
+      "dist_km": 1833.505
+    },
+    {
+      "id": 193,
+      "name": "Amanwana",
+      "city": "Sumbawa",
+      "country": "Indonesia",
+      "stored": [
+        -8.507,
+        117.367
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Amanwana",
+      "ref_coord": [
+        -8.26273,
+        117.4987
+      ],
+      "dist_km": 30.784
+    },
+    {
+      "id": 116,
+      "name": "JW Marriott Jeju Resort & Spa",
+      "city": "Jeju",
+      "country": "South Korea",
+      "stored": [
+        33.45,
+        126.42
+      ],
+      "ref_src": "FHR",
+      "ref_name": "JW Marriott Jeju Resort & Spa",
+      "ref_coord": [
+        33.24288,
+        126.5382
+      ],
+      "dist_km": 25.514
+    },
+    {
+      "id": 141,
+      "name": "Four Seasons Resort Chiang Mai",
+      "city": "Chiang Mai",
+      "country": "Thailand",
+      "stored": [
+        18.767,
+        98.963
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Resort Chiang Mai",
+      "ref_coord": [
+        18.91619,
+        98.93163
+      ],
+      "dist_km": 16.914
+    },
+    {
+      "id": 94,
+      "name": "Amanemu",
+      "city": "Shima",
+      "country": "Japan",
+      "stored": [
+        34.435,
+        136.843
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Amanemu",
+      "ref_coord": [
+        34.29473,
+        136.7971
+      ],
+      "dist_km": 16.156
+    },
+    {
+      "id": 142,
+      "name": "Phulay Bay",
+      "city": "Krabi",
+      "country": "Thailand",
+      "stored": [
+        8.005,
+        98.845
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Phulay Bay, a Ritz-Carlton Reserve",
+      "ref_coord": [
+        8.08494,
+        98.74568
+      ],
+      "dist_km": 14.092
+    },
+    {
+      "id": 212,
+      "name": "Six Senses Yao Noi",
+      "city": "Phang Nga Bay",
+      "country": "Thailand",
+      "stored": [
+        8.005,
+        98.645
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Six Senses Yao Noi",
+      "ref_coord": [
+        8.11975,
+        98.62512
+      ],
+      "dist_km": 12.946
+    },
+    {
+      "id": 79,
+      "name": "IRAPH SUI",
+      "city": "Miyakojima",
+      "country": "Japan",
+      "stored": [
+        24.797,
+        125.283
+      ],
+      "ref_src": "FHR",
+      "ref_name": "IRAPH SUI, a Luxury Collection Hotel, Miyako Okinawa",
+      "ref_coord": [
+        24.80938,
+        125.1888
+      ],
+      "dist_km": 9.607
+    },
+    {
+      "id": 95,
+      "name": "The Ritz-Carlton Nikko",
+      "city": "Nikko",
+      "country": "Japan",
+      "stored": [
+        36.742,
+        139.599
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Nikko",
+      "ref_coord": [
+        36.73836,
+        139.4976
+      ],
+      "dist_km": 9.044
+    },
+    {
+      "id": 80,
+      "name": "The Ritz-Carlton Okinawa",
+      "city": "Okinawa",
+      "country": "Japan",
+      "stored": [
+        26.48,
+        127.88
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Okinawa",
+      "ref_coord": [
+        26.52824,
+        127.9399
+      ],
+      "dist_km": 8.019
+    },
+    {
+      "id": 162,
+      "name": "Four Seasons Resort The Nam Hai, Hoi An",
+      "city": "Hoi An",
+      "country": "Vietnam",
+      "stored": [
+        15.88,
+        108.338
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Resort The Nam Hai, Hoi An, Vietnam",
+      "ref_coord": [
+        15.9407,
+        108.3065
+      ],
+      "dist_km": 7.543
+    },
+    {
+      "id": 372,
+      "name": "InterContinental Khao Yai Resort",
+      "city": "Khao Yai",
+      "country": "Thailand",
+      "stored": [
+        14.5115,
+        101.4715
+      ],
+      "ref_src": "FHR",
+      "ref_name": "InterContinental Khao Yai Resort",
+      "ref_coord": [
+        14.51131,
+        101.5347
+      ],
+      "dist_km": 6.803
+    },
+    {
+      "id": 1,
+      "name": "Aman Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.6869,
+        139.6917
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Aman Tokyo",
+      "ref_coord": [
+        35.68553,
+        139.7654
+      ],
+      "dist_km": 6.658
+    },
+    {
+      "id": 148,
+      "name": "Keemala",
+      "city": "Phuket",
+      "country": "Thailand",
+      "stored": [
+        7.89,
+        98.3
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Keemala",
+      "ref_coord": [
+        7.94012,
+        98.28185
+      ],
+      "dist_km": 5.921
+    },
+    {
+      "id": 77,
+      "name": "Halekulani Okinawa",
+      "city": "Onna",
+      "country": "Japan",
+      "stored": [
+        26.534,
+        127.864
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Halekulani Okinawa",
+      "ref_coord": [
+        26.52655,
+        127.9227
+      ],
+      "dist_km": 5.898
+    },
+    {
+      "id": 78,
+      "name": "Rosewood Miyakojima",
+      "city": "Miyakojima",
+      "country": "Japan",
+      "stored": [
+        24.798,
+        125.284
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Rosewood Miyakojima",
+      "ref_coord": [
+        24.84321,
+        125.2865
+      ],
+      "dist_km": 5.033
+    },
+    {
+      "id": 28,
+      "name": "Aman Kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        35.0297,
+        135.7764
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Aman Kyoto",
+      "ref_coord": [
+        35.04982,
+        135.7318
+      ],
+      "dist_km": 4.636
+    },
+    {
+      "id": 59,
+      "name": "Higashiyama Niseko Village",
+      "city": "Niseko",
+      "country": "Japan",
+      "stored": [
+        42.8048,
+        140.6874
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Higashiyama Niseko Village, a Ritz-Carlton Reserve",
+      "ref_coord": [
+        42.84574,
+        140.685
+      ],
+      "dist_km": 4.557
+    },
+    {
+      "id": 140,
+      "name": "Amanpuri",
+      "city": "Phuket",
+      "country": "Thailand",
+      "stored": [
+        7.952,
+        98.3
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Amanpuri",
+      "ref_coord": [
+        7.98467,
+        98.27621
+      ],
+      "dist_km": 4.479
+    },
+    {
+      "id": 60,
+      "name": "Park Hyatt Niseko Hanazono",
+      "city": "Niseko",
+      "country": "Japan",
+      "stored": [
+        42.861,
+        140.678
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Park Hyatt Niseko Hanazono",
+      "ref_coord": [
+        42.89423,
+        140.6982
+      ],
+      "dist_km": 4.045
+    },
+    {
+      "id": 370,
+      "name": "Devasom Khao Lak Beach Resort & Villas",
+      "city": "Khao Lak",
+      "country": "Thailand",
+      "stored": [
+        8.6985,
+        98.2465
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "Devasom Khao Lak Beach Resort & Villas",
+      "ref_coord": [
+        8.66543,
+        98.25222
+      ],
+      "dist_km": 3.731
+    },
+    {
+      "id": 213,
+      "name": "Six Senses Con Dao",
+      "city": "Con Dao",
+      "country": "Vietnam",
+      "stored": [
+        8.683,
+        106.608
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "Six Senses Con Dao",
+      "ref_coord": [
+        8.70093,
+        106.63387
+      ],
+      "dist_km": 3.473
+    },
+    {
+      "id": 84,
+      "name": "ANA InterContinental Ishigaki Resort",
+      "city": "Ishigaki",
+      "country": "Japan",
+      "stored": [
+        24.344,
+        124.157
+      ],
+      "ref_src": "FHR",
+      "ref_name": "ANA InterContinental Ishigaki Resort",
+      "ref_coord": [
+        24.33595,
+        124.1892
+      ],
+      "dist_km": 3.383
+    },
+    {
+      "id": 8,
+      "name": "The Ritz-Carlton Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.6644,
+        139.7667
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Tokyo",
+      "ref_coord": [
+        35.66598,
+        139.7311
+      ],
+      "dist_km": 3.221
+    },
+    {
+      "id": 324,
+      "name": "Iniala Beach House",
+      "city": "Phang Nga",
+      "country": "Thailand",
+      "stored": [
+        8.2585,
+        98.2795
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "Iniala Beach House",
+      "ref_coord": [
+        8.28696,
+        98.27497
+      ],
+      "dist_km": 3.204
+    },
+    {
+      "id": 153,
+      "name": "Amanjiwo",
+      "city": "Borobudur",
+      "country": "Indonesia",
+      "stored": [
+        -7.608,
+        110.204
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Amanjiwo",
+      "ref_coord": [
+        -7.63161,
+        110.202
+      ],
+      "dist_km": 2.635
+    },
+    {
+      "id": 29,
+      "name": "Hotel The Mitsui Kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        35.0038,
+        135.7787
+      ],
+      "ref_src": "FHR",
+      "ref_name": "HOTEL THE MITSUI KYOTO, a Luxury Collection Hotel & Spa",
+      "ref_coord": [
+        35.01289,
+        135.7535
+      ],
+      "dist_km": 2.508
+    },
+    {
+      "id": 33,
+      "name": "The Ritz-Carlton Kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        34.9944,
+        135.767
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Kyoto",
+      "ref_coord": [
+        35.01362,
+        135.7709
+      ],
+      "dist_km": 2.166
+    },
+    {
+      "id": 31,
+      "name": "ROKU KYOTO, LXR Hotels & Resorts",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        35.035,
+        135.75
+      ],
+      "ref_src": "FHR",
+      "ref_name": "ROKU KYOTO, LXR Hotels & Resorts",
+      "ref_coord": [
+        35.04767,
+        135.7346
+      ],
+      "dist_km": 1.988
+    },
+    {
+      "id": 137,
+      "name": "The Siam",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.77,
+        100.494
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Siam",
+      "ref_coord": [
+        13.78161,
+        100.5057
+      ],
+      "dist_km": 1.806
+    },
+    {
+      "id": 158,
+      "name": "COMO Uma Canggu",
+      "city": "Canggu",
+      "country": "Indonesia",
+      "stored": [
+        -8.644,
+        115.138
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "COMO Uma Canggu",
+      "ref_coord": [
+        -8.65435,
+        115.12588
+      ],
+      "dist_km": 1.761
+    },
+    {
+      "id": 397,
+      "name": "Banyan Tree Phuket",
+      "city": "Phuket",
+      "country": "Thailand",
+      "stored": [
+        7.9975,
+        98.2975
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Banyan Tree Phuket",
+      "ref_coord": [
+        8.01242,
+        98.29565
+      ],
+      "dist_km": 1.671
+    },
+    {
+      "id": 399,
+      "name": "Four Seasons Tented Camp Golden Triangle",
+      "city": "Chiang Rai",
+      "country": "Thailand",
+      "stored": [
+        20.3592,
+        100.0801
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Tented Camp Golden Triangle, Thailand",
+      "ref_coord": [
+        20.3737,
+        100.0778
+      ],
+      "dist_km": 1.63
+    },
+    {
+      "id": 134,
+      "name": "Artyzen Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.3,
+        103.84
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Artyzen Singapore",
+      "ref_coord": [
+        1.30576,
+        103.8269
+      ],
+      "dist_km": 1.591
+    },
+    {
+      "id": 290,
+      "name": "Four Seasons Resort Langkawi",
+      "city": "Langkawi",
+      "country": "Malaysia",
+      "stored": [
+        6.4335,
+        99.8112
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Resort Langkawi",
+      "ref_coord": [
+        6.4463,
+        99.80772
+      ],
+      "dist_km": 1.474
+    },
+    {
+      "id": 11,
+      "name": "JANU Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.665,
+        139.767
+      ],
+      "ref_src": "FHR",
+      "ref_name": "JANU Tokyo",
+      "ref_coord": [
+        35.6664,
+        139.751
+      ],
+      "dist_km": 1.454
+    },
+    {
+      "id": 319,
+      "name": "Anantara Golden Triangle Elephant Camp & Resort",
+      "city": "Chiang Rai",
+      "country": "Thailand",
+      "stored": [
+        20.3547,
+        100.0755
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Anantara Golden Triangle Elephant Camp & Resort",
+      "ref_coord": [
+        20.3673,
+        100.0775
+      ],
+      "dist_km": 1.416
+    },
+    {
+      "id": 48,
+      "name": "Conrad Osaka",
+      "city": "Osaka",
+      "country": "Japan",
+      "stored": [
+        34.7055,
+        135.4909
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Conrad Osaka",
+      "ref_coord": [
+        34.69341,
+        135.4954
+      ],
+      "dist_km": 1.406
+    },
+    {
+      "id": 357,
+      "name": "Aleenta Retreat Chiang Mai",
+      "city": "Chiang Mai",
+      "country": "Thailand",
+      "stored": [
+        18.7745,
+        98.9554
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Aleenta Retreat Chiang Mai",
+      "ref_coord": [
+        18.7864,
+        98.9531
+      ],
+      "dist_km": 1.345
+    },
+    {
+      "id": 25,
+      "name": "Kimpton Shinjuku Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.692,
+        139.705
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Kimpton Shinjuku Tokyo",
+      "ref_coord": [
+        35.68594,
+        139.6923
+      ],
+      "dist_km": 1.33
+    },
+    {
+      "id": 54,
+      "name": "InterContinental Osaka",
+      "city": "Osaka",
+      "country": "Japan",
+      "stored": [
+        34.695,
+        135.494
+      ],
+      "ref_src": "FHR",
+      "ref_name": "InterContinental Osaka",
+      "ref_coord": [
+        34.70667,
+        135.4942
+      ],
+      "dist_km": 1.298
+    },
+    {
+      "id": 50,
+      "name": "W Osaka",
+      "city": "Osaka",
+      "country": "Japan",
+      "stored": [
+        34.668,
+        135.494
+      ],
+      "ref_src": "FHR",
+      "ref_name": "W Osaka",
+      "ref_coord": [
+        34.67781,
+        135.4999
+      ],
+      "dist_km": 1.217
+    },
+    {
+      "id": 181,
+      "name": "Capella Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.722,
+        100.514
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Capella Bangkok",
+      "ref_coord": [
+        13.71231,
+        100.5102
+      ],
+      "dist_km": 1.153
+    },
+    {
+      "id": 14,
+      "name": "The Okura Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.658,
+        139.751
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Okura Tokyo",
+      "ref_coord": [
+        35.66706,
+        139.7455
+      ],
+      "dist_km": 1.123
+    },
+    {
+      "id": 297,
+      "name": "Anantara Desaru Coast Resort & Villas",
+      "city": "Desaru Coast, Johor",
+      "country": "Malaysia",
+      "stored": [
+        1.5472,
+        104.2625
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Anantara Desaru Coast Resort & Villas",
+      "ref_coord": [
+        1.53856,
+        104.2677
+      ],
+      "dist_km": 1.121
+    },
+    {
+      "id": 109,
+      "name": "Fuji Speedway Hotel",
+      "city": "Fuji",
+      "country": "Japan",
+      "stored": [
+        35.371,
+        138.928
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Fuji Speedway Hotel",
+      "ref_coord": [
+        35.36675,
+        138.9173
+      ],
+      "dist_km": 1.079
+    },
+    {
+      "id": 42,
+      "name": "Sowaka",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        35.011,
+        135.778
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "Sowaka",
+      "ref_coord": [
+        35.00176,
+        135.77846
+      ],
+      "dist_km": 1.028
+    },
+    {
+      "id": 139,
+      "name": "The St. Regis Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.746,
+        100.533
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The St. Regis Bangkok",
+      "ref_coord": [
+        13.73986,
+        100.5398
+      ],
+      "dist_km": 1.003
+    },
+    {
+      "id": 363,
+      "name": "Andaz Pattaya Jomtien Beach",
+      "city": "Pattaya",
+      "country": "Thailand",
+      "stored": [
+        12.7835,
+        100.9085
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Andaz Pattaya Jomtien Beach",
+      "ref_coord": [
+        12.79189,
+        100.9115
+      ],
+      "dist_km": 0.988
+    },
+    {
+      "id": 298,
+      "name": "The St. Regis Langkawi",
+      "city": "Langkawi",
+      "country": "Malaysia",
+      "stored": [
+        6.3049,
+        99.8632
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The St. Regis Langkawi",
+      "ref_coord": [
+        6.29607,
+        99.86226
+      ],
+      "dist_km": 0.987
+    },
+    {
+      "id": 147,
+      "name": "137 Pillars Suites Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.731,
+        100.578
+      ],
+      "ref_src": "FHR",
+      "ref_name": "137 Pillars Suites Bangkok",
+      "ref_coord": [
+        13.73751,
+        100.5718
+      ],
+      "dist_km": 0.986
+    },
+    {
+      "id": 15,
+      "name": "Shangri-La Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.677,
+        139.761
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Shangri-La Tokyo",
+      "ref_coord": [
+        35.68257,
+        139.7694
+      ],
+      "dist_km": 0.979
+    },
+    {
+      "id": 4,
+      "name": "Bvlgari Hotel Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.6712,
+        139.765
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Bvlgari Hotel Tokyo",
+      "ref_coord": [
+        35.67936,
+        139.7689
+      ],
+      "dist_km": 0.973
+    },
+    {
+      "id": 39,
+      "name": "Ace Hotel Kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        35.004,
+        135.768
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Ace Hotel Kyoto",
+      "ref_coord": [
+        35.00977,
+        135.76
+      ],
+      "dist_km": 0.971
+    },
+    {
+      "id": 34,
+      "name": "Four Seasons Hotel Kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        34.994,
+        135.785
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Hotel Kyoto",
+      "ref_coord": [
+        34.98977,
+        135.776
+      ],
+      "dist_km": 0.945
+    },
+    {
+      "id": 360,
+      "name": "Anantara Rasananda Koh Phangan Villas",
+      "city": "Koh Phangan",
+      "country": "Thailand",
+      "stored": [
+        9.7765,
+        100.0628
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "Anantara Rasananda Koh Phangan Villas",
+      "ref_coord": [
+        9.77671,
+        100.0544
+      ],
+      "dist_km": 0.921
+    },
+    {
+      "id": 323,
+      "name": "Four Seasons Resort Koh Samui",
+      "city": "Koh Samui",
+      "country": "Thailand",
+      "stored": [
+        9.5705,
+        99.9318
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Resort Koh Samui, Thailand",
+      "ref_coord": [
+        9.57249,
+        99.9239
+      ],
+      "dist_km": 0.894
+    },
+    {
+      "id": 151,
+      "name": "Four Seasons Resort Bali at Jimbaran Bay",
+      "city": "Jimbaran",
+      "country": "Indonesia",
+      "stored": [
+        -8.783,
+        115.167
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Resort Bali at Jimbaran Bay",
+      "ref_coord": [
+        -8.78338,
+        115.1591
+      ],
+      "dist_km": 0.869
+    },
+    {
+      "id": 176,
+      "name": "W Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "stored": [
+        25.033,
+        121.565
+      ],
+      "ref_src": "FHR",
+      "ref_name": "W Taipei",
+      "ref_coord": [
+        25.04075,
+        121.5657
+      ],
+      "dist_km": 0.865
+    },
+    {
+      "id": 398,
+      "name": "Conrad Koh Samui",
+      "city": "Koh Samui",
+      "country": "Thailand",
+      "stored": [
+        9.4125,
+        99.9278
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Conrad Koh Samui",
+      "ref_coord": [
+        9.41978,
+        99.92905
+      ],
+      "dist_km": 0.821
+    },
+    {
+      "id": 13,
+      "name": "Mandarin Oriental, Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.682,
+        139.767
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Mandarin Oriental, Tokyo",
+      "ref_coord": [
+        35.68692,
+        139.773
+      ],
+      "dist_km": 0.77
+    },
+    {
+      "id": 381,
+      "name": "Raya Heritage",
+      "city": "Chiang Mai",
+      "country": "Thailand",
+      "stored": [
+        18.8548,
+        98.9839
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Raya Heritage",
+      "ref_coord": [
+        18.84861,
+        98.98526
+      ],
+      "dist_km": 0.703
+    },
+    {
+      "id": 88,
+      "name": "The Ritz-Carlton Fukuoka",
+      "city": "Fukuoka",
+      "country": "Japan",
+      "stored": [
+        33.59,
+        130.402
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Fukuoka",
+      "ref_coord": [
+        33.58931,
+        130.3948
+      ],
+      "dist_km": 0.671
+    },
+    {
+      "id": 149,
+      "name": "Bulgari Resort Bali",
+      "city": "Uluwatu",
+      "country": "Indonesia",
+      "stored": [
+        -8.84385,
+        115.12066
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "Bulgari Resort Bali",
+      "ref_coord": [
+        -8.84002,
+        115.12458
+      ],
+      "dist_km": 0.606
+    },
+    {
+      "id": 375,
+      "name": "Kimpton Kitalay Samui",
+      "city": "Koh Samui",
+      "country": "Thailand",
+      "stored": [
+        9.5695,
+        100.0825
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Kimpton Kitalay Samui",
+      "ref_coord": [
+        9.57379,
+        100.0793
+      ],
+      "dist_km": 0.592
+    },
+    {
+      "id": 330,
+      "name": "Rosewood Phuket",
+      "city": "Phuket",
+      "country": "Thailand",
+      "stored": [
+        7.8825,
+        98.2775
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Rosewood Phuket",
+      "ref_coord": [
+        7.88541,
+        98.27322
+      ],
+      "dist_km": 0.572
+    },
+    {
+      "id": 333,
+      "name": "Trisara",
+      "city": "Phuket",
+      "country": "Thailand",
+      "stored": [
+        8.0315,
+        98.2738
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Trisara",
+      "ref_coord": [
+        8.03604,
+        98.27596
+      ],
+      "dist_km": 0.558
+    },
+    {
+      "id": 350,
+      "name": "Gloria Manor",
+      "city": "Pingtung",
+      "country": "Taiwan",
+      "stored": [
+        21.9598,
+        120.8118
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Gloria Manor",
+      "ref_coord": [
+        21.95616,
+        120.8086
+      ],
+      "dist_km": 0.522
+    },
+    {
+      "id": 111,
+      "name": "Signiel Seoul",
+      "city": "Seoul",
+      "country": "South Korea",
+      "stored": [
+        37.5112,
+        127.098
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Signiel Seoul",
+      "ref_coord": [
+        37.51374,
+        127.1025
+      ],
+      "dist_km": 0.487
+    },
+    {
+      "id": 52,
+      "name": "St. Regis Osaka",
+      "city": "Osaka",
+      "country": "Japan",
+      "stored": [
+        34.679,
+        135.5009
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The St. Regis Osaka",
+      "ref_coord": [
+        34.68324,
+        135.5011
+      ],
+      "dist_km": 0.472
+    },
+    {
+      "id": 219,
+      "name": "Four Seasons Hotel Tokyo at Marunouchi",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.679,
+        139.762
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Hotel Tokyo at Marunouchi",
+      "ref_coord": [
+        35.67786,
+        139.767
+      ],
+      "dist_km": 0.469
+    },
+    {
+      "id": 127,
+      "name": "Capella Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.25,
+        103.82
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Capella Singapore",
+      "ref_coord": [
+        1.24978,
+        103.8242
+      ],
+      "dist_km": 0.468
+    },
+    {
+      "id": 351,
+      "name": "Hotel Proverbs Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "stored": [
+        25.0434,
+        121.545
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "Hotel Proverbs Taipei",
+      "ref_coord": [
+        25.0394,
+        121.54607
+      ],
+      "dist_km": 0.458
+    },
+    {
+      "id": 49,
+      "name": "The Ritz-Carlton, Osaka",
+      "city": "Osaka",
+      "country": "Japan",
+      "stored": [
+        34.696,
+        135.496
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Osaka",
+      "ref_coord": [
+        34.69888,
+        135.4928
+      ],
+      "dist_km": 0.434
+    },
+    {
+      "id": 214,
+      "name": "Six Senses Ninh Van Bay",
+      "city": "Ninh Van Bay",
+      "country": "Vietnam",
+      "stored": [
+        12.35932,
+        109.27765
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Six Senses Ninh Van Bay",
+      "ref_coord": [
+        12.35588,
+        109.2765
+      ],
+      "dist_km": 0.402
+    },
+    {
+      "id": 320,
+      "name": "Banyan Tree Krabi",
+      "city": "Krabi",
+      "country": "Thailand",
+      "stored": [
+        8.0985,
+        98.7462
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Banyan Tree Krabi",
+      "ref_coord": [
+        8.09543,
+        98.74798
+      ],
+      "dist_km": 0.394
+    },
+    {
+      "id": 161,
+      "name": "Amanoi",
+      "city": "Ninh Van Bay",
+      "country": "Vietnam",
+      "stored": [
+        11.71167,
+        109.19583
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Amanoi",
+      "ref_coord": [
+        11.7097,
+        109.193
+      ],
+      "dist_km": 0.378
+    },
+    {
+      "id": 182,
+      "name": "Capella Hanoi",
+      "city": "Hanoi",
+      "country": "Vietnam",
+      "stored": [
+        21.028,
+        105.854
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Capella Hanoi",
+      "ref_coord": [
+        21.02574,
+        105.8567
+      ],
+      "dist_km": 0.376
+    },
+    {
+      "id": 23,
+      "name": "Hotel New Otani Tokyo Executive House Zen",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.682,
+        139.738
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Hotel New Otani Tokyo 'EXECUTIVE HOUSE ZEN'",
+      "ref_coord": [
+        35.68084,
+        139.7341
+      ],
+      "dist_km": 0.375
+    },
+    {
+      "id": 6,
+      "name": "The Capitol Hotel Tokyu",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.672,
+        139.738
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Capitol Hotel Tokyu",
+      "ref_coord": [
+        35.67413,
+        139.7411
+      ],
+      "dist_km": 0.367
+    },
+    {
+      "id": 367,
+      "name": "COMO Metropolitan Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.7244,
+        100.5426
+      ],
+      "ref_src": "FHR",
+      "ref_name": "COMO Metropolitan Bangkok",
+      "ref_coord": [
+        13.72341,
+        100.5395
+      ],
+      "dist_km": 0.352
+    },
+    {
+      "id": 2,
+      "name": "Palace Hotel Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.6826,
+        139.7592
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Palace Hotel Tokyo",
+      "ref_coord": [
+        35.6848,
+        139.7619
+      ],
+      "dist_km": 0.345
+    },
+    {
+      "id": 38,
+      "name": "Suiran",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        35.013,
+        135.677
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Suiran, a Luxury Collection Hotel, Kyoto",
+      "ref_coord": [
+        35.01363,
+        135.6733
+      ],
+      "dist_km": 0.344
+    },
+    {
+      "id": 9,
+      "name": "Andaz Tokyo Toranomon Hills",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.6702,
+        139.7487
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Andaz Tokyo Toranomon Hills",
+      "ref_coord": [
+        35.6673,
+        139.7498
+      ],
+      "dist_km": 0.337
+    },
+    {
+      "id": 20,
+      "name": "The Prince Gallery Tokyo Kioicho",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.683,
+        139.737
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Prince Gallery Tokyo Kioicho, a Luxury Collection Hotel",
+      "ref_coord": [
+        35.68014,
+        139.7372
+      ],
+      "dist_km": 0.319
+    },
+    {
+      "id": 305,
+      "name": "COMO Metropolitan Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.3016,
+        103.8378
+      ],
+      "ref_src": "FHR",
+      "ref_name": "COMO Metropolitan Singapore",
+      "ref_coord": [
+        1.30417,
+        103.8367
+      ],
+      "dist_km": 0.311
+    },
+    {
+      "id": 316,
+      "name": "Mondrian Seoul Itaewon",
+      "city": "Seoul",
+      "country": "South Korea",
+      "stored": [
+        37.5269,
+        126.9958
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Mondrian Seoul Itaewon",
+      "ref_coord": [
+        37.52845,
+        126.9931
+      ],
+      "dist_km": 0.294
+    },
+    {
+      "id": 183,
+      "name": "Sofitel Legend Metropole Hanoi",
+      "city": "Hanoi",
+      "country": "Vietnam",
+      "stored": [
+        21.024,
+        105.854
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Sofitel Legend Metropole Hanoi",
+      "ref_coord": [
+        21.02562,
+        105.8561
+      ],
+      "dist_km": 0.283
+    },
+    {
+      "id": 403,
+      "name": "Vana Belle, a Luxury Collection Resort, Koh Samui",
+      "city": "Koh Samui",
+      "country": "Thailand",
+      "stored": [
+        9.5065,
+        100.0585
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Vana Belle, a Luxury Collection Resort, Koh Samui",
+      "ref_coord": [
+        9.5079,
+        100.0564
+      ],
+      "dist_km": 0.278
+    },
+    {
+      "id": 152,
+      "name": "Capella Ubud",
+      "city": "Ubud",
+      "country": "Indonesia",
+      "stored": [
+        -8.44842,
+        115.26819
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Capella Ubud",
+      "ref_coord": [
+        -8.44664,
+        115.2697
+      ],
+      "dist_km": 0.258
+    },
+    {
+      "id": 10,
+      "name": "The Peninsula Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.676,
+        139.763
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Peninsula Tokyo",
+      "ref_coord": [
+        35.67469,
+        139.7607
+      ],
+      "dist_km": 0.254
+    },
+    {
+      "id": 190,
+      "name": "Park Hyatt Siem Reap",
+      "city": "Siem Reap",
+      "country": "Cambodia",
+      "stored": [
+        13.35836,
+        103.85393
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Park Hyatt Siem Reap",
+      "ref_coord": [
+        13.35862,
+        103.8516
+      ],
+      "dist_km": 0.254
+    },
+    {
+      "id": 217,
+      "name": "Six Senses Bhutan",
+      "city": "Paro",
+      "country": "Bhutan",
+      "stored": [
+        27.41827,
+        89.66305
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Six Senses Bhutan",
+      "ref_coord": [
+        27.42029,
+        89.66242
+      ],
+      "dist_km": 0.233
+    },
+    {
+      "id": 18,
+      "name": "Grand Hyatt Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.658,
+        139.727
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Grand Hyatt Tokyo",
+      "ref_coord": [
+        35.65946,
+        139.7286
+      ],
+      "dist_km": 0.217
+    },
+    {
+      "id": 309,
+      "name": "Mondrian Singapore Duxton",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.2804,
+        103.843
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Mondrian Singapore Duxton",
+      "ref_coord": [
+        1.2788,
+        103.8419
+      ],
+      "dist_km": 0.216
+    },
+    {
+      "id": 314,
+      "name": "Conrad Seoul",
+      "city": "Seoul",
+      "country": "South Korea",
+      "stored": [
+        37.5254,
+        126.9265
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Conrad Seoul",
+      "ref_coord": [
+        37.52475,
+        126.9242
+      ],
+      "dist_km": 0.215
+    },
+    {
+      "id": 130,
+      "name": "Marina Bay Sands",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.283,
+        103.86
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Marina Bay Sands",
+      "ref_coord": [
+        1.2821,
+        103.8585
+      ],
+      "dist_km": 0.194
+    },
+    {
+      "id": 321,
+      "name": "Banyan Tree Samui",
+      "city": "Koh Samui",
+      "country": "Thailand",
+      "stored": [
+        9.4718,
+        100.0685
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Banyan Tree Samui",
+      "ref_coord": [
+        9.47297,
+        100.0696
+      ],
+      "dist_km": 0.177
+    },
+    {
+      "id": 393,
+      "name": "The Ritz-Carlton, Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.7279,
+        100.5472
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Bangkok",
+      "ref_coord": [
+        13.7282,
+        100.5456
+      ],
+      "dist_km": 0.176
+    },
+    {
+      "id": 22,
+      "name": "Conrad Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.664,
+        139.76
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Conrad Tokyo",
+      "ref_coord": [
+        35.663,
+        139.7615
+      ],
+      "dist_km": 0.175
+    },
+    {
+      "id": 402,
+      "name": "The Ritz-Carlton, Koh Samui",
+      "city": "Koh Samui",
+      "country": "Thailand",
+      "stored": [
+        9.5785,
+        100.0752
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Koh Samui",
+      "ref_coord": [
+        9.58,
+        100.0748
+      ],
+      "dist_km": 0.172
+    },
+    {
+      "id": 325,
+      "name": "InterContinental Phuket Resort",
+      "city": "Phuket",
+      "country": "Thailand",
+      "stored": [
+        7.9628,
+        98.2825
+      ],
+      "ref_src": "FHR",
+      "ref_name": "InterContinental Phuket Resort",
+      "ref_coord": [
+        7.96199,
+        98.2838
+      ],
+      "dist_km": 0.169
+    },
+    {
+      "id": 112,
+      "name": "Four Seasons Hotel Seoul",
+      "city": "Seoul",
+      "country": "South Korea",
+      "stored": [
+        37.57,
+        126.977
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Hotel Seoul",
+      "ref_coord": [
+        37.57038,
+        126.9752
+      ],
+      "dist_km": 0.164
+    },
+    {
+      "id": 304,
+      "name": "The Singapore EDITION",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.3042,
+        103.8282
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Singapore EDITION",
+      "ref_coord": [
+        1.3054,
+        103.8274
+      ],
+      "dist_km": 0.16
+    },
+    {
+      "id": 318,
+      "name": "Aman Nai Lert Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.7469,
+        100.5471
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Aman Nai Lert Bangkok",
+      "ref_coord": [
+        13.746,
+        100.546
+      ],
+      "dist_km": 0.155
+    },
+    {
+      "id": 376,
+      "name": "Kimpton Maa-Lai Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.739,
+        100.5441
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Kimpton Maa-Lai Bangkok",
+      "ref_coord": [
+        13.73773,
+        100.5435
+      ],
+      "dist_km": 0.155
+    },
+    {
+      "id": 24,
+      "name": "The Strings by InterContinental Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.629,
+        139.74
+      ],
+      "ref_src": "CHASE",
+      "ref_name": "The Strings by InterContinental Tokyo by IHG",
+      "ref_coord": [
+        35.62779,
+        139.74051
+      ],
+      "dist_km": 0.142
+    },
+    {
+      "id": 30,
+      "name": "Park Hyatt Kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        34.9978,
+        135.7808
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Park Hyatt Kyoto",
+      "ref_coord": [
+        34.99897,
+        135.781
+      ],
+      "dist_km": 0.131
+    },
+    {
+      "id": 150,
+      "name": "Four Seasons Resort Bali at Sayan",
+      "city": "Ubud",
+      "country": "Indonesia",
+      "stored": [
+        -8.50167,
+        115.24279
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Four Seasons Resort Bali at Sayan",
+      "ref_coord": [
+        -8.50169,
+        115.2439
+      ],
+      "dist_km": 0.122
+    },
+    {
+      "id": 160,
+      "name": "The Ritz-Carlton Bali",
+      "city": "Nusa Dua",
+      "country": "Indonesia",
+      "stored": [
+        -8.83047,
+        115.21515
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Ritz-Carlton, Bali",
+      "ref_coord": [
+        -8.8299,
+        115.2142
+      ],
+      "dist_km": 0.122
+    },
+    {
+      "id": 382,
+      "name": "Rayavadee",
+      "city": "Krabi",
+      "country": "Thailand",
+      "stored": [
+        8.0085,
+        98.8395
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Rayavadee",
+      "ref_coord": [
+        8.00744,
+        98.83968
+      ],
+      "dist_km": 0.12
+    },
+    {
+      "id": 154,
+      "name": "St. Regis Bali Resort",
+      "city": "Nusa Dua",
+      "country": "Indonesia",
+      "stored": [
+        -8.8129,
+        115.22764
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The St. Regis Bali Resort",
+      "ref_coord": [
+        -8.81265,
+        115.2266
+      ],
+      "dist_km": 0.118
+    },
+    {
+      "id": 344,
+      "name": "InterContinental Kaohsiung",
+      "city": "Kaohsiung",
+      "country": "Taiwan",
+      "stored": [
+        22.6119,
+        120.3029
+      ],
+      "ref_src": "FHR",
+      "ref_name": "InterContinental Kaohsiung",
+      "ref_coord": [
+        22.61095,
+        120.3033
+      ],
+      "dist_km": 0.113
+    },
+    {
+      "id": 126,
+      "name": "Raffles Hotel Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.294,
+        103.854
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Raffles Singapore",
+      "ref_coord": [
+        1.294,
+        103.855
+      ],
+      "dist_km": 0.111
+    },
+    {
+      "id": 155,
+      "name": "The Apurva Kempinski Bali",
+      "city": "Nusa Dua",
+      "country": "Indonesia",
+      "stored": [
+        -8.82908,
+        115.21647
+      ],
+      "ref_src": "FHR",
+      "ref_name": "The Apurva Kempinski Bali",
+      "ref_coord": [
+        -8.82857,
+        115.2156
+      ],
+      "dist_km": 0.111
+    },
+    {
+      "id": 400,
+      "name": "Siam Kempinski Hotel Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.7481,
+        100.5356
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Siam Kempinski Hotel Bangkok",
+      "ref_coord": [
+        13.74872,
+        100.5349
+      ],
+      "dist_km": 0.102
+    },
+    {
+      "id": 322,
+      "name": "Dusit Thani Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.7285,
+        100.5372
+      ],
+      "ref_src": "FHR",
+      "ref_name": "Dusit Thani Bangkok",
+      "ref_coord": [
+        13.72827,
+        100.5381
+      ],
+      "dist_km": 0.101
+    }
+  ],
+  "osm_mismatches": [
+    {
+      "id": 1,
+      "name": "Aman Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.6869,
+        139.6917
+      ],
+      "osm_coord": [
+        35.68559,
+        139.76539
+      ],
+      "dist_km": 6.657,
+      "osm_desc": "tourism/hotel: アマン東京, 錦町有楽町線, 大手町一丁目, 大手町, 千代田区, 東京都, 100-0004, 日本"
+    },
+    {
+      "id": 2,
+      "name": "Palace Hotel Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.6826,
+        139.7592
+      ],
+      "osm_coord": [
+        35.6845,
+        139.76124
+      ],
+      "dist_km": 0.28,
+      "osm_desc": "tourism/hotel: パレスホテル東京, 内堀通り, 丸の内一丁目, 丸の内, 千代田区, 東京都, 100-0005, 日本"
+    },
+    {
+      "id": 6,
+      "name": "The Capitol Hotel Tokyu",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.672,
+        139.738
+      ],
+      "osm_coord": [
+        35.6741,
+        139.74092
+      ],
+      "dist_km": 0.352,
+      "osm_desc": "tourism/hotel: The Capitol Hotel Tokyu, 10, 永田町二丁目, 永田町, 千代田区, 東京都, 10"
+    },
+    {
+      "id": 7,
+      "name": "Hoshinoya Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.678,
+        139.765
+      ],
+      "osm_coord": [
+        35.68772,
+        139.76502
+      ],
+      "dist_km": 1.081,
+      "osm_desc": "tourism/hotel: 星のや東京, 1, 大手町一丁目, 大手町, 千代田区, 東京都, 100-0004, 日本"
+    },
+    {
+      "id": 8,
+      "name": "The Ritz-Carlton Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.6644,
+        139.7667
+      ],
+      "osm_coord": [
+        35.66633,
+        139.73136
+      ],
+      "dist_km": 3.2,
+      "osm_desc": "tourism/hotel: The Ritz-Carlton, 1, 赤坂九丁目, 赤坂, 港区, 東京都, 107-0052, 日本"
+    },
+    {
+      "id": 10,
+      "name": "The Peninsula Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.676,
+        139.763
+      ],
+      "osm_coord": [
+        35.67453,
+        139.76072
+      ],
+      "dist_km": 0.263,
+      "osm_desc": "tourism/hotel: ザ・ペニンシュラ東京, 1, 有楽町一丁目, 有楽町, 千代田区, 東京都, 100-0006, 日本"
+    },
+    {
+      "id": 11,
+      "name": "JANU Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.665,
+        139.767
+      ],
+      "osm_coord": [
+        35.66217,
+        139.74032
+      ],
+      "dist_km": 2.431,
+      "osm_desc": "tourism/hotel: ジャヌ東京, 2, 麻布台一丁目, 麻布台, 港区, 東京都, 106-0041, 日本"
+    },
+    {
+      "id": 12,
+      "name": "The Tokyo EDITION",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.67,
+        139.749
+      ],
+      "osm_coord": [
+        35.66471,
+        139.74544
+      ],
+      "dist_km": 0.67,
+      "osm_desc": "tourism/hotel: The Edition Toranomon Tokyo, 桜田通り, 虎ノ門四丁目, 虎ノ門, 港区, 東京都"
+    },
+    {
+      "id": 13,
+      "name": "Mandarin Oriental, Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.682,
+        139.767
+      ],
+      "osm_coord": [
+        35.68715,
+        139.77289
+      ],
+      "dist_km": 0.782,
+      "osm_desc": "tourism/hotel: マンダリンオリエンタル, 中央通り, 日本橋室町二丁目, 日本橋室町, 中央区, 東京都, 103-0022,"
+    },
+    {
+      "id": 14,
+      "name": "The Okura Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.658,
+        139.751
+      ],
+      "osm_coord": [
+        35.66699,
+        139.74399
+      ],
+      "dist_km": 1.183,
+      "osm_desc": "tourism/hotel: The Okura Tokyo, 4, 虎ノ門二丁目, 虎ノ門, 港区, 東京都, 105-0001, 日本"
+    },
+    {
+      "id": 15,
+      "name": "Shangri-La Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.677,
+        139.761
+      ],
+      "osm_coord": [
+        35.68223,
+        139.7692
+      ],
+      "dist_km": 0.942,
+      "osm_desc": "tourism/hotel: Shangri-La, K階段, 丸の内一丁目, 丸の内, 千代田区, 東京都, 100-0005, 日本"
+    },
+    {
+      "id": 18,
+      "name": "Grand Hyatt Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.658,
+        139.727
+      ],
+      "osm_coord": [
+        35.65985,
+        139.72829
+      ],
+      "dist_km": 0.236,
+      "osm_desc": "tourism/hotel: グランド ハイアット 東京, 3, 六本木六丁目, 六本木, 港区, 東京都, 106-0032, 日本"
+    },
+    {
+      "id": 19,
+      "name": "1 Hotel Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.662,
+        139.705
+      ],
+      "osm_coord": [
+        35.66997,
+        139.74047
+      ],
+      "dist_km": 3.325,
+      "osm_desc": "tourism/hotel: 1 Hotel Tokyo, 22, 赤坂二丁目, 赤坂, 港区, 東京都, 107-0052, 日本"
+    },
+    {
+      "id": 20,
+      "name": "The Prince Gallery Tokyo Kioicho",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.683,
+        139.737
+      ],
+      "osm_coord": [
+        35.67962,
+        139.73693
+      ],
+      "dist_km": 0.376,
+      "osm_desc": "tourism/hotel: ザ・プリンスギャラリー 東京紀尾井町, 2, 紀尾井町, 千代田区, 東京都, 102-8585, 日本"
+    },
+    {
+      "id": 24,
+      "name": "The Strings by InterContinental Tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stored": [
+        35.629,
+        139.74
+      ],
+      "osm_coord": [
+        35.62782,
+        139.74074
+      ],
+      "dist_km": 0.147,
+      "osm_desc": "tourism/hotel: ストリングスホテル東京インターコンチネンタル, 1, 港南二丁目, 港南, 港区, 東京都, 108-8282"
+    },
+    {
+      "id": 28,
+      "name": "Aman Kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        35.0297,
+        135.7764
+      ],
+      "osm_coord": [
+        35.05035,
+        135.73123
+      ],
+      "dist_km": 4.71,
+      "osm_desc": "tourism/hotel: Aman Kyoto, 大北山鷲峯町, 大北山, 北区, 京都市, 京都府, 603-0000, 日本"
+    },
+    {
+      "id": 29,
+      "name": "Hotel The Mitsui Kyoto",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stored": [
+        35.0038,
+        135.7787
+      ],
+      "osm_coord": [
+        35.01338,
+        135.75275
+      ],
+      "dist_km": 2.592,
+      "osm_desc": "tourism/hotel: Hotel The Mitsui Kyoto, 中京区, 京都市, 京都府, 604-8301, 日本"
+    },
+    {
+      "id": 70,
+      "name": "Hoshinoya Fuji",
+      "city": "Fuji",
+      "country": "Japan",
+      "stored": [
+        35.418,
+        138.743
+      ],
+      "osm_coord": [
+        35.52531,
+        138.74513
+      ],
+      "dist_km": 11.934,
+      "osm_desc": "tourism/hotel: 星のや富士, 河口湖上九一色線, 大石, 富士河口湖町, 南都留郡, 山梨県, 401-0392, 日本"
+    },
+    {
+      "id": 84,
+      "name": "ANA InterContinental Ishigaki Resort",
+      "city": "Ishigaki",
+      "country": "Japan",
+      "stored": [
+        24.344,
+        124.157
+      ],
+      "osm_coord": [
+        24.33421,
+        124.18506
+      ],
+      "dist_km": 3.044,
+      "osm_desc": "tourism/hotel: ANAインターコンチネンタル石垣リゾート, 国道390号, 真栄里, 石垣市, 沖縄県, 907-8501, "
+    },
+    {
+      "id": 89,
+      "name": "Grand Hyatt Fukuoka",
+      "city": "Fukuoka",
+      "country": "Japan",
+      "stored": [
+        33.591,
+        130.408
+      ],
+      "osm_coord": [
+        33.58985,
+        130.41039
+      ],
+      "dist_km": 0.256,
+      "osm_desc": "tourism/hotel: Grand Hyatt Fukuoka, 祇園町２６８３号線, 住吉一丁目, 祇園町, 博多区, 福岡市, 福"
+    },
+    {
+      "id": 99,
+      "name": "ANA InterContinental Appi Kogen Resort",
+      "city": "Hachimantai",
+      "country": "Japan",
+      "stored": [
+        39.928,
+        141.127
+      ],
+      "osm_coord": [
+        40.00143,
+        140.96836
+      ],
+      "dist_km": 15.794,
+      "osm_desc": "tourism/hotel: InterContinental, 安比高原, 八幡平市, 028-7397, 日本"
+    },
+    {
+      "id": 102,
+      "name": "Atami Izusan Karaku",
+      "city": "Atami",
+      "country": "Japan",
+      "stored": [
+        35.1,
+        139.073
+      ],
+      "osm_coord": [
+        35.11293,
+        139.08672
+      ],
+      "dist_km": 1.904,
+      "osm_desc": "tourism/hotel: 熱海・伊豆山　佳ら久, 1, 伊豆山, 熱海市, 静岡県, 413-0012, 日本"
+    },
+    {
+      "id": 111,
+      "name": "Signiel Seoul",
+      "city": "Seoul",
+      "country": "South Korea",
+      "stored": [
+        37.5112,
+        127.098
+      ],
+      "osm_coord": [
+        37.51257,
+        127.10282
+      ],
+      "dist_km": 0.452,
+      "osm_desc": "tourism/hotel: 시그니엘 서울, 잠실로, 신천동, 잠실6동, 송파구, 서울특별시, 05608, 대한민국"
+    },
+    {
+      "id": 127,
+      "name": "Capella Singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.25,
+        103.82
+      ],
+      "osm_coord": [
+        1.2497,
+        103.82443
+      ],
+      "dist_km": 0.494,
+      "osm_desc": "tourism/hotel: Capella Singapore, 1, The Knolls, Sentosa, Southern Isl"
+    },
+    {
+      "id": 141,
+      "name": "Four Seasons Resort Chiang Mai",
+      "city": "Chiang Mai",
+      "country": "Thailand",
+      "stored": [
+        18.767,
+        98.963
+      ],
+      "osm_coord": [
+        18.91496,
+        98.93152
+      ],
+      "dist_km": 16.783,
+      "osm_desc": "tourism/hotel: Four Seasons Resort, ถนนแม่ริม-สะเมิง, ชุมชนห้วยโจ้, แม"
+    },
+    {
+      "id": 147,
+      "name": "137 Pillars Suites Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.731,
+        100.578
+      ],
+      "osm_coord": [
+        13.7376,
+        100.57236
+      ],
+      "dist_km": 0.954,
+      "osm_desc": "building/apartments: 137 Pillars Suites, 59/1, 137 Pillars Suites & Residenc"
+    },
+    {
+      "id": 179,
+      "name": "Raffles Hotel Le Royal",
+      "city": "Phnom Penh",
+      "country": "Cambodia",
+      "stored": [
+        11.567,
+        104.928
+      ],
+      "osm_coord": [
+        11.57627,
+        104.91836
+      ],
+      "dist_km": 1.471,
+      "osm_desc": "tourism/hotel: Raffles Hotel Le Royal, វិថី ព្រះបុទុមសុរិយ្យវង្ស (៧៥),"
+    },
+    {
+      "id": 213,
+      "name": "Six Senses Con Dao",
+      "city": "Con Dao",
+      "country": "Vietnam",
+      "stored": [
+        8.683,
+        106.608
+      ],
+      "osm_coord": [
+        8.70099,
+        106.63385
+      ],
+      "dist_km": 3.475,
+      "osm_desc": "tourism/hotel: Six Senses Côn Đảo, Cỏ Ống, Đặc khu Côn Đảo, Đất Dốc, T"
+    },
+    {
+      "id": 304,
+      "name": "The Singapore EDITION",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stored": [
+        1.3042,
+        103.8282
+      ],
+      "osm_coord": [
+        1.30529,
+        103.82725
+      ],
+      "dist_km": 0.161,
+      "osm_desc": "building/hotel: The Singapore EDITION, 38, Cuscaden Road, Tanglin, Orch"
+    },
+    {
+      "id": 320,
+      "name": "Banyan Tree Krabi",
+      "city": "Krabi",
+      "country": "Thailand",
+      "stored": [
+        8.0985,
+        98.7462
+      ],
+      "osm_coord": [
+        8.09567,
+        98.74755
+      ],
+      "dist_km": 0.348,
+      "osm_desc": "tourism/hotel: Banyan Tree Hotel, กบ.4024, อำเภอเมืองกระบี่, จังหวัดกร"
+    },
+    {
+      "id": 344,
+      "name": "InterContinental Kaohsiung",
+      "city": "Kaohsiung",
+      "country": "Taiwan",
+      "stored": [
+        22.6119,
+        120.3029
+      ],
+      "osm_coord": [
+        22.61101,
+        120.30331
+      ],
+      "dist_km": 0.108,
+      "osm_desc": "tourism/hotel: 高雄勤美洲際酒店, 33, 新光路, 振興里, 前鎮區, 高雄市, 806023, 臺灣"
+    },
+    {
+      "id": 345,
+      "name": "Kimpton Da An Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "stored": [
+        25.0416,
+        121.5458
+      ],
+      "osm_coord": [
+        25.04037,
+        121.54553
+      ],
+      "dist_km": 0.139,
+      "osm_desc": "building/hotel: Kimpton Da An Hotel, 大安路一段106巷, 仁愛里, 大安區, 東區商圈, 臺北市, 10"
+    },
+    {
+      "id": 350,
+      "name": "Gloria Manor",
+      "city": "Pingtung",
+      "country": "Taiwan",
+      "stored": [
+        21.9598,
+        120.8118
+      ],
+      "osm_coord": [
+        21.95591,
+        120.8086
+      ],
+      "dist_km": 0.544,
+      "osm_desc": "tourism/hotel: 華泰瑞苑, 101, 公園路, 畜產試驗所恆春分所, 社頂 Kulaljuc, 墾丁里, 恆春鎮, 屏東縣, "
+    },
+    {
+      "id": 357,
+      "name": "Aleenta Retreat Chiang Mai",
+      "city": "Chiang Mai",
+      "country": "Thailand",
+      "stored": [
+        18.7745,
+        98.9554
+      ],
+      "osm_coord": [
+        18.78644,
+        98.95308
+      ],
+      "dist_km": 1.35,
+      "osm_desc": "tourism/hotel: Aleenta Retreat Chiang Mai, 189, ซอย 1ข บ้านใหม่หลังมอ,"
+    },
+    {
+      "id": 361,
+      "name": "Andara Resort & Villas",
+      "city": "Phuket",
+      "country": "Thailand",
+      "stored": [
+        7.9518,
+        98.2815
+      ],
+      "osm_coord": [
+        7.94923,
+        98.2752
+      ],
+      "dist_km": 0.75,
+      "osm_desc": "tourism/hotel: Andara Resort & Villas, 15, ถนนลายิ-นาคาเล, ตำบลกมลา, อ"
+    },
+    {
+      "id": 362,
+      "name": "Andaz One Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.7276,
+        100.5467
+      ],
+      "osm_coord": [
+        13.72758,
+        100.54549
+      ],
+      "dist_km": 0.131,
+      "osm_desc": "tourism/hotel: ANdAZ, One Bangkok Boulevard, One Bangkok, แขวงลุมพินี,"
+    },
+    {
+      "id": 365,
+      "name": "Chakrabongse Villas",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.7445,
+        100.4919
+      ],
+      "osm_coord": [
+        13.74363,
+        100.49264
+      ],
+      "dist_km": 0.125,
+      "osm_desc": "tourism/hotel: จักรพงษ์วิลล่า, ซอยท่าข้าม, ชุมชนท่าเตียน, แขวงพระบรมมห"
+    },
+    {
+      "id": 366,
+      "name": "Chiva-Som Hua Hin",
+      "city": "Hua Hin",
+      "country": "Thailand",
+      "stored": [
+        12.5365,
+        99.9645
+      ],
+      "osm_coord": [
+        12.53948,
+        99.96486
+      ],
+      "dist_km": 0.334,
+      "osm_desc": "tourism/hotel: Chiva-Som, หัวถนน 1, หัวถนน, เทศบาลนครหัวหิน, อำเภอหัวห"
+    },
+    {
+      "id": 369,
+      "name": "Devasom Hua Hin Resort",
+      "city": "Hua Hin",
+      "country": "Thailand",
+      "stored": [
+        12.6425,
+        99.9555
+      ],
+      "osm_coord": [
+        12.6606,
+        99.95736
+      ],
+      "dist_km": 2.023,
+      "osm_desc": "tourism/hotel: Devasom Hua Hin Resort, ถนนเพชรเกษม, บ้านห้วยจิก, เทศบา"
+    },
+    {
+      "id": 393,
+      "name": "The Ritz-Carlton, Bangkok",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stored": [
+        13.7279,
+        100.5472
+      ],
+      "osm_coord": [
+        13.72827,
+        100.54574
+      ],
+      "dist_km": 0.163,
+      "osm_desc": "tourism/hotel: The Ritz-Carlton, One Bangkok Boulevard, One Bangkok, แ"
+    },
+    {
+      "id": 397,
+      "name": "Banyan Tree Phuket",
+      "city": "Phuket",
+      "country": "Thailand",
+      "stored": [
+        7.9975,
+        98.2975
+      ],
+      "osm_coord": [
+        8.01302,
+        98.29583
+      ],
+      "dist_km": 1.736,
+      "osm_desc": "tourism/hotel: Banyan Tree Phuket, ถนนป่าสัก-โคกโตนด, เชิงทะเล, ตำบลเช"
+    },
+    {
+      "id": 398,
+      "name": "Conrad Koh Samui",
+      "city": "Koh Samui",
+      "country": "Thailand",
+      "stored": [
+        9.4125,
+        99.9278
+      ],
+      "osm_coord": [
+        9.4192,
+        99.92963
+      ],
+      "dist_km": 0.772,
+      "osm_desc": "tourism/hotel: Conrad Koh Samui, 49/8-9, Keeree Mas, เทศบาลนครเกาะสมุย"
+    }
+  ]
+}

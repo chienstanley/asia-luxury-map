@@ -1,0 +1,1172 @@
+[
+  {
+    "hotelId": 101,
+    "hotelName": "ESPACIO 名古屋城 (Espacio Nagoya Castle)",
+    "city": "名古屋",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "於 2025 年 10 月盛大開幕、正對名古屋城古老護城河與金色鯱魚屋簷，ESPACIO 名古屋城是一座致敬尾張名古屋 260 年繁華底蘊的超奢華藝術博物館飯店，集結匠心日本工藝、氣派套房與面向天守閣的「天守之間（TENSHU）」宴會餐飲空間。其地標級景致於春日櫻花映襯城垣與秋日紅葉季步入巔峰，冬日則呈現澄澈天際線與靜謐文化沉浸。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽晴朗的冬日（1至9°C，降雨偏低）隔著護城河呈現澄澈無霧的名古屋城景致，搭配清幽的藝術博物館飯店體驗與平緩年後房價。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "乾爽冬日空氣將窗外名古屋城石垣與金碧輝煌的本丸御殿勾勒得分外清晰。向南 20 分鐘的熱田神宮迎來新年初詣人潮，館內餐廳則以冬季伊勢灣鮮魚與愛知和牛展現旬味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "藝術博物館飯店館藏導覽",
+            "scope": "on-property",
+            "detail": "細賞陳列於全館的尾張名古屋漆藝、金箔屏風與日本當代藝術大師客製作品。"
+          },
+          {
+            "title": "名古屋城與本丸御殿冬日參訪",
+            "scope": "nearby-cultural",
+            "detail": "直接步行跨過護城河，在清冽靜謐的冬日空氣中細賞修復重生的本丸御殿金箔障壁畫。"
+          },
+          {
+            "title": "私密水療與養生聖殿",
+            "scope": "on-property",
+            "detail": "結束清冷晨間觀光後，以日式植物系客製芳療徹底暖身放鬆。"
+          }
+        ],
+        "insiderTip": "建議指定高樓層「城堡景觀套房（Castle View Suite）」，清晨一睜眼即可正面迎向名古屋城天守閣與宏偉石垣。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷晴空（2至11°C，降雨偏低）適合清幽參觀德川美術館百年雛人形特展，並欣賞名古屋城公園綻放的早梅。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "護城河對岸的名古屋城二之丸庭園迎來早梅初綻，鄰近的德川美術館亦盛大揭幕享譽盛名的「尾張德川家雛人形展」。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "德川美術館尾張德川家雛人形展",
+            "scope": "nearby-cultural",
+            "detail": "搭乘 10 分鐘計程車，細賞傳承數百年的幕府大名嫁妝人偶與武家珍寶。"
+          },
+          {
+            "title": "冬日美饌與侍酒師餐酒搭配",
+            "scope": "on-property",
+            "detail": "品嚐愛知縣冬季旬味佳餚，佐以珍稀日本清酒與酒窖精選葡萄酒。"
+          }
+        ],
+        "insiderTip": "二月是全年最容易於臨近日期預訂城堡景觀套房與私人包廂的月份。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和春氣（5至15°C，降雨適中）於三月下旬點燃酒店門外名古屋城護城河畔的 1,000 株櫻花。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "festivals"],
+        "seasonalHighlights": "「名古屋城春祭」於三月下旬就在對街盛大展開，每晚點燈照亮沿著外護城河與古老城垣盛放的千株夜櫻。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "名古屋城護城河晨曦賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "清晨七點步出飯店，趕在人潮湧現前捕捉垂櫻倒映護城河面的絕美畫面。"
+          },
+          {
+            "title": "暮色城堡景觀開胃酒時光",
+            "scope": "on-property",
+            "detail": "俯瞰夜燈點亮的粉櫻與歷史城廓剪影，舉杯敬迷人春夕。"
+          }
+        ],
+        "insiderTip": "三月下旬至四月初是飯店全年最上鏡的黃金季節，城堡景觀套房請務必提前 6 個月預訂。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人春光（10至20°C，降雨適中）在緊鄰飯店的名古屋城與名城公園呈現極致櫻花滿開盛景。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "四月初漫天櫻花花吹雪飄過名古屋城石垣與名城公園的荷蘭風車花圃，館內日西式餐廳亦同步推出繽紛春季品鑑菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "名城公園與名古屋城春日散步",
+            "scope": "nearby-cultural",
+            "detail": "緊鄰飯店漫步於滿開櫻花與鬱金香花海之間。"
+          },
+          {
+            "title": "春季旬味品鑑晚宴",
+            "scope": "on-property",
+            "detail": "以春筍、伊勢灣櫻鯛與尾張職人器皿，細細品味春日美學。"
+          }
+        ],
+        "insiderTip": "善用飯店私人禮賓專車或計程車，僅 10 分鐘即可輕鬆銜接名古屋站新幹線月台。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的天氣（15至25°C，降雨適中）在黃金週過後展現名古屋城與名城公園蔥鬱耀眼的新綠。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "art-design", "wildlife-nature"],
+        "seasonalHighlights": "五月新綠環抱古老護城河，鄰近名城公園與天王川公園的紫藤花架亦於溫和春日午後綻放迷人花香。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "犬山城與有樂苑國寶茶室一日遊",
+            "scope": "concierge-access",
+            "detail": "搭乘 30 分鐘專車北上，探訪日本最古老的現存木造天守閣與國寶「如庵」茶室。"
+          },
+          {
+            "title": "城堡景觀西尾新茶下午茶",
+            "scope": "on-property",
+            "detail": "俯瞰翠綠護城河，細品季節甜點與愛知西尾初摘新抹茶。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日城區清幽，飯店酒廊氛圍格外從容。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與高濕度（19至27°C，降雨偏高）影響戶外城區散步，最適合館內藝術博物館沉浸與水療假期。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "雨水潤澤名古屋城石垣並點亮護城河畔的繡球花，而館內媲美美術館的室內空間成為絕佳的雨日避世之所。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日水療與室內養生靜養",
+            "scope": "on-property",
+            "detail": "避開六月豪雨，以日式植物療癒護理與靜謐休憩重拾身心平衡。"
+          },
+          {
+            "title": "豐田產業技術紀念館室內文化之旅",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 10 分鐘即可於寬敞紅磚室內展館探索愛知工業設計傳奇。"
+          }
+        ],
+        "insiderTip": "六月較低的住房率為預訂頂級特色套房提供全年最充裕的選擇。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "酷熱高濕的都會夏季（23至32°C，降雨偏高）使日間觀光吃力，但七月大相撲名古屋場所就在咫尺之遙的 IG Arena 舉行。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "每年七月為期 15 天的大相撲名古屋場所就在毗鄰名城公園的 IG Arena 熱血開戰，使 ESPACIO 名古屋城成為相撲貴賓無可爭議的首選據點。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "七月大相撲名古屋場所觀賽",
+            "scope": "nearby-cultural",
+            "detail": "步行或搭車僅 3 分鐘即達 IG Arena，親臨日本熱血夏季相撲大賽現場。"
+          },
+          {
+            "title": "盛夏沁涼懷石與愛知清酒晚宴",
+            "scope": "on-property",
+            "detail": "午後相撲賽事後回到館內，以清爽夏季海味與冰鎮愛知清酒消暑。"
+          }
+        ],
+        "insiderTip": "七月客房與大相撲門票請務必於五月開賣時一併搶訂——鄰近 IG Arena 的地利優勢使飯店在賽期迅速滿房。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷暑高溫（25至34°C，降雨偏高）與颱風風險使日間觀光吃力，但名古屋城夜間夏祭為夏夜增添熱鬧氛圍。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 34,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "八月中旬，護城河對岸的名古屋城舉辦夜間「夏祭」，於巨型中央櫓台周圍展開燈籠搖曳的傳統盆舞大會。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "名古屋城夏夜盆舞祭典",
+            "scope": "nearby-cultural",
+            "detail": "八月中旬日落後跨過護城河，融入燈火通明的熱鬧傳統夏夜盆舞。"
+          },
+          {
+            "title": "城堡景觀套房午間沁涼避暑",
+            "scope": "on-property",
+            "detail": "於正午酷暑留守冷氣套房，享受白手套級客房餐飲服務與館藏藝術欣賞。"
+          }
+        ],
+        "insiderTip": "八月任何戶外城區散步皆請安排於上午 9:00 前，避開名古屋著名的盛夏酷暑。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "餘暑與颱風降雨高峰（21至29°C，降雨偏高）使氣候較不穩定，但初秋豐收菜單與美術館特展陸續登場。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "culinary-peak"],
+        "seasonalHighlights": "隨著九月下旬暑氣漸褪，中秋明月倒映名古屋城護城河面，初秋野菇亦陸續躍上館內精緻餐桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋旬味品鑑晚宴",
+            "scope": "on-property",
+            "detail": "品嚐野生菇蕈、秋栗與伊勢灣時令鮮魚交織的季節轉換。"
+          },
+          {
+            "title": "則武之森工藝與瓷器博物館參訪",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 8 分鐘即可於歷史紅磚瓷器工坊中優雅避開九月陣雨。"
+          }
+        ],
+        "insiderTip": "九月颱風預報期間，自名古屋站出發的東海道新幹線行程請預留彈性。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的舒適秋氣（14至23°C，降雨適中）最適合漫步名古屋城、德川園與欣賞名古屋祭武士大遊行。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "culinary-peak"],
+        "seasonalHighlights": "名古屋城舉辦「秋祭」呈現菊花藝術展與傳統文化演出，十月中旬的名古屋祭亦在市中心大道上演盛大武士遊行。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "名古屋城秋祭菊花展與工藝市集",
+            "scope": "nearby-cultural",
+            "detail": "於 20°C 清朗陽光下跨過護城河，欣賞傳統菊花花藝與江戶文化表演。"
+          },
+          {
+            "title": "深秋松茸與和牛品鑑晚宴",
+            "scope": "on-property",
+            "detail": "俯瞰夜燈柔美照耀的古城垣，細品秋季頂級日本珍饈。"
+          }
+        ],
+        "insiderTip": "十月為名古屋奢華旅遊旺季，請務必提前 3 至 4 個月預訂住宿。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的秋日（8至18°C，降雨偏低）將名古屋城周圍染成金黃銀杏，鄰近德川園亦綻放火紅楓葉。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "金黃銀杏與火紅楓葉點亮門外的名古屋城二之丸庭園，車程僅 10 分鐘的德川園亦舉辦浪漫的夜間紅葉點燈。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "德川園夜間點燈紅葉散步",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 10 分鐘，欣賞火紅楓葉倒映於歷史大名池畔的絕美夜色。"
+          },
+          {
+            "title": "城堡景觀套房秋楓晨間早餐",
+            "scope": "on-property",
+            "detail": "於房內享用精緻朝食，靜賞金黃銀杏映襯古老天守閣的動人畫面。"
+          }
+        ],
+        "insiderTip": "建議透過禮賓部預約平日私人專車前往香嵐溪（向東一小時），欣賞 4,000 株火紅楓樹。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的冬日（3至12°C，降雨偏低）帶來澄澈古城視野、節慶美饌與榮區及名古屋站璀璨冬日燈海。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "festivals", "art-design"],
+        "seasonalHighlights": "澄澈冬夜每晚映照著點燈的名古屋城天守閣，館內亦以精緻聖誕與歲末品鑑菜單搭配年份香檳歡慶佳節。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "藝術殿堂節慶品鑑晚宴",
+            "scope": "on-property",
+            "detail": "於藝術氣息濃郁的空間俯瞰古城夜景，歡度聖誕與跨年佳節。"
+          },
+          {
+            "title": "榮區與久屋大通冬日彩燈漫步",
+            "scope": "nearby-cultural",
+            "detail": "向南搭計程車 5 分鐘，感受名古屋聖誕市集與閃耀冬夜燈海。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬古城視野澄澈且房價較平緩，能避開 12 月 23 日至 31 日的年末高峰價位。"
+      }
+    }
+  },
+  {
+    "hotelId": 102,
+    "hotelName": "熱海・伊豆山 佳ら久 (Atami Izusan Karaku)",
+    "city": "熱海",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 10, 11],
+    "shoulderMonths": [3, 4, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "坐落於伊豆山靜謐海岸山坡、俯瞰壯闊相模灣——自熱海站搭乘免費接駁車僅 7 分鐘——熱海・伊豆山 佳ら久全館 57 間客房皆配備私人露天風呂，並擁有無邊際海景展望大浴場、免費露台酒廊飲品與「六つ喜（Mutsuki）」自選式季節懷石料理。溫和海岸氣候於全日本最早綻放的一至二月梅花與熱海櫻及清朗深秋步入巔峰，全年更有熱海海上煙火大會點綴夜空。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和晴朗的海岸冬日（4至12°C，降雨偏低）完美結合全日本最早綻放的熱海梅花與熱海櫻，以及相模灣全景露天風呂泡湯。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "熱海梅園 469 株古梅與糸川遊步道的早開「熱海櫻」於一月中下旬率先盛放——比東京早整整兩個月；館內「六つ喜」則以相模灣冬季金目鯛與伊豆柑橘演繹旬味懷石。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "相模灣全景陽台私人露天風呂",
+            "scope": "on-property",
+            "detail": "於客房陽台沉浸在伊豆山天然溫泉中，聆聽遠方相模灣的陣陣浪濤。"
+          },
+          {
+            "title": "熱海梅園與糸川早春熱海櫻漫步",
+            "scope": "nearby-cultural",
+            "detail": "車程 15 分鐘即可在溫和海岸冬陽下，搶先欣賞全日本最早綻放的梅花與粉櫻。"
+          },
+          {
+            "title": "「六つ喜（Mutsuki）」自選式冬日懷石",
+            "scope": "on-property",
+            "detail": "自由挑選心儀海味主菜，於有田燒器皿中細品佳餚並佐以靜岡地酒。"
+          }
+        ],
+        "insiderTip": "推薦預訂六樓「佳ら久客房（Karaku Room）」或海景客房，於私人露天風呂享有毫無遮蔽的相模灣海平線。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "晴朗溫和的海岸氣候（4至13°C，降雨偏低）展現熱海梅園祭最盛花況、2 月 21 日冬日海上煙火與療癒溫泉奢華。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "整個二月熱海梅花與早櫻皆處於滿開巔峰，並於 2027 年 2 月 21 日（20:20至20:40）迎來清澈冬夜限定的「熱海冬季海上煙火大會」。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海冬季海上煙火大會",
+            "startDate": "2027-02-21",
+            "endDate": "2027-02-21",
+            "note": "於向南 10 分鐘車程的熱海灣舉行 20 分鐘冬日煙火秀（20:20–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "熱海冬季海上煙火大會鑑賞",
+            "scope": "nearby-cultural",
+            "detail": "於 2 月 21 日澄澈冬空下，感受煙火在熱海天然環形海灣中迴盪的震撼音效。"
+          },
+          {
+            "title": "MOA 美術館與黃金茶室參訪",
+            "scope": "nearby-cultural",
+            "detail": "向上驅車 5 分鐘，細賞國寶藝術珍藏與俯瞰相模灣的壯闊全景。"
+          }
+        ],
+        "insiderTip": "自東京搭乘東海道新幹線僅 40 分鐘即達熱海站，再預約轉乘飯店免費接駁車輕鬆抵達。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和春氣（7至16°C，降雨適中）帶來初露海岸新綠、靜謐伊豆山神社散步與相模灣春季鮮魚。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "歷史悠久的伊豆山神社（源賴朝與北條政子結緣聖地）就在上方數分鐘步程處，「六つ喜」亦換上春筍與在地櫻鯛等春季旬味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "伊豆山神社千年林蔭散步",
+            "scope": "nearby-cultural",
+            "detail": "參拜以結緣聞名的山丘古社，居高臨下遠眺遼闊相模灣全景。"
+          },
+          {
+            "title": "露台酒廊免費美酒與點心時光",
+            "scope": "on-property",
+            "detail": "俯瞰蔚藍海灣，悠閒享用免費葡萄酒、在地精釀啤酒與季節茶點。"
+          }
+        ],
+        "insiderTip": "推薦預約「六つ喜」傍晚 5:00 或 5:30 的早場晚宴，邊品嚐前菜邊欣賞相模灣漸暗的魔幻暮色。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "宜人春光（11至20°C，降雨適中）結合熱海城盛開的染井吉野櫻與兩場春季熱海海上煙火之夜。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "四月初熱海城周邊染井吉野櫻滿開，2027 年 4 月 18 日與 4 月 29 日更舉辦兩場春季熱海海上煙火大會。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海春季海上煙火大會",
+            "startDate": "2027-04-18",
+            "endDate": "2027-04-18",
+            "note": "於向南 10 分鐘車程的熱海灣施放 20 分鐘春季煙火（20:20–20:40）。"
+          },
+          {
+            "title": "熱海春季海上煙火大會（昭和之日）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-04-29",
+            "note": "國定假日夜間熱海灣海上煙火秀（20:20–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "AKAO FOREST 懸崖玫瑰與香草庭園散步",
+            "scope": "nearby-cultural",
+            "detail": "走訪俯瞰大海的懸崖植物園，並於隈研吾設計的 Coeda House 咖啡館小憩。"
+          },
+          {
+            "title": "春季懷石與土鍋炊飯和風朝食",
+            "scope": "on-property",
+            "detail": "細品伊豆山佳ら久獨家調配的傳統土鍋炊飯與相模灣鮮美配菜。"
+          }
+        ],
+        "insiderTip": "熱海溫泉旅館於煙火施放日極易滿房，4 月 18 日與 29 日住宿請務必提前數月預訂。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的海岸氣候（16至24°C，降雨適中）在黃金週過後展現 AKAO FOREST 玫瑰花海與 5 月 23 日海上煙火。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "wildlife-nature"],
+        "seasonalHighlights": "AKAO FOREST 的 4,000 株海岸玫瑰於五月中旬步入盛花巔峰，熱海灣亦於 2027 年 5 月 23 日施放晚春海上煙火。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海春季海上煙火大會",
+            "startDate": "2027-05-23",
+            "endDate": "2027-05-23",
+            "note": "於向南 10 分鐘車程的熱海灣施放 20 分鐘煙火（20:20–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "AKAO FOREST 玫瑰花季巔峰漫步",
+            "scope": "nearby-cultural",
+            "detail": "漫步相模灣上空的 13 座主題懸崖庭園，沉醉於馥郁春玫瑰花香。"
+          },
+          {
+            "title": "無邊際海景展望大浴場泡湯",
+            "scope": "on-property",
+            "detail": "於設計俐落的露天大浴場望向太平洋海平線，感受海天一色的極致開闊。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週海岸道路塞車高峰；五月中下旬平日格外清幽。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）常遮蔽相模灣視野，但盛開的紫色藍花楹與 6 月 6 日煙火仍為海岸增色。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "onsen-season"],
+        "seasonalHighlights": "熱海海濱「藍花楹遊步道」於六月綻放夢幻紫花，熱海灣亦於 2027 年 6 月 6 日風雨無阻施放初夏海上煙火。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海初夏海上煙火大會",
+            "startDate": "2027-06-06",
+            "endDate": "2027-06-06",
+            "note": "於熱海灣施放 20 分鐘海上煙火（20:20–20:40），風雨無阻舉行。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "雨日陽台私人露天風呂靜養",
+            "scope": "on-property",
+            "detail": "於有頂私人露天溫泉中，靜聽梅雨淅瀝灑落相模灣。"
+          },
+          {
+            "title": "MOA 美術館雨日室內藝文巡禮",
+            "scope": "nearby-cultural",
+            "detail": "車程 5 分鐘即可在室內細賞日本國寶藝術與璀璨萬花筒穹頂。"
+          }
+        ],
+        "insiderTip": "六月較平緩的住房率，極適合以親民淡季房價入住高樓層海景套房。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "高溫潮濕（23至30°C，降雨偏高）使日間山坡步行略顯悶熱，但 7 月 19 與 25 日兩場盛夏煙火帶來熱鬧海岸氛圍。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "熱海陽光海灘開放夏季戲水，熱海灣則於 2027 年 7 月 19 日與 25 日（20:15起）盛大施放長達 25 分鐘的夏季海上煙火。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海夏季海上煙火大會",
+            "startDate": "2027-07-19",
+            "endDate": "2027-07-19",
+            "note": "海之日國定假日 25 分鐘熱海灣海上煙火秀（20:15–20:40）。"
+          },
+          {
+            "title": "熱海夏季海上煙火大會",
+            "startDate": "2027-07-25",
+            "endDate": "2027-07-25",
+            "note": "25 分鐘盛夏熱海灣海上煙火秀（20:15–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「六つ喜」盛夏沁涼懷石晚宴",
+            "scope": "on-property",
+            "detail": "以伊豆夏季鮮魚、冰鎮高湯與清爽靜岡白酒消暑解熱。"
+          },
+          {
+            "title": "熱海夏季海上煙火之夜",
+            "scope": "nearby-cultural",
+            "detail": "於 7 月 19 或 25 日前往熱海灣，親睹壓軸震撼的大空中尼加拉瓜瀑布煙火。"
+          }
+        ],
+        "insiderTip": "七月黃昏後請關閉陽台紗門，避免海岸昆蟲飛入套房。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "酷暑高溫（24至31°C，降雨偏高）、海灘旺季人潮與颱風風險降低日間舒適度，惟八月共有四場盛大海上煙火。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "2027 年 8 月熱海灣共舉辦四場夏季海上煙火（8月5日、15日、18日、24日），而伊豆山靜謐山坡恰好讓賓客遠離市區海灘的喧囂。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海夏季海上煙火大會（8月5日、15日）",
+            "startDate": "2027-08-05",
+            "endDate": "2027-08-15",
+            "note": "8 月 5 日與 15 日於熱海灣施放 25 分鐘盛夏煙火（20:15–20:40）。"
+          },
+          {
+            "title": "熱海夏季海上煙火大會（8月18日、24日）",
+            "startDate": "2027-08-18",
+            "endDate": "2027-08-24",
+            "note": "8 月 18 日與 24 日於熱海灣施放 25 分鐘盛夏煙火（20:15–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "深夜陽台私人露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "待入夜海風吹散伊豆山暑氣後，於星光下享受清涼愜意的泡湯時光。"
+          },
+          {
+            "title": "酒廊免費冰鎮精釀啤酒與點心",
+            "scope": "on-property",
+            "detail": "於冷氣酒廊俯瞰相模灣，悠閒享用冰涼在地飲品與茶點。"
+          }
+        ],
+        "insiderTip": "八月強烈建議搭乘新幹線前往熱海站，完美避開伊豆海岸嚴重的夏季公路塞車。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "颱風旺季帶來較高降雨風險與餘暑（20至27°C，降雨偏高），惟 9 月 20 日秋季煙火與初秋菜單增添魅力。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "culinary-peak"],
+        "seasonalHighlights": "「六つ喜」推出秋季限定菜單，融入柚子味噌、鮟鱇魚肝與銀杏果等秋味；熱海灣亦於 2027 年 9 月 20 日施放秋季海上煙火。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海秋季海上煙火大會",
+            "startDate": "2027-09-20",
+            "endDate": "2027-09-20",
+            "note": "敬老之日國定假日 20 分鐘熱海灣海上煙火（20:20–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「六つ喜」初秋伊豆山懷石",
+            "scope": "on-property",
+            "detail": "品嚐石塚料理長以山海秋收打造的秋季限定懷石饗宴。"
+          },
+          {
+            "title": "起雲閣大正名邸雨日參觀",
+            "scope": "nearby-cultural",
+            "detail": "車程 10 分鐘即可在室內細賞 1919 年落成的熱海經典大正建築名邸。"
+          }
+        ],
+        "insiderTip": "出發前 48 小時請留意颱風預報，強風豪雨期間東海道新幹線班次可能彈性調整。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的晴朗海岸秋日（15至22°C，降雨適中）結合「六つ喜」秋季美食巔峰、兩場十月煙火與理想泡湯氣溫。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "festivals"],
+        "seasonalHighlights": "舒爽的 20°C 暖陽、「六つ喜」秋季巔峰菜單，加上 2027 年 10 月 3 日與 24 日兩場熱海海上煙火，使十月成為最迷人的海岸月份。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海秋季海上煙火大會（10月3日）",
+            "startDate": "2027-10-03",
+            "endDate": "2027-10-03",
+            "note": "20 分鐘秋夜熱海灣海上煙火秀（20:20–20:40）。"
+          },
+          {
+            "title": "熱海秋季海上煙火大會（10月24日）",
+            "startDate": "2027-10-24",
+            "endDate": "2027-10-24",
+            "note": "20 分鐘秋夜熱海灣海上煙火秀（20:20–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「六つ喜」深秋懷石與清酒佐餐",
+            "scope": "on-property",
+            "detail": "俯瞰相模灣暮色，細品秋季鮮魚與山珍交織的精緻懷石。"
+          },
+          {
+            "title": "十月海上煙火與暮色陽台泡湯",
+            "scope": "nearby-cultural",
+            "detail": "欣賞 10 月 3 或 24 日的秋夜煙火後，回到房內享受熱氣騰騰的私人露天風呂。"
+          }
+        ],
+        "insiderTip": "十月完美兼顧溫潤露天泡湯、璀璨煙火與清幽山坡散步，堪稱全年最佳平衡點。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的秋日（10至18°C，降雨偏低）展現熱海梅園壓軸火紅楓葉、11 月 7 日煙火與澄澈相模灣全景。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "festivals"],
+        "seasonalHighlights": "熱海梅園 380 株楓樹於十一月中下旬轉為耀眼火紅（被譽為全日本最晚轉紅的紅葉名所），並搭配 2027 年 11 月 7 日的熱海海上煙火。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海秋季海上煙火大會",
+            "startDate": "2027-11-07",
+            "endDate": "2027-11-07",
+            "note": "20 分鐘清冽秋夜熱海灣海上煙火秀（20:20–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "熱海梅園紅葉祭夜間點燈散步",
+            "scope": "nearby-cultural",
+            "detail": "漫步於 380 株夜間點燈的火紅楓樹下，感受熱海獨有的晚秋風情。"
+          },
+          {
+            "title": "晨曦無邊際展望大浴場泡湯",
+            "scope": "on-property",
+            "detail": "於熱氣氤氳的露天溫泉中，迎接朝陽自澄澈相模灣海平面升起。"
+          }
+        ],
+        "insiderTip": "十一月中下旬住宿請提前 3 個月預訂，一次捕捉熱海紅葉祭與「六つ喜」季節換菜單。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽晴朗的冬日（6至14°C，降雨偏低）迎來 2026 年 12 月 25 日聖誕夜特別海上煙火與館內「聖誕月夜住宿方案」。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "festivals", "culinary-peak"],
+        "seasonalHighlights": "熱海灣於 2026 年 12 月 25 日（20:20至20:40）施放浪漫聖誕夜特別海上煙火，館內亦推出 2026 限定「聖誕月夜住宿方案」搭配「六つ喜」節慶懷石。",
+        "oneTimeEvents": [
+          {
+            "title": "熱海聖誕夜特別海上煙火大會",
+            "startDate": "2026-12-25",
+            "endDate": "2026-12-25",
+            "note": "12 月 25 日聖誕夜限定 20 分鐘熱海灣海上煙火秀（20:20–20:40）。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "聖誕月夜方案與節慶懷石晚宴",
+            "scope": "on-property",
+            "detail": "以相模灣冬季珍饈與陽台私人露天風呂歡度溫馨十二月。"
+          },
+          {
+            "title": "熱海灣聖誕夜煙火鑑賞",
+            "scope": "nearby-cultural",
+            "detail": "於 12 月 25 日澄澈冬夜星空下，欣賞璀璨煙火綻放海面。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬相模灣視野極為清晰且房價平緩，能避開 12 月 25 日至 1 月 3 日的節慶高價。"
+      }
+    }
+  },
+  {
+    "hotelId": 103,
+    "hotelName": "THE KUKUNA",
+    "city": "富士河口湖",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 11, 12],
+    "shoulderMonths": [3, 4, 5, 10],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "獨佔河口湖北岸最夢幻的無遮蔽正對富士山視角，THE KUKUNA 跨中央館、廣場館與展望館共 65 間面富士山陽台客房，搭配壯麗的頂樓無邊際天空溫泉、創意餐廳 MOONBOW 及每日限額 5 組的鐵板燒「月光（GEKKO）」。由於乾爽隆冬與深秋能帶來最高富士山能見度，冷季溫泉之旅的體驗遠勝雲霧頻繁的盛夏。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "嚴寒乾爽的冬日（-6至5°C，降雨偏低）於頂樓無邊際溫泉與每間陽台呈現全年最高的富士山清晰度，並有週末冬季煙火助興。",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 5,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "幾乎每個清晨都能看見白雪覆頂的富士山清晰倒映於過街即達的河口湖面；2027 年 1 月 23 日起週末施放的「河口湖冬季煙火」更直接在飯店湖景陽台正前方綻放。",
+        "oneTimeEvents": [
+          {
+            "title": "2027 河口湖冬季煙火大會",
+            "startDate": "2027-01-23",
+            "endDate": "2027-02-23",
+            "note": "週末晚間 8:00 於河口湖上空施放，自 THE KUKUNA 陽台即可正面直擊。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "頂樓無邊際天空溫泉晨曦泡湯",
+            "scope": "on-property",
+            "detail": "浸泡於露天無邊際湯池，靜看朝陽將正前方的白雪富士山染成絕美「赤富士」粉紅。"
+          },
+          {
+            "title": "鐵板燒「月光（GEKKO）」私密晚宴",
+            "scope": "on-property",
+            "detail": "預約每日僅限 5 組的珍貴席次，俯瞰湖景細品現場炙烤頂級和牛與季節海鮮。"
+          },
+          {
+            "title": "房內陽台獨享冬季煙火秀",
+            "scope": "on-property",
+            "detail": "於私人露台從容欣賞週末晚間 8:00 直接在河口湖面綻放的璀璨冬日煙火。"
+          }
+        ],
+        "insiderTip": "強烈推薦預訂附設私人露天風呂的「展望館（Tenbokan）」客房，並善用河口湖站免費接駁車以免冬季結冰自駕。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "清冽晴朗的冬空（-5至6°C，降雨偏低）維持巔峰富士山清晰度、富士山之日壓軸煙火與清幽的頂樓天空溫泉晨間時光。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 6,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "河口湖冬季煙火每逢週六、日持續施放至 2 月 23 日（富士山之日）；泡湯歸來可於 MOONBOW 享用創意日西式半自助晚宴。",
+        "oneTimeEvents": [
+          {
+            "title": "2027 河口湖冬季煙火大會",
+            "startDate": "2027-01-23",
+            "endDate": "2027-02-23",
+            "note": "週末湖畔煙火盛會，並於 2 月 23 日富士山之日迎來壓軸高潮。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "富士山之日陽台煙火與山梨美酒",
+            "scope": "on-property",
+            "detail": "於 2 月 23 日在私人露台舉杯品飲山梨葡萄酒，欣賞三處齊發的璀璨煙火。"
+          },
+          {
+            "title": "館內指壓按摩與溫泉循環",
+            "scope": "on-property",
+            "detail": "結合舒緩指壓療程與室內大浴場、頂樓無邊際露天風呂的雙重享受。"
+          }
+        ],
+        "insiderTip": "預訂一泊二食方案請務必於晚間 7:00 前辦理入住，超過 8:00 廚房將無法供應晚餐。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽清晨與漸暖午後（-1至10°C，降雨適中）維持極佳富士山能見度，MOONBOW 與月光亦於三月揭曉春季新菜單。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "3 月 1 日起餐廳 MOONBOW 與鐵板燒「月光」全面換上春季新菜單，清朗三月晨空依然能見積雪豐厚的富士山。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "湖畔步道晨間「逆富士」散步",
+            "scope": "nearby-cultural",
+            "detail": "清晨七點直接過街至湖岸，捕捉無風湖面映照的完美「逆富士」倒影。"
+          },
+          {
+            "title": "MOONBOW 創意料理與半自助饗宴",
+            "scope": "on-property",
+            "detail": "品嚐主廚現做季節主菜，搭配現做甜點與山梨在地葡萄酒。"
+          }
+        ],
+        "insiderTip": "三月建議至少連住兩晚，大幅提高清晨醒來遇見萬里無雲富士山的機率。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "溫和氣溫（4至15°C，降雨適中）為飯店門外北岸步道帶來絕美櫻花，惟人潮巔峰與春霧需要早起搶拍。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "四月中旬「富士河口湖櫻花祭」就在飯店向西短程步行的北岸步道登場，粉櫻、湖水與富士山同框美不勝收。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "北岸櫻花步道晨曦散步",
+            "scope": "nearby-cultural",
+            "detail": "日出時分向西步行 10 分鐘，拍攝滿開櫻花映襯河口湖與富士山的經典畫面。"
+          },
+          {
+            "title": "忠靈塔清晨五重塔賞櫻之旅",
+            "scope": "nearby-cultural",
+            "detail": "清晨 6:30 搭計程車 15 分鐘前往新倉山淺間公園，捕捉五重塔、粉櫻與富士山同框。"
+          }
+        ],
+        "insiderTip": "四月住宿請提前 6 個月預訂，並於乘車前 30 天搶訂 JR「富士回遊」直達特急車票以免高速公路塞車。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "宜人氣溫（9至20°C，降雨適中）與粉紅富士芝櫻在黃金週過後綻放魅力，惟隨濕度上升富士山能見度略降。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "onsen-season"],
+        "seasonalHighlights": "富士芝櫻祭持續至五月下旬，以粉紅花毯鋪滿本栖湖山麓；溫和湖風亦讓陽台休憩格外愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "富士芝櫻祭粉紅花海巡禮",
+            "scope": "nearby-cultural",
+            "detail": "向西驅車 30 分鐘，欣賞 50 萬株粉紅芝櫻映襯殘雪富士山的壯麗景致。"
+          },
+          {
+            "title": "廣場館「風之翼」景觀按摩浴缸露台",
+            "scope": "on-property",
+            "detail": "於 55 平方公尺寬敞和洋室與面湖私人按摩浴缸中徹底放鬆。"
+          }
+        ],
+        "insiderTip": "避開黃金週（5月1日至6日）河口湖嚴重塞車；五月中下旬平日格外清幽。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨雲層與高濕度（13至22°C，降雨偏高）經常完全遮蔽富士山，惟六月下旬鄰近大石公園的薰衣草開始綻放。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "向西 10 分鐘的大石公園於六月下旬迎來河口湖香草節紫色薰衣草初綻，薄霧籠罩的湖景則營造出靜謐的泡湯氛圍。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "大石公園初綻薰衣草漫步",
+            "scope": "nearby-cultural",
+            "detail": "六月下旬造訪湖畔香草庭園，欣賞芬芳紫色薰衣草陸續盛開。"
+          },
+          {
+            "title": "久保田一竹美術館雨日參訪",
+            "scope": "nearby-cultural",
+            "detail": "車程 10 分鐘即可於雨日午後細賞描繪富士山四季的手染辻花染和服藝術。"
+          }
+        ],
+        "insiderTip": "六月較低的住房率讓搶手的「展望館」私人露天風呂客房容易預訂許多。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "夏季濕氣與雲層（17至26°C，降雨偏高）導致全年最低的富士山能見度，但高原氣溫仍比東京涼爽宜人。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "7 月 1 日富士山正式開山，大石公園薰衣草於七月上中旬步入巔峰，山梨香甜水蜜桃亦躍上早餐與甜點餐桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲霧聚集前的陽台晨曦守候",
+            "scope": "on-property",
+            "detail": "清晨 5:30 早起，把握盛夏最有機會看見清晰無雪富士山的短暫時刻。"
+          },
+          {
+            "title": "河口湖觀光遊覽船湖風巡航",
+            "scope": "nearby-cultural",
+            "detail": "於 5 分鐘路程外的碼頭登船，迎著涼爽湖風暢遊河口湖。"
+          }
+        ],
+        "insiderTip": "七月請對富士山景致保持彈性心態——盛夏午後山頭多半隱身於雲層之中。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "暑期高峰人潮、午後雷陣雨與厚重雲層（18至27°C，降雨偏高）常遮蔽富士山，但 8 月 5 日湖上祭煙火就在門外盛大施放。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "monsoon-risk", "onsen-season"],
+        "seasonalHighlights": "河口湖年度最大盛事「湖上祭」於 8 月 5 日在湖面施放 1 萬發煙火，自 THE KUKUNA 陽台即可享有絕佳第一排視野。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "8 月 5 日湖上祭萬發煙火陽台鑑賞",
+            "scope": "on-property",
+            "detail": "免去湖岸人擠人，於房內陽台獨享萬發煙火正對眼前綻放的震撼體驗。"
+          },
+          {
+            "title": "夏夜頂樓天空溫泉泡湯",
+            "scope": "on-property",
+            "detail": "待日落高原涼氣降臨湖面後，於露天湯池徹底放鬆。"
+          }
+        ],
+        "insiderTip": "8 月 5 日湖上祭煙火夜客房一開放預訂即秒殺，請務必提早數月鎖定。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "颱風旺季與雲霧（14至23°C，降雨偏高）使能見度較不穩定，但山梨引以為傲的葡萄採收季正值巔峰。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "山梨縣頂級麝香葡萄與巨峰葡萄於九月步入盛產，於 MOONBOW 佐以在地甲州白酒格外迷人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "MOONBOW 山梨葡萄酒與創意秋味晚宴",
+            "scope": "on-property",
+            "detail": "俯瞰湖畔暮色，以甲州白酒佐配季節創意料理。"
+          },
+          {
+            "title": "河口湖音樂盒之森美術館參訪",
+            "scope": "nearby-cultural",
+            "detail": "向西 5 分鐘車程，於陣雨空檔欣賞歐洲古董音樂盒與歐式玫瑰園。"
+          }
+        ],
+        "insiderTip": "出發前 3 天請密切留意颱風預報，往返新宿的交通行程請保留彈性。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "清朗秋氣（8至17°C，降雨適中）大幅提升富士山能見度，大石公園火紅掃帚草與早楓亦點亮湖岸。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "富士山通常於十月迎來初雪覆冠，與向西 10 分鐘大石公園滿地火紅的掃帚草（波波草）形成絕美對比。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "大石公園火紅掃帚草晨曦散步",
+            "scope": "nearby-cultural",
+            "detail": "在清冽晨光中拍攝火紅掃帚草與初雪富士山同框的秋日奇景。"
+          },
+          {
+            "title": "館內私人包廂秋季晚宴",
+            "scope": "on-property",
+            "detail": "預約每日限額 5 組的私密包廂，享受不受打擾的秋季饗宴。"
+          }
+        ],
+        "insiderTip": "鎖定十月下旬造訪，搶先在十一月人潮巔峰前迎接「富士河口湖紅葉祭」開幕。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "乾爽清冽的秋日（2至12°C，降雨偏低）完美結合數分鐘路程外的點燈紅葉迴廊，以及每間客房清晰銳利的白雪富士山景致。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "整個十一月「富士河口湖紅葉祭」夜間點亮距飯店僅 5 分鐘的經典楓葉迴廊，晴朗晴空更讓頂樓無邊際溫泉呈現令人屏息的富士山全景。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "楓葉迴廊夜間點燈浪漫散步",
+            "scope": "nearby-cultural",
+            "detail": "距飯店僅 5 分鐘路程，漫步於燈火映照的火紅水岸楓葉隧道。"
+          },
+          {
+            "title": "頂樓無邊際溫泉與白雪富士山全景",
+            "scope": "on-property",
+            "detail": "浸泡於溫熱泉水中，隔著河口湖正面凝望清晰無比的雪冠富士山。"
+          }
+        ],
+        "insiderTip": "十一月住宿請務必提前 6 個月預訂，並建議選擇平日入住以避開週末湖岸嚴重塞車。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾冷清澈的冬空（-3至7°C，降雨偏低）帶來極致富士山清晰度與蒸氣頂樓天空溫泉，歲末前人潮亦相對平緩。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 7,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "十二月上旬至中旬擁有與一月同樣水晶般澄澈的富士山能見度，卻免去新年車潮，搭配 MOONBOW 與「月光」的節慶冬日菜單格外迷人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晴空日出陽台咖啡與晨間泡湯",
+            "scope": "on-property",
+            "detail": "於私人露台靜賞朝陽點亮白雪覆頂的富士山。"
+          },
+          {
+            "title": "鐵板燒「月光（GEKKO）」冬日歡慶晚宴",
+            "scope": "on-property",
+            "detail": "俯瞰清冽冬夜湖景，品嚐現場炙烤頂級日本和牛與冬季海鮮。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬是內行旅人公認的黃金窗口——既保證極高冬日富士山清晰度，房價亦較跨年親民。"
+      }
+    }
+  }
+]

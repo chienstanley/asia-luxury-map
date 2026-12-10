@@ -1,0 +1,1064 @@
+[
+  {
+    "hotelId": 94,
+    "hotelName": "Amanemu",
+    "city": "Shima",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Set on a tranquil forested hillside overlooking pearl-studded Ago Bay in Ise-Shima National Park, Amanemu pairs 24 suites and four villas—each with a private mineral-rich onsen—with an expansive Aman Spa and year-round heated Thermal Spring. Its coastal ryokan rhythm peaks in crisp spring and autumn for Ise-ebi spiny lobster and Ise Jingu pilgrimages, while summer brings heavy rain and typhoon risk.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver peak Anori fugu and Ise-ebi gastronomy alongside steaming outdoor Thermal Spring soaks with calm post-holiday occupancy.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Ise Jingu—Japan's most sacred Shinto shrine—draws New Year Hatsumode pilgrims throughout January. At The Restaurant, winter kaiseki celebrates Mie's prized Anori tiger pufferfish (fugu), Ise spiny lobster, and Matsusaka Wagyu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Heated Outdoor Thermal Spring & Private Onsen Pavilions",
+            "scope": "on-property",
+            "detail": "Soak in swimwear inside the steaming mineral-rich Thermal Spring overlooking winter gardens before a private Aman Spa ritual."
+          },
+          {
+            "title": "Winter Anori Fugu & Matsusaka Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Savor Mie Prefecture's premier winter seafood and marbled beef at The Restaurant facing Ago Bay."
+          },
+          {
+            "title": "Private Guided Pilgrimage to Ise Jingu",
+            "scope": "concierge-access",
+            "detail": "Explore the ancient cedar forests of Naiku and Geku shrines with a private cultural specialist."
+          }
+        ],
+        "insiderTip": "Take the Kintetsu Shimakaze luxury express train from Kyoto, Osaka, or Nagoya to Kashikojima Station, where Amanemu's chauffeur meets you for a 20-minute transfer."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cool, dry coastal weather (3 to 11°C, low rain) offers serene, uncrowded spa immersion and peak winter shellfish, though the freshwater infinity pool remains closed.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "Matoya Bay oysters reach peak creaminess in February, featured alongside spiny lobster and seasonal citrus at The Restaurant. Early plum blossoms appear in sheltered coastal valleys.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Aman Spa Watsu Aquatic Therapy",
+            "scope": "on-property",
+            "detail": "Experience deeply restorative warm-water bodywork in the dedicated indoor Watsu pool."
+          },
+          {
+            "title": "Private Ama Diver Hut Luncheon",
+            "scope": "concierge-access",
+            "detail": "Share freshly grilled abalone, turban shells, and sea stories with Ise-Shima's traditional female free-divers."
+          }
+        ],
+        "insiderTip": "Book a Sora Suite overlooking Ago Bay for serene winter sunset reflections across the pearl rafts."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild spring temperatures (6 to 15°C, moderate rain) bring emerging coastal blossoms, calm bay cruises, and ideal outdoor Thermal Spring weather before April crowds.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Spring sea bream, wild mountain vegetables, and fresh bamboo shoots refresh the kaiseki menu, while late March brings early cherry blossoms along the Isuzu River near Ise Jingu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Ago Bay Private Sunset Boat Cruise",
+            "scope": "concierge-access",
+            "detail": "Glide past forested islets and pearl farms on a private cruiser as spring twilight turns the bay gold."
+          },
+          {
+            "title": "Sunset Aperitivo at The Bar & Terrace",
+            "scope": "on-property",
+            "detail": "Sip Japanese gin and yuzu cocktails overlooking the infinity pool and Ago Bay."
+          }
+        ],
+        "insiderTip": "Request a suite near the Aman Spa if you plan to make daily morning and evening visits to the Thermal Spring."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant spring days (11 to 20°C, moderate rain) pair blooming cherry trees along Ise's sacred rivers with final-month Ise-ebi lobster season and lush national park walks.",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "Cherry blossoms peak along the Isuzu River at Ise Jingu and Miyagawa Tsutsumi in early April. Note that Mie's Ise-ebi spiny lobster season closes April 30 until October, making April the final spring window for fresh local lobster.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Isuzu River Sakura & Ise Jingu Morning Visit",
+            "scope": "nearby-cultural",
+            "detail": "Arrive by 7:30 AM to cross Uji Bridge beneath blooming cherry trees in hushed morning stillness."
+          },
+          {
+            "title": "Final-Month Fresh Ise-Ebi Kaiseki",
+            "scope": "on-property",
+            "detail": "Indulge in sweet, freshly caught Ago Bay spiny lobster before the five-month conservation closure begins."
+          }
+        ],
+        "insiderTip": "Book April stays 4 to 6 months ahead, especially if combining Amanemu with Kyoto's cherry blossom season."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) opens the freshwater infinity pool and highlights lush coastal greenery once Golden Week crowds clear.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "wellness-retreat"],
+        "seasonalHighlights": "Fresh May greenery blankets Ise-Shima National Park, and the 33-meter freshwater infinity pool becomes inviting for midday swims overlooking Ago Bay. Early-summer abalone (awabi) season hits its stride.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "33-Meter Infinity Pool & Bay Lounging",
+            "scope": "on-property",
+            "detail": "Swim in the sleek basalt infinity pool framed by verdant coastal hills and tranquil pearl waters."
+          },
+          {
+            "title": "Guided E-Bike Ride Through Shima Peninsula",
+            "scope": "concierge-access",
+            "detail": "Pedal past quiet fishing villages, coastal shrines, and forested lanes in mild May sunshine."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week); mid-to-late May weekdays offer effortless tranquility and warm poolside afternoons."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy tsuyu rainy-season downpours and high humidity (19 to 26°C, high rain) frequently veil Ago Bay in mist, favoring indoor spa and private-onsen retreats.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "onsen-season"],
+        "seasonalHighlights": "Misty June rains drift across Ago Bay's forested islets, turning Amanemu's spacious cedar-and-plaster pavilions into a deeply meditative rainy-day sanctuary.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Half-Day Aman Spa Immersion",
+            "scope": "on-property",
+            "detail": "Spend a rainy afternoon rotating through private onsen pavilions, herbal steam rooms, and kampo-inspired massages."
+          },
+          {
+            "title": "Mikimoto Pearl Island Cultural Visit",
+            "scope": "nearby-cultural",
+            "detail": "Explore indoor pearl-cultivation museums and traditional Ama demonstrations 30 minutes away."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy makes it an ideal month to book a two-bedroom Tsuki or Nagi Villa for total seclusion."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Intense coastal heat and humidity (23 to 30°C, high rain) make midday sightseeing taxing, though summer abalone season and shaded infinity-pool afternoons offer relief.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Summer is peak season for prized Ise-Shima black abalone (kuro-awabi), celebrated in chilled and steamed preparations at The Restaurant alongside crisp Japanese white wines.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Peak Summer Abalone Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Taste tender, locally harvested Ago Bay abalone prepared with minimalist Japanese precision."
+          },
+          {
+            "title": "Early-Morning Ago Bay Kayaking",
+            "scope": "concierge-access",
+            "detail": "Paddle calm, glassy bay waters right after sunrise before midday tropical heat builds."
+          }
+        ],
+        "insiderTip": "Keep suite sliding doors closed at dusk in summer to prevent coastal forest insects from entering."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering temperatures (25 to 32°C, high rain), Obon holiday crowds, and Pacific typhoon risk limit outdoor comfort, favoring poolside relaxation and indoor dining.",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "Clear August evenings deliver dramatic sunsets and starry skies over Ago Bay, while the resort's private villas provide a cool, self-contained escape from Obon crowds.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Villa Pool & In-Villa Dining",
+            "scope": "on-property",
+            "detail": "Retreat from midday heat inside a two-bedroom villa with private onsen and chef-served meals."
+          },
+          {
+            "title": "Twilight Thermal Spring Soak",
+            "scope": "on-property",
+            "detail": "Unwind outdoors after sunset when coastal breezes cool the forested hillside."
+          }
+        ],
+        "insiderTip": "Monitor Pacific typhoon advisories 48 hours ahead in August, as Kintetsu express trains can pause during severe storms."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Peak typhoon season brings heavy rainfall risk and lingering warmth (21 to 28°C, high rain), though quieter occupancy rewards flexible wellness travelers.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "onsen-season"],
+        "seasonalHighlights": "Between passing storms, September offers glowing post-typhoon sunsets over Ago Bay and the culinary transition toward early-autumn mushrooms and chestnuts.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Harvest Moon Viewing from Your Engawa",
+            "scope": "on-property",
+            "detail": "Sip chilled Mie sake on your private timber daybed overlooking moonlit Ago Bay."
+          },
+          {
+            "title": "Personalized Kampo Wellness Consultation",
+            "scope": "on-property",
+            "detail": "Focus on holistic spa rituals and thermal bathing during calm September weekdays."
+          }
+        ],
+        "insiderTip": "Keep travel plans flexible around typhoon forecasts, and pack light rain gear for walking between pavilions."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny autumn days (15 to 23°C, moderate rain) coincide with the October 1 reopening of Ise-ebi spiny lobster season and Ise Jingu's sacred Kannamesai harvest festival.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "festivals", "onsen-season"],
+        "seasonalHighlights": "Mie's celebrated Ise-ebi spiny lobster season reopens October 1 after a five-month hiatus, while Ise Jingu holds its most important annual harvest festival, Kannamesai, in mid-October.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Opening-Season Ise-Ebi & Matsutake Kaiseki",
+            "scope": "on-property",
+            "detail": "Celebrate October's premier culinary moment with freshly landed spiny lobster and autumn mushrooms."
+          },
+          {
+            "title": "Yokoyama Observatory Panorama Walk",
+            "scope": "nearby-cultural",
+            "detail": "Take a 15-minute drive for sweeping autumn views over Ago Bay's 60 emerald islets."
+          }
+        ],
+        "insiderTip": "October is Amanemu's ultimate gastronomic month—book 3 to 4 months ahead to secure a bay-view Sora Suite."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Dry, crisp autumn weather (10 to 18°C, low rain) delivers vibrant foliage along Ise's sacred cedar approaches, peak Ise-ebi dining, and steaming onsen soaking.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Crimson maples frame Ise Jingu's Isuzu River in mid-to-late November, while crisp, low-humidity skies make outdoor Thermal Spring soaking and sunset cruises unforgettable.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Ise Jingu Autumn Maple Pilgrimage",
+            "scope": "concierge-access",
+            "detail": "Walk beneath glowing red maples and towering ancient cedars along the quiet sacred riverbanks."
+          },
+          {
+            "title": "Private Onsen Pavilion & Sake Pairing",
+            "scope": "on-property",
+            "detail": "Soak in mineral-rich spring water before an autumn dinner paired with rare Mie Prefecture sakes."
+          }
+        ],
+        "insiderTip": "Combine a 2-night stay at Amanemu in November with Kyoto via the direct Kintetsu Limited Express for a seamless autumn itinerary."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Dry, sunny early-winter days (5 to 13°C, low rain) offer crystal-clear bay views, peak winter shellfish, and serene year-end onsen immersion before holiday crowds.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Winter solstice brings yuzu-scented bath traditions and peak Matoya Bay oysters, Anori fugu, and Matsusaka beef at The Restaurant.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Solstice Yuzu Onsen Ritual",
+            "scope": "on-property",
+            "detail": "Warm up in your private suite bath and the steaming Thermal Spring under clear December stars."
+          },
+          {
+            "title": "Year-End Kaiseki at The Restaurant",
+            "scope": "on-property",
+            "detail": "Celebrate winter with Mie's finest seasonal seafood and vintage Champagne overlooking Ago Bay."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers crisp skies and peaceful occupancy before New Year's week rates surge."
+      }
+    }
+  },
+  {
+    "hotelId": 95,
+    "hotelName": "The Ritz-Carlton Nikko",
+    "city": "Nikko",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [5, 8, 10],
+    "shoulderMonths": [1, 2, 4, 7, 9, 11, 12],
+    "avoidMonths": [3, 6],
+    "annualOverview": "Set at 1,269 meters along the tranquil shores of Lake Chuzenji facing sacred Mount Nantai, The Ritz-Carlton Nikko is the brand's first property with a natural sulfur onsen sourced from Nikko Yumoto. Its high-altitude mountain climate peaks during May's fresh greenery, August's cool highland escape from Tokyo's heat, and October's legendary autumn foliage, while winter brings snowy silence and icy mountain roads.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Freezing, snowy mountain days (-8 to 0°C, moderate rain) deliver magical snow-viewing sulfur onsen soaks and frozen waterfall treks, though winter tires are mandatory on Irohazaka.",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 0,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "Snow blankets Lake Chuzenji's shoreline and the open-air stone sulfur onsen, while nearby Kegon Falls partially freezes into dramatic ice curtains. The Japanese Restaurant serves warming winter Tochigi kaiseki and teppanyaki.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Snow-Viewing Sulfur Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak in milky-white, mineral-rich Nikko Yumoto spring water while snow drifts onto the open-air stone bath."
+          },
+          {
+            "title": "Guided Snowshoe Trek to Frozen Kegon Falls",
+            "scope": "concierge-access",
+            "detail": "Strap on snowshoes with a resort naturalist to explore hushed winter forests around Lake Chuzenji."
+          },
+          {
+            "title": "Fireside Whisky at The Bar",
+            "scope": "on-property",
+            "detail": "Warm up with rare Japanese whiskies and Tochigi-botanical cocktails in a timber-lined lounge."
+          }
+        ],
+        "insiderTip": "Never drive up the steep 48-hairpin Irohazaka Winding Road in winter without snow tires; take the Tobu Spacia X train to Nikko and arrange a private hotel transfer."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Deep winter snow (-8 to 1°C, moderate rain) offers hushed alpine luxury, snow-hut festivals in nearby Yunishigawa, and uncrowded sulfur onsen soaking.",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 1,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Lake Chuzenji sits wrapped in quiet winter snow, ideal for pairing morning temple meditation at nearby Chuzenji Temple with Tochigi strawberry afternoon tea in The Lobby Lounge.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Tochigi Strawberry Afternoon Tea",
+            "scope": "on-property",
+            "detail": "Savor Japan's premier winter strawberries from Tochigi Prefecture paired with artisanal Japanese teas."
+          },
+          {
+            "title": "Private Lakehouse Winter Dinner",
+            "scope": "on-property",
+            "detail": "Dine in the cozy boathouse-style Western restaurant on local Tochigi Wagyu and root vegetables."
+          }
+        ],
+        "insiderTip": "Book a Lake Chuzenji View room on the upper floors to watch winter light shift across the snow-rimmed caldera lake."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Lingering freeze-thaw slush and bare winter trees (-5 to 5°C, moderate rain) create Nikko's quietest mud-season transition, though onsen soaking remains soothing.",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 5,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Snow begins melting along the lakeside trails while Mount Nantai remains snow-capped. Quiet occupancy makes March ideal for pure indoor spa and onsen rest.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "The Ritz-Carlton Spa Botanical Ritual",
+            "scope": "on-property",
+            "detail": "Unwind with treatments using local Tochigi cypress and mineral-rich spring extracts."
+          },
+          {
+            "title": "Nikko Toshogu Shrine Uncrowded Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Descend 30 minutes to the UNESCO World Heritage shrine complex in rare low-season calm."
+          }
+        ],
+        "insiderTip": "March still brings overnight black ice on Irohazaka Road; rely on hotel transfers or winter-equipped vehicles."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp early-spring days (0 to 11°C, moderate rain) bring cherry blossoms to lower Nikko town while Lake Chuzenji awakens with late mountain blooms and clear skies.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 11,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Cherry blossoms bloom in lower Nikko around mid-April and reach Lake Chuzenji's shoreline in late April to early May. Mount Nantai's hiking season officially opens in late April.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Chuzenji Temple Morning Prayer & Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 5 minutes along the quiet lakeshore to visit the historic wooden temple housing the thousand-armed Kannon."
+          },
+          {
+            "title": "Spring Kaiseki at The Japanese Restaurant",
+            "scope": "on-property",
+            "detail": "Taste freshly foraged mountain vegetables (sansai) and Tochigi river fish."
+          }
+        ],
+        "insiderTip": "Pack a warm coat even in April—Lake Chuzenji is typically 8 to 10°C cooler than Tokyo."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny highland weather (5 to 16°C, moderate rain) bursts with late lakeside cherry blossoms, blooming purple azaleas, and brilliant fresh greenery once Golden Week clears.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "festivals"],
+        "seasonalHighlights": "Late sakura and vibrant mountain azaleas bloom around Lake Chuzenji in early-to-mid May, while Nikko Toshogu Shrine hosts its grand Spring Grand Festival (Thousand-Warrior Procession) on May 17–18.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Guided Cycling Around Senjogahara Marshland",
+            "scope": "concierge-access",
+            "detail": "Ride through blooming highland marsh trails framed by snow-streaked peaks in fresh May air."
+          },
+          {
+            "title": "Nikko Toshogu Spring Grand Festival",
+            "scope": "nearby-cultural",
+            "detail": "Witness 1,000 samurai-armored participants and horseback archery (yabusame) on May 17–18."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week) when Irohazaka Road backs up; mid-to-late May weekdays are sublime."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy rainy-season downpours and dense mountain fog (10 to 19°C, high rain) frequently obscure Mount Nantai and Lake Chuzenji, favoring indoor onsen and spa stays.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Thick highland mist wraps Lake Chuzenji in ethereal stillness, while blooming cotton grass brightens nearby Senjogahara Marshland between June showers.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Misty Open-Air Sulfur Onsen Retreat",
+            "scope": "on-property",
+            "detail": "Listen to steady mountain rain from the sheltered stone onsen before a quiet afternoon in the library."
+          },
+          {
+            "title": "British & Italian Embassy Villa Memorial Parks",
+            "scope": "nearby-cultural",
+            "detail": "Stroll 15 minutes along the misty lakeshore to sip tea inside historic 19th-century diplomatic summer villas."
+          }
+        ],
+        "insiderTip": "June's low occupancy offers strong Marriott Bonvoy upgrade odds to Mount Nantai or Lake Chuzenji View Suites."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Refreshingly cool highland temperatures (15 to 23°C, high rain) make Lake Chuzenji a breezy summer refuge from Tokyo's heat, despite afternoon mountain showers.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["wildlife-nature", "wellness-retreat", "monsoon-risk"],
+        "seasonalHighlights": "While Tokyo swelters above 32°C, Lake Chuzenji stays a crisp 22°C—just as it did when foreign diplomats summered here a century ago. Lake kayaking and early-morning hikes thrive.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Morning Stand-Up Paddleboarding on Lake Chuzenji",
+            "scope": "concierge-access",
+            "detail": "Glide across cool, clear alpine waters beneath towering Mount Nantai before afternoon clouds form."
+          },
+          {
+            "title": "Teppanyaki Dinner at The Japanese Restaurant",
+            "scope": "on-property",
+            "detail": "Enjoy summer Tochigi vegetables and prime Wagyu grilled live."
+          }
+        ],
+        "insiderTip": "Book a Lake Chuzenji View room to enjoy cool mountain breezes from your private engawa balcony."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cool, breezy alpine air (16 to 24°C, moderate rain) makes Lake Chuzenji one of Japan's finest summer escapes from lowland heat, paired with lakeside fireworks and clear starry nights.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "wellness-retreat", "festivals"],
+        "seasonalHighlights": "Lake Chuzenji's historic summer-resort pedigree shines in August with crisp 23°C afternoons, starry mountain skies, and cool evening sulfur onsen soaks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Stargazing & Night Forest Walk",
+            "scope": "on-property",
+            "detail": "Join a resort naturalist to spot summer constellations above the unpolluted highland caldera."
+          },
+          {
+            "title": "Ryuzu Waterfall & Senjogahara Morning Hike",
+            "scope": "nearby-cultural",
+            "detail": "Walk shaded boardwalks beside cascading mountain streams in refreshing 22°C air."
+          }
+        ],
+        "insiderTip": "Book August stays 3 to 4 months ahead, as Tokyoites flock to Lake Chuzenji to escape the city's heatwave."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, cooling temperatures (12 to 20°C, high rain) herald the first hints of autumn color at higher elevations, though typhoon bands can bring heavy mountain rain.",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 20,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "onsen-season"],
+        "seasonalHighlights": "By late September, golden grasses ripple across Senjogahara Marshland and the highest slopes of Mount Nantai begin turning crimson—weeks ahead of Tokyo.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Senjogahara Boardwalk Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll through golden marsh grass as early autumn colors descend from the mountain peaks."
+          },
+          {
+            "title": "Evening Onsen & Whisky Tasting",
+            "scope": "on-property",
+            "detail": "Warm up in the sulfur hot spring before sampling rare Japanese whiskies at The Bar."
+          }
+        ],
+        "insiderTip": "Target late September to catch the first blush of autumn foliage at Ryuzu Falls before October's peak traffic."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Crisp, clear autumn days (6 to 14°C, moderate rain) ignite Lake Chuzenji and Mount Nantai in one of Japan's most breathtaking crimson-and-gold foliage displays.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Mid-to-late October is Lake Chuzenji's undisputed visual climax: fiery red maples and golden larches reflect across the entire lake right outside the hotel, while Nikko Toshogu holds its Autumn Grand Festival on October 16–17.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Lake Chuzenji Foliage Walk",
+            "scope": "on-property",
+            "detail": "Step outside at 6:30 AM to photograph blazing autumn mountains reflected in mirror-still water before tour buses arrive."
+          },
+          {
+            "title": "Autumn Kaiseki & Tochigi Sake Pairing",
+            "scope": "on-property",
+            "detail": "Savor matsutake mushrooms, local game, and seasonal fish overlooking the glowing lake."
+          }
+        ],
+        "insiderTip": "Book October stays 6 months ahead and stay midweek—weekend autumn traffic on Irohazaka Winding Road can cause 3-hour delays."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Chilly, dry days (0 to 9°C, low rain) catch late-lingering autumn color along Irohazaka and lower Nikko Toshogu Shrine in early November before tranquil early-winter calm.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "While Lake Chuzenji sheds its leaves by early November, lower Nikko Toshogu Shrine and Shinkyo Bridge blaze with peak crimson maples through mid-November.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Lower Nikko Toshogu Autumn Foliage Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Descend 30 minutes to see golden shrines framed by peak crimson maples in crisp November sun."
+          },
+          {
+            "title": "Steaming Sulfur Onsen Under Crisp Stars",
+            "scope": "on-property",
+            "detail": "Soak in hot mineral water as near-freezing mountain air sharpens the night sky."
+          }
+        ],
+        "insiderTip": "Mid-to-late November offers peaceful rates and crisp visibility before heavy winter snow arrives."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cold, snowy early-winter days (-5 to 3°C, low rain) deliver festive fireside dining at Lakehouse and magical snowy onsen soaking, though winter tires are essential.",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 3,
+          "rainLevel": "low"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Fresh December snow dusts Mount Nantai and the hotel's cedar courtyard, while Lakehouse and The Japanese Restaurant host festive holiday menus and yuzu-scented winter solstice baths.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Festive Dinner at Lakehouse",
+            "scope": "on-property",
+            "detail": "Celebrate winter holidays beside the fire with Tochigi Wagyu and vintage wines."
+          },
+          {
+            "title": "Snowy Open-Air Onsen Soak",
+            "scope": "on-property",
+            "detail": "Unwind in steaming milky-white sulfur water surrounded by hushed winter pines."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers serene snow-dusted luxury at calmer rates before December 28–January 3 holiday pricing."
+      }
+    }
+  },
+  {
+    "hotelId": 96,
+    "hotelName": "Fufu Nikko",
+    "city": "Nikko",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 3, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Tucked into a quiet cedar forest beside the historic Tamozawa Imperial Villa in lower Nikko, Fufu Nikko pairs 24 opulent, uniquely designed suites—each with a private natural hot spring bath—with refined kaiseki and teppanyaki at Setsugetsuka and complimentary afternoon tea in Fufu Lounge. Its lower-elevation sanctuary peaks in April sakura and November maple foliage without winter's steep mountain-pass closures.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, cold winter days (-4 to 5°C, low rain) deliver serene snow-dusted private onsen soaking and quiet New Year visits to nearby Nikko Toshogu Shrine without climbing icy Irohazaka.",
+        "weather": {
+          "tempMinC": -4,
+          "tempMaxC": 5,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "UNESCO-listed Nikko Toshogu Shrine (5 minutes away) welcomes New Year Hatsumode visitors beneath towering snow-dusted cedars. Back at Fufu, Setsugetsuka serves warming winter kaiseki featuring Tochigi Wagyu, yuba (tofu skin), and local sake.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Suite Forest-View Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak in silky alkaline natural hot spring water framed by quiet winter cedars right from your suite."
+          },
+          {
+            "title": "Setsugetsuka Teppanyaki & Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Enjoy seasonal winter Japanese delicacies and prime Tochigi beef served in private dining rooms."
+          },
+          {
+            "title": "Nikko Toshogu Shrine Morning Hatsumode",
+            "scope": "nearby-cultural",
+            "detail": "Arrive at 9:00 AM opening to admire ornate gold-leaf carvings in crisp, uncrowded winter air."
+          }
+        ],
+        "insiderTip": "Take the Tobu Spacia X luxury express from Tokyo Asakusa to Tobu-Nikko Station, followed by a 10-minute taxi—no mountain-pass driving required."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry days (-3 to 6°C, low rain) offer tranquil 24-suite privacy, Tochigi strawberry afternoon tea in Fufu Lounge, and cozy winter onsen immersion.",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 6,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "Fufu Lounge serves complimentary afternoon tea and Champagne overlooking the quiet cedar garden, while Tochigi's celebrated winter strawberries star in seasonal desserts.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Fufu Lounge Afternoon Tea & Champagne",
+            "scope": "on-property",
+            "detail": "Relax beside the fireplace with seasonal Tochigi strawberry sweets and fine teas."
+          },
+          {
+            "title": "Nikko Tamozawa Imperial Villa Winter Tour",
+            "scope": "nearby-cultural",
+            "detail": "Walk 3 minutes next door to explore the sprawling 106-room Meiji-era imperial retreat in hushed solitude."
+          }
+        ],
+        "insiderTip": "Book a Fufu Luxury Suite or Corner Suite for expansive tatami-and-velvet living spaces and deep forest-facing hot spring baths."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp early-spring days (0 to 10°C, moderate rain) offer calm, uncrowded access to Nikko's World Heritage shrines and relaxing private-onsen stays before April's blossom rush.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Snow melts from Tamozawa's mossy gardens as Setsugetsuka begins introducing early spring mountain vegetables (sansai) and fresh local river fish.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kanmangafuchi Abyss & Jizo Statues Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes to the mossy riverside gorge lined with 70 red-capped stone Jizo statues."
+          },
+          {
+            "title": "Private Onsen & Japanese Breakfast",
+            "scope": "on-property",
+            "detail": "Wake to a steaming suite soak followed by freshly grilled fish and Nikko yuba."
+          }
+        ],
+        "insiderTip": "March is a peaceful shoulder month for securing Fufu Nikko's coveted teppanyaki counter seats."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant spring days (5 to 15°C, moderate rain) bring peak cherry blossoms to adjacent Tamozawa Imperial Villa's 400-year-old weeping sakura and Shinkyo Bridge.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "Mid-April ignites the 400-year-old weeping cherry tree inside neighboring Tamozawa Imperial Villa and the blossoms framing vermilion Shinkyo Bridge—later than Tokyo, offering a second chance at sakura.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Tamozawa Imperial Villa Weeping Sakura Visit",
+            "scope": "nearby-cultural",
+            "detail": "Walk 3 minutes next door to admire the historic 400-year-old weeping cherry tree in full bloom."
+          },
+          {
+            "title": "Spring Sansai & Yuba Kaiseki at Setsugetsuka",
+            "scope": "on-property",
+            "detail": "Savor delicate spring mountain vegetables, bamboo shoots, and artisanal Nikko tofu skin."
+          }
+        ],
+        "insiderTip": "Reserve mid-April stays 4 to 6 months ahead, as Nikko's late-blooming sakura draws savvy travelers from Tokyo."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild, sunlit days (10 to 20°C, moderate rain) showcase brilliant fresh greenery around Nikko Toshogu and the grand May 17–18 Spring Festival once Golden Week clears.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "festivals", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Nikko Toshogu Shrine hosts its historic Spring Grand Festival (Thousand-Warrior Procession and yabusame horseback archery) on May 17–18, while emerald maple leaves glow outside every suite.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nikko Toshogu Spring Grand Festival",
+            "scope": "nearby-cultural",
+            "detail": "Walk or taxi 5 minutes to witness 1,000 armored warriors march beneath ancient cedars on May 17–18."
+          },
+          {
+            "title": "Shinryoku Forest Bathing & Lounge Drinks",
+            "scope": "on-property",
+            "detail": "Soak surrounded by vibrant May greenery before evening cocktails in Fufu Lounge."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week); mid-to-late May weekdays offer effortless shrine touring and serene ryokan pacing."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy rainy-season downpours (14 to 23°C, high rain) dampen outdoor shrine walks, though rain-slicked cedar groves and private indoor-outdoor onsen create quiet magic.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Rain enhances the deep emerald moss and towering cedars surrounding Fufu Nikko and Rinno-ji Temple, making it a deeply atmospheric sanctuary for unhurried bathing.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Private Onsen & Spa Retreat",
+            "scope": "on-property",
+            "detail": "Listen to steady rain on the cedar canopy from your suite bath followed by an in-room massage."
+          },
+          {
+            "title": "Rinno-ji Temple & Shoyoen Garden Rain Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll under an umbrella through rain-washed Edo temple gardens 5 minutes away."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy makes securing last-minute weekend suites much easier than spring or autumn."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Humid afternoons and summer mountain storms (18 to 27°C, high rain) make midday walking muggy, though shaded cedar forests stay cooler than Tokyo.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Setsugetsuka introduces chilled summer kaiseki featuring Tochigi sweetfish (ayu) and summer vegetables, while Lake Chuzenji sits just 30 minutes uphill for breezy afternoon escapes.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Ayu & Yuba Kaiseki at Setsugetsuka",
+            "scope": "on-property",
+            "detail": "Cool down with chilled seasonal broths, grilled river sweetfish, and crisp Tochigi sake."
+          },
+          {
+            "title": "Early-Morning Cedar Avenue Walk",
+            "scope": "nearby-cultural",
+            "detail": "Explore Nikko's shaded World Heritage cedar groves before midday humidity peaks."
+          }
+        ],
+        "insiderTip": "Keep balcony screens closed at dusk in summer to keep forest insects outside your suite."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Warm, humid days (19 to 28°C, high rain), Obon holiday crowds, and typhoon risk reduce daytime comfort, though shaded Tamozawa evenings cool pleasantly.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "Nikko's historic natural ice (tennen-gori) shaved-ice shops peak in August, offering a beloved local summer treat minutes from the ryokan.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nikko Natural Shaved Ice (Kakigori) Tasting",
+            "scope": "nearby-cultural",
+            "detail": "Sample fluffy, winter-frozen natural ice topped with Tochigi strawberry syrup in town."
+          },
+          {
+            "title": "Evening Onsen & Chilled Sake in Fufu Lounge",
+            "scope": "on-property",
+            "detail": "Unwind after dark when mountain breezes cool the Tamozawa forest."
+          }
+        ],
+        "insiderTip": "Book August Obon dates months ahead, and take the Tobu Spacia X train to avoid holiday expressway traffic."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Peak typhoon season brings heavy rain risk (15 to 24°C, high rain), though cooling evenings and early-autumn harvest menus begin arriving late in the month.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "As summer fades in late September, Setsugetsuka transitions to early-autumn mushrooms, chestnuts, and rich dashi broths.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Kaiseki at Setsugetsuka",
+            "scope": "on-property",
+            "detail": "Savor the culinary shift toward wild mushrooms and seasonal Tochigi produce."
+          },
+          {
+            "title": "Quiet Weekday Onsen & Reading Stay",
+            "scope": "on-property",
+            "detail": "Enjoy hushed 24-suite serenity during calm September weekdays."
+          }
+        ],
+        "insiderTip": "Monitor typhoon forecasts before traveling, as Tobu Railway express services can adjust during severe storms."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, comfortable autumn air (9 to 18°C, moderate rain) pairs Nikko Toshogu's October 16–17 Autumn Grand Festival with peak foliage up at Lake Chuzenji.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Nikko Toshogu Shrine holds its historic Autumn Grand Festival on October 16–17, while Setsugetsuka celebrates peak matsutake mushrooms and Tochigi Wagyu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nikko Toshogu Autumn Grand Festival",
+            "scope": "nearby-cultural",
+            "detail": "Experience traditional samurai processions and yabusame archery 5 minutes from the ryokan on Oct 16–17."
+          },
+          {
+            "title": "Peak Autumn Matsutake & Wagyu Teppanyaki",
+            "scope": "on-property",
+            "detail": "Indulge in seasonal autumn Japanese gastronomy at Setsugetsuka's intimate counter."
+          }
+        ],
+        "insiderTip": "If heading up to Lake Chuzenji for October foliage, depart by 6:30 AM to beat the infamous Irohazaka traffic."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Dry, crisp autumn days (3 to 13°C, low rain) ignite Tamozawa Imperial Villa, Shinkyo Bridge, and Rinno-ji's Shoyoen Garden right outside Fufu Nikko in blazing crimson maples.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Early-to-mid November is lower Nikko's visual climax: crimson maples blaze around Shinkyo Bridge, Tamozawa Imperial Villa, and Shoyoen Garden's illuminated night-viewing pond.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shoyoen Garden Illuminated Autumn Night Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 5 minutes to see fiery red maples reflected in Rinno-ji Temple's lantern-lit pond."
+          },
+          {
+            "title": "Autumn Foliage Private Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak in hot alkaline spring water overlooking glowing crimson and gold Tamozawa trees."
+          }
+        ],
+        "insiderTip": "Book mid-November stays 6 months ahead and travel midweek to enjoy Nikko's peak foliage without weekend crowds."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cold, dry early-winter days (-2 to 7°C, low rain) offer peaceful, uncrowded World Heritage temple visits and steaming private onsen luxury before New Year's week.",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 7,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Tamozawa settles into tranquil winter stillness with crisp mornings, yuzu-scented winter solstice traditions, and rich winter kaiseki at Setsugetsuka.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Solstice Onsen & Fireside Lounge",
+            "scope": "on-property",
+            "detail": "Warm up in your private hot spring bath before complimentary evening drinks in Fufu Lounge."
+          },
+          {
+            "title": "Quiet Winter Walk at Nikko Toshogu",
+            "scope": "nearby-cultural",
+            "detail": "Admire the ornate shrine complex in rare pre-holiday solitude."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers serene winter ambiance and calmer rates before December 28–January 3 holiday surcharges."
+      }
+    }
+  }
+]

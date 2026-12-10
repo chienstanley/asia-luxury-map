@@ -1,0 +1,1635 @@
+[
+  {
+    "id": 17,
+    "name": "Bellustar Tokyo, a Pan Pacific Hotel",
+    "city": "Tokyo",
+    "country": "Japan",
+    "old": [
+      35.6984,
+      139.704
+    ],
+    "osm": null
+  },
+  {
+    "id": 32,
+    "name": "Six Senses Kyoto",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      35.0116,
+      135.768
+    ],
+    "osm": [
+      34.99111,
+      135.774,
+      "シックスセンシズ 京都, 東大路通, 鐘鋳町, 辰巳町, 東山区, 京都市, 京都府, 605-0932, 日本"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Banyan Tree Higashiyama Kyoto",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      34.996,
+      135.783
+    ],
+    "osm": [
+      34.99841,
+      135.7833,
+      "バンヤンツリー・東山 京都, 維新の道, 清閑寺霊山町, 辰巳町, 東山区, 京都市, 京都府, 605-0826, 日本"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Imperial Hotel Kyoto",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      35.0116,
+      135.768
+    ],
+    "osm": [
+      35.002,
+      135.77567,
+      "弥栄会館（帝国ホテル予定地）, 2, 祇園町南側, 辰巳町, 東山区, 京都市, 京都府, 605-0074, 日本"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Four Seasons Hotel Osaka",
+    "city": "Osaka",
+    "country": "Japan",
+    "old": [
+      34.687,
+      135.513
+    ],
+    "osm": [
+      34.6959,
+      135.49358,
+      "フォーシーズンズホテル大阪, 堂島中通, 堂島二丁目, 北区, 大阪市, 大阪府, 530-6190, 日本"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Patina Osaka",
+    "city": "Osaka",
+    "country": "Japan",
+    "old": [
+      34.687,
+      135.513
+    ],
+    "osm": [
+      34.68189,
+      135.52475,
+      "Patina Osaka パティーナ大阪, 馬場町, 中央区, 大阪市, 大阪府, 540-0007, 日本"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu",
+    "city": "Hakone",
+    "country": "Japan",
+    "old": [
+      35.242,
+      139.108
+    ],
+    "osm": null
+  },
+  {
+    "id": 67,
+    "name": "Hakone Gora Karaku",
+    "city": "Hakone",
+    "country": "Japan",
+    "old": [
+      35.242,
+      139.108
+    ],
+    "osm": [
+      35.25006,
+      139.04986,
+      "Hakone Gora Karaku, 関本小涌谷線, 木賀, 箱根町, 足柄下郡, 神奈川県, 250-0398, 日本"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "The Hiramatsu Hotels & Resorts Sengokuhara",
+    "city": "Hakone",
+    "country": "Japan",
+    "old": [
+      35.25,
+      139.08
+    ],
+    "osm": null
+  },
+  {
+    "id": 87,
+    "name": "ANA InterContinental Beppu Resort & Spa",
+    "city": "Beppu",
+    "country": "Japan",
+    "old": [
+      33.284,
+      131.491
+    ],
+    "osm": null
+  },
+  {
+    "id": 90,
+    "name": "ENOWA Yufu",
+    "city": "Yufuin",
+    "country": "Japan",
+    "old": [
+      33.256,
+      131.354
+    ],
+    "osm": null
+  },
+  {
+    "id": 97,
+    "name": "JW Marriott Hotel Nara",
+    "city": "Nara",
+    "country": "Japan",
+    "old": [
+      34.685,
+      135.805
+    ],
+    "osm": [
+      34.684,
+      135.80524,
+      "JWマリオットホテル奈良, 国道369号, 大宮町七丁目, 奈良市, 奈良県, 630-8580, 日本"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Conrad Nagoya",
+    "city": "Nagoya",
+    "country": "Japan",
+    "old": [
+      35.171,
+      136.906
+    ],
+    "osm": [
+      35.16948,
+      136.90732,
+      "コンラッド名古屋, 1, 栄三丁目, 栄, 中区, 名古屋市, 愛知県, 460-0003, 日本"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "THE KUKUNA",
+    "city": "Fujikawaguchiko",
+    "country": "Japan",
+    "old": [
+      34.977,
+      138.383
+    ],
+    "osm": null
+  },
+  {
+    "id": 105,
+    "name": "Benesse House",
+    "city": "Naoshima",
+    "country": "Japan",
+    "old": [
+      34.459,
+      133.996
+    ],
+    "osm": [
+      34.44524,
+      133.99073,
+      "ベネッセアートサイト直島, 北風戸積浦線, 直島町, 香川郡, 香川県, 761-3110, 日本"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Azumi Setoda",
+    "city": "Setoda",
+    "country": "Japan",
+    "old": [
+      34.459,
+      133.996
+    ],
+    "osm": null
+  },
+  {
+    "id": 108,
+    "name": "The Kahala Hotel & Resort Yokohama",
+    "city": "Yokohama",
+    "country": "Japan",
+    "old": [
+      35.457,
+      139.638
+    ],
+    "osm": null
+  },
+  {
+    "id": 110,
+    "name": "TIAD Autograph Collection",
+    "city": "Nagoya",
+    "country": "Japan",
+    "old": [
+      35.171,
+      136.906
+    ],
+    "osm": null
+  },
+  {
+    "id": 113,
+    "name": "Signiel Busan",
+    "city": "Busan",
+    "country": "South Korea",
+    "old": [
+      35.18,
+      129.075
+    ],
+    "osm": [
+      35.1598,
+      129.16961,
+      "시그니엘 부산, 30, 달맞이길, 중동, 중1동, 해운대구, 부산광역시, 48099, 대한민국"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Josun Palace",
+    "city": "Seoul",
+    "country": "South Korea",
+    "old": [
+      37.5,
+      127.037
+    ],
+    "osm": [
+      37.50338,
+      127.0416,
+      "Josun Palace, 231, 테헤란로, 역삼1동, 강남구, 서울특별시, 06142, 대한민국"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "The Shilla Seoul",
+    "city": "Seoul",
+    "country": "South Korea",
+    "old": [
+      37.556,
+      127.005
+    ],
+    "osm": [
+      37.55586,
+      127.00515,
+      "서울신라호텔, 249, 동호로, 장충동1가, 장충동, 중구, 서울특별시, 04605, 대한민국"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Park Hyatt Seoul",
+    "city": "Seoul",
+    "country": "South Korea",
+    "old": [
+      37.5,
+      127.037
+    ],
+    "osm": [
+      37.5086,
+      127.06418,
+      "파크 하얏트, 606, 테헤란로, 대치2동, 강남구, 서울특별시, 06174, 대한민국"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Lotte Hotel Seoul",
+    "city": "Seoul",
+    "country": "South Korea",
+    "old": [
+      37.56,
+      126.983
+    ],
+    "osm": [
+      37.56523,
+      126.98063,
+      "롯데호텔서울, 30, 을지로, 을지로1가, 명동, 중구, 서울특별시, 04533, 대한민국"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Grand Hyatt Seoul",
+    "city": "Seoul",
+    "country": "South Korea",
+    "old": [
+      37.556,
+      127.005
+    ],
+    "osm": [
+      37.53958,
+      126.99765,
+      "그랜드하얏트 호텔, 이태원로55길, 경리단길, 한남동, 이태원2동, 용산구, 서울특별시, 04347, 대한민국"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Andaz Seoul Gangnam",
+    "city": "Seoul",
+    "country": "South Korea",
+    "old": [
+      37.5,
+      127.037
+    ],
+    "osm": [
+      37.52549,
+      127.0289,
+      "ANdAZ, 압구정로30길, 신사동, 강남구, 서울특별시, 06022, 대한민국"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Park Hyatt Busan",
+    "city": "Busan",
+    "country": "South Korea",
+    "old": [
+      35.18,
+      129.075
+    ],
+    "osm": [
+      35.15683,
+      129.14143,
+      "Park Hyatt Busan, 마린시티1로, 우동, 우1동, 해운대구, 부산광역시, 48118, 대한민국"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "The Plaza Hotel Seoul",
+    "city": "Seoul",
+    "country": "South Korea",
+    "old": [
+      37.56,
+      126.983
+    ],
+    "osm": [
+      37.56462,
+      126.97808,
+      "더플라자호텔, 119, 소공로, 소공동, 중구, 서울특별시, 04525, 대한민국"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Four Seasons Hotel Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "old": [
+      1.306,
+      103.832
+    ],
+    "osm": [
+      1.30521,
+      103.82865,
+      "Four Seasons Hotel, 190, Orchard Boulevard, Boulevard, Orchard, Centra"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Mandarin Oriental, Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "old": [
+      1.293,
+      103.859
+    ],
+    "osm": [
+      1.29066,
+      103.85832,
+      "Mandarin Oriental Singapore, 5, Raffles Avenue, Marina Centre, Civic D"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "The Ritz-Carlton, Millenia Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "old": [
+      1.293,
+      103.859
+    ],
+    "osm": null
+  },
+  {
+    "id": 132,
+    "name": "St. Regis Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "old": [
+      1.306,
+      103.832
+    ],
+    "osm": [
+      1.30536,
+      103.82641,
+      "St. Regis Residence, Orchard, Central Region, Singapore"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Mandarin Oriental, Bangkok",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "old": [
+      13.723,
+      100.514
+    ],
+    "osm": [
+      13.72389,
+      100.51415,
+      "Mandarin Oriental Hotel, 48, แขวงบางรัก, เขตบางรัก, กรุงเทพมหานคร, 105"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Four Seasons Hotel Bangkok at Chao Phraya River",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "old": [
+      13.723,
+      100.514
+    ],
+    "osm": null
+  },
+  {
+    "id": 143,
+    "name": "Samujana Villas",
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "old": [
+      9.548,
+      100.061
+    ],
+    "osm": null
+  },
+  {
+    "id": 144,
+    "name": "Anantara Siam Bangkok Hotel",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "old": [
+      13.746,
+      100.54
+    ],
+    "osm": [
+      13.74092,
+      100.54031,
+      "Anantara Siam Bangkok Hotel, 155, ถนนราชดำริ, แขวงลุมพินี, เขตปทุมวัน,"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "The Athenee Hotel",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "old": [
+      13.746,
+      100.54
+    ],
+    "osm": [
+      13.74117,
+      100.54819,
+      "The Athenee Hotel, a Luxury Collection Hotel, Bangkok, 61, ถนนวิทยุ, ว"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Bulgari Resort Bali",
+    "city": "Uluwatu",
+    "country": "Indonesia",
+    "old": [
+      -8.83,
+      115.085
+    ],
+    "osm": [
+      -8.84385,
+      115.12066,
+      "Bulgari Resort Bali, Jalan Goa Lempeh, Pecatu, Kuta Selatan, Badung, B"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Four Seasons Resort Bali at Sayan",
+    "city": "Ubud",
+    "country": "Indonesia",
+    "old": [
+      -8.507,
+      115.262
+    ],
+    "osm": null
+  },
+  {
+    "id": 152,
+    "name": "Capella Ubud",
+    "city": "Ubud",
+    "country": "Indonesia",
+    "old": [
+      -8.507,
+      115.262
+    ],
+    "osm": null
+  },
+  {
+    "id": 154,
+    "name": "St. Regis Bali Resort",
+    "city": "Nusa Dua",
+    "country": "Indonesia",
+    "old": [
+      -8.803,
+      115.227
+    ],
+    "osm": null
+  },
+  {
+    "id": 155,
+    "name": "The Apurva Kempinski Bali",
+    "city": "Nusa Dua",
+    "country": "Indonesia",
+    "old": [
+      -8.803,
+      115.227
+    ],
+    "osm": null
+  },
+  {
+    "id": 156,
+    "name": "The Legian Bali",
+    "city": "Seminyak",
+    "country": "Indonesia",
+    "old": [
+      -8.681,
+      115.161
+    ],
+    "osm": [
+      -8.68452,
+      115.15342,
+      "The Legian Bali, Jalan Kayu Aya, Seminyak, Kuta, Badung, Bali, 80361, "
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Alila Ubud",
+    "city": "Ubud",
+    "country": "Indonesia",
+    "old": [
+      -8.507,
+      115.262
+    ],
+    "osm": [
+      -8.46162,
+      115.2405,
+      "Alila Ubud, Jalan Raya Payangan, Kedewatan, Ubud, Gianyar, Bali, 80561"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "W Bali - Seminyak",
+    "city": "Seminyak",
+    "country": "Indonesia",
+    "old": [
+      -8.681,
+      115.161
+    ],
+    "osm": [
+      -8.67717,
+      115.14974,
+      "W Bali - Seminyak, Jalan Petitenget, Kerobokan Kelod, Kuta Utara, Badu"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "The Ritz-Carlton Bali",
+    "city": "Nusa Dua",
+    "country": "Indonesia",
+    "old": [
+      -8.803,
+      115.227
+    ],
+    "osm": [
+      -8.83047,
+      115.21515,
+      "The Ritz-Carlton Bali, Benoa, Kuta Selatan, Badung, Bali, 80363, Indon"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Amanoi",
+    "city": "Ninh Van Bay",
+    "country": "Vietnam",
+    "old": [
+      12.05,
+      109.2
+    ],
+    "osm": null
+  },
+  {
+    "id": 164,
+    "name": "Park Hyatt Saigon",
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "old": [
+      10.777,
+      106.701
+    ],
+    "osm": [
+      10.77753,
+      106.70342,
+      "Khách sạn Park Hyatt Sài Gòn, 2, Hẻm 74 Hai Bà Trưng, Khu phố 4, Phườn"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "InterContinental HCMC",
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "old": [
+      10.777,
+      106.701
+    ],
+    "osm": [
+      10.48462,
+      107.45512,
+      "The Grand Ho Tram - InterContinental, Đường ven biển Vũng Tàu - Bình T"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "The Datai Langkawi",
+    "city": "Langkawi",
+    "country": "Malaysia",
+    "old": [
+      6.35,
+      99.8
+    ],
+    "osm": [
+      6.42257,
+      99.67051,
+      "The Datai, Jalan Teluk Datai, Langkawi, Kedah, 07000, Malaysia"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Four Seasons Hotel Kuala Lumpur",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "old": [
+      3.158,
+      101.712
+    ],
+    "osm": [
+      3.15808,
+      101.71387,
+      "Four Seasons Place Kuala Lumpur, 145, Jalan Ampang, Kampung Sungai Bar"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "The St. Regis Kuala Lumpur",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "old": [
+      3.158,
+      101.712
+    ],
+    "osm": [
+      3.13664,
+      101.68876,
+      "The St. Regis Kuala Lumpur, 6, Jalan Stesen Sentral 2, KL Sentral, Kua"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "W Kuala Lumpur",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "old": [
+      3.158,
+      101.712
+    ],
+    "osm": [
+      3.15858,
+      101.70936,
+      "W Kuala Lumpur, 121, Jalan Ampang, Kampung Sungai Baru, Kampung Paya, "
+    ]
+  },
+  {
+    "id": 171,
+    "name": "Shangri-La at the Fort",
+    "city": "Manila",
+    "country": "Philippines",
+    "old": [
+      14.555,
+      121.024
+    ],
+    "osm": [
+      14.5521,
+      121.04688,
+      "Brotzeit, 5th Avenue, Bonifacio Global City, Fort Bonifacio, Taguig Di"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "The Peninsula Manila",
+    "city": "Manila",
+    "country": "Philippines",
+    "old": [
+      14.555,
+      121.024
+    ],
+    "osm": [
+      14.55495,
+      121.02519,
+      "The Peninsula Manila, Ayala Avenue, San Lorenzo, District I, Makati, S"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Pangulasian Island Resort",
+    "city": "El Nido",
+    "country": "Philippines",
+    "old": [
+      11.183,
+      119.398
+    ],
+    "osm": [
+      11.11322,
+      119.33569,
+      "El Nido Resorts - Pangulasian Island Resort, Palawan, El Nido, Palawan"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Grand Hyatt Taipei",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "old": [
+      25.048,
+      121.565
+    ],
+    "osm": [
+      25.0353,
+      121.56262,
+      "君悅酒店, 2, 松壽路, 西村里, 信義區, 信義商圈, 臺北市, 11051, 臺灣"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "Amansara",
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "old": [
+      13.367,
+      103.867
+    ],
+    "osm": [
+      13.36501,
+      103.86101,
+      "Amansara, ផ្លូវ ២០ ឧសភា, ក្រុងសៀមរាប, សៀមរាប, ខេត្តសៀមរាប, 171201, ព្រ"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "El Nido Resorts Lagen Island",
+    "city": "El Nido",
+    "country": "Philippines",
+    "old": [
+      11.183,
+      119.398
+    ],
+    "osm": null
+  },
+  {
+    "id": 185,
+    "name": "Raffles Makati",
+    "city": "Manila",
+    "country": "Philippines",
+    "old": [
+      14.555,
+      121.024
+    ],
+    "osm": [
+      14.55063,
+      121.02314,
+      "Raffles Makati, Makati Avenue, Ayala Center Makati, San Lorenzo, Distr"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "Park Hyatt Siem Reap",
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "old": [
+      13.367,
+      103.867
+    ],
+    "osm": [
+      13.35836,
+      103.85393,
+      "Park Hyatt Siem Reap, វិថី ព្រះនរោត្ដមសីហមុនី, ក្រុងសៀមរាប, សៀមរាប, ខេ"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Banyan Tree Langkawi",
+    "city": "Langkawi",
+    "country": "Malaysia",
+    "old": [
+      6.35,
+      99.8
+    ],
+    "osm": null
+  },
+  {
+    "id": 192,
+    "name": "JW Marriott Kuala Lumpur",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "old": [
+      3.158,
+      101.712
+    ],
+    "osm": [
+      3.14797,
+      101.71385,
+      "JW Marriott Hotel Kuala Lumpur, 183, Jalan Bukit Bintang, Bukit Bintan"
+    ]
+  },
+  {
+    "id": 195,
+    "name": "Sofitel Bali Nusa Dua Beach Resort",
+    "city": "Nusa Dua",
+    "country": "Indonesia",
+    "old": [
+      -8.803,
+      115.227
+    ],
+    "osm": [
+      -8.7917,
+      115.22994,
+      "Sofitel Bali Nusa Dua Beach Resort, Benoa, Kuta Selatan, Badung, Bali,"
+    ]
+  },
+  {
+    "id": 196,
+    "name": "The Mulia Bali",
+    "city": "Nusa Dua",
+    "country": "Indonesia",
+    "old": [
+      -8.803,
+      115.227
+    ],
+    "osm": [
+      -8.81681,
+      115.2235,
+      "The Mulia Bali, Benoa, Kuta Selatan, Badung, Bali, 80363, Indonesia"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "InterContinental Yokohama Pier 8",
+    "city": "Yokohama",
+    "country": "Japan",
+    "old": [
+      35.457,
+      139.638
+    ],
+    "osm": [
+      35.4557,
+      139.64185,
+      "InterContinental Yokohama Pier 8, ハンマーヘッドウォーク, 横浜ハンマーヘッド, 真砂町, 中区, 横浜市"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Six Senses Samui",
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "old": [
+      9.548,
+      100.061
+    ],
+    "osm": null
+  },
+  {
+    "id": 214,
+    "name": "Six Senses Ninh Van Bay",
+    "city": "Ninh Van Bay",
+    "country": "Vietnam",
+    "old": [
+      12.05,
+      109.2
+    ],
+    "osm": [
+      12.35932,
+      109.27765,
+      "Six Senses Ninh Vân Bay, Cầu tàu Ninh Vân Bay 1, Phường Đông Ninh Hòa,"
+    ]
+  },
+  {
+    "id": 215,
+    "name": "Six Senses Bali",
+    "city": "Uluwatu",
+    "country": "Indonesia",
+    "old": [
+      -8.83,
+      115.085
+    ],
+    "osm": null
+  },
+  {
+    "id": 226,
+    "name": "Sanso Murata",
+    "city": "Yufuin",
+    "country": "Japan",
+    "old": [
+      33.256,
+      131.354
+    ],
+    "osm": null
+  },
+  {
+    "id": 227,
+    "name": "KAI Yufuin",
+    "city": "Yufuin",
+    "country": "Japan",
+    "old": [
+      33.256,
+      131.354
+    ],
+    "osm": null
+  },
+  {
+    "id": 228,
+    "name": "Beppu Shinsen",
+    "city": "Beppu",
+    "country": "Japan",
+    "old": [
+      33.284,
+      131.491
+    ],
+    "osm": null
+  },
+  {
+    "id": 231,
+    "name": "Oyado Chikurintei",
+    "city": "Takeo",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 232,
+    "name": "Gora Kadan Fuji",
+    "city": "Oyama",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 233,
+    "name": "Capella Kyoto",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      34.99935,
+      135.772,
+      "Capella Kyoto, 四丁目, 東山区, 京都市, 京都府, 605-0801, 日本"
+    ]
+  },
+  {
+    "id": 234,
+    "name": "Kanamean Nishitomiya",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 235,
+    "name": "Sansui Niseko",
+    "city": "Niseko",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      42.86077,
+      140.70015,
+      "山翠ニセコ, ひらふ坂, ニセコひらふ1条3丁目, Hirafu West Village, 倶知安町, 虻田郡, 後志総合振興局, 北海道"
+    ]
+  },
+  {
+    "id": 236,
+    "name": "SHIGUCHI",
+    "city": "Niseko",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 237,
+    "name": "MUWA NISEKO",
+    "city": "Niseko",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 238,
+    "name": "Setsu Niseko",
+    "city": "Niseko",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      42.86143,
+      140.70698,
+      "雪ニセコ, 55, ゴンドラ坂, ニセコひらふ1条2丁目, Hirafu West Village, 倶知安町, 虻田郡, 後志総合振興局,"
+    ]
+  },
+  {
+    "id": 239,
+    "name": "OSTERIA SINCERITA",
+    "city": "Yamagata",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 240,
+    "name": "Yamagata-za Takinami",
+    "city": "Yamagata",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 241,
+    "name": "Kinugawa Keisui",
+    "city": "Kinugawa Onsen",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 242,
+    "name": "Bettei Senjuan",
+    "city": "Minakami",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 243,
+    "name": "Auberge Tokito",
+    "city": "Tokyo",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 244,
+    "name": "K5",
+    "city": "Tokyo",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      35.68281,
+      139.77812,
+      "K5, 首都高速1号上野線, 日本橋兜町, 日本橋, 中央区, 東京都, 103-0027, 日本"
+    ]
+  },
+  {
+    "id": 245,
+    "name": "The Aoyama Grand Hotel",
+    "city": "Tokyo",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      35.66943,
+      139.71582,
+      "The Aoyama Grand Hotel, 4, 北青山二丁目, 北青山, 港区, 東京都, 107-0061, 日本"
+    ]
+  },
+  {
+    "id": 246,
+    "name": "The Tokyo Station Hotel",
+    "city": "Tokyo",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 247,
+    "name": "TRUNK(HOTEL) YOYOGI PARK",
+    "city": "Tokyo",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 249,
+    "name": "Satoyama Jujo",
+    "city": "Minamiuonuma",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 250,
+    "name": "Araya Totoan",
+    "city": "Kaga",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 251,
+    "name": "Hitotsu Notojima",
+    "city": "Nanao",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 252,
+    "name": "Beniya Mukayu",
+    "city": "Kaga",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 253,
+    "name": "Beniya Kofuyuden",
+    "city": "Awara",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 254,
+    "name": "Shishi-Iwa House Karuizawa",
+    "city": "Karuizawa",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 255,
+    "name": "Shoraiso",
+    "city": "Yamanouchi",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 256,
+    "name": "BYAKU Narai",
+    "city": "Narai",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      35.96626,
+      137.81223,
+      "BYAKU Narai 歳吉屋, 551, Old Nakasendo, 奈良井宿, 奈良井, 塩尻市, 長野県, 日本"
+    ]
+  },
+  {
+    "id": 257,
+    "name": "Fufu Karuizawa Yoko no Kaze",
+    "city": "Karuizawa",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 258,
+    "name": "Fufu Kyu-Karuizawa Seiyo no Mori",
+    "city": "Karuizawa",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 259,
+    "name": "Wanosato",
+    "city": "Takayama",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 260,
+    "name": "Numazu Club",
+    "city": "Numazu",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 261,
+    "name": "Fugaku Gunjo",
+    "city": "Izu",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 262,
+    "name": "The Tower Hotel Nagoya",
+    "city": "Nagoya",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 263,
+    "name": "Oyado The Earth",
+    "city": "Toba",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 264,
+    "name": "THE HIRAMATSU HOTELS & RESORTS Kashikojima",
+    "city": "Shima",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 265,
+    "name": "Kifune Ugenta",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 266,
+    "name": "Genji Kyoto",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      34.99334,
+      135.76689,
+      "Genji Kyoto 源氏京都, 六軒通, 波止土濃町, 下京区, 京都市, 京都府, 600-8116, 日本"
+    ]
+  },
+  {
+    "id": 267,
+    "name": "The Hotel Seiryu Kyoto Kiyomizu",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      34.99757,
+      135.77946,
+      "The Hotel Seiryu Kyoto Kiyomizu, 清水二丁目, 辰巳町, 東山区, 京都市, 京都府, 605-0862, "
+    ]
+  },
+  {
+    "id": 268,
+    "name": "Dusit Thani Kyoto",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      34.99184,
+      135.75464,
+      "デュシタニ 京都, 正面通, 珠数屋町, 下京区, 京都市, 京都府, 600-8327, 日本"
+    ]
+  },
+  {
+    "id": 269,
+    "name": "Hiiragiya",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      35.01033,
+      135.7655,
+      "旅館柊家, 麩屋町通, 梅屋町, 中京区, 京都市, 京都府, 604-8075, 日本"
+    ]
+  },
+  {
+    "id": 270,
+    "name": "Fufu Kyoto",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      35.01148,
+      135.78606,
+      "FUFU Kyoto, 仁王門通, 南禅寺草川町, 永観堂町飛地, 左京区, 京都市, 京都府, 605-0034, 日本"
+    ]
+  },
+  {
+    "id": 271,
+    "name": "Hotel The Celestine Kyoto Gion",
+    "city": "Kyoto",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 273,
+    "name": "Fufu Nara",
+    "city": "Nara",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": [
+      34.67967,
+      135.84917,
+      "夫婦國大社, 上の禰宜道, 春日野町, 奈良市, 奈良県, 630-8212, 日本"
+    ]
+  },
+  {
+    "id": 274,
+    "name": "Izumo Hotel The Cliff",
+    "city": "Matsue",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 275,
+    "name": "SIMOSE ART GARDEN VILLA",
+    "city": "Otake",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 276,
+    "name": "Ryokan Onomichi Nishiyama",
+    "city": "Onomichi",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 277,
+    "name": "Bettei Otozure",
+    "city": "Nagato",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 278,
+    "name": "Naoshima Ryokan Roka",
+    "city": "Naoshima",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 279,
+    "name": "Setouchi Retreat Aonagi by Onko Chishin",
+    "city": "Matsuyama",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 281,
+    "name": "Ryotei Hansuiro",
+    "city": "Unzen",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 282,
+    "name": "TAYUTA",
+    "city": "Yufuin",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 283,
+    "name": "Yufuin Tamanoyu",
+    "city": "Yufuin",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 284,
+    "name": "sankara hotel & spa Yakushima",
+    "city": "Yakushima",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 285,
+    "name": "Myoken Ishiharaso",
+    "city": "Kirishima",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 286,
+    "name": "THE HIRAMATSU HOTELS & RESORTS Ginoza",
+    "city": "Ginoza",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 287,
+    "name": "Hyakuna Garan",
+    "city": "Onna",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 288,
+    "name": "One Suite The Grand",
+    "city": "Naha",
+    "country": "Japan",
+    "old": [
+      36.0,
+      138.0
+    ],
+    "osm": null
+  },
+  {
+    "id": 339,
+    "name": "Hotel Biaclyn Hakodate",
+    "city": "Hakodate",
+    "country": "Japan",
+    "old": [
+      41.77,
+      140.72
+    ],
+    "osm": null
+  }
+]

@@ -1,0 +1,1064 @@
+[
+  {
+    "hotelId": 336,
+    "hotelName": "Casa CABaN HAYAMA",
+    "city": "葉山",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 4, 5, 10, 11],
+    "shoulderMonths": [3, 7, 8, 9, 12],
+    "avoidMonths": [6],
+    "annualOverview": "作為 Tomorrowland 首間獨立營運的酒店，由派翠西亞·烏爾奎奧拉（Patricia Urquiola）操刀於葉山森戶海岸打造，將編織觸感室內美學、住客專屬海濱泳池與景觀屋頂露台，與主餐廳三浦半島料理及 Ashitaba 板前懷石料理相融；乾爽冬日可隔著相模灣欣賞清晰富士山剪影，溫和春秋則適合海濱休憩與鎌倉行程[span_0](start_span)[span_0](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "3～11°C清爽晴朗的海岸冬日，帶來全年數一數二清晰的相模灣雪頂富士山景[span_1](start_span)[span_1](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "乾燥冬空讓富士山自森戶海岸對岸清晰現身，酒廊酒吧與屋頂露台視野開闊，主餐廳與 Ashitaba 亦呈獻三浦冬蘿蔔、相模灣海鮮與葉山石井牛等冬旬美饌[span_2](start_span)[span_2](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "酒廊酒吧與屋頂露台黃金時刻賞富士山",
+            "scope": "on-property",
+            "detail": "品嚐房內酒窖珍釀或手工調酒，於冬日暮色中欣賞相模灣上方白雪富士山剪影[span_3](start_span)[span_3](end_span)。"
+          },
+          {
+            "title": "Ashitaba 私密冬季板前晚宴",
+            "scope": "on-property",
+            "detail": "近賞主廚烹調當令日式套餐，細品冬旬三浦半島魚鮮與根菜[span_4](start_span)[span_4](end_span)。"
+          },
+          {
+            "title": "森戶大明神新年參拜",
+            "scope": "nearby-cultural",
+            "detail": "沿著礁岩海岸步行數分鐘，走訪可眺望江之島與富士山的歷史海濱神社[span_5](start_span)[span_5](end_span)。"
+          }
+        ],
+        "insiderTip": "本館刻意不設傳統水療中心，以推崇「無所事事（Far Niente）」的慢活海濱哲學為主；冬日黃昏於屋頂露台賞景請備妥保暖喀什米爾外套[span_6](start_span)[span_6](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "3～12°C晴朗溫和的海岸冬日人潮較少，三浦早開河津櫻與富士山景致皆具魅力[span_7](start_span)[span_7](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "二月中旬起，鄰近三浦半島有逾千株亮麗粉紅河津櫻與金黃油菜花綻放，並搭配清澈的冬日富士山海平線[span_8](start_span)[span_8](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "三浦海岸早開河津櫻行程",
+            "scope": "concierge-access",
+            "detail": "往南車程約30分鐘，較東京提早約兩個月漫步於粉紅櫻花與油菜花田間[span_9](start_span)[span_9](end_span)。"
+          },
+          {
+            "title": "主餐廳三浦豐饒晚宴",
+            "scope": "on-property",
+            "detail": "於派翠西亞·烏爾奎奧拉明亮客廳風格餐廳中，享用葉山石井牛與冬日相模灣海產[span_10](start_span)[span_10](end_span)。"
+          }
+        ],
+        "insiderTip": "二月是從容感受設計師空間美學並逛逛館內 CABaN 選品店（涼鞋與包款）的安靜月份[span_11](start_span)[span_11](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "6～15°C溫和微風的春日迎來生吻仔魚開季，鄰近鎌倉亦於三月下旬見早開櫻花[span_12](start_span)[span_12](end_span)。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "相模灣知名生吻仔魚漁季於三月十一日展開，鎌倉段葛櫻花亦於三月下旬陸續開花[span_13](start_span)[span_13](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開季相模灣生吻仔魚品嚐",
+            "scope": "on-property",
+            "detail": "於主餐廳與 Ashitaba 品味新鮮上岸的春旬吻仔魚與三浦春高麗菜[span_14](start_span)[span_14](end_span)。"
+          },
+          {
+            "title": "神奈川縣立近代美術館 葉山館海岸參訪",
+            "scope": "nearby-cultural",
+            "detail": "往南車程約5分鐘，於一色海岸旁欣賞當代藝術展[span_15](start_span)[span_15](end_span)。"
+          }
+        ],
+        "insiderTip": "可搭乘 JR 橫須賀線至逗子站（自東京約1小時），再轉乘約15分鐘海岸計程車前往[span_16](start_span)[span_16](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "11～20°C宜人春日帶來鎌倉櫻花盛景，屋頂露台亦吹拂清爽海風[span_17](start_span)[span_17](end_span)。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "四月上旬鄰近鎌倉鶴岡八幡宮與葉山海岸山坡櫻花盛開，溫和海風亦適合泳池畔開胃小酌[span_18](start_span)[span_18](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鎌倉清晨賞櫻與寺院行程",
+            "scope": "concierge-access",
+            "detail": "7:30左右往北沿海車行約20分鐘，趁東京一日遊人潮前走訪櫻花花徑[span_19](start_span)[span_19](end_span)。"
+          },
+          {
+            "title": "池畔酒吧午後開胃小酌",
+            "scope": "on-property",
+            "detail": "於住客專屬泳池畔，伴隨森戶海岸春風放鬆[span_20](start_span)[span_20](end_span)。"
+          }
+        ],
+        "insiderTip": "四月週末建議提前3至4個月預訂，東京設計旅人常於此時前來葉山度假[span_21](start_span)[span_21](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "16～24°C溫暖晴朗的海岸春日，在黃金週後呈現泳池休憩、葉山碼頭帆船與海濱旬味[span_22](start_span)[span_22](end_span)。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "low"
+        },
+        "tags": ["beach-weather", "shoulder-sweet-spot", "art-design"],
+        "seasonalHighlights": "乾爽明亮的五月陽光讓相模灣閃耀碧藍光澤，適合於葉山碼頭出海與泳池畔放鬆[span_23](start_span)[span_23](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "葉山碼頭私人帆船行程",
+            "scope": "concierge-access",
+            "detail": "距飯店約10分鐘車程，於五月晴空下包船航行經過江之島與由比濱[span_24](start_span)[span_24](end_span)。"
+          },
+          {
+            "title": "泳池畔與屋頂露台全日休憩",
+            "scope": "on-property",
+            "detail": "伴隨輕柔浪聲，於私人泳池畔享用海岸調酒與輕食[span_25](start_span)[span_25](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月初黃金週國道134號車流，改選五月中旬至下旬以享從容海濱節奏[span_26](start_span)[span_26](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "19～26°C梅雨帶來陣雨與雲霧，較易遮蔽富士山並限制泳池休憩[span_27](start_span)[span_27](end_span)。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "culinary-peak"],
+        "seasonalHighlights": "往北約20分鐘車程外的鎌倉明月院與長谷寺繡球花綻放深藍花色，Casa CABaN 織物空間則提供安靜的雨天休憩處[span_28](start_span)[span_28](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鎌倉繡球花寺院晨間散步",
+            "scope": "concierge-access",
+            "detail": "於雨中造訪明月院藍花徑後，再回到葉山靜謐海岸[span_29](start_span)[span_29](end_span)。"
+          },
+          {
+            "title": "雨日酒廊酒吧與房內酒窖靜休",
+            "scope": "on-property",
+            "detail": "於派翠西亞·烏爾奎奧拉舒適沙發上，欣賞梅雨掠過相模灣[span_30](start_span)[span_30](end_span)。"
+          }
+        ],
+        "insiderTip": "六月平日訂房較為從容，適合設計、餐飲與鎌倉賞花行程[span_31](start_span)[span_31](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "23～30°C溫暖潮濕的海岸夏日迎來森戶海灘與夏季泳池氛圍，但富士山視野多雲霧[span_32](start_span)[span_32](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "festivals", "extreme-heat"],
+        "seasonalHighlights": "森戶海岸海之家於夏季開放游泳，七月下旬亦有葉山海岸花火大會，館內專屬泳池則提供較公共沙灘清幽的空間[span_33](start_span)[span_33](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "私人泳池與池畔酒吧夏日午後",
+            "scope": "on-property",
+            "detail": "遠離沙灘人潮，於住客專屬海濱泳池消暑[span_34](start_span)[span_34](end_span)。"
+          },
+          {
+            "title": "屋頂露台觀賞葉山海岸煙火",
+            "scope": "on-property",
+            "detail": "於專屬屋頂露台欣賞七月下旬於森戶灣施放的海岸煙火[span_35](start_span)[span_35](end_span)。"
+          }
+        ],
+        "insiderTip": "夏日濕氣常使富士山較不明顯，可多利用泳池，海灘散步則建議安排於清晨或黃昏[span_36](start_span)[span_36](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "24～31°C溫暖晴朗的海灘夏日充滿度假活力與池畔小酌，惟下旬需留意颱風潛勢[span_37](start_span)[span_37](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "三浦西瓜、甜玉米與相模灣海鮮點亮主餐廳，傍晚海風則讓池畔酒吧飲品更顯清爽[span_38](start_span)[span_38](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "森戶海岸日出立式划槳",
+            "scope": "nearby-cultural",
+            "detail": "趁正午紫外線與海風增強前，於平靜晨間水面划行[span_39](start_span)[span_39](end_span)。"
+          },
+          {
+            "title": "Ashitaba 夏季板前晚宴",
+            "scope": "on-property",
+            "detail": "於涼爽空間搭配冰涼白酒，品味冰鎮相模灣生魚片[span_40](start_span)[span_40](end_span)。"
+          }
+        ],
+        "insiderTip": "八月週末建議提早預約，盂蘭盆節期間國道134號行車請預留較充裕時間[span_41](start_span)[span_41](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "21～28°C溫暖海日偶有颱風陣雨，隨暑假結束與秋旬登場而轉為清幽[span_42](start_span)[span_42](end_span)。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "八月過後海之家拆除，森戶海岸重回靜謐，主餐廳亦迎來秋無花果與沿岸魚鮮[span_43](start_span)[span_43](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "森戶海灘暑後靜謐夕陽散步",
+            "scope": "nearby-cultural",
+            "detail": "於較柔和的九月光線下，漫步於漸趨安靜的海岸線[span_44](start_span)[span_44](end_span)。"
+          },
+          {
+            "title": "主餐廳初秋三浦收穫晚宴",
+            "scope": "on-property",
+            "detail": "品味新上岸的秋旬魚鮮與在地果物[span_45](start_span)[span_45](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬白日銀週過後，泳池畔氣溫仍舒適且人潮較少[span_46](start_span)[span_46](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "15～23°C清爽舒適的秋日讓白雪富士山景致逐步回歸，適合海岸散步[span_47](start_span)[span_47](end_span)。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "十月富士山常迎來初雪，屋頂露台夕照剪影渐趨鮮明，秋旬海產亦處於美味期[span_48](start_span)[span_48](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "屋頂露台黃金時刻開胃小酌",
+            "scope": "on-property",
+            "detail": "於十月琥珀色暮色中，眺望相模灣上方的富士山[span_49](start_span)[span_49](end_span)。"
+          },
+          {
+            "title": "Ashitaba 秋季板前割烹",
+            "scope": "on-property",
+            "detail": "搭配手工清酒，品味濃郁相模灣魚鮮與野菇[span_50](start_span)[span_50](end_span)。"
+          }
+        ],
+        "insiderTip": "十月適合結合葉山海岸放鬆與鄰近鎌倉清爽的寺院散步[span_51](start_span)[span_51](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "10～18°C涼爽晴朗的天候帶來耀眼的雪頂富士山景，鎌倉亦於十一月下旬迎來紅葉[span_52](start_span)[span_52](end_span)。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "十一月晴空讓富士山視野清晰，往北約20分鐘車程外的鎌倉長谷寺與圓覺寺亦於十一月下旬染上紅楓[span_53](start_span)[span_53](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鎌倉晚秋紅葉寺院行程",
+            "scope": "concierge-access",
+            "detail": "往北驅車約20分鐘，於十一月下旬欣賞禪寺與火紅楓葉[span_54](start_span)[span_54](end_span)。"
+          },
+          {
+            "title": "主餐廳葉山石井牛與紅酒晚宴",
+            "scope": "on-property",
+            "detail": "於清爽海岸散步後，以在地和牛與酒窖佳釀暖身[span_55](start_span)[span_55](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月中旬至下旬是自東京出發的熱門週末行程，富士山能見度佳，建議提早預約[span_56](start_span)[span_56](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "5～13°C微寒乾燥的初冬，結合清晰富士山日出與私密節慶餐飲[span_57](start_span)[span_57](end_span)。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "十二月具備全年數一數二的晴空富士山能見度，主餐廳亦推出冬季節慶菜單，海濱散步安靜[span_58](start_span)[span_58](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "主餐廳或 Ashitaba 節慶假期晚宴",
+            "scope": "on-property",
+            "detail": "搭配香檳，以三浦半島冬旬美饌歡慶聖誕與年末[span_59](start_span)[span_59](end_span)。"
+          },
+          {
+            "title": "森戶海岸冬晨散步",
+            "scope": "nearby-cultural",
+            "detail": "於清幽沙灘上，欣賞晨光灑落白雪覆頂的富士山[span_60](start_span)[span_60](end_span)。"
+          }
+        ],
+        "insiderTip": "聖誕與跨年夜檔期訂房較為熱門，建議提早預約[span_61](start_span)[span_61](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 338,
+    "hotelName": "Hacienda Vison Hotel",
+    "city": "多氣",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "坐落於三重縣廣闊 VISON 美食與養生園區內靜謐林丘，這座僅設六間客房的莊園酒店（由康蘭設計 Conran Shop 創意指導），將訂製設計套房與免費使用的本草湯（Honzo-yu）藥草浴池及 VISON 桑拿相結合；秋冬至春季的伊勢龍蝦與松阪牛旬味，搭配鄰近伊勢神宮，構成其亮眼時段[span_62](start_span)[span_62](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "1～9°C清爽晴朗的冬日，結合熱氣本草湯藥草浴、松阪牛與伊勢龍蝦旬味及伊勢神宮新年參拜[span_63](start_span)[span_63](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "往東約25分鐘車程外的伊勢神宮迎來新年參拜人潮，VISON 市集、美熊野牛排 Mendi 與海女小屋中川亦呈獻冬旬三重海陸美饌，本草湯則依七十二候更換藥草湯浴[span_64](start_span)[span_64](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "免費本草湯藥草浴與 VISON 桑拿",
+            "scope": "on-property",
+            "detail": "搭乘園區接駁車，於俯瞰多氣靜謐丘陵的七十二候藥草浴池中暖身[span_65](start_span)[span_65](end_span)。"
+          },
+          {
+            "title": "Mendi 美熊野牛排晚宴或 IZURUN 巴斯克料理",
+            "scope": "on-property",
+            "detail": "於 VISON 餐飲空間中，品味三重冬旬牛肉或聖賽巴斯蒂安靈感品嚐套餐[span_66](start_span)[span_66](end_span)。"
+          },
+          {
+            "title": "伊勢神宮晨間參拜",
+            "scope": "concierge-access",
+            "detail": "往東車程約25分鐘，於古老杉木林間走訪神道聖地[span_67](start_span)[span_67](end_span)。"
+          }
+        ],
+        "insiderTip": "本草湯與 VISON 桑拿位於 VISON 園區內而非莊園建築本體內，可多加利用隨叫隨到的園區內部接駁車往返[span_68](start_span)[span_68](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "1～10°C寒冷乾燥的冬日讓美食小巷較為清幽，冬日草莓、牡蠣與康蘭設計空間皆具看頭[span_69](start_span)[span_69](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "VISON 甜點村（含辻口博啟 Confiture H）迎來三重冬日草莓旬味，聖賽巴斯蒂安街小食與冬日藥草浴亦感溫潤[span_70](start_span)[span_70](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "甜點村與傳統發酵食材散步",
+            "scope": "on-property",
+            "detail": "漫步於木造街巷，品嚐法式糕點與三重老字號醬油、味醂、味噌等發酵風味[span_71](start_span)[span_71](end_span)。"
+          },
+          {
+            "title": "康蘭設計套房美學靜休",
+            "scope": "on-property",
+            "detail": "於中世紀現代風格家具、策展藝術品與林景陽台間放鬆[span_72](start_span)[span_72](end_span)。"
+          }
+        ],
+        "insiderTip": "全館僅設六間主題套房（含泰倫斯·康蘭靈感房型與 102 號寵物友善房），訂房時可挑選偏好的設計風格[span_73](start_span)[span_73](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "5～14°C溫和晴朗的春日，適合漫步於 VISON 戶外市集與香草庭園[span_74](start_span)[span_74](end_span)。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "art-design", "wellness-retreat"],
+        "seasonalHighlights": "溫和春陽讓 VISON 有機農園與香草園甦醒，晚間亦可品味伊勢龍蝦與春旬三重海鮮[span_75](start_span)[span_75](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nounier 法式吐司與時令自助早餐",
+            "scope": "on-property",
+            "detail": "俯瞰山谷，以鹹味法式吐司與三重有機農場沙拉展開春晨[span_76](start_span)[span_76](end_span)。"
+          },
+          {
+            "title": "聖賽巴斯蒂安街 Tapas 與美酒巡禮",
+            "scope": "on-property",
+            "detail": "於姊妹市餐飲街品味巴斯克小食、雪莉酒與三重精釀啤酒[span_77](start_span)[span_77](end_span)。"
+          }
+        ],
+        "insiderTip": "訂房時建議一併預約偏好的 Nounier 早餐時段（多設7:30、8:30或9:30場次）與晚餐餐廳[span_78](start_span)[span_78](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "10～20°C溫和春日讓伊勢宮川與多氣山丘染上櫻花，並迎來伊勢龍蝦季最後一個月[span_79](start_span)[span_79](end_span)。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "四月上旬往東約20分鐘車程外的伊勢宮川堤防有逾千株櫻花綻放，並可把握四月三十日伊勢龍蝦季結束前的最後幾週[span_80](start_span)[span_80](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "宮川堤防賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "往東約20分鐘車程，漫步於綿延約1公里的櫻花花徑下[span_81](start_span)[span_81](end_span)。"
+          },
+          {
+            "title": "海女小屋中川桌邊炭烤海鮮晚宴",
+            "scope": "on-property",
+            "detail": "於 VISON 內享用新鮮上岸的伊勢志摩龍蝦與貝類炭烤[span_82](start_span)[span_82](end_span)。"
+          }
+        ],
+        "insiderTip": "若想兼顧賞櫻與五月一日禁漁前的伊勢龍蝦，四月住宿建議提前3至4個月預訂[span_83](start_span)[span_83](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "15～24°C溫暖晴朗的天候在黃金週後展現多氣翠綠山丘、三重首批伊勢茶與野生鮑魚季[span_84](start_span)[span_84](end_span)。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "VISON 各茶席推出三重知名「伊勢茶」首批新茶，伊勢志摩野生夏季鮑魚亦陸續登場[span_85](start_span)[span_85](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "首批伊勢茶品茗與 Atelier VISON 參訪",
+            "scope": "on-property",
+            "detail": "品嚐新採三重綠茶，並於 Atelier VISON 欣賞日本陶瓷與木作[span_86](start_span)[span_86](end_span)。"
+          },
+          {
+            "title": "松阪歷史商人街與城跡行程",
+            "scope": "nearby-cultural",
+            "detail": "往北車程約20分鐘，走訪江戶武士巷弄與石垣城跡[span_87](start_span)[span_87](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月初黃金週市集人潮，改選五月中旬至下旬以享較從容的園區氛圍[span_88](start_span)[span_88](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "19～26°C梅雨帶來陣雨與高濕度，戶外園區散步較受限[span_89](start_span)[span_89](end_span)。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "多氣林間坡地繡球花綻放，本草湯藥草浴與 VISON 桑拿則提供溫暖的室內避雨去處[span_90](start_span)[span_90](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日本草湯藥草浴與 I'm SPA 靜休",
+            "scope": "on-property",
+            "detail": "搭乘飯店接駁車於藥草浴池、桑拿與水療間從容移動[span_91](start_span)[span_91](end_span)。"
+          },
+          {
+            "title": "康蘭套房與房內餐飲午後",
+            "scope": "on-property",
+            "detail": "於約70平方公尺莊園套房中，享受雨天設計空間與慢步調[span_92](start_span)[span_92](end_span)。"
+          }
+        ],
+        "insiderTip": "六月下雨時可多加利用莊園專屬內部接駁車，免去在廣闊園區步行淋雨[span_93](start_span)[span_93](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "23～31°C高溫潮濕讓正午步行於園區大道較吃力，適合室內用餐與晚間藥草浴[span_94](start_span)[span_94](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "夏季伊勢志摩鮑魚、手工義式冰淇淋與日落後林間微風增添夏意[span_95](start_span)[span_95](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Marche VISON 晨間物產散步",
+            "scope": "on-property",
+            "detail": "趁正午高溫前，選購三重水蜜桃、哈密瓜與新鮮沿岸海鮮[span_96](start_span)[span_96](end_span)。"
+          },
+          {
+            "title": "BAR LAGRIMA 晚間調酒",
+            "scope": "on-property",
+            "detail": "日落後以植物系調酒與西班牙葡萄酒消暑[span_97](start_span)[span_97](end_span)。"
+          }
+        ],
+        "insiderTip": "本草湯可把握6:00開湯時段或晚間20:00後前往，山間氣溫較為涼爽[span_98](start_span)[span_98](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "24～32°C暑氣與颱風潛勢，適合以空調餐飲、套房休憩與暮色微風為主[span_99](start_span)[span_99](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "夏日水蜜桃、甜玉米與松阪牛點亮晚間餐桌，VISON 亦不定期舉辦夏季晚間市集[span_100](start_span)[span_100](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "正午康蘭套房休憩與晚間 IZURUN 晚宴",
+            "scope": "on-property",
+            "detail": "正午於寬敞套房內休息，入夜後享用巴斯克結合三重風味的精緻晚餐[span_101](start_span)[span_101](end_span)。"
+          },
+          {
+            "title": "暮色本草湯藥草浴",
+            "scope": "on-property",
+            "detail": "當山谷微風吹涼戶外池畔，於多氣星空下放鬆[span_102](start_span)[span_102](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開八月中旬盂蘭盆節人潮高峰，餐飲與道路交通會較為從容[span_103](start_span)[span_103](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "20～27°C溫暖天候偶有陣雨，隨晚間轉涼與三重秋收登場而渐趨舒適[span_104](start_span)[span_104](end_span)。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "shoulder-sweet-spot"],
+        "seasonalHighlights": "暑假人潮渐退，新收穫三重米、秋栗與無花果陆续登上 Marche VISON 與甜點村[span_105](start_span)[span_105](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "甜點村秋栗與糕點品嚐",
+            "scope": "on-property",
+            "detail": "品味新登場的秋季蒙布朗與三重果物塔[span_106](start_span)[span_106](end_span)。"
+          },
+          {
+            "title": "清幽平日藥草浴與桑拿巡禮",
+            "scope": "on-property",
+            "detail": "於九月濕度緩和後，從容體驗藥草浴池與桑拿[span_107](start_span)[span_107](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬套房訂房較為從容，約22°C氣溫亦適合漫步整個 VISON 園區[span_108](start_span)[span_108](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "14～22°C清爽舒適的秋日，迎來十月一日伊勢龍蝦開季與伊勢神宮神嘗祭[span_109](start_span)[span_109](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "art-design", "wildlife-nature"],
+        "seasonalHighlights": "十月一日起 VISON 各餐廳迎來伊勢龍蝦開季，十月中旬伊勢神宮亦舉行神嘗祭，山丘微風亦感清爽[span_110](start_span)[span_110](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開季伊勢龍蝦與松阪牛盛宴",
+            "scope": "on-property",
+            "detail": "於 Mendi、海女小屋中川與 Marche VISON 品味三重秋旬海陸美饌[span_111](start_span)[span_111](end_span)。"
+          },
+          {
+            "title": "伊勢神宮神嘗祭秋收祭典",
+            "scope": "concierge-access",
+            "detail": "往東車程約25分鐘，於十月中旬見證神道重要年度稻作感謝祭典[span_112](start_span)[span_112](end_span)。"
+          }
+        ],
+        "insiderTip": "十月適合結合六間康蘭設計套房與伊勢志摩海鮮盛期，建議提前3至4個月預訂[span_113](start_span)[span_113](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "8～17°C涼爽晴朗的天候，帶來多氣林丘與伊勢神宮五十鈴川紅葉[span_114](start_span)[span_114](end_span)。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "十一月中旬至下旬 VISON 林間園區與伊勢神宮染上秋色，本草湯泡湯空氣清爽，松阪牛亦處於美味期[span_115](start_span)[span_115](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "本草湯藥草浴紅葉景致泡湯",
+            "scope": "on-property",
+            "detail": "於熱氣藥草泉水中，眺望染上秋色的多氣山丘[span_116](start_span)[span_116](end_span)。"
+          },
+          {
+            "title": "伊勢神宮與托福橫丁賞楓散步",
+            "scope": "concierge-access",
+            "detail": "欣賞五十鈴川紅葉倒影後，品嚐現做赤福餅[span_117](start_span)[span_117](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月若想俯瞰染上秋色的林冠，可留意二樓轉角陽台套房[span_118](start_span)[span_118](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "3～12°C微寒乾燥的初冬，結合 VISON 節慶餐飲與溫暖藥草浴[span_119](start_span)[span_119](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "冬至時節本草湯推出柚子藥草浴，並搭配伊勢龍蝦與巴斯克及日式節慶晚宴[span_120](start_span)[span_120](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "本草湯冬至柚子藥草浴",
+            "scope": "on-property",
+            "detail": "於清冽十二月夜晚，在清香柑橘藥草泉水中暖身[span_121](start_span)[span_121](end_span)。"
+          },
+          {
+            "title": "美熊野牛排 Mendi 節慶晚宴",
+            "scope": "on-property",
+            "detail": "搭配西班牙或法國佳釀，以優質三重牛肉歡慶聖誕與年末[span_122](start_span)[span_122](end_span)。"
+          }
+        ],
+        "insiderTip": "十二月下旬莊園六間套房常吸引結合 VISON 與伊勢神宮新年參拜的旅人，建議提早預約[span_123](start_span)[span_123](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 341,
+    "hotelName": "扉溫泉明神館 (Tobira Onsen Myojinkan)",
+    "city": "松本",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 5, 10, 11],
+    "shoulderMonths": [3, 4, 7, 8, 9, 12],
+    "avoidMonths": [6],
+    "annualOverview": "創立於1931年並坐落於松本上方海拔約1,050公尺的靜謐山谷溪谷，這座羅萊夏朵（Relais & Châteaux）暨米其林一星鑰旅館，以直面森林的胸深立湯「雪月花（Setsugekka）」及 Nature French「Sai」與信州 Dining TOBIRA 雙餐飲聞名；深冬雪景、五月新綠與十月至十一月溪谷紅葉構成其亮眼時段[span_124](start_span)[span_124](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "-7～2°C零下雪季山間天候，讓標誌性的雪月花立湯在白雪林谷間更添靜謐[span_125](start_span)[span_125](end_span)。",
+        "weather": {
+          "tempMinC": -7,
+          "tempMaxC": 2,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "白雪覆蓋24小時開放的雪月花立湯外陡峭林谷，Nature French「Sai」與信州 Dining TOBIRA 亦呈獻長野冬日根菜、野味與在地清酒[span_126](start_span)[span_126](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雪月花雪景立湯體驗",
+            "scope": "on-property",
+            "detail": "於刻意維持約38～40°C溫和溫度的鹼性泉水中胸深站立，正面凝望白雪覆蓋的靜謐溪谷[span_127](start_span)[span_127](end_span)。"
+          },
+          {
+            "title": "Sai 宏觀自然法式晚宴",
+            "scope": "on-property",
+            "detail": "搭配長野葡萄酒，品味主廚高畑太郎以「身土不二」理念打造的冬日蔬果與帶骨肉品套餐[span_128](start_span)[span_128](end_span)。"
+          },
+          {
+            "title": "Salon 1050 晚間長野清酒與葡萄酒",
+            "scope": "on-property",
+            "detail": "雪景泡湯後，於以海拔命名的酒廊俯瞰結霜溪流暖身[span_129](start_span)[span_129](end_span)。"
+          }
+        ],
+        "insiderTip": "晚餐須於訂房時選定法式「Sai」或日式「TOBIRA」，冬季建議搭乘自松本站東口發車的免費接駁車（多為15:15或16:30班次），避免自駕行駛結冰溪谷道路[span_130](start_span)[span_130](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "-7～3°C積雪清冽的高山冬日延續靜謐泡湯氛圍，人潮較一月緩和，松本城視野亦常清晰[span_131](start_span)[span_131](end_span)。",
+        "weather": {
+          "tempMinC": -7,
+          "tempMaxC": 3,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "wellness-retreat"],
+        "seasonalHighlights": "深冬寧靜包圍山谷，淺躺浴池「空山（Kuzan）」可仰望松林上方飄過的雪雲，Natura 水療室亦提供溫泉水護理[span_132](start_span)[span_132](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "三浴池溫泉巡禮（雪月花、白龍與空山）",
+            "scope": "on-property",
+            "detail": "於胸深立湯、溪畔白龍露天風呂與仰望天空的空山躺浴間交替放鬆[span_133](start_span)[span_133](end_span)。"
+          },
+          {
+            "title": "TOBIRA 信州日式懷石料理",
+            "scope": "on-property",
+            "detail": "品味主廚內山哲也的長野發酵旬味與細緻冬日高湯[span_134](start_span)[span_134](end_span)。"
+          }
+        ],
+        "insiderTip": "旅館位置清幽（距最近便利商店車程約20分鐘）且不設日歸泡湯，建議連住兩晚即可體驗 Sai 與 TOBIRA 雙餐飲[span_135](start_span)[span_135](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "-3～8°C漸暖山間春日提供安靜的平季泡湯，冬雪亦逐步消融[span_136](start_span)[span_136](end_span)。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "日照漸長照亮溪谷，松本中町工藝街與松本市美術館草間彌生常設展在三月維持較清幽的參觀節奏[span_137](start_span)[span_137](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "松本城與草間彌生美術館參訪",
+            "scope": "nearby-cultural",
+            "detail": "搭乘15:15接駁車前，走訪國寶松本城與松本出身的草間彌生作品展[span_138](start_span)[span_138](end_span)。"
+          },
+          {
+            "title": "Natura 植物水療與泡湯午後",
+            "scope": "on-property",
+            "detail": "於 Salon 1050 享受從容的溫泉水護理與靜謐閱讀[span_139](start_span)[span_139](end_span)。"
+          }
+        ],
+        "insiderTip": "若希望房內附設私人浴池可避開僅設淋浴的山科房型，建議考慮禪熊野或檜之木等附私人露天溫泉套房[span_140](start_span)[span_140](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "2～15°C清爽漸暖的春日，於四月中旬讓松本城護城河染上櫻花[span_141](start_span)[span_141](end_span)。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "四月中旬松本城約300株櫻花綻放（並有夜櫻點燈），館內廚房亦開始迎來首批長野山菜芽[span_142](start_span)[span_142](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "松本城護城河賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "於北日本阿爾卑斯山脈雪峰映襯下，欣賞黑瓦天守與粉紅櫻花[span_143](start_span)[span_143](end_span)。"
+          },
+          {
+            "title": "信州 Dining TOBIRA 早春山菜品嚐",
+            "scope": "on-property",
+            "detail": "品味現採野生長野山菜與在地溪魚[span_144](start_span)[span_144](end_span)。"
+          }
+        ],
+        "insiderTip": "Nature French「Sai」不接待5人以上團體或未滿小學生，家庭旅客可多加利用 TOBIRA 安排[span_145](start_span)[span_145](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "8～20°C清爽晴朗的高山春日，讓溪谷染上明亮新綠，並便於前往已開放的上高地[span_146](start_span)[span_146](end_span)。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "明亮的楓葉與山毛櫸新綠環繞雪月花立湯，往西車程約75分鐘外的上高地亦在覆雪穗高連峰映襯下展現高山風光[span_147](start_span)[span_147](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "翠綠林谷雪月花立湯體驗",
+            "scope": "on-property",
+            "detail": "於38～40°C溫和泉水中，伴隨五月新綠與溪流聲放鬆[span_148](start_span)[span_148](end_span)。"
+          },
+          {
+            "title": "上高地高山溪谷一日遊",
+            "scope": "concierge-access",
+            "detail": "沿著清澈冰河溪流漫步，眺望日本阿爾卑斯山脈雪峰[span_149](start_span)[span_149](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月初黃金週車流，改選五月中旬至下旬以享明亮新綠與較易預約的房型[span_150](start_span)[span_150](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "13～23°C梅雨帶來山間陣雨與霧氣，高山健行較受限[span_151](start_span)[span_151](end_span)。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "山霧輕籠陡峭林谷，有頂立湯外即是雨霧景致，讓明神館化為安靜的雨天避風港[span_152](start_span)[span_152](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨霧溪谷泉湯與 Salon 1050 靜休",
+            "scope": "on-property",
+            "detail": "於有頂雪月花立湯中，聆聽梅雨落入林木的聲響[span_153](start_span)[span_153](end_span)。"
+          },
+          {
+            "title": "Sai 初夏宏觀自然套餐",
+            "scope": "on-property",
+            "detail": "於室內搭配自然酒，品味現採長野有機蔬果[span_154](start_span)[span_154](end_span)。"
+          }
+        ],
+        "insiderTip": "六月適合以泡湯與餐飲為主的安靜行程，平日訂房較為從容[span_155](start_span)[span_155](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "17～26°C海拔約1,050公尺的清爽山間空氣，在月中旬雨勢緩和後成為逃離東京酷暑的避暑去處[span_156](start_span)[span_156](end_span)。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "海拔約1,050公尺較平地涼爽，刻意維持約38～40°C溫和溫度的立湯即使在夏日也能從容浸泡[span_157](start_span)[span_157](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "林蔭下空山躺浴體驗",
+            "scope": "on-property",
+            "detail": "枕著木質頭枕躺臥，欣賞林谷上方夏日氣流與樹影[span_158](start_span)[span_158](end_span)。"
+          },
+          {
+            "title": "大王芥末農場與安曇野單車行程",
+            "scope": "concierge-access",
+            "detail": "往西北車程約45分鐘，於清爽山谷微風中走訪湧泉芥末田[span_159](start_span)[span_159](end_span)。"
+          }
+        ],
+        "insiderTip": "泉溫約38～40°C溫和宜人，即使在七月午後也能自在久泡[span_160](start_span)[span_160](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "18～27°C清爽山間夏溫，迎來松本城太鼓祭與小澤征爾松本音樂節[span_161](start_span)[span_161](end_span)。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "八月一日至二日松本城太鼓祭於點燈天守前演出，八月中旬至九月初另有小澤征爾松本音樂節交響樂演出[span_162](start_span)[span_162](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "松本城太鼓祭晚間行程（八月一日至二日）",
+            "scope": "nearby-cultural",
+            "detail": "於倒映護城河的點燈黑城前，感受太鼓演出氣勢[span_163](start_span)[span_163](end_span)。"
+          },
+          {
+            "title": "小澤征爾松本音樂節音樂會行程",
+            "scope": "concierge-access",
+            "detail": "於松本欣賞古典音樂會後，回到海拔約1,050公尺的靜謐山谷[span_164](start_span)[span_164](end_span)。"
+          }
+        ],
+        "insiderTip": "若為音樂節而來請提早預約，溪谷晚間氣溫約18°C，建議備妥輕薄外套[span_165](start_span)[span_165](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～23°C清爽舒適的秋氣迎來長野香印麝香葡萄收穫、野菇與較清幽的山徑[span_166](start_span)[span_166](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "長野葡萄、信州蘋果與早秋野生菇蕈陸續登上 Sai 與 TOBIRA 餐桌，秋意亦漸漸走進溪谷[span_167](start_span)[span_167](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nature French「Sai」初秋收穫晚宴",
+            "scope": "on-property",
+            "detail": "搭配鹽尻葡萄酒，品味新收穫長野菇蕈、葡萄與有機根菜[span_168](start_span)[span_168](end_span)。"
+          },
+          {
+            "title": "美原高原與維納斯路線兜風",
+            "scope": "concierge-access",
+            "detail": "駛上溪谷上方景觀路線，眺望360度日本阿爾卑斯山脈全景[span_169](start_span)[span_169](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬位於暑假人潮與十月紅葉高峰之間，節奏從容[span_170](start_span)[span_170](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "7～17°C清爽晴朗的秋日讓雪月花立湯外整座林谷染上火紅與金黃紅葉[span_171](start_span)[span_171](end_span)。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十月中旬至下旬，立湯外陡峭林坡迎來紅葉盛期，並搭配信州松茸與清爽山間空氣[span_172](start_span)[span_172](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雪月花紅葉溪谷立湯體驗",
+            "scope": "on-property",
+            "detail": "於溫和泉水中胸深站立，正面欣賞火紅與金黃秋林[span_173](start_span)[span_173](end_span)。"
+          },
+          {
+            "title": "TOBIRA 秋季松茸與信州和牛晚宴",
+            "scope": "on-property",
+            "detail": "搭配在地清酒，以香氣野菇與優質牛肉禮讚長野秋旬[span_174](start_span)[span_174](end_span)。"
+          }
+        ],
+        "insiderTip": "十月中旬至下旬建議提前5至6個月預訂，是明神館相當具代表性的賞楓時段[span_175](start_span)[span_175](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "2～11°C涼爽清爽的秋日可在十一月初捕捉溪谷下段晚楓，並享清澈日本阿爾卑斯山脈視野[span_176](start_span)[span_176](end_span)。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月初溪谷下段與松本城仍可見秋楓餘韻，隨後迎來現磨信州新蕎麥與清朗冬夜星空[span_177](start_span)[span_177](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "十一月初白龍露天風呂晚秋泡湯",
+            "scope": "on-property",
+            "detail": "於奔流山澗旁泡湯，欣賞飄落的丹楓葉影[span_178](start_span)[span_178](end_span)。"
+          },
+          {
+            "title": "信州新蕎麥與松本工藝街散步",
+            "scope": "nearby-cultural",
+            "detail": "於歷史中町通品嚐現磨秋蕎麥麵[span_179](start_span)[span_179](end_span)。"
+          }
+        ],
+        "insiderTip": "若想欣賞溪谷紅葉建議鎖定十一月一日至十五日，另請留意上高地於十一月十五日後進入冬季封閉[span_180](start_span)[span_180](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "-4～5°C寒冷清幽的初冬為海拔約1,050公尺溪谷覆上初雪，並帶來法式與日式節慶晚宴[span_181](start_span)[span_181](end_span)。",
+        "weather": {
+          "tempMinC": -4,
+          "tempMaxC": 5,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "初冬降雪讓溪谷歸於沉靜，松本城亦點亮冬日燈飾，館內則推出歲末法式與日式套餐[span_182](start_span)[span_182](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雪月花初雪立湯體驗",
+            "scope": "on-property",
+            "detail": "於鹼性泉水中，欣賞十二月飄落溪谷的靜謐雪花[span_183](start_span)[span_183](end_span)。"
+          },
+          {
+            "title": "Nature French「Sai」歲末晚宴",
+            "scope": "on-property",
+            "detail": "搭配精選葡萄酒，以長野冬旬美饌歡慶聖誕與跨年夜[span_184](start_span)[span_184](end_span)。"
+          }
+        ],
+        "insiderTip": "聖誕週與跨年夜檔期建議提前6個月以上預訂，冬季可利用松本站免費接駁車免去雪地自駕顧慮[span_185](start_span)[span_185](end_span)。"
+      }
+    }
+  }
+]

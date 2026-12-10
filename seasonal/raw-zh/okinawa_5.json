@@ -1,0 +1,737 @@
+[
+  {
+    "hotelId": 288,
+    "hotelName": "One Suite THE GRAND (One Suite The Grand)",
+    "city": "今歸仁",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 6, 12],
+    "avoidMonths": [7, 8, 9],
+    "annualOverview": "榮獲米其林一星鑰肯定並座落於古宇利島最高山丘，僅接待13歲以上賓客的 One Suite THE GRAND 將開闊東中國海景致套房、La BOMBANCE Kouri Island 創意日式沖繩料理，與標誌性無邊際泳池及全年溫熱 AQUA AREA 泳池相結合；海島節奏在乾爽晴朗的春秋兩季最盛，冬季則以今歸仁城早開櫻花為亮點，夏季則需留意颱風風險[span_0](start_span)[span_0](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "14～19°C溫和亞熱帶冬日結合鄰近今歸仁城早開櫻花與溫熱 AQUA AREA 泳池，但山頂主無邊際泳池未加溫[span_1](start_span)[span_1](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "山頂主無邊際泳池於冬季未加溫，別館 AQUA AREA 戶外泳池則維持溫熱並備有桑拿與水療；一月下旬車程約20分鐘外的世界遺產今歸仁城跡與八重岳皆綻放深粉紅寒緋櫻[span_2](start_span)[span_2](end_span)。",
+        "oneTimeEvents": [
+          {
+            "title": "今歸仁城櫻花祭 (Nakijin Cherry Blossom Festival)",
+            "startDate": "2027-01-30",
+            "endDate": "2027-02-07",
+            "note": "距飯店車程約20分鐘西側的今歸仁城石垣旁有夜間點燈寒緋櫻[span_3](start_span)[span_3](end_span)。"
+          },
+          {
+            "title": "本部八重岳櫻花祭 (Motobu Yaedake Cherry Blossom Festival)",
+            "startDate": "2027-01-16",
+            "endDate": "2027-01-31",
+            "note": "距飯店車程約25分鐘的八重岳山坡有7,000株早開深粉紅櫻花[span_4](start_span)[span_4](end_span)。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "溫熱 AQUA AREA 泳池與桑拿巡禮",
+            "scope": "on-property",
+            "detail": "於冬季加溫的別館戶外泳池暢游，並於俯瞰古宇利綠意的私人水療桑拿暖身[span_5](start_span)[span_5](end_span)。"
+          },
+          {
+            "title": "La BOMBANCE Kouri Island 主廚吧台晚宴",
+            "scope": "on-property",
+            "detail": "近賞主廚烹調九道式日式沖繩冬旬料理，搭配侍酒師精選酒款與清酒[span_6](start_span)[span_6](end_span)。"
+          },
+          {
+            "title": "今歸仁城點燈冬櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "跨越古宇利大橋車程約20分鐘，於冬櫻花影間漫步歷史石垣城跡[span_7](start_span)[span_7](end_span)。"
+          }
+        ],
+        "insiderTip": "飯店提供每日一班往返那霸機場的免費接駁巴士（需至少提前三天預約），亦可租用小客車以利通行古宇利島狹窄山丘道路[span_8](start_span)[span_8](end_span)。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "14～20°C溫和清幽的天候結合座頭鯨賞鯨季、今歸仁城櫻花與靜謐山頂水療[span_9](start_span)[span_9](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "wellness-retreat"],
+        "seasonalHighlights": "二月初可見今歸仁城點燈冬櫻與本部港近海洄游座頭鯨；回到古宇利島，黃昏時分於山頂酒廊提供延長時段的免費氣泡酒與啤酒[span_10](start_span)[span_10](end_span)。",
+        "oneTimeEvents": [
+          {
+            "title": "今歸仁城櫻花祭 (Nakijin Cherry Blossom Festival)",
+            "startDate": "2027-01-30",
+            "endDate": "2027-02-07",
+            "note": "世界遺產今歸仁城跡夜間點燈冬櫻最後一週[span_11](start_span)[span_11](end_span)。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "夕陽氣泡酒歡樂時光",
+            "scope": "on-property",
+            "detail": "於山頂酒廊伴隨免費氣泡酒，俯瞰暮色染亮東中國海[span_12](start_span)[span_12](end_span)。"
+          },
+          {
+            "title": "本部賞鯨包船行程",
+            "scope": "concierge-access",
+            "detail": "自車程約25分鐘外的本部港搭船出海，尋找座頭鯨[span_13](start_span)[span_13](end_span)。"
+          }
+        ],
+        "insiderTip": "主無邊際泳池於冬季較涼時，建議挑選附設私人露台按摩浴池的尊榮海景客房，享受溫暖戶外泡湯[span_14](start_span)[span_14](end_span)。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "16～21°C漸暖春陽讓山頂無邊際泳池重拾舒適戲水溫度，古宇利大橋下亦見碧藍海色[span_15](start_span)[span_15](end_span)。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "柔和春陽溫暖蒂努濱心形岩與千古之濱等天然海灣，La BOMBANCE Kouri Island 亦推出鮮明春旬沖繩海產與島蔬料理[span_16](start_span)[span_16](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "山頂無邊際泳池黃金時刻",
+            "scope": "on-property",
+            "detail": "把握日落後約30分鐘的光影變化，欣賞海天與泳池水面交融的景致[span_17](start_span)[span_17](end_span)。"
+          },
+          {
+            "title": "古宇利島海岸散步（蒂努濱與時鐘海灘）",
+            "scope": "nearby-cultural",
+            "detail": "趁暑期人潮前，探索島上石灰岩海灣與具神話色彩的海濱[span_18](start_span)[span_18](end_span)。"
+          }
+        ],
+        "insiderTip": "若偏好較安靜的夜間環境，預訂時可避開正下方為無邊際泳池甲板的房型[span_19](start_span)[span_19](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "19～24°C溫暖晴日帶來古宇利島周邊清澈珊瑚礁與自在的泳池時光，且避開五月梅雨[span_20](start_span)[span_20](end_span)。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "平穩春海讓古宇利大橋下方水域呈現亮眼翡翠色，La BOMBANCE Kouri Island 亦於海景餐廳推出以海產為主題的「UMI」午間套餐[span_21](start_span)[span_21](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "La BOMBANCE「UMI」海味午間套餐",
+            "scope": "on-property",
+            "detail": "在海景陪伴下享用八道式午餐，結合沖繩食材與細緻日式烹調[span_22](start_span)[span_22](end_span)。"
+          },
+          {
+            "title": "古宇利大橋兜風與珊瑚礁浮潛",
+            "scope": "nearby-cultural",
+            "detail": "於全長約2公里的跨海大橋旁清澈春水中游泳與浮潛[span_23](start_span)[span_23](end_span)。"
+          }
+        ],
+        "insiderTip": "La BOMBANCE 主廚吧台席位建議至少提前兩天預約，尤其若計畫搭配精選葡萄酒與清酒佐餐[span_24](start_span)[span_24](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "22～27°C溫暖熱帶天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨[span_25](start_span)[span_25](end_span)。",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["beach-weather", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "短暫熱帶陣雨滋養古宇利島甘蔗田與海岸綠意，約25°C海溫與有頂 AQUA AREA 設施讓行程具彈性[span_26](start_span)[span_26](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨天午後水療與按摩靜休",
+            "scope": "on-property",
+            "detail": "遇五月陣雨時，於靜謐山頂水療中心安排身體護理[span_27](start_span)[span_27](end_span)。"
+          },
+          {
+            "title": "海洋博公園與沖繩美麗海水族館",
+            "scope": "nearby-cultural",
+            "detail": "往西車程約25分鐘，於雲量較多的午後造訪黑潮之海大水槽[span_28](start_span)[span_28](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月一日至六日黃金週古宇利大橋車流高峰，改選五月月中旬平日以享成人專屬靜謐[span_29](start_span)[span_29](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "25～30°C高溫晴朗天候在六月下旬梅雨結束後迎來碧藍海水與北部芒果季[span_30](start_span)[span_30](end_span)。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["beach-weather", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "六月二十日前後梅雨退散後，明亮夏陽照耀古宇利周邊珊瑚礁，香甜沖繩北部芒果與鳳梨亦登上餐桌[span_31](start_span)[span_31](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "梅雨後無邊際泳池與日光浴甲板",
+            "scope": "on-property",
+            "detail": "於六月下旬明亮陽光下俯瞰北部海岸線，人潮較七月從容[span_32](start_span)[span_32](end_span)。"
+          },
+          {
+            "title": "古宇利海洋塔與島之驛站",
+            "scope": "nearby-cultural",
+            "detail": "往山下約1公里處品嚐新鮮古宇利鳳梨並眺望跨海大橋[span_33](start_span)[span_33](end_span)。"
+          }
+        ],
+        "insiderTip": "六月下旬兼具夏季海色與較七月平穩的住房率[span_34](start_span)[span_34](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "27～32°C強烈熱帶暑氣、暑假人潮與初期颱風風險，使正午島上走動較吃力[span_35](start_span)[span_35](end_span)。",
+        "weather": {
+          "tempMinC": 27,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "beach-weather"],
+        "seasonalHighlights": "盛夏陽光讓古宇利周邊珊瑚礁呈現地中海般的綠松石色，僅接待13歲以上賓客的山頂環境仍較家庭型大型度假村安靜[span_36](start_span)[span_36](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晨泳與海景早餐",
+            "scope": "on-property",
+            "detail": "日出後趁正午高溫前於無邊際泳池暢游[span_37](start_span)[span_37](end_span)。"
+          },
+          {
+            "title": "La BOMBANCE 晚間阿古豬涮涮鍋",
+            "scope": "on-property",
+            "detail": "於涼爽室內享用沖繩豬肉涮涮鍋與冰涼在地清酒[span_38](start_span)[span_38](end_span)。"
+          }
+        ],
+        "insiderTip": "古宇利島上深夜商店較少，跨越古宇利大橋前可先備妥喜愛的點心或飲品[span_39](start_span)[span_39](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "颱風旺季與悶熱濕度（27～32°C、高降雨）帶來古宇利大橋強風封閉、提前退房與那霸航班延誤風險[span_40](start_span)[span_40](end_span)。",
+        "weather": {
+          "tempMinC": 27,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "晴朗夏夜於少光害的古宇利山頂可欣賞銀河，惟颱風逼近時需留意強風可能使古宇利大橋暫時封閉[span_41](start_span)[span_41](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "星光山頂露台觀星",
+            "scope": "on-property",
+            "detail": "於私人陽台自東中國海上方仰望夏日星空[span_42](start_span)[span_42](end_span)。"
+          },
+          {
+            "title": "海景全景套房室內避暑",
+            "scope": "on-property",
+            "detail": "正午高溫時於空調落地窗套房內舒適休憩[span_43](start_span)[span_43](end_span)。"
+          }
+        ],
+        "insiderTip": "八月請密切關注颱風預報，強風有時會使古宇利大橋封閉並發布提前離島建議[span_44](start_span)[span_44](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "26～31°C溫暖泳水與較少人潮，惟沖繩北部九月仍處颱風高發期[span_45](start_span)[span_45](end_span)。",
+        "weather": {
+          "tempMinC": 26,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "beach-weather", "wellness-retreat"],
+        "seasonalHighlights": "雨勢間歇時可見風暴後絢麗晚霞與從容的 La BOMBANCE 餐飲體驗[span_46](start_span)[span_46](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨後夕陽歡樂時光",
+            "scope": "on-property",
+            "detail": "欣賞風暴後漸開的九月天空將東中國海染成金紅[span_47](start_span)[span_47](end_span)。"
+          },
+          {
+            "title": "AQUA AREA 桑拿與身心重整",
+            "scope": "on-property",
+            "detail": "於微風吹拂的午後安排水療護理、健身與靜心閱讀[span_48](start_span)[span_48](end_span)。"
+          }
+        ],
+        "insiderTip": "九月造訪沖繩北部建議預訂可彈性調整的機票並留意五日颱風預報[span_49](start_span)[span_49](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "23～28°C溫和晴日、宜人泳池水溫與漸減的颱風風險，讓十月成為古宇利島度假的亮眼月份[span_50](start_span)[span_50](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 28,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "柔和秋陽、約26°C海溫與平穩微風，讓山頂無邊際泳池日與 La BOMBANCE 秋季菜色皆十分迷人[span_51](start_span)[span_51](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "全日無邊際泳池與夕陽儀式",
+            "scope": "on-property",
+            "detail": "於溫暖秋氣中游泳後，直接銜接黃金時段氣泡酒[span_52](start_span)[span_52](end_span)。"
+          },
+          {
+            "title": "山原與備瀨福木並木行程",
+            "scope": "nearby-cultural",
+            "detail": "往西車程約25分鐘，於溫和26°C陽光下騎行穿過林蔭福木隧道[span_53](start_span)[span_53](end_span)。"
+          }
+        ],
+        "insiderTip": "未加溫的山頂無邊際泳池在十月水溫最為舒適，且少了盛夏人潮[span_54](start_span)[span_54](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "20～25°C乾爽舒適的秋日帶來清晰海景、成人專屬寧靜與主廚客座美食企劃[span_55](start_span)[span_55](end_span)。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 25,
+          "rainLevel": "low"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "低濕度微風讓山頂休憩與海岸散步十分自在，La BOMBANCE 八席吧台亦不定期舉辦客座主廚美食企劃[span_56](start_span)[span_56](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "海景全景套房夕陽泡湯",
+            "scope": "on-property",
+            "detail": "於十一月清澈天色下，透過落地窗景致放鬆[span_57](start_span)[span_57](end_span)。"
+          },
+          {
+            "title": "La BOMBANCE 秋季會席與清酒佐餐",
+            "scope": "on-property",
+            "detail": "將秋季日式旬味與沖繩海產搭配精選清酒[span_58](start_span)[span_58](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月中旬兼具乾爽天色與清幽住房率，適合紀念日或靜謐假期[span_59](start_span)[span_59](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "16～21°C溫和清冽的冬日提供客座美食企劃與溫熱 AQUA AREA 泳池，但主無邊際泳池較涼[span_60](start_span)[span_60](end_span)。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 21,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "2026年12月12日至13日 La BOMBANCE 推出限量席次的「One Plate of Okinawa」合作晚宴，結合在地食材、沖繩陶器與今歸仁酒造葡萄酒；溫熱 AQUA AREA 泳池亦維持舒適[span_61](start_span)[span_61](end_span)。",
+        "oneTimeEvents": [
+          {
+            "title": "One Plate of Okinawa 合作晚宴 (One Plate of Okinawa Collaboration Dinner)",
+            "startDate": "2026-12-12",
+            "endDate": "2026-12-13",
+            "note": "於 La BOMBANCE 舉辦的八席限定合作晚宴，搭配今歸仁酒造葡萄酒[span_62](start_span)[span_62](end_span)。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "溫熱 AQUA AREA 泳池與冬日水療",
+            "scope": "on-property",
+            "detail": "於加溫池水中暢游並於桑拿放鬆，迎接清冽十二月午後[span_63](start_span)[span_63](end_span)。"
+          },
+          {
+            "title": "La BOMBANCE 節慶冬日晚宴",
+            "scope": "on-property",
+            "detail": "搭配精選酒款，以日式沖繩冬日套餐歡慶佳節[span_64](start_span)[span_64](end_span)。"
+          }
+        ],
+        "insiderTip": "建議鎖定十二月上旬至中旬，可享較平穩的假期前房價與氛圍[span_65](start_span)[span_65](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 340,
+    "hotelName": "JIVANA 宮古島 (JIVANA Miyakojima)",
+    "city": "宮古島",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 6, 12],
+    "avoidMonths": [7, 8, 9],
+    "annualOverview": "於2026年6月更名並獲米其林一星鑰肯定，JIVANA 宮古島（JIVANA Miyakojima）坐落於伊良部島南岸，設有朝南私人泳池別墅、漂浮早餐與 JIVANA KITCHEN 宮古風土料理；目前以既有7棟別墅正常營運，並規劃於2027年6月擴增至14間客房與全新私人桑拿，春秋兩季最為晴朗宜人，夏季則需留意颱風風險[span_66](start_span)[span_66](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "16～21°C溫和亞熱帶冬日提供朝南別墅私密性與 JIVANA KITCHEN 餐飲，但冬季泳池加溫需視氣溫設定[span_67](start_span)[span_67](end_span)。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wellness-retreat", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "每棟別墅皆朝正南坐向，迎來充足冬日陽光俯瞰宮古海域；JIVANA KITCHEN 以自然酒與在地酒飲搭配冬季宮古海產與島嶼香草[span_68](start_span)[span_68](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "JIVANA KITCHEN 風土品嚐晚宴",
+            "scope": "on-property",
+            "detail": "以自然酒佐餐，品味呈現宮古島冬日收成的現代沖繩風味菜色[span_69](start_span)[span_69](end_span)。"
+          },
+          {
+            "title": "私人加溫泳池與漂浮早餐",
+            "scope": "on-property",
+            "detail": "於陽光灑落的朝南私人泳池中享用漂浮早餐拼盤[span_70](start_span)[span_70](end_span)。"
+          },
+          {
+            "title": "伊良部大橋與通り池自駕行程",
+            "scope": "nearby-cultural",
+            "detail": "往西車程約10分鐘，於清幽冬日中探訪下地島湛藍海蝕池與靜謐海灘[span_71](start_span)[span_71](end_span)。"
+          }
+        ],
+        "insiderTip": "冬季建議至少提前一天提出私人泳池加溫需求，另請留意行政套房無泳池加溫功能[span_72](start_span)[span_72](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "16～22°C溫和清幽的天候帶來別墅私密性與私人桑拿放鬆，惟未穿防寒衣下海仍偏涼[span_73](start_span)[span_73](end_span)。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wellness-retreat", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "甘蔗採收季為伊良部島靜謐海岸道路添香，桑拿套房住客則可在私人桑拿與朝南海景露台間自在切換[span_74](start_span)[span_74](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "私人桑拿套房與海景露台放鬆",
+            "scope": "on-property",
+            "detail": "於別墅私人桑拿中流汗後，俯瞰伊良部島南側平靜海平線[span_75](start_span)[span_75](end_span)。"
+          },
+          {
+            "title": "渡口之濱清幽海灘散步",
+            "scope": "nearby-cultural",
+            "detail": "於距飯店數分鐘的粉白月牙灣海灘自在漫步[span_76](start_span)[span_76](end_span)。"
+          }
+        ],
+        "insiderTip": "若航班可選擇下地島機場（SHI），車程僅約10分鐘，較宮古機場（約25分鐘）更近[span_77](start_span)[span_77](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "18～23°C漸暖春陽迎來宮古島早開海灘季，淺灘轉為亮眼碧藍且適合私人泳池時光[span_78](start_span)[span_78](end_span)。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "三月下旬迎來宮古島與伊良部島最早官方海灘開放，春潮清澈時鄰近 17END 與澤田之濱皆見碧藍海色[span_79](start_span)[span_79](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "漂浮早餐與私人泳池晨光",
+            "scope": "on-property",
+            "detail": "於溫暖春晨中搭配海景享用漂浮早餐[span_80](start_span)[span_80](end_span)。"
+          },
+          {
+            "title": "17END 退潮碧藍沙洲散步",
+            "scope": "nearby-cultural",
+            "detail": "往西車程約15分鐘至下地島，於退潮時漫步白沙與湛藍海水間[span_81](start_span)[span_81](end_span)。"
+          }
+        ],
+        "insiderTip": "2027年6月擴建前僅營運7棟別墅，春假檔期建議提前數月預約[span_82](start_span)[span_82](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "21～26°C溫暖晴日展現極致宮古藍清澈度、伊良部青之洞窟平穩浮潛與自在的別墅露台生活[span_83](start_span)[span_83](end_span)。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 26,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "平穩的四月海況讓伊良部島青之洞窟與周邊珊瑚礁格外清澈，溫暖夜晚亦適合安排房內海景露台燒烤[span_84](start_span)[span_84](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "伊良部島青之洞窟浮潛",
+            "scope": "concierge-access",
+            "detail": "於清澈春水中划獨木舟或搭船探訪湛藍海蝕洞[span_85](start_span)[span_85](end_span)。"
+          },
+          {
+            "title": "星空下私人別墅燒烤",
+            "scope": "on-property",
+            "detail": "於面海露台安排結合宮古牛與新鮮在地海產的私人燒烤[span_86](start_span)[span_86](end_span)。"
+          }
+        ],
+        "insiderTip": "建議於機場租車自駕，以便跨越免收費伊良部大橋往返伊良部島與宮古島本島[span_87](start_span)[span_87](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "24～28°C溫暖熱帶天氣在五月初晴朗宜人，惟月中旬起沖繩梅雨帶來陣雨[span_88](start_span)[span_88](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["beach-weather", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "陣雨與晴空交錯讓島上綠意盎然，晴空時約26°C海溫仍適合下水[span_89](start_span)[span_89](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "私人泳池暖雨戲水",
+            "scope": "on-property",
+            "detail": "於私密別墅泳池與寬敞木質起居空間中享受熱帶雨氣[span_90](start_span)[span_90](end_span)。"
+          },
+          {
+            "title": "JIVANA KITCHEN 海島餐酒搭配晚宴",
+            "scope": "on-property",
+            "detail": "以七款自然酒與在地酒飲搭配當令宮古菜色[span_91](start_span)[span_91](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月一日至六日黃金週機票高峰，改選五月月中旬以享靜謐別墅節奏[span_92](start_span)[span_92](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "26～30°C高溫晴朗天候在六月中旬梅雨結束後迎來湛藍海色與芒果季，亦恰逢2027年6月擴建開幕規劃時段[span_93](start_span)[span_93](end_span)。",
+        "weather": {
+          "tempMinC": 26,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["beach-weather", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "六月中旬梅雨退散後迎來蔚藍天空與宮古芒果盛產季；2027年6月亦為規劃擴增至14間客房與全新私人桑拿設施的開幕月份[span_94](start_span)[span_94](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "梅雨後珊瑚礁與海灘探索",
+            "scope": "nearby-cultural",
+            "detail": "於六月下旬清澈海水中造訪渡口之濱與中之島海灘[span_95](start_span)[span_95](end_span)。"
+          },
+          {
+            "title": "全新樓中樓與私人桑拿體驗",
+            "scope": "on-property",
+            "detail": "於2027年6月擴建完工後，搶先體驗擴增後的14間房與全新私人桑拿[span_96](start_span)[span_96](end_span)。"
+          }
+        ],
+        "insiderTip": "六月下旬兼具夏季海色與香甜宮古芒果，且較七月暑假人潮從容[span_97](start_span)[span_97](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "27～32°C強烈熱帶暑氣、暑假人潮與初期颱風風險，使正午戶外活動較吃力[span_98](start_span)[span_98](end_span)。",
+        "weather": {
+          "tempMinC": 27,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "beach-weather"],
+        "seasonalHighlights": "盛夏陽光讓伊良部島南側珊瑚礁呈現地中海般的綠松石色，私人泳池則提供正午避暑去處[span_99](start_span)[span_99](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晨泳與遮蔭別墅休憩",
+            "scope": "on-property",
+            "detail": "清晨於私人泳池游泳後，正午於空調客廳舒適放鬆[span_100](start_span)[span_100](end_span)。"
+          },
+          {
+            "title": "冰涼自然酒與夏旬海鮮晚宴",
+            "scope": "on-property",
+            "detail": "於 JIVANA KITCHEN 品味清爽夏季宮古食材與冰涼自然酒[span_101](start_span)[span_101](end_span)。"
+          }
+        ],
+        "insiderTip": "七月暑假期間 JIVANA KITCHEN 座位熱門，建議提前數週於 TableCheck 預約[span_102](start_span)[span_102](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "颱風旺季與悶熱氣候（27～32°C、高降雨）帶來較高的航班取消與伊良部大橋臨時封閉風險[span_103](start_span)[span_103](end_span)。",
+        "weather": {
+          "tempMinC": 27,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "beach-weather"],
+        "seasonalHighlights": "晴朗夏夜可享約29°C海溫與銀河星空，但強勁颱風可能使伊良部大橋暫時封閉並影響航班[span_104](start_span)[span_104](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夜間私人泳池觀星",
+            "scope": "on-property",
+            "detail": "於少光害夜空下在別墅泳池中仰望夏日銀河[span_105](start_span)[span_105](end_span)。"
+          },
+          {
+            "title": "木質別墅室內靜休",
+            "scope": "on-property",
+            "detail": "於正午高溫或熱帶陣雨時在寬敞別墅內從容放鬆[span_106](start_span)[span_106](end_span)。"
+          }
+        ],
+        "insiderTip": "八月回程建議預留一天緩衝，以防颱風造成伊良部大橋臨時封閉或航班暫停[span_107](start_span)[span_107](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "26～31°C溫暖泳水與較少人潮，惟宮古與伊良部島正值颱風高發期[span_108](start_span)[span_108](end_span)。",
+        "weather": {
+          "tempMinC": 26,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "beach-weather", "wellness-retreat"],
+        "seasonalHighlights": "風暴間歇時可見雨後晚霞與溫暖海泳，隨著暑假家庭人潮退去，別墅氛圍更顯寧靜[span_109](start_span)[span_109](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨後夕陽泳池泡湯",
+            "scope": "on-property",
+            "detail": "於私人露台欣賞九月雲層漸開的南側海平線[span_110](start_span)[span_110](end_span)。"
+          },
+          {
+            "title": "牧山展望台觀景",
+            "scope": "nearby-cultural",
+            "detail": "往北車程約10分鐘前往伊良部最高觀景台，眺望全長3.5公里伊良部大橋[span_111](start_span)[span_111](end_span)。"
+          }
+        ],
+        "insiderTip": "出發前五天請留意日本氣象廳颱風路徑，並保留機票彈性[span_112](start_span)[span_112](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "24～28°C溫和晴日、約27°C海溫與漸減的颱風風險，讓十月成為別墅度假的亮眼月份[span_113](start_span)[span_113](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 28,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "柔和秋陽、平穩海況與較少人潮，讓往返伊良部珊瑚海灘、私人泳池與 JIVANA KITCHEN 的節奏格外自在[span_114](start_span)[span_114](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "伊良部與下地島海岸全日巡禮",
+            "scope": "nearby-cultural",
+            "detail": "於渡口之濱游泳、中之島浮潛，並於澤田之濱欣賞夕陽[span_115](start_span)[span_115](end_span)。"
+          },
+          {
+            "title": "JIVANA KITCHEN 秋季風土晚宴",
+            "scope": "on-property",
+            "detail": "搭配自然酒，品味當令宮古島料理[span_116](start_span)[span_116](end_span)。"
+          }
+        ],
+        "insiderTip": "十月兼具溫暖下海游泳與舒適的白天島嶼探索條件[span_117](start_span)[span_117](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "21～25°C溫暖乾爽的秋日帶來清晰海景、別墅私密性與清幽的伊良部海灘[span_118](start_span)[span_118](end_span)。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 25,
+          "rainLevel": "low"
+        },
+        "tags": ["shoulder-sweet-spot", "beach-weather", "wellness-retreat"],
+        "seasonalHighlights": "清朗低濕度天色與溫暖朝南陽光，讓露台自晨間漂浮早餐至星夜皆十分舒適[span_119](start_span)[span_119](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "朝南別墅泳池與閱讀全日",
+            "scope": "on-property",
+            "detail": "於私密空間中俯瞰閃耀的宮古海域，享受柔和秋陽[span_120](start_span)[span_120](end_span)。"
+          },
+          {
+            "title": "與那霸前濱海灘行程",
+            "scope": "nearby-cultural",
+            "detail": "跨越伊良部大橋，於乾爽秋空下漫步約7公里白沙海岸[span_121](start_span)[span_121](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月中旬兼具乾爽氣候、較低住房率與秋季較平穩的房價[span_122](start_span)[span_122](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "18～22°C溫和冬日提供逃離本州寒意的 sunlit 暖意，但下海游泳略感清涼[span_123](start_span)[span_123](end_span)。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["wellness-retreat", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "朝南窗景為木質空間灑入溫暖冬光，JIVANA KITCHEN 亦呈獻冬季宮古風土節慶菜單[span_124](start_span)[span_124](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "JIVANA KITCHEN 節慶海島晚宴",
+            "scope": "on-property",
+            "detail": "搭配自然酒，以宮古海鮮、牛肉與季節菜色歡慶冬日假期[span_125](start_span)[span_125](end_span)。"
+          },
+          {
+            "title": "伊良部大橋黃金時刻兜風",
+            "scope": "nearby-cultural",
+            "detail": "趁冬日清澈光線照亮碧藍海峽時，駕車跨越日本最長免收費大橋[span_126](start_span)[span_126](end_span)。"
+          }
+        ],
+        "insiderTip": "建議鎖定十二月上旬至中旬，可享清幽的假期前房價與氛圍[span_127](start_span)[span_127](end_span)。"
+      }
+    }
+  }
+]

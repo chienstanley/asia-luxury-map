@@ -1,0 +1,134 @@
+[
+  {
+    "id": 87,
+    "nameZh": "別府全日空洲際度假酒店 (ANA InterContinental Beppu Resort & Spa)",
+    "cityZh": "別府",
+    "highlightZh": "榮獲米其林一星鑰，雄踞懸崖之巔俯瞰別府火山地貌，擁有 12 種天然溫泉浴池。"
+  },
+  {
+    "id": 88,
+    "nameZh": "福岡麗思卡爾頓酒店 (The Ritz-Carlton Fukuoka)",
+    "cityZh": "福岡",
+    "highlightZh": "榮獲米其林一星鑰，坐擁博多灣景致並可遠眺福岡塔"
+  },
+  {
+    "id": 89,
+    "nameZh": "福岡君悅酒店 (Grand Hyatt Fukuoka)",
+    "cityZh": "福岡",
+    "highlightZh": "與博多運河城無縫相連，直通大型購物商場"
+  },
+  {
+    "id": 90,
+    "nameZh": "由布院 ENOWA (ENOWA Yufu)",
+    "cityZh": "由布院",
+    "highlightZh": "榮獲米其林二星鑰，隱身於由布院藝術聚落並設有當代溫泉套房"
+  },
+  {
+    "id": 91,
+    "nameZh": "龜之井別莊 (Kamenoi Besso)",
+    "cityZh": "由布院",
+    "highlightZh": "榮獲米其林二星鑰，始建於 1896 年的由布院傳奇名宿，擁有溫潤原木空間與源泉掛流天然溫泉。"
+  },
+  {
+    "id": 93,
+    "nameZh": "五島 溫故知新 Retreat ray (Goto Retreat ray by Onko Chishin)",
+    "cityZh": "五島",
+    "highlightZh": "榮獲米其林一星鑰，座落於五島列島的遺世離島秘境，設有海濱獨棟空間並演繹慢活海島生活。"
+  },
+  {
+    "id": 220,
+    "nameZh": "ONE FUKUOKA 酒店 (ONE FUKUOKA HOTEL)",
+    "cityZh": "福岡",
+    "highlightZh": "2025 年 4 月全新開幕的奢華酒店，座落於 18 至 19 樓並直通天神站"
+  },
+  {
+    "id": 221,
+    "nameZh": "高千穗 離れ之宿 神隱 (Takachiho Hanare no Yado Kamigakure)",
+    "cityZh": "高千穗",
+    "highlightZh": "2024 年 7 月全新翻修"
+  },
+  {
+    "id": 222,
+    "nameZh": "高千穗 旅館 神仙 (Ryokan Shinsen)",
+    "cityZh": "高千穗",
+    "highlightZh": "高千穗傳統懷石名宿，擁有 2019 年落成的「別邸 神彌」與佔地百坪的獨棟「離れ 神呂木之莊」"
+  },
+  {
+    "id": 223,
+    "nameZh": "竹楓庵 (Takefue)",
+    "cityZh": "黑川溫泉",
+    "highlightZh": "九州媲美「強羅花壇」等級的超奢華竹林秘境溫泉旅館"
+  },
+  {
+    "id": 224,
+    "nameZh": "黑川溫泉 月光樹 (Gekkoju Kurokawa)",
+    "cityZh": "黑川溫泉",
+    "highlightZh": "雄踞私密山丘之巔，全館僅設 8 棟獨棟離館"
+  },
+  {
+    "id": 225,
+    "nameZh": "由布院天使格蘭別墅 (Angel Gran Villa Yufuin)",
+    "cityZh": "由布院",
+    "highlightZh": "2026 年 4 月全新開幕，正對由布岳的私密獨棟別墅式旅館"
+  },
+  {
+    "id": 226,
+    "nameZh": "山莊 無量塔 (Sanso Murata)",
+    "cityZh": "由布院",
+    "highlightZh": "以極具藝術底蘊的空間美學聞名的由布院經典名宿"
+  },
+  {
+    "id": 227,
+    "nameZh": "界 由布院 (KAI Yufuin)",
+    "cityZh": "由布院",
+    "highlightZh": "星野集團旗下「界」品牌由布院據點，提供精心策劃的在地文化體驗"
+  },
+  {
+    "id": 228,
+    "nameZh": "別府 神仙 (Beppu Shinsen)",
+    "cityZh": "別府",
+    "highlightZh": "預計 2027 年 2 月開幕 — 1"
+  },
+  {
+    "id": 231,
+    "nameZh": "御宿 竹林亭 (Onyado Chikurintei)",
+    "cityZh": "武雄",
+    "highlightZh": "御宿 竹林亭 — 日本米其林二星鑰酒店。"
+  },
+  {
+    "id": 281,
+    "nameZh": "旅亭 半水盧 (Ryotei Hansuiro)",
+    "cityZh": "雲仙",
+    "highlightZh": "旅亭 半水盧 — 日本米其林一星鑰酒店。"
+  },
+  {
+    "id": 282,
+    "nameZh": "天草 TAYUTA (TAYUTA)",
+    "cityZh": "上天草",
+    "highlightZh": "天草 TAYUTA — 日本米其林一星鑰酒店。"
+  },
+  {
+    "id": 283,
+    "nameZh": "由布院 玉之湯 (Yufuin Tamanoyu)",
+    "cityZh": "由布院",
+    "highlightZh": "由布院 玉之湯 — 日本米其林一星鑰酒店。"
+  },
+  {
+    "id": 284,
+    "nameZh": "屋久島 sankara 酒店及水療中心 (sankara hotel & spa Yakushima)",
+    "cityZh": "屋久島",
+    "highlightZh": "屋久島 sankara 酒店及水療中心 — 日本米其林一星鑰酒店。"
+  },
+  {
+    "id": 285,
+    "nameZh": "妙見石原莊 (Myoken Ishiharaso)",
+    "cityZh": "霧島",
+    "highlightZh": "妙見石原莊 — 日本米其林一星鑰酒店。"
+  },
+  {
+    "id": 334,
+    "nameZh": "忘之里 雅敘苑 (GAJOEN (Myoken Onsen))",
+    "cityZh": "霧島",
+    "highlightZh": "享譽盛名的天降川畔茅草屋鄉土旅館，主打自有有機農園料理。"
+  }
+]

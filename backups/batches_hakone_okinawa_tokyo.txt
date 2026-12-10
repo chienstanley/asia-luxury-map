@@ -1,0 +1,335 @@
+
+=== HAKONE (11) ===
+
+--- HAKONE Batch 1 ---
+**Hotel ID:** 65
+**Target Hotel:** Gora Kadan
+**Location:** Hakone, Japan
+**Official Website:** https://www.gorakadan.com/en/
+
+**Hotel ID:** 66
+**Target Hotel:** ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu
+**Location:** Hakone, Japan
+**Official Website:** https://houoh.jp/
+
+**Hotel ID:** 67
+**Target Hotel:** Hakone Gora Karaku
+**Location:** Hakone, Japan
+**Official Website:** https://gora-karaku.orixhotelsandresorts.com/
+
+
+--- HAKONE Batch 2 ---
+**Hotel ID:** 68
+**Target Hotel:** Fufu Hakone
+**Location:** Hakone, Japan
+**Official Website:** https://www.fufuhakone.jp/
+
+**Hotel ID:** 69
+**Target Hotel:** The Hiramatsu Hotels & Resorts Sengokuhara
+**Location:** Hakone, Japan
+**Official Website:** https://global.hiramatsuhotels.com/sengokuhara/
+
+**Hotel ID:** 70
+**Target Hotel:** Hoshinoya Fuji
+**Location:** Fuji, Japan
+**Official Website:** https://hoshinoresorts.com/en/hotels/hoshinoyafuji/
+
+
+--- HAKONE Batch 3 ---
+**Hotel ID:** 71
+**Target Hotel:** Asaba
+**Location:** Izu, Japan
+**Official Website:** https://asaba.jp/
+
+**Hotel ID:** 72
+**Target Hotel:** Fufu Kawaguchiko
+**Location:** Fujikawaguchiko, Japan
+**Official Website:** https://www.fufukawaguchiko.jp/
+
+**Hotel ID:** 74
+**Target Hotel:** Arcana Izu
+**Location:** Izu, Japan
+**Official Website:** https://www.arcanaresorts.com/
+
+
+--- HAKONE Batch 4 ---
+**Hotel ID:** 260
+**Target Hotel:** Numazu Club
+**Location:** Numazu, Japan
+**Official Website:** https://numazu-club.com/
+
+**Hotel ID:** 289
+**Target Hotel:** Ochiairo
+**Location:** Izu, Japan
+**Official Website:** https://www.ochiairo.co.jp/
+
+
+=== OKINAWA (14) ===
+
+--- OKINAWA Batch 1 ---
+**Hotel ID:** 77
+**Target Hotel:** Halekulani Okinawa
+**Location:** Onna, Japan
+**Official Website:** https://www.okinawa.halekulani.com/en/
+
+**Hotel ID:** 78
+**Target Hotel:** Rosewood Miyakojima
+**Location:** Miyakojima, Japan
+**Official Website:** https://www.rosewoodhotels.com/miyakojima
+
+**Hotel ID:** 79
+**Target Hotel:** IRAPH SUI
+**Location:** Miyakojima, Japan
+**Official Website:** https://www.marriott.com/en-us/hotels/okalc-iraph-sui-a-luxury-collection-hotel-miyako-okinawa/overview/
+
+
+--- OKINAWA Batch 2 ---
+**Hotel ID:** 80
+**Target Hotel:** The Ritz-Carlton Okinawa
+**Location:** Okinawa, Japan
+**Official Website:** https://www.ritzcarlton.com/en/hotels/okarz-the-ritz-carlton-okinawa/overview/
+
+**Hotel ID:** 81
+**Target Hotel:** Four Seasons Resort Okinawa
+**Location:** Onna, Japan
+**Official Website:** https://www.fourseasons.com/okinawa
+
+**Hotel ID:** 82
+**Target Hotel:** Jusandi
+**Location:** Ishigaki, Japan
+**Official Website:** https://jusandi.com/
+
+
+--- OKINAWA Batch 3 ---
+**Hotel ID:** 83
+**Target Hotel:** Hoshino Resorts Hoshinoya Taketomi Island
+**Location:** Taketomi, Japan
+**Official Website:** https://hoshinoresorts.com/en/hotels/hoshinoyataketomi/
+
+**Hotel ID:** 84
+**Target Hotel:** ANA InterContinental Ishigaki Resort
+**Location:** Ishigaki, Japan
+**Official Website:** https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/
+
+**Hotel ID:** 85
+**Target Hotel:** ANA InterContinental Manza Beach Resort
+**Location:** Onna, Japan
+**Official Website:** https://www.ihg.com/intercontinental/hotels/okinawa
+
+
+--- OKINAWA Batch 4 ---
+**Hotel ID:** 202
+**Target Hotel:** Hoshinoya Okinawa
+**Location:** Onna, Japan
+**Official Website:** https://hoshinoresorts.com/en/hotels/hoshinoyaokinawa/
+
+**Hotel ID:** 286
+**Target Hotel:** THE HIRAMATSU HOTELS & RESORTS Ginoza
+**Location:** Ginoza, Japan
+**Official Website:** https://global.hiramatsuhotels.com/ginoza/
+
+**Hotel ID:** 287
+**Target Hotel:** Hyakuna Garan
+**Location:** Nanjo, Japan
+**Official Website:** https://www.hyakunagaran.com/intl/
+
+
+--- OKINAWA Batch 5 ---
+**Hotel ID:** 288
+**Target Hotel:** One Suite The Grand
+**Location:** Nakijin, Japan
+**Official Website:** https://onesuite.thegrand.jp/
+
+**Hotel ID:** 340
+**Target Hotel:** JIVANA Miyakojima
+**Location:** Miyakojima, Japan
+**Official Website:** https://www.jivana-miyako.com/
+
+
+=== TOKYO (33) ===
+
+--- TOKYO Batch 1 ---
+**Hotel ID:** 2
+**Target Hotel:** Palace Hotel Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://en.palacehoteltokyo.com/
+
+**Hotel ID:** 3
+**Target Hotel:** Park Hyatt Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph
+
+**Hotel ID:** 4
+**Target Hotel:** Bvlgari Hotel Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.bulgarihotels.com/en_US/tokyo
+
+
+--- TOKYO Batch 2 ---
+**Hotel ID:** 5
+**Target Hotel:** Four Seasons Hotel Tokyo at Otemachi
+**Location:** Tokyo, Japan
+**Official Website:** https://www.fourseasons.com/otemachi
+
+**Hotel ID:** 6
+**Target Hotel:** The Capitol Hotel Tokyu
+**Location:** Tokyo, Japan
+**Official Website:** https://www.tokyuhotels.co.jp/en/global/capitol-h/index.html
+
+**Hotel ID:** 7
+**Target Hotel:** Hoshinoya Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/
+
+
+--- TOKYO Batch 3 ---
+**Hotel ID:** 8
+**Target Hotel:** The Ritz-Carlton Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/overview/
+
+**Hotel ID:** 9
+**Target Hotel:** Andaz Tokyo Toranomon Hills
+**Location:** Tokyo, Japan
+**Official Website:** https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota
+
+**Hotel ID:** 10
+**Target Hotel:** The Peninsula Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.peninsula.com/en/tokyo
+
+
+--- TOKYO Batch 4 ---
+**Hotel ID:** 11
+**Target Hotel:** JANU Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.janu.com/janu-tokyo/
+
+**Hotel ID:** 12
+**Target Hotel:** The Tokyo EDITION
+**Location:** Tokyo, Japan
+**Official Website:** https://www.marriott.com/en-us/hotels/tyoet-the-tokyo-edition-toranomon/overview/
+
+**Hotel ID:** 13
+**Target Hotel:** Mandarin Oriental, Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.mandarinoriental.com/tokyo
+
+
+--- TOKYO Batch 5 ---
+**Hotel ID:** 14
+**Target Hotel:** The Okura Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://theokuratokyo.jp/en/
+
+**Hotel ID:** 15
+**Target Hotel:** Shangri-La Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.shangri-la.com/tokyo
+
+**Hotel ID:** 16
+**Target Hotel:** Fairmont Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.fairmont.com/tokyo
+
+
+--- TOKYO Batch 6 ---
+**Hotel ID:** 17
+**Target Hotel:** Bellustar Tokyo, a Pan Pacific Hotel
+**Location:** Tokyo, Japan
+**Official Website:** https://www.bellustartokyo.jp/
+
+**Hotel ID:** 18
+**Target Hotel:** Grand Hyatt Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh
+
+**Hotel ID:** 19
+**Target Hotel:** 1 Hotel Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.1hotels.com/tokyo
+
+
+--- TOKYO Batch 7 ---
+**Hotel ID:** 20
+**Target Hotel:** The Prince Gallery Tokyo Kioicho
+**Location:** Tokyo, Japan
+**Official Website:** https://www.marriott.com/en-us/hotels/tyolc-the-prince-gallery-tokyo-kioicho-a-luxury-collection-hotel/overview/
+
+**Hotel ID:** 21
+**Target Hotel:** JW Marriott Hotel Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.marriott.com/hotels/travel/tyojw-jw-marriott-hotel-tokyo
+
+**Hotel ID:** 22
+**Target Hotel:** Conrad Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.hilton.com/en/hotels/tyocici-conrad-tokyo
+
+
+--- TOKYO Batch 8 ---
+**Hotel ID:** 23
+**Target Hotel:** Hotel New Otani Tokyo Executive House Zen
+**Location:** Tokyo, Japan
+**Official Website:** https://www.newotani.co.jp
+
+**Hotel ID:** 24
+**Target Hotel:** The Strings by InterContinental Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.intercontinental-strings.jp/en
+
+**Hotel ID:** 25
+**Target Hotel:** Kimpton Shinjuku Tokyo
+**Location:** Tokyo, Japan
+**Official Website:** https://www.ihg.com/kimpton/hotels/tokyo
+
+
+--- TOKYO Batch 9 ---
+**Hotel ID:** 205
+**Target Hotel:** Hotel Toranomon Hills
+**Location:** Tokyo, Japan
+**Official Website:** https://www.hyatt.com/unbound-collection/en-US/tyoub-hotel-toranomon-hills
+
+**Hotel ID:** 206
+**Target Hotel:** Hyatt Centric Ginza
+**Location:** Tokyo, Japan
+**Official Website:** https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza
+
+**Hotel ID:** 219
+**Target Hotel:** Four Seasons Hotel Tokyo at Marunouchi
+**Location:** Tokyo, Japan
+**Official Website:** https://www.fourseasons.com/marunouchi
+
+
+--- TOKYO Batch 10 ---
+**Hotel ID:** 243
+**Target Hotel:** Auberge Tokito
+**Location:** Tachikawa, Japan
+**Official Website:** https://www.aubergetokito.com/
+
+**Hotel ID:** 244
+**Target Hotel:** K5
+**Location:** Tokyo, Japan
+**Official Website:** https://k5-tokyo.com/
+
+**Hotel ID:** 245
+**Target Hotel:** The Aoyama Grand Hotel
+**Location:** Tokyo, Japan
+**Official Website:** https://aoyamagrand.com/
+
+
+--- TOKYO Batch 11 ---
+**Hotel ID:** 246
+**Target Hotel:** The Tokyo Station Hotel
+**Location:** Tokyo, Japan
+**Official Website:** https://www.thetokyostationhotel.jp/
+
+**Hotel ID:** 247
+**Target Hotel:** TRUNK(HOTEL) YOYOGI PARK
+**Location:** Tokyo, Japan
+**Official Website:** https://yoyogipark.trunk-hotel.com/
+
+**Hotel ID:** 337
+**Target Hotel:** FUFU Tokyo Ginza
+**Location:** Tokyo, Japan
+**Official Website:** https://www.fufutokyo.jp/

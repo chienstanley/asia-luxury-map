@@ -1,0 +1,1159 @@
+[
+  {
+    "hotelId": 251,
+    "hotelName": "Hitotsu Notojima",
+    "city": "Nanao",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 5, 10, 11],
+    "shoulderMonths": [3, 4, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "Set on the quiet eastern shore of Notojima Island overlooking Nanao Bay and the distant Tateyama Mountain Range, Hokuriku's first sushi auberge pairs eight oceanfront suites with counter omakase crafted by a Noto-born chef. Winter's legendary cold-water yellowtail, oysters, and snow crab alongside crisp spring and autumn coastal days define its prime seasons.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, snow-dusted coastal days (0 to 6C, high precipitation/snow) deliver peak winter kan-buri yellowtail, Nanao Bay oysters, and clear Tateyama views.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Winter is gastronomic heaven on the Noto Peninsula, with fatty kan-buri (winter yellowtail), sweet Kano snow crab, cod milt (shirako), and plump Noto oysters peaking across the sushi counter.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Noto Sushi Omakase Counter",
+            "scope": "on-property",
+            "detail": "Savor peak-season Noto yellowtail, snow crab, and cold-water shellfish prepared live by a Noto-born master chef."
+          },
+          {
+            "title": "Oceanfront Private Bath & Bay Viewing",
+            "scope": "on-property",
+            "detail": "Soak in your suite's panoramic bath while watching snow-capped Tateyama peaks emerge across tranquil Nanao Bay."
+          },
+          {
+            "title": "Noto Craft Sake Pairing Session",
+            "scope": "on-property",
+            "detail": "Taste rare small-batch Noto junmai daiginjo sakes brewed with local spring water and winter rice."
+          }
+        ],
+        "insiderTip": "Allow extra transit buffer from Kanazawa via the JR Nanao Line in winter, and reserve the sushi counter at least 3 days ahead (omakase begins at 6 PM)."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, invigorating winter weather (0 to 7C, high precipitation/snow) sustains peak Noto oyster and crab season with tranquil island seclusion.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Nanao Bay's winter oyster harvest reaches its creamiest peak alongside Kano snow crab and sweet shrimp (amaebi), while snowy skies frame quiet walks along the island shore.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Peak-Season Noto Oyster & Crab Omakase",
+            "scope": "on-property",
+            "detail": "Experience the full bounty of Sea of Japan winter shellfish paired with warm Ishikawa sakes."
+          },
+          {
+            "title": "Wakura Onsen Thermal Excursion",
+            "scope": "concierge-access",
+            "detail": "Cross the Notojima Bridge (15 minutes) to soak in Wakura's historic salt-rich seaside hot springs."
+          },
+          {
+            "title": "Notojima Glass Art Museum Visit",
+            "scope": "nearby-cultural",
+            "detail": "Explore contemporary glass sculptures indoors on the island overlooking winter-lit Nanao Bay."
+          }
+        ],
+        "insiderTip": "Winter snow tires are essential if driving across the Notojima Bridge in February; otherwise arrange private transfers from Wakura Onsen Station."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cool, brightening coastal days (3 to 11C, moderate rain) offer the final weeks of winter snow crab and oysters with easing winds.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "Kano snow crab season closes March 20 while early spring firefly squid (hotaru ika) and sea bream begin arriving in Nanao Bay.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Final-Season Crab & Early Spring Sushi Course",
+            "scope": "on-property",
+            "detail": "Catch the brief culinary overlap of late-winter snow crab and delicate spring Sea of Japan firefly squid."
+          },
+          {
+            "title": "Sunrise Coffee on Your Bayfront Terrace",
+            "scope": "on-property",
+            "detail": "Watch fishing boats glide across calm March waters with clear views of the snow-draped Tateyama Alps."
+          },
+          {
+            "title": "Nanao Ipponsugi Street Heritage Walk",
+            "scope": "nearby-cultural",
+            "detail": "Browse 600-year-old merchant shops selling traditional Japanese candles, soy sauce, and lacquerware."
+          }
+        ],
+        "insiderTip": "Book before March 20 if Kano snow crab is your priority; late March is calmer and transitions into spring coastal seafood."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild, breezy spring days (8 to 17C, moderate rain) bring island cherry blossoms, calm bay waters, and fresh Noto mountain vegetables.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "Cherry blossoms bloom across Nanao's Komaruyama Park and Notojima's rural lanes in early-to-mid April, while spring sea bream (sakura-dai) and Noto wild vegetables enliven the omakase counter.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spring Sakura-Dai & Noto Sansai Omakase",
+            "scope": "on-property",
+            "detail": "Taste sweet spring sea bream, firefly squid, and freshly foraged Noto peninsula mountain sprouts."
+          },
+          {
+            "title": "Komaruyama Park & Nanao Castle Ruins Sakura Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll beneath blooming sakura trees overlooking Nanao Bay and the Notojima Bridge."
+          },
+          {
+            "title": "Nanao Bay Dolphin-Watching Boat Charter",
+            "scope": "concierge-access",
+            "detail": "Spot the wild Indo-Pacific bottlenose dolphins that reside year-round in Notojima's calm coastal waters."
+          }
+        ],
+        "insiderTip": "Bring a light windbreaker for April bayfront walks—sea breezes off Toyama Bay stay crisp until May."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, sunny coastal days (13 to 22C, low rain) pair Nanao's monumental Seihaku-sai Dekayama float festival with lush island greenery.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "wildlife-nature", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Nanao's UNESCO-listed Seihaku-sai Dekayama Festival (May 3-5) hauls three 12-meter, 20-tonne wooden floats through central Nanao, while calm seas make May prime for dolphin watching and kayaking.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Seihaku-sai Dekayama Giant Float Festival (May 3-5)",
+            "scope": "nearby-cultural",
+            "detail": "Witness Japan's largest wooden festival floats turning sharp corners at Otokonushi Shrine and Sentai Bridge."
+          },
+          {
+            "title": "Private Nanao Bay Dolphin & Coastal Cruise",
+            "scope": "concierge-access",
+            "detail": "Glide across mirror-calm emerald waters beside wild bottlenose dolphins under bright May sunshine."
+          },
+          {
+            "title": "Early-Summer Noto Seafood Omakase",
+            "scope": "on-property",
+            "detail": "Savor crisp, sweet early-summer white fish, abalone, and locally grown island vegetables."
+          }
+        ],
+        "insiderTip": "Book early May well in advance if targeting the May 3-5 Seihaku-sai festival; mid-to-late May offers equally lovely weather and total island tranquility."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent showers and humid coastal air (17 to 25C, high rain), obscuring views of the Tateyama Alps.",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Rainy-season hydrangeas bloom along Notojima's quiet lanes while plump summer rock oysters (iwagaki) begin their season across Nanao Bay.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Opening-Season Noto Rock Oyster Omakase",
+            "scope": "on-property",
+            "detail": "Indulge in rich, mineral-forward summer iwagaki oysters and seasonal nigiri without leaving the auberge."
+          },
+          {
+            "title": "Rainy-Day Suite & Private Bath Retreat",
+            "scope": "on-property",
+            "detail": "Watch monsoon mist drift across Nanao Bay from your private ocean-view bath and lounge."
+          }
+        ],
+        "insiderTip": "June is best treated as a purely culinary, slow-paced hideaway; pack waterproof footwear if exploring Nanao town."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid summer weather (22 to 29C, high rain) makes midday island cycling intense, though rock oysters and sea breezes shine after dusk.",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Summer rock oysters (iwagaki), Noto abalone, and sweet sea urchin peak in July, while coastal swimming and dolphin cruises run in calm morning seas.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Abalone & Rock Oyster Sushi Course",
+            "scope": "on-property",
+            "detail": "Enjoy chilled, crisp summer Noto shellfish paired with ice-cold Ishikawa sake."
+          },
+          {
+            "title": "Early-Morning Dolphin Swim & Kayaking",
+            "scope": "concierge-access",
+            "detail": "Head out on Nanao Bay before 9 AM to beat peak heat and paddle alongside wild dolphins."
+          }
+        ],
+        "insiderTip": "Schedule outdoor coastal excursions strictly in the morning, retreating to your air-conditioned oceanfront suite during 1-4 PM heat."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering heat (23 to 31C, moderate rain) and summer humidity dominate daytime hours, offset by the dramatic Ishizaki Hoto lantern festival.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "The spectacular Ishizaki Hoto Festival (first Saturday of August) parades towering 15-meter illuminated kiriko lanterns through nearby Nanao fishing streets, accompanied by summer fireworks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Ishizaki Hoto Towering Lantern Festival",
+            "scope": "nearby-cultural",
+            "detail": "Witness six massive, glowing wooden kiriko floats carried through Nanao's coastal alleys on the first Saturday of August."
+          },
+          {
+            "title": "Twilight Oceanfront Bath & Sushi Dinner",
+            "scope": "on-property",
+            "detail": "Cool down after sunset with a breezy coastal soak followed by Chef's summer Noto omakase."
+          }
+        ],
+        "insiderTip": "Book well ahead for the first weekend of August (Ishizaki Hoto Festival) and arrange private transport, as coastal roads close for the lantern parade."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm coastal days with occasional typhoon showers (19 to 26C, high rain) ease into crisp evenings and early autumn harvests.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Autumn sweetfish, newly harvested Noto Koshihikari rice (shari for the sushi counter), and early autumn red snow crab arrive as summer crowds depart.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "New-Harvest Noto Rice & Autumn Sushi Omakase",
+            "scope": "on-property",
+            "detail": "Taste the year's first freshly harvested Noto rice paired with rich early-autumn Sea of Japan fish."
+          },
+          {
+            "title": "Notojima Island E-Bike & Pottery Studio Ride",
+            "scope": "concierge-access",
+            "detail": "Cycle quiet coastal lanes lined with golden rice paddies once late-September temperatures cool."
+          }
+        ],
+        "insiderTip": "Late September offers a tranquil sweet spot of newly harvested sushi rice, calm bay breezes, and effortless counter reservations."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, clear autumn days (13 to 21C, moderate rain) deliver mirror-calm Nanao Bay reflections, golden coastal hills, and peak autumn fish.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "autumn-foliage", "wildlife-nature"],
+        "seasonalHighlights": "Clear autumn skies sharpen views of the Tateyama Alps across Toyama Bay while fatty autumn mackerel, blackthroat seaperch (nodoguro), and Noto mushrooms peak at the sushi counter.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Nodoguro & Noto Harvest Omakase",
+            "scope": "on-property",
+            "detail": "Savor charcoal-seared blackthroat seaperch and peak autumn coastal fish at the intimate counter."
+          },
+          {
+            "title": "Sunrise Coastal Walk & Dolphin Spotting",
+            "scope": "nearby-cultural",
+            "detail": "Stroll the crisp October shoreline watching calm bay waters and migrating seabirds."
+          },
+          {
+            "title": "Noto Peninsula Scenic Wine & Salt Farm Drive",
+            "scope": "concierge-access",
+            "detail": "Visit Noto Wine's Anamizu vineyards and traditional coastal sea-salt makers."
+          }
+        ],
+        "insiderTip": "October is arguably the single best month for combining comfortable island touring with elite autumn Sea of Japan sushi."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cool, invigorating days (7 to 15C, moderate rain) launch Ishikawa's celebrated Kano snow crab season on November 6 alongside autumn foliage.",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "autumn-foliage", "onsen-season"],
+        "seasonalHighlights": "Kano crab (Ishikawa's tagged male snow crab) and kobako-gani (female snow crab with rich roe, available only Nov-Dec) open November 6, turning Hitotsu Notojima into a premier culinary pilgrimage.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Opening-Season Kano Crab & Kobako-Gani Omakase",
+            "scope": "on-property",
+            "detail": "Taste rare, brief-season female snow crab roe and sweet male crab alongside winter-ready Noto fish."
+          },
+          {
+            "title": "Steaming Oceanfront Bath at Dusk",
+            "scope": "on-property",
+            "detail": "Soak in hot water overlooking dramatic late-autumn clouds gathering over Nanao Bay."
+          },
+          {
+            "title": "Nanao & Wakura Autumn Foliage Drive",
+            "scope": "concierge-access",
+            "detail": "Explore crimson-tinted hillsides and historic temples across Nanao before winter storms arrive."
+          }
+        ],
+        "insiderTip": "Book November stays on or after November 7 months in advance—kobako-gani (female snow crab) is only legally harvested through late December."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Chilly, blustery early-winter days (3 to 9C, high precipitation/snow) bring peak winter yellowtail, oysters, and final-weeks kobako-gani crab.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 9,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "December delivers the final weeks of prized kobako-gani female snow crab alongside surging kan-buri yellowtail and plump Noto oysters as first snow dusts the island.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Year-End Winter Seafood & Crab Omakase",
+            "scope": "on-property",
+            "detail": "Celebrate the close of the year with Hokkaido-rivaling Noto crab, winter buri, and celebratory sake."
+          },
+          {
+            "title": "Private Suite Thermal Soak & Winter Stargazing",
+            "scope": "on-property",
+            "detail": "Unwind indoors listening to winter Sea of Japan winds while soaking in panoramic bayfront warmth."
+          }
+        ],
+        "insiderTip": "Confirm holiday operating dates for late December early, as this 8-suite auberge fills rapidly with domestic gastronomy travelers."
+      }
+    }
+  },
+  {
+    "hotelId": 252,
+    "hotelName": "Beniya Mukayu",
+    "city": "Kaga",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 4, 11, 12],
+    "shoulderMonths": [3, 5, 9, 10],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "Founded in 1928 on the forested hillside of Yamashiro Onsen in Kaga, this 16-room Relais & Châteaux ryokan run by the third-generation Nakamichi family equips every suite with a private open-air bath fed by 1,300-year-old alkaline spring water. Owner-hosted tea ceremonies, Kaga kaiseki at Kaiseki Horin on Kutani porcelain, and medicinal herbal therapies at Spa Entei shine brightest during winter Kano crab season, spring sakura, and autumn foliage.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, snow-dusted winter days (1 to 7C, high precipitation/snow) pair steaming forest-view private rotenburo with peak Kano snow crab kaiseki.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Snow blankets the red-pine forest outside each private bath while Kaiseki Horin serves peak Hashitate Port Kano snow crab, winter yellowtail, and Kaga vegetables on artisanal Kutani ware.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kano Snow Crab Kaiseki at Kaiseki Horin",
+            "scope": "on-property",
+            "detail": "Savor locally tagged Ishikawa snow crab prepared sashimi, charcoal-grilled, and in dashi hot pot on Kutani porcelain."
+          },
+          {
+            "title": "Welcome Tea Ceremony with Owner Kazunari Nakamichi",
+            "scope": "on-property",
+            "detail": "Experience private matcha hospitality and seasonal philosophy in the sunlit library overlooking snowy pines."
+          },
+          {
+            "title": "Yakushiyama Medicinal Herbal Ball Therapy at Spa Entei",
+            "scope": "on-property",
+            "detail": "Warm winter-chilled joints with steamed medicinal herb balls and Yamashiro spring-water treatments."
+          }
+        ],
+        "insiderTip": "Beniya Mukayu welcomes guests aged 7 and older; reserve the complimentary shuttle from Kagaonsen Station (2:20-6:00 PM) at least 3 days ahead."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cold, snowy Hokuriku winter weather (1 to 8C, high precipitation/snow) sustains peak Kano crab feasts and atmospheric forest onsen soaking.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "art-design"],
+        "seasonalHighlights": "Deep winter snow turns Yamashiro Onsen's historic Kosoyu bathhouse and Beniya Mukayu's moss gardens into a serene retreat, while Kano crab and sweet winter shrimp peak.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Kutani Porcelain & Yamanaka Lacquerware Tour",
+            "scope": "concierge-access",
+            "detail": "Arrange a tailor-made workshop (for 2+ night stays, booked 7 days ahead) with master Kaga porcelain painters and lacquer artisans."
+          },
+          {
+            "title": "Snow-Framed Private Open-Air Onsen Soak",
+            "scope": "on-property",
+            "detail": "Sink into silky calcium-sodium-sulfate spring water in your suite as snowflakes drift through the pines."
+          },
+          {
+            "title": "Yamashiro Onsen Historic Town & Kosoyu Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes to admire Meiji-era stained glass at Kosoyu bathhouse and Rosanjin's former residence Iroha Sohan."
+          }
+        ],
+        "insiderTip": "Book a 2-night minimum stay if you want to join Beniya Mukayu's exclusive tailor-made Kutani porcelain or Yamanaka-nuri artisan studio visits."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cool, brightening spring days (4 to 12C, moderate rain) offer the final weeks of Kano crab season through March 20 with quieter forest grounds.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Kano snow crab season concludes March 20 while early spring Kaga bamboo shoots, firefly squid, and budding camellias signal the arrival of Hokuriku spring.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Final-Season Kano Crab & Early Spring Kaiseki",
+            "scope": "on-property",
+            "detail": "Enjoy one last winter crab banquet alongside delicate early-spring Kaga mountain vegetables."
+          },
+          {
+            "title": "Morning Yoga & Forest Meditation",
+            "scope": "on-property",
+            "detail": "Start crisp March mornings with guided stretching in the library overlooking awakening woodland."
+          },
+          {
+            "title": "Suda Seika Kiln & Kutani Gallery Visit",
+            "scope": "nearby-cultural",
+            "detail": "Visit the celebrated local porcelain workshop in Yamashiro Onsen to collect hand-painted vessels."
+          }
+        ],
+        "insiderTip": "Mid-March offers a sweet spot for catching the final days of Kano crab without mid-winter snow delays on the Hokuriku Shinkansen."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild, pleasant spring days (9 to 18C, moderate rain) dress Kaga's temples, Kakusenkei Gorge, and Kanazawa's Kenrokuen in cherry blossoms.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "Cherry blossoms bloom across Yamashiro's Yakuoin Temple, Daishoji's canals, and nearby Kanazawa (20 minutes by Hokuriku Shinkansen from Kagaonsen) in early-to-mid April.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spring Kaga Kaiseki at Kaiseki Horin",
+            "scope": "on-property",
+            "detail": "Celebrate Japan's 24 micro-seasons with tender Kaga bamboo shoots, sea bream, and wild spring herbs."
+          },
+          {
+            "title": "Natadera Temple Moss & Cherry Blossom Walk",
+            "scope": "nearby-cultural",
+            "detail": "Take a 15-minute drive to wander ancient rock caves, moss gardens, and blooming sakura at this 717 AD temple."
+          },
+          {
+            "title": "Kanazawa Kenrokuen Sakura Day Trip",
+            "scope": "concierge-access",
+            "detail": "Hop on the Hokuriku Shinkansen from Kagaonsen Station (20 minutes) for peak cherry blossoms in Japan's famed landscape garden."
+          }
+        ],
+        "insiderTip": "Request a Japanese-Western Suite or Special Suite facing the red-pine forest for serene spring blossom and woodland views from your private bath."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, fresh days (14 to 23C, moderate rain) showcase glowing emerald moss and Kakusenkei Gorge's riverside kawadoko tea decks.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Fresh emerald foliage transforms Kakusenkei Gorge (15 minutes away in Yamanaka Onsen) where riverside kawadoko platforms serve matcha and sweets above rushing rapids.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kakusenkei Gorge Walk & Kawadoko Tea Deck",
+            "scope": "nearby-cultural",
+            "detail": "Stroll beneath the sculptural Ayatori Bridge and pause on crimson riverside decks for Kaga bocha tea."
+          },
+          {
+            "title": "Seasonal Herbal Renewal at Spa Entei",
+            "scope": "on-property",
+            "detail": "Rebalance with Chinese-medicine-inspired Ho, Sha, Ryu, Cho treatments using warm spring water."
+          },
+          {
+            "title": "Private Ikebana & Tea Afternoon",
+            "scope": "on-property",
+            "detail": "Immerse in seasonal Japanese flower arranging and unhurried reading in the architectural library."
+          }
+        ],
+        "insiderTip": "Avoid Golden Week (early May) for peak domestic pricing; mid-to-late May delivers lush green serenity and effortless spa bookings."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent downpours and high humidity (18 to 26C, high rain), though rain-slicked moss gardens look poetic indoors.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "The Yamashiro Shobuyu Festival (June 4-5) floats fragrant iris leaves in the town's hot springs for good health, while rain deepens the emerald moss of Beniya Mukayu's garden.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yamashiro Shobuyu Iris Bath Festival (June 4-5)",
+            "scope": "nearby-cultural",
+            "detail": "Experience the centuries-old tradition of soaking in fragrant sweet-flag iris hot-spring water."
+          },
+          {
+            "title": "Rainy-Day Spa Entei & Library Immersion",
+            "scope": "on-property",
+            "detail": "Listen to steady monsoon rain on pine needles between medicinal herbal treatments and private soaking."
+          }
+        ],
+        "insiderTip": "June is ideal for quiet, self-contained wellness retreats at softer rates, with Kanazawa's Hyakumangoku Festival (early June) 20 minutes away by train."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid summer weather (23 to 30C, high rain) makes daytime sightseeing muggy, shifting focus to shaded forest baths and chilled kaiseki.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Summer Kaga vegetables (Kaga futokyuri cucumber and Kintoki sweet potato), river sweetfish (ayu), and chilled abalone star at Kaiseki Horin.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Kaga Vegetable & Ayu Kaiseki",
+            "scope": "on-property",
+            "detail": "Savor crisp heirloom Kaga vegetables, grilled river sweetfish, and chilled Ishikawa sake."
+          },
+          {
+            "title": "Early-Morning Forest Onsen Soak",
+            "scope": "on-property",
+            "detail": "Enjoy the shaded open-air bath at 6:30 AM before midday humidity builds."
+          }
+        ],
+        "insiderTip": "Keep sliding screen doors closed after dusk in July to keep forest insects out of your illuminated suite."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering summer heat (24 to 32C, moderate rain) makes hot-spring soaking warm, though evening yukata strolls and chilled spa rituals soothe.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "Yamashiro Onsen hosts nostalgic summer night fairs around Kosoyu, while Kaiseki Horin serves refreshing chilled courses on translucent glass and Kutani plates.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Cooling Herbal Body Ritual at Spa Entei",
+            "scope": "on-property",
+            "detail": "Escape peak afternoon heat with a refreshing botanical facial and reflexology session."
+          },
+          {
+            "title": "Evening Yukata Stroll to Kosoyu Bathhouse",
+            "scope": "nearby-cultural",
+            "detail": "Walk down to Yamashiro's lantern-lit historic square after sunset for chilled local craft beer or soft serve."
+          }
+        ],
+        "insiderTip": "Avoid Obon week (mid-August) for quieter dining and Shinkansen travel; save outdoor temple walks for before 9 AM."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm days with occasional typhoon showers (20 to 27C, high rain) ease into crisp evenings and early autumn Kaga harvest menus.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "Kaga's famous ruby-red pears, chestnuts, newly harvested Ishikawa rice, and early autumn mushrooms debut at Kaiseki Horin alongside tranquil post-summer soaking.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Harvest Kaiseki at Kaiseki Horin",
+            "scope": "on-property",
+            "detail": "Taste freshly harvested Kaga rice, autumn chestnuts, and Sea of Japan nodoguro."
+          },
+          {
+            "title": "Yamanaka Lacquerware Artisan Workshop",
+            "scope": "concierge-access",
+            "detail": "Visit master woodturners in nearby Yamanaka Onsen to watch wafer-thin lacquered bowls take shape."
+          }
+        ],
+        "insiderTip": "Late September offers a peaceful window of mild soaking temperatures and autumn harvest gastronomy before foliage crowds arrive."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, comfortable days (13 to 21C, moderate rain) are ideal for Kaga craft studio visits, Natadera Temple walks, and matsutake kaiseki.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "art-design", "onsen-season"],
+        "seasonalHighlights": "Fragrant matsutake mushrooms, Ishikawa sweet shrimp, and autumn game highlight Kaiseki Horin while early crimson hues touch the mountain slopes around Natadera.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Matsutake & Nodoguro Kaiseki",
+            "scope": "on-property",
+            "detail": "Indulge in aromatic autumn mushrooms steamed in earthenware and charcoal-seared blackthroat seaperch."
+          },
+          {
+            "title": "Kaga Sake Brewery & Kutani Kiln Private Tour",
+            "scope": "concierge-access",
+            "detail": "Explore historic Kaga sake cellars and porcelain galleries in crisp 18C autumn sunshine."
+          },
+          {
+            "title": "Sunset Private Open-Air Bathing",
+            "scope": "on-property",
+            "detail": "Soak in silky Yamashiro spring water as crisp October twilight settles over the pine forest."
+          }
+        ],
+        "insiderTip": "October is prime for combining Beniya Mukayu with Kanazawa's museums—book Spa Entei treatments at least 2 weeks ahead."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Cool, crisp days (8 to 16C, moderate rain) unite blazing crimson foliage at Natadera Temple with the opening of Kano snow crab season on November 6.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Ishikawa's coveted Kano snow crab and brief-season kobako-gani (female snow crab) open November 6, overlapping with peak crimson autumn foliage at Natadera Temple and Kakusenkei Gorge.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Opening-Season Kano Crab & Kobako-Gani Kaiseki",
+            "scope": "on-property",
+            "detail": "Celebrate the arrival of fresh Hashitate Port snow crab served across an exquisite multi-course dinner."
+          },
+          {
+            "title": "Peak Crimson Foliage at Natadera Temple & Kakusenkei",
+            "scope": "nearby-cultural",
+            "detail": "Marvel at fiery red maples framing ancient rock caves and gorge bridges in mid-November."
+          },
+          {
+            "title": "Owner's Autumn Tea Ceremony in the Library",
+            "scope": "on-property",
+            "detail": "Enjoy warm matcha and seasonal wagashi overlooking Beniya Mukayu's autumn-tinted garden."
+          }
+        ],
+        "insiderTip": "Book November stays on or after November 7 at least 4-6 months ahead—the overlap of peak foliage and opening Kano crab is Kaga's most sought-after season."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Chilly, atmospheric early-winter days (3 to 10C, high precipitation/snow) pair steaming forest baths with peak Kano crab and final-weeks kobako-gani.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "First snows dust the red-pine forest while December offers the final weeks of rare kobako-gani female snow crab alongside winter yellowtail and year-end wellness rituals.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Kano Crab & Kobako-Gani Feast",
+            "scope": "on-property",
+            "detail": "Savor peak-season male and female Ishikawa snow crab before the female harvest closes at year's end."
+          },
+          {
+            "title": "Warming Yakushiyama Herbal Spa Ritual",
+            "scope": "on-property",
+            "detail": "Reset body and mind for the New Year with steamed medicinal herb balls and hot-spring therapies."
+          },
+          {
+            "title": "Snow-Dusted Private Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Step into steaming 1,300-year-old alkaline spring water beneath crisp December night skies."
+          }
+        ],
+        "insiderTip": "Reserve late-December and New Year's stays 6+ months in advance, and confirm your Hokuriku Shinkansen seats to Kagaonsen Station early."
+      }
+    }
+  },
+  {
+    "hotelId": 253,
+    "hotelName": "Beniya Kofuyuden",
+    "city": "Awara",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 4, 11, 12],
+    "shoulderMonths": [3, 5, 9, 10],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "Set in Fukui's historic Awara Onsen countryside, Kofuyuden Beniya is a serene 17-room modern ryokan where every suite features a partly open-air bath fed by 100% free-flowing 70C spring water from four privately owned garden sources. Winter's legendary Echizen snow crab season (Nov-Mar), spring blossoms, and nearby Zen heritage at Eiheiji Temple and Tojinbo Cliffs define its finest months.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, snow-dusted winter days (1 to 7C, high precipitation/snow) represent the zenith of Awara's steaming thermal baths and Echizen snow crab season.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Fukui's crown-jewel Echizen crab (yellow-tagged Sea of Japan snow crab, Nov 6-Mar 20) peaks in sweetness, paired with Wakasa beef and steaming 100% source-fed baths drawn from Beniya's four private wells.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Full-Course Echizen Snow Crab Kaiseki",
+            "scope": "on-property",
+            "detail": "Feast on yellow-tagged Fukui Echizen crab served sashimi, grilled, boiled, and in umami-rich hot pot."
+          },
+          {
+            "title": "Dual-Source Natural Onsen Soaking",
+            "scope": "on-property",
+            "detail": "Compare the mineral water in your suite's partly open-air bath with the distinct spring source feeding the large communal bath (open 3 PM-10 AM)."
+          },
+          {
+            "title": "Snow-Dusted Zen Visit to Eiheiji Temple",
+            "scope": "concierge-access",
+            "detail": "Drive 35 minutes southeast to walk the hushed, snow-framed cedar corridors of Japan's head Soto Zen monastery."
+          }
+        ],
+        "insiderTip": "Take the Hokuriku Shinkansen directly to Awaraonsen Station (10 minutes from the ryokan) rather than driving in snowy January weather; book Echizen crab plans months ahead."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cold, snowy Sea of Japan winter weather (1 to 8C, high precipitation/snow) delivers peak Echizen crab feasts and tranquil, snow-cocooned soaking.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "festivals"],
+        "seasonalHighlights": "Peak Echizen crab season continues alongside Fukui's lively Katsuyama Sagicho fire-and-drum festival (last weekend of February) and dramatic winter waves crashing against nearby Tojinbo Cliffs.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Echizen Crab & Fukui Sake Pairing Dinner",
+            "scope": "on-property",
+            "detail": "Pair sweet winter crab and Wakasa beef with renowned Fukui sakes such as Kokuryu and Born."
+          },
+          {
+            "title": "Dramatic Winter Wave Viewing at Tojinbo Cliffs",
+            "scope": "nearby-cultural",
+            "detail": "Take a 15-minute drive to the coast to witness towering basalt sea cliffs pounded by wintry Sea of Japan swells."
+          },
+          {
+            "title": "Katsuyama Sagicho Festival Excursion",
+            "scope": "concierge-access",
+            "detail": "Visit nearby Katsuyama on the last weekend of February for exuberant taiko drumming and towering bonfire rituals."
+          }
+        ],
+        "insiderTip": "Request a Standard Room with an extra room (Bed style) if you prefer Western beds over traditional tatami futons."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cool, brightening spring days (4 to 12C, moderate rain) offer the final weeks of Echizen crab through March 20 with thinner crowds.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Echizen crab season wraps up March 20 while early spring sweet shrimp (amaebi), bamboo shoots, and milder breezes invite coastal strolls around Mikuni port.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Final-Season Echizen Crab Kaiseki",
+            "scope": "on-property",
+            "detail": "Catch the closing weeks of Fukui's famed winter snow crab before the season ends on March 20."
+          },
+          {
+            "title": "Mikuni Minato Historic Port Town Walk",
+            "scope": "nearby-cultural",
+            "detail": "Explore preserved Edo-era kitamaebune merchant townhouses and local cafes 15 minutes west."
+          },
+          {
+            "title": "Late-Night Communal Onsen & Garden View",
+            "scope": "on-property",
+            "detail": "Take advantage of the communal bath's overnight hours (3 PM-10 AM) for a silent midnight soak."
+          }
+        ],
+        "insiderTip": "Visit before March 20 for Echizen crab; late March offers lower rates and easy access to Fukui's renowned Dinosaur Museum."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild, pleasant spring days (9 to 18C, moderate rain) dress nearby Maruoka Castle and Asuwa River in spectacular cherry blossoms.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "Maruoka Castle—one of Japan's 12 original wooden keeps, 20 minutes away—is encircled by 400 blooming cherry trees in early April, alongside Fukui's Asuwa River sakura tunnel.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Maruoka Castle Cherry Blossom Festival",
+            "scope": "nearby-cultural",
+            "detail": "Admire Japan's oldest surviving castle keep floating above a sea of pink sakura blossoms."
+          },
+          {
+            "title": "Spring Fukui Kaiseki & Wakasa Beef Dinner",
+            "scope": "on-property",
+            "detail": "Savor tender spring bamboo shoots, sweet shrimp, and marbled Wakasa wagyu."
+          },
+          {
+            "title": "Private Partly Open-Air Bathing at Dawn",
+            "scope": "on-property",
+            "detail": "Listen to spring birdsong from your suite's steaming natural spring bath."
+          }
+        ],
+        "insiderTip": "Book early April stays 3-4 months ahead for peak Maruoka Castle sakura bloom; combine with a morning visit to Eiheiji Temple."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, sunny days (14 to 23C, moderate rain) highlight the historic Mikuni Festival's giant warrior-doll floats and coastal cliff walks.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "The Mikuni Festival (May 19-21), one of Hokuriku's three great festivals, parades six 6-meter floats topped with giant warrior dolls through nearby Mikuni port.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Mikuni Festival Giant Warrior Float Parade (May 19-21)",
+            "scope": "nearby-cultural",
+            "detail": "Watch illuminated floats on the evening of May 19 and the grand daytime procession from Mikuni Shrine on May 20."
+          },
+          {
+            "title": "Tojinbo Cliffs & Oshima Island Coastal Walk",
+            "scope": "nearby-cultural",
+            "detail": "Cross the crimson bridge to forested Oshima Island in mild May sunshine."
+          },
+          {
+            "title": "Kanazu Forest of Creation Glass & Art Visit",
+            "scope": "nearby-cultural",
+            "detail": "Explore woodland contemporary art galleries and glassblowing studios 15 minutes from Awara."
+          }
+        ],
+        "insiderTip": "Time a mid-May stay around May 19-20 for the Mikuni Festival, when Awara Onsen's countryside feels vibrant yet uncrowded."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent downpours and muggy air (18 to 26C, high rain), shifting focus to indoor soaking and Echizen crafts.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Rainy-season hydrangeas bloom around Awara's countryside while indoor craft excursions to Echizen washi paper villages and knife-making studios keep guests dry.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Private Source-Fed Onsen Retreat",
+            "scope": "on-property",
+            "detail": "Unwind in your suite's covered partly open-air bath listening to rain fall on Beniya's garden."
+          },
+          {
+            "title": "Echizen Washi Paper & Takefu Knife Village Excursion",
+            "scope": "concierge-access",
+            "detail": "Spend a rainy afternoon visiting Fukui's legendary master papermakers and bladesmiths indoors."
+          }
+        ],
+        "insiderTip": "June offers tranquil weekday availability and lower rates—ideal for a quiet, self-contained hot-spring reset."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid summer weather (23 to 30C, high rain) makes thermal soaking warm, though summer coastal seafood and Fukui's Dinosaur Museum shine.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Summer Wakasa abalone, river sweetfish (ayu), and chilled Fukui Echizen oroshi soba noodles refresh diners during warm coastal days.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Seafood & Wakasa Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Enjoy chilled Sea of Japan sashimi, grilled sweetfish, and marbled Wakasa beef in cool comfort."
+          },
+          {
+            "title": "Fukui Prefectural Dinosaur Museum Indoor Excursion",
+            "scope": "concierge-access",
+            "detail": "Drive 50 minutes east to explore one of the world's premier paleontology museums in crisp air conditioning."
+          }
+        ],
+        "insiderTip": "Save your private bath sessions for early morning or late evening in July when Awara's countryside breezes cool down."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering summer heat (24 to 32C, moderate rain) makes midday touring tough, balanced by Mikuni's huge coastal fireworks festival.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "The Mikuni Fireworks Festival (August 11) launches over 15,000 fireworks—including famous underwater shells—over nearby Mikuni Sunset Beach, alongside Awara's summer yukata evenings.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Mikuni Fireworks Festival Evening Excursion (Aug 11)",
+            "scope": "concierge-access",
+            "detail": "Witness one of Hokuriku's grandest coastal fireworks displays blooming directly over the Sea of Japan."
+          },
+          {
+            "title": "Late-Night Thermal Soak & Chilled Fukui Sake",
+            "scope": "on-property",
+            "detail": "Cool down after dusk with a quiet soak in your suite's partly open-air bath."
+          }
+        ],
+        "insiderTip": "Book well ahead if targeting August 11 (Mikuni Fireworks) or Obon week, and arrange private transport to avoid coastal traffic."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm days with occasional typhoon showers (20 to 27C, high rain) ease into crisp evenings and newly harvested Fukui rice and soba.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "Fukui's prized Ichihomare new-harvest rice, sweet autumn pears, and coastal fish debut alongside tranquil post-summer soaking in Beniya's four-source baths.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Fukui Harvest Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste freshly harvested Ichihomare rice, autumn mushrooms, and Sea of Japan seafood."
+          },
+          {
+            "title": "Morning Zen Walk at Eiheiji Temple",
+            "scope": "concierge-access",
+            "detail": "Explore moss-covered cedar courtyards in peaceful September stillness before autumn crowds arrive."
+          }
+        ],
+        "insiderTip": "Late September offers a tranquil sweet spot of mild soaking weather and effortless reservations before winter crab rates begin."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, comfortable days (13 to 21C, moderate rain) are ideal for Tojinbo sunset cruises, Eiheiji walks, and autumn gastronomy.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "Crisp autumn sunsets glow over Tojinbo's basalt cliffs while matsutake mushrooms, Wakasa beef, and newly pressed autumn sakes highlight evening kaiseki.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Tojinbo Cliffs Sunset Boat & Coastal Walk",
+            "scope": "nearby-cultural",
+            "detail": "Watch golden October sunsets illuminate the dramatic volcanic sea cliffs."
+          },
+          {
+            "title": "Autumn Matsutake & Wakasa Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Dine on aromatic autumn mushrooms, seasonal fish, and tender Fukui wagyu."
+          },
+          {
+            "title": "Awara Onsen Yukemuri Yokocho Evening Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Wander the lantern-lit local food alley nearby for grilled skewers and Fukui sake."
+          }
+        ],
+        "insiderTip": "October is ideal for combining Awara Onsen with Fukui's Zen temples and coastal scenery in comfortable 18C weather."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Cool, crisp days (8 to 16C, moderate rain) unite peak crimson foliage at Eiheiji Temple with the opening of Echizen snow crab season on November 6.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Fukui's legendary Echizen snow crab and brief-season seiko-gani (female snow crab with rich roe, Nov-Dec only) open November 6, overlapping with fiery red maples at Eiheiji Temple.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Opening-Season Echizen Crab & Seiko-Gani Feast",
+            "scope": "on-property",
+            "detail": "Celebrate the arrival of yellow-tagged Echizen crab and prized female seiko-gani roe."
+          },
+          {
+            "title": "Peak Autumn Foliage at Eiheiji Temple",
+            "scope": "concierge-access",
+            "detail": "Walk beneath blazing crimson maples framing ancient wooden Zen halls in early-to-mid November."
+          },
+          {
+            "title": "Crisp Evening Soak in Your Private Onsen",
+            "scope": "on-property",
+            "detail": "Sink into steaming 70C-source mineral water as brisk autumn air settles over Awara."
+          }
+        ],
+        "insiderTip": "Book November stays on or after November 7 at least 4-6 months ahead—the overlap of Eiheiji foliage and opening Echizen crab is Fukui's prime season."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Chilly, atmospheric early-winter days (3 to 10C, high precipitation/snow) pair steaming four-source baths with peak Echizen crab and final-weeks seiko-gani.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "First snowfalls dust Awara's countryside while December delivers the final weeks of coveted seiko-gani female snow crab alongside peak Echizen crab banquets.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Echizen Crab & Seiko-Gani Kaiseki",
+            "scope": "on-property",
+            "detail": "Indulge in both male and female Fukui snow crab before the seiko-gani harvest closes at year's end."
+          },
+          {
+            "title": "Dual-Source Thermal Bathing in Early Snow",
+            "scope": "on-property",
+            "detail": "Alternate between your suite's private partly open-air bath and the serene communal bath."
+          }
+        ],
+        "insiderTip": "Reserve late-December and New Year's stays 6+ months in advance, and book Hokuriku Shinkansen tickets to Awaraonsen Station early."
+      }
+    }
+  }
+]

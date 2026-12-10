@@ -1,0 +1,266 @@
+[
+  {
+    "id": 2,
+    "name": "Palace Hotel Tokyo",
+    "nameZh": "東京皇宮酒店 (Palace Hotel Tokyo)",
+    "highlight": "Three MICHELIN Keys on the former Imperial Hotel site"
+  },
+  {
+    "id": 3,
+    "name": "Park Hyatt Tokyo",
+    "nameZh": "東京柏悅酒店 (Park Hyatt Tokyo)",
+    "highlight": "Iconic Shinjuku skyscraper hotel made famous by Lost in Translation"
+  },
+  {
+    "id": 4,
+    "name": "Bvlgari Hotel Tokyo",
+    "nameZh": "東京寶格麗酒店 (Bvlgari Hotel Tokyo)",
+    "highlight": "Three MICHELIN Keys for Italian luxury meets Japanese precision with rooftop spa"
+  },
+  {
+    "id": 5,
+    "name": "Four Seasons Hotel Tokyo at Otemachi",
+    "nameZh": "東京大手町四季酒店 (Four Seasons Hotel Tokyo at Otemachi)",
+    "highlight": "Three MICHELIN Keys overlooking the Imperial Palace gardens with serene suites"
+  },
+  {
+    "id": 6,
+    "name": "The Capitol Hotel Tokyu",
+    "nameZh": "東急凱彼德大飯店 (The Capitol Hotel Tokyu)",
+    "highlight": "Two MICHELIN Keys in Hibiya with Kengo Kuma's wooden lattice facade"
+  },
+  {
+    "id": 7,
+    "name": "Hoshinoya Tokyo",
+    "nameZh": "虹夕諾雅 東京 (Hoshinoya Tokyo)",
+    "highlight": "Urban onsen ryokan rising 34 stories above Otemachi with natural hot spring baths on the top floor and tatami-floored suites."
+  },
+  {
+    "id": 8,
+    "name": "The Ritz-Carlton Tokyo",
+    "nameZh": "東京麗思卡爾頓酒店 (The Ritz-Carlton Tokyo)",
+    "highlight": "Top nine floors of Roppongi Hills Mori Tower with panoramic Tokyo skyline views and impeccable service."
+  },
+  {
+    "id": 9,
+    "name": "Andaz Tokyo Toranomon Hills",
+    "nameZh": "東京虎之門之丘安達仕酒店 (Andaz Tokyo Toranomon Hills)",
+    "highlight": "Boutique-hotel concept on the 51st-52nd floors of Toranomon Hills with unobstructed views of Mt. Fuji and Tokyo Tower."
+  },
+  {
+    "id": 10,
+    "name": "The Peninsula Tokyo",
+    "nameZh": "東京半島酒店 (The Peninsula Tokyo)",
+    "highlight": "Timeless luxury opposite the Imperial Palace with Peter Marino-designed interiors"
+  },
+  {
+    "id": 11,
+    "name": "JANU Tokyo",
+    "nameZh": "JANU Tokyo",
+    "highlight": "Two MICHELIN Keys in Azabudai Hills"
+  },
+  {
+    "id": 12,
+    "name": "The Tokyo EDITION",
+    "nameZh": "東京艾迪遜酒店 (The Tokyo EDITION)",
+    "highlight": "Minimalist design hotel by Ian Schrager and Jean-Michel Gathy with a serene spa"
+  },
+  {
+    "id": 13,
+    "name": "Mandarin Oriental, Tokyo",
+    "nameZh": "東京文華東方酒店 (Mandarin Oriental, Tokyo)",
+    "highlight": "Top two floors of Nihonbashi Mitsui Tower with Sky Lounge views"
+  },
+  {
+    "id": 14,
+    "name": "The Okura Tokyo",
+    "nameZh": "東京大倉飯店 (The Okura Tokyo)",
+    "highlight": "Rebuilt in 2019 after a 140-year legacy"
+  },
+  {
+    "id": 15,
+    "name": "Shangri-La Tokyo",
+    "nameZh": "東京香格里拉酒店 (Shangri-La Tokyo)",
+    "highlight": "Perched above the Imperial Palace with panoramic city views"
+  },
+  {
+    "id": 16,
+    "name": "Fairmont Tokyo",
+    "nameZh": "東京費爾蒙酒店 (Fairmont Tokyo)",
+    "highlight": "Contemporary high-rise with sweeping Tokyo Bay and skyline views"
+  },
+  {
+    "id": 17,
+    "name": "Bellustar Tokyo, a Pan Pacific Hotel",
+    "nameZh": "東京泛太平洋驪星酒店 (Bellustar Tokyo, a Pan Pacific Hotel)",
+    "highlight": "Modern luxury in Kabukicho"
+  },
+  {
+    "id": 18,
+    "name": "Grand Hyatt Tokyo",
+    "nameZh": "東京君悅酒店 (Grand Hyatt Tokyo)",
+    "highlight": "Roppongi Hills flagship with six dining venues"
+  },
+  {
+    "id": 19,
+    "name": "1 Hotel Tokyo",
+    "nameZh": "東京壹酒店 (1 Hotel Tokyo)",
+    "highlight": "Sustainability-focused luxury in Shibuya with living walls"
+  },
+  {
+    "id": 20,
+    "name": "The Prince Gallery Tokyo Kioicho",
+    "nameZh": "東京紀尾井町王子畫廊豪華精選酒店 (The Prince Gallery Tokyo Kioicho)",
+    "highlight": "Luxury Collection property on the 32nd-36th floors with sky lobby Imperial Palace views"
+  },
+  {
+    "id": 21,
+    "name": "JW Marriott Hotel Tokyo",
+    "nameZh": "東京JW萬豪酒店 (JW Marriott Hotel Tokyo)",
+    "highlight": "Distinguished Marriott flagship in Akasaka with spacious rooms"
+  },
+  {
+    "id": 22,
+    "name": "Conrad Tokyo",
+    "nameZh": "東京康萊德酒店 (Conrad Tokyo)",
+    "highlight": "Shiodome waterfront hotel with panoramic Tokyo Bay views"
+  },
+  {
+    "id": 23,
+    "name": "Hotel New Otani Tokyo Executive House Zen",
+    "nameZh": "東京新大谷飯店 禪 (Hotel New Otani Tokyo Executive House Zen)",
+    "highlight": "Exclusive wing within the legendary New Otani complex with 4"
+  },
+  {
+    "id": 24,
+    "name": "The Strings by InterContinental Tokyo",
+    "nameZh": "東京斯特林洲際酒店 (The Strings by InterContinental Tokyo)",
+    "highlight": "Contemporary hotel at Shinagawa Station with sleek rooms"
+  },
+  {
+    "id": 25,
+    "name": "Kimpton Shinjuku Tokyo",
+    "nameZh": "東京新宿金普頓酒店 (Kimpton Shinjuku Tokyo)",
+    "highlight": "Boutique IHG property in Shinjuku with pet-friendly rooms"
+  },
+  {
+    "id": 48,
+    "name": "Conrad Osaka",
+    "nameZh": "大阪康萊德酒店 (Conrad Osaka)",
+    "highlight": "Floors 38-45 of Grand Front Tower with panoramic city views"
+  },
+  {
+    "id": 49,
+    "name": "The Ritz-Carlton, Osaka",
+    "nameZh": "大阪麗思卡爾頓酒店 (The Ritz-Carlton, Osaka)",
+    "highlight": "Umeda landmark with refined rooms"
+  },
+  {
+    "id": 50,
+    "name": "W Osaka",
+    "nameZh": "大阪W酒店 (W Osaka)",
+    "highlight": "Trendsetting Namba property with bold design"
+  },
+  {
+    "id": 51,
+    "name": "Waldorf Astoria Osaka",
+    "nameZh": "大阪華爾道夫酒店 (Waldorf Astoria Osaka)",
+    "highlight": "Opulent Umekita district hotel with grand proportions"
+  },
+  {
+    "id": 52,
+    "name": "St. Regis Osaka",
+    "nameZh": "大阪瑞吉酒店 (The St. Regis Osaka)",
+    "highlight": "Butler-serviced luxury in Chuo-ku with the iconic St. Regis ritual"
+  },
+  {
+    "id": 53,
+    "name": "Four Seasons Hotel Osaka",
+    "nameZh": "大阪四季酒店 (Four Seasons Hotel Osaka)",
+    "highlight": "Modern luxury tower in Dojima with expansive river-view suites"
+  },
+  {
+    "id": 54,
+    "name": "InterContinental Osaka",
+    "nameZh": "大阪洲際飯店 (InterContinental Osaka)",
+    "highlight": "Umeda landmark with panoramic upper-floor views"
+  },
+  {
+    "id": 55,
+    "name": "Patina Osaka",
+    "nameZh": "大阪柏典酒店 (Patina Osaka)",
+    "highlight": "Boutique Osaka hotel with contemporary design"
+  },
+  {
+    "id": 57,
+    "name": "Hyatt Regency Osaka",
+    "nameZh": "大阪凱悅酒店（現為大阪灣格蘭王子大飯店） (Hyatt Regency Osaka (now Grand Prince Hotel Osaka Bay))",
+    "highlight": "Waterfront hotel near Osaka Port with bay-view rooms and access to the cosmopolitan Tempozan area."
+  },
+  {
+    "id": 59,
+    "name": "Higashiyama Niseko Village",
+    "nameZh": "東山二世古麗思卡爾頓隱世酒店 (Higashiyama Niseko Village, a Ritz-Carlton Reserve)",
+    "highlight": "One MICHELIN Key ski-in/ski-out luxury lodge at the base of Mt. Yotei with private hot spring villas and butler service."
+  },
+  {
+    "id": 60,
+    "name": "Park Hyatt Niseko Hanazono",
+    "nameZh": "二世古花園柏悅酒店 (Park Hyatt Niseko Hanazono)",
+    "highlight": "One MICHELIN Key sloped alpine architecture with direct ski access"
+  },
+  {
+    "id": 61,
+    "name": "InterContinental Sapporo",
+    "nameZh": "札幌洲際酒店 (InterContinental Sapporo)",
+    "highlight": "Central Sapporo hotel with panoramic city views"
+  },
+  {
+    "id": 62,
+    "name": "Hoshino Resorts RISONARE Tomamu",
+    "nameZh": "星野集團 RISONARE Tomamu (Hoshino Resorts RISONARE Tomamu)",
+    "highlight": "One MICHELIN Key alpine lodge with ski-in/ski-out access"
+  },
+  {
+    "id": 63,
+    "name": "Zaborin",
+    "nameZh": "坐忘林 (Zaborin)",
+    "highlight": "Two MICHELIN Keys in Noboribetsu's Jigokudani valley with riverside open-air baths"
+  },
+  {
+    "id": 64,
+    "name": "Nishimuraya Honkan",
+    "nameZh": "西村屋本館 (Nishimuraya Honkan)",
+    "highlight": "Two MICHELIN Keys in Kinosaki Onsen"
+  },
+  {
+    "id": 65,
+    "name": "Gora Kadan",
+    "nameZh": "強羅花壇 (Gora Kadan)",
+    "highlight": "Three MICHELIN Keys former imperial retreat with 33 rooms and private open-air onsen baths fed by natural hot springs."
+  },
+  {
+    "id": 66,
+    "name": "ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu",
+    "nameZh": "ESPACIO 箱根迎賓館麟鳳龜龍 (ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu)",
+    "highlight": "Elegant Hakone ryokan with mountain-view onsen baths"
+  },
+  {
+    "id": 67,
+    "name": "Hakone Gora Karaku",
+    "nameZh": "箱根強羅佳久 (Hakone Gora Karaku)",
+    "highlight": "One MICHELIN Key ryokan in Hakone's Gora district with intimate rooms"
+  },
+  {
+    "id": 68,
+    "name": "Fufu Hakone",
+    "nameZh": "馥府 箱根 (Fufu Hakone)",
+    "highlight": "One MICHELIN Key ryokan with modern onsen luxury"
+  },
+  {
+    "id": 69,
+    "name": "The Hiramatsu Hotels & Resorts Sengokuhara",
+    "nameZh": "平松酒店及度假村 仙石原 (The Hiramatsu Hotels & Resorts Sengokuhara)",
+    "highlight": "One MICHELIN Key resort in Hakone's Sengokuhara highlands with pampas grass gardens"
+  }
+]

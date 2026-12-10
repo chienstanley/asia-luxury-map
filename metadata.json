@@ -1,0 +1,6 @@
+{
+  "name": "Asia Luxury Hotels & Resorts — Interactive Map",
+  "description": "Explore 376 Michelin Key hotels, ryokans, Amex FHR & Chase Edit resorts across 12 Asian countries with 12-month seasonal guides and your travel passport.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

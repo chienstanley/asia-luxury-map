@@ -1,0 +1,1193 @@
+[
+  {
+    "hotelId": 62,
+    "hotelName": "Hoshino Resorts RISONARE Tomamu",
+    "city": "Shimukappu",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 7, 8],
+    "shoulderMonths": [3, 5, 6, 9, 10, 12],
+    "avoidMonths": [4, 11],
+    "annualOverview": "Rising from a secluded coniferous hilltop in central Hokkaido, this all-suite resort equips every 100-square-meter-plus suite with a panoramic jet bath and private sauna, anchored by northern Italian fine dining at OTTO SETTE TOMAMU. Winter dazzles with ski-in powder, the Terrace of Frosted Trees, and the nocturnal Ice Village, while summer draws early risers to the iconic Unkai Sea of Clouds Terrace.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Bitterly cold, powdery days (-15 to -4C, high snowfall) unlock Tomamu's magical Ice Village, Ice Hotel, and peak inland Hokkaido powder.",
+        "weather": {
+          "tempMinC": -15,
+          "tempMaxC": -4,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "culinary-peak", "festivals"],
+        "seasonalHighlights": "Tomamu's winter peaks from January 20 onward when the Ice Hotel (Jan 20-Feb 20), Ice Chapel (Jan 20-Feb 14), and early 7:45 AM SHIBARE TIME frost-viewing gondola (Jan 20-Feb 10) all overlap alongside the nightly Ice Village and Frosted Tree Morning High Tea.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Ice Village, Ice Bar & Ice Chapel Evening Visit",
+            "scope": "on-property",
+            "detail": "Wander through illuminated domes sculpted from solid ice (5-10 PM) for cocktails in ice glasses and a 15-minute evening concert at the Ice Chapel."
+          },
+          {
+            "title": "SHIBARE TIME Frosted Tree Gondola at First Light",
+            "scope": "on-property",
+            "detail": "Ride the 7:45 AM gondola (from Jan 20) to 1,088 meters to witness glittering rime-frosted trees and diamond dust over the Hidaka Mountains."
+          },
+          {
+            "title": "Winter Course Dinner at OTTO SETTE TOMAMU",
+            "scope": "on-property",
+            "detail": "Savor Chef Shohei Suzuki's northern Italian Hokkaido menu—featuring roasted Hanasaki crab linguine—on the 31st floor."
+          }
+        ],
+        "insiderTip": "Target January 20 to February 10 for the only window when the Ice Hotel, Ice Chapel, Ice Village, and 7:45 AM frost gondola all run simultaneously; book OTTO SETTE TOMAMU well in advance."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Crisp sub-zero temperatures (-15 to -3C, high snowfall) deliver deep dry powder, full Ice Village access, and sparkling winter views.",
+        "weather": {
+          "tempMinC": -15,
+          "tempMaxC": -3,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "festivals", "culinary-peak"],
+        "seasonalHighlights": "The Ice Village, Ice Hotel (through Feb 20), and Ice Chapel (through Feb 14) remain in full swing while dry inland powder refreshes the 29 ski trails and CAT-ski backcountry tours on Mount Karifuri.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Mount Karifuri CAT Ski Backcountry Tour",
+            "scope": "concierge-access",
+            "detail": "Board a heated snowcat for guided, untracked deep-powder descents and a gourmet yurt lunch in untouched Hokkaido wilderness."
+          },
+          {
+            "title": "Ice Afternoon Tea Inside the Ice Village",
+            "scope": "on-property",
+            "detail": "Reserve a 40-minute seating (through Feb 20) for warm artisanal teas and frozen desserts inside a sub-zero ice dome."
+          },
+          {
+            "title": "In-Suite Panoramic Jet Bath & Private Sauna",
+            "scope": "on-property",
+            "detail": "Thaw out after -15C evenings in your suite's private sauna and floor-to-ceiling forest-view whirlpool bath."
+          }
+        ],
+        "insiderTip": "Reserve the Resort Liner shuttle bus from New Chitose Airport at least 9 days ahead, as winter services with no advance bookings are canceled."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Milder, sunnier ski days (-10 to 2C, moderate snowfall) offer uncrowded slopes, though the Ice Village closes March 10.",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": 2,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "The Ice Village wraps up its final ten nights through March 10, while sunny spring skiing, the Terrace of Frosted Trees, and tropical swimming at Mina-Mina Beach continue through month's end.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Bluebird Spring Skiing & Terrace of Frosted Trees",
+            "scope": "on-property",
+            "detail": "Carve wide groomed runs under bright March sunshine with sweeping visibility across the Hidaka range."
+          },
+          {
+            "title": "Mina-Mina Beach & Kirin-no-Yu Open-Air Bath",
+            "scope": "on-property",
+            "detail": "Swim in Japan's largest indoor 30C wave pool before stepping out into the snow-rimmed open-air bath."
+          },
+          {
+            "title": "Hokkaido Crab & Salmon Dinner at Buffet Dining hal",
+            "scope": "on-property",
+            "detail": "Enjoy freshly prepared Hokkaido seafood and artisanal dairy desserts in a relaxed resort dining hall."
+          }
+        ],
+        "insiderTip": "Visit before March 10 if the Ice Village is a must-see; late March is quieter and cheaper, with RISONARE Tomamu closing at noon on April 1 for spring maintenance."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "RISONARE Tomamu closes for spring maintenance from April 1 to April 22, reopening April 23 into muddy snowmelt before Unkai Terrace opens.",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["seasonal-closure", "wellness-retreat"],
+        "seasonalHighlights": "The property shuts down for annual winter-to-summer transition maintenance for most of April (reopening April 23, 2027), while the Unkai Gondola remains closed until mid-May.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Late-April In-Suite Sauna & Forest Retreat",
+            "scope": "on-property",
+            "detail": "For stays after April 23, enjoy near-empty resort grounds, Mina-Mina Beach, and private suite saunas."
+          },
+          {
+            "title": "Spring Season Opening at OTTO SETTE TOMAMU",
+            "scope": "on-property",
+            "detail": "Be among the first to taste Chef Suzuki's spring Hokkaido Italian menu when the restaurant reopens in late April."
+          }
+        ],
+        "insiderTip": "Avoid April entirely—RISONARE Tomamu is closed April 1-22, ski lifts are shut, and the signature Unkai Terrace does not open until May 13."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, fresh spring days (3 to 16C, moderate rain) bring the much-anticipated opening of Unkai Terrace on May 13 and lush farm pastures.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "The iconic Unkai Terrace opens for the season on May 13, 2027 (5:00-7:00 AM gondola), while Farm Area cattle return to green meadows and fresh Tomamu milk gelato debuts.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Gondola to Unkai Terrace & Cloud Walk",
+            "scope": "on-property",
+            "detail": "Ascend at 5 AM (from May 13) to stand above swirling valleys of sea-of-clouds formations with hot coffee at Kumo Cafe."
+          },
+          {
+            "title": "Farm Area Pasture Stroll & Dairy Tasting",
+            "scope": "on-property",
+            "detail": "Lounge on giant hay beds amid grazing cows and sample fresh Tomamu milk, soft-serve, and artisanal cheeses."
+          },
+          {
+            "title": "Forest Restaurant Nininupuri Dinner",
+            "scope": "on-property",
+            "detail": "Dine amid floor-to-ceiling glass surrounded by newly greened Hokkaido birch and pine woods."
+          }
+        ],
+        "insiderTip": "Schedule your May stay after May 13 so you don't miss Unkai Terrace, and pack a warm down jacket—summit dawn temperatures hover near 3-5C."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Mild, mostly dry mountain days (9 to 20C, low rain) avoid mainland Japan's rainy season with prime morning Unkai cloud viewing and fresh asparagus.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "low"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "wellness-retreat"],
+        "seasonalHighlights": "Unkai Gondola shifts to early 4:30 AM summer hours alongside Unkai Yoga and the mid-June opening of Mount Tomamu's summit hiking trail, while Hokkaido escapes Honshu's monsoon.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Unkai Yoga Above the Sea of Clouds",
+            "scope": "on-property",
+            "detail": "Join guided dawn stretching sessions on the mountain deck as morning mist lifts off the Hidaka peaks."
+          },
+          {
+            "title": "Mount Tomamu Summit Morning Hike",
+            "scope": "on-property",
+            "detail": "Follow the 40-minute alpine ridge trail from the upper gondola station (opening mid-June) for 360-degree Hokkaido views."
+          },
+          {
+            "title": "Sorachi River Spring Rafting Excursion",
+            "scope": "concierge-access",
+            "detail": "Navigate crystal-clear mountain rapids 30 minutes away with resort-arranged guides."
+          }
+        ],
+        "insiderTip": "Stay at least two nights in June—Unkai sea-of-clouds occurrence averages around 40% per morning, so multiple dawns dramatically raise your odds."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Warm, breezy mountain days (14 to 24C, moderate rain) combine peak summer Unkai cloud seas with Furano lavender day trips and cool alpine nights.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Peak summer Unkai formations roll across the valley at dawn, Furano's famous purple lavender fields bloom 60 minutes north, and the resort's Farm Area hosts summer melon and champagne outdoor terraces.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Furano & Biei Lavender Fields Day Trip",
+            "scope": "concierge-access",
+            "detail": "Drive 60 minutes north to Farm Tomita and Biei's patchwork hills during peak mid-July lavender bloom."
+          },
+          {
+            "title": "Melon & Champagne Terrace in the Farm Area",
+            "scope": "on-property",
+            "detail": "Pair chilled vintage champagnes with sweet, peak-season Hokkaido red-fleshed melons outdoors at twilight."
+          },
+          {
+            "title": "Hot Air Balloon Tethered Flight at Dawn",
+            "scope": "on-property",
+            "detail": "Float gently above Tomamu's emerald forests and pastures in calm early-morning air."
+          }
+        ],
+        "insiderTip": "Book your Unkai Gondola time slot at 5 PM the previous evening via the resort's system, and check the live summit webcam at 4 AM before heading out."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant mountain warmth (15 to 25C, moderate rain) offers a refreshing escape from mainland heat with peak summer farming, rafting, and starry nights.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Unkai Terrace operates daily from 4:30 AM alongside summer family adventures, nocturnal wildlife safaris, sweet Hokkaido corn and melons, and evening fireworks over the resort meadows.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Tasting Dinner at OTTO SETTE TOMAMU",
+            "scope": "on-property",
+            "detail": "Taste peak summer Hokkaido sweet corn, sea urchin, and Tokachi beef paired with natural wines on the 31st floor."
+          },
+          {
+            "title": "Guided Nighttime Wildlife Safari",
+            "scope": "on-property",
+            "detail": "Ride a quiet resort cart through forested trails after dark to spot wild Ezo deer and red foxes."
+          },
+          {
+            "title": "Cloud Pool & Cloud Bed Morning Lounging",
+            "scope": "on-property",
+            "detail": "Relax in the giant suspended hammock net at 1,088 meters watching clouds drift below your feet."
+          }
+        ],
+        "insiderTip": "August—especially Obon week—is Tomamu's busiest summer month; book OTTO SETTE TOMAMU and its complimentary 30th-floor childcare service immediately upon reserving."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, comfortable days (10 to 20C, moderate rain) bring high Unkai cloud-sea probability, autumn harvest menus, and thinning summer crowds.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "wildlife-nature", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Cooler September nights create strong temperature inversions ideal for morning sea-of-clouds formations, while the Farm Area celebrates Hokkaido's potato, pumpkin, and salmon harvest.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Unkai Terrace & Unkai Guide Walk",
+            "scope": "on-property",
+            "detail": "Ascend at 5 AM with live meteorological commentary as crisp autumn inversions generate dramatic cloud seas."
+          },
+          {
+            "title": "Autumn Hokkaido Italian Course at OTTO SETTE",
+            "scope": "on-property",
+            "detail": "Enjoy newly harvested Tokachi root vegetables, wild mushrooms, and autumn seafood high above the forest."
+          },
+          {
+            "title": "Hotalu Street Evening Dining & Wine Stroll",
+            "scope": "on-property",
+            "detail": "Walk the illuminated mid-mountain timber boardwalk for artisanal ramen, soup curry, and Hokkaido wines."
+          }
+        ],
+        "insiderTip": "September delivers some of the year's highest Unkai cloud odds with far shorter gondola lines than July or August."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Brisk, clear days (2 to 14C, moderate rain) bathe Tomamu's birch forests in gold and crimson through Unkai Terrace's final day on October 17.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "Peak koyo foliage sweeps across the Hidaka Mountains and Tomamu's hillsides in early-to-mid October, with Unkai Terrace closing for the season after October 17, 2027.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Final-Weeks Foliage & Sea of Clouds Gondola",
+            "scope": "on-property",
+            "detail": "Catch the rare sight of autumn-red mountain ridges poking through swirling morning clouds before October 17."
+          },
+          {
+            "title": "Golden Birch Forest Walk & Farm Cafe",
+            "scope": "on-property",
+            "detail": "Stroll carpeted forest paths beneath glowing yellow birches before warming up with hot Tomamu milk cocoa."
+          },
+          {
+            "title": "Autumn Foliage View from Your Suite Jet Bath",
+            "scope": "on-property",
+            "detail": "Soak in hot water overlooking a sea of autumn treetops from your high-floor RISONARE suite."
+          }
+        ],
+        "insiderTip": "Visit before October 17 to ride the Unkai Gondola; the resort stays open through October 31 before closing for November maintenance."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "closed",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "RISONARE Tomamu and the entire Hoshino Resorts Tomamu complex close for annual pre-winter maintenance from November 2 through November 30.",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 5,
+          "rainLevel": "moderate"
+        },
+        "tags": ["seasonal-closure"],
+        "seasonalHighlights": "The resort, gondola, Mina-Mina Beach, and all restaurants undergo full seasonal maintenance closure from November 2 to November 30, 2027 to prepare for winter ski operations.",
+        "oneTimeEvents": [],
+        "topActivities": [],
+        "insiderTip": "Do not plan a November visit—the property is closed from November 2 to 30, reopening December 1 for ski season."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Snowy, sub-zero days (-12 to -2C, high snowfall) launch the ski season on December 1, with the Ice Village opening December 20.",
+        "weather": {
+          "tempMinC": -12,
+          "tempMaxC": -2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Ski lifts and the Terrace of Frosted Trees (which boasts its highest 72% frost rate in December) open December 1, followed by the Ice Village on December 20 and Ice Sweets/Boutique on December 30.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Terrace of Frosted Trees Winter Opening",
+            "scope": "on-property",
+            "detail": "Ride the gondola to 1,088 meters during December's peak rime-frost month for pristine white alpine panoramas."
+          },
+          {
+            "title": "Early-Season Skiing & Hotalu Street Apres-Ski",
+            "scope": "on-property",
+            "detail": "Ski directly into the cozy wooden shops and cafes of Japan's first ski-in/ski-out village."
+          },
+          {
+            "title": "Ice Bar & Ice Restaurant Opening Nights",
+            "scope": "on-property",
+            "detail": "Visit after December 20 for steaming cheese ramen and chilled cocktails inside newly sculpted ice domes."
+          }
+        ],
+        "insiderTip": "Arrive on or after December 20 if you want to experience the Ice Village, and note that the Ice Chapel and Ice Hotel do not open until January 20."
+      }
+    }
+  },
+  {
+    "hotelId": 63,
+    "hotelName": "Zaborin",
+    "city": "Niseko",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 7, 8, 10],
+    "shoulderMonths": [3, 6, 9, 12],
+    "avoidMonths": [4, 5, 11],
+    "annualOverview": "Hidden in a silent silver-birch forest in Hanazono, Niseko (Kutchan, Hokkaido), Zaborin is an intimate 15-villa modern ryokan where every freestanding sanctuary pairs heated stone floors with private indoor and open-air volcanic onsen baths. Chef Yoshihiro Seno's seed-to-plate kita-kaiseki anchors its calendar across deep winter snows, cool summer harvests, and golden October foliage.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Sub-zero snowy days (-10 to -2C, high snowfall) deliver waist-deep Niseko powder and ethereal steaming private rotenburo baths amid towering snowbanks.",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Relentless Siberian powder blankets the birch woods in two meters of pristine snow while Chef Yoshihiro Seno crafts winter kita-kaiseki starring Hokkaido hairy crab, sea urchin, and Shiraoi wagyu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Snow-Walled Private Volcanic Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Slip into your villa's free-flowing geothermal outdoor bath as silent January powder falls through illuminated birch branches."
+          },
+          {
+            "title": "Winter Kita-Kaiseki by Chef Yoshihiro Seno",
+            "scope": "on-property",
+            "detail": "Savor an unhurried multi-course northern kaiseki dinner paired with rare Hokkaido sakes in a secluded private dining room."
+          },
+          {
+            "title": "Private Shuttle Skiing at Niseko Hanazono",
+            "scope": "concierge-access",
+            "detail": "Take Zaborin's chauffeured winter shuttle 10 minutes to Hanazono's slopes for untracked tree-run powder."
+          }
+        ],
+        "insiderTip": "Book January villas 9-12 months ahead; submit Zaborin's dietary form at least 3 days before arrival and allow extra airport transfer time in winter snowstorms."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Crisp, deep-winter weather (-10 to -1C, high snowfall) pairs peak Japow conditions with tranquil, snow-cocooned ryokan seclusion.",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Deep winter snowdrifts frame the minimalist architecture while winter shellfish, cod milt (shirako), and seasonal Hokkaido sake pairings peak in the private dining rooms.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Backcountry Powder & Snowshoe Excursion",
+            "scope": "concierge-access",
+            "detail": "Venture into Niseko's silent backcountry glades with a concierge-booked private guide before returning to your steaming bath."
+          },
+          {
+            "title": "Fireside Japanese Whisky & Sake Tasting",
+            "scope": "on-property",
+            "detail": "Unwind in Zaborin's tranquil cedar-and-concrete lounge with rare Hokkaido whiskies and curated local vintages."
+          },
+          {
+            "title": "In-Villa Shiatsu & Aromatherapy Massage",
+            "scope": "on-property",
+            "detail": "Restore ski-weary muscles in complete privacy after soaking in both your indoor and outdoor volcanic baths."
+          }
+        ],
+        "insiderTip": "Specify explicitly when booking whether you prefer a Yoshitsu villa (raised Western beds) or Washitsu villa (traditional futons on tatami)."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Milder, sunnier winter days (-6 to 3C, moderate snowfall) offer clear Mount Yotei vistas, spring skiing, and calmer villa availability.",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 3,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Longer, bluebird March days reveal unobstructed views of snowcapped Mount Yotei across the snowy meadow, while winter kita-kaiseki transitions gently toward early spring seafood.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Bluebird Morning Skiing at Hanazono",
+            "scope": "concierge-access",
+            "detail": "Enjoy sunny spring groomers and shorter lift lines before retreating to Zaborin's quiet forest sanctuary."
+          },
+          {
+            "title": "Niseko Distillery & Sake Brewery Private Visit",
+            "scope": "concierge-access",
+            "detail": "Arrange a short afternoon drive to sample small-batch Hokkaido craft gin, whisky, and spring-pressed sake."
+          },
+          {
+            "title": "Traditional Japanese or Western Breakfast",
+            "scope": "on-property",
+            "detail": "Start sunlit snowy mornings with freshly steamed Hokkaido rice, grilled fish, and farm-fresh dairy overlooking the birch woods."
+          }
+        ],
+        "insiderTip": "March offers a dramatic value drop compared to January-February peak ski rates while keeping deep snowbanks around your outdoor onsen."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Melting snow and muddy forest trails (-1 to 9C, moderate rain) coincide with Hanazono ski lift closures in early April, leaving the area very quiet.",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 9,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "As winter lifts close in early April, Zaborin becomes an ultra-serene cocoon for pure onsen immersion, reading in the cedar library, and savoring early-spring Hokkaido shellfish.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "All-Day Private Indoor & Outdoor Onsen Immersion",
+            "scope": "on-property",
+            "detail": "Alternate between your villa's two mineral-rich baths at dawn and dusk in utter off-season stillness."
+          },
+          {
+            "title": "Spring-Transition Kita-Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Taste the first wild spring sprouts (sansai) and cold-water Hokkaido seafood of the year."
+          }
+        ],
+        "insiderTip": "Expect most Niseko ski lifts and seasonal Hirafu restaurants to be closed; treat April as a self-contained onsen and gastronomy hideaway."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Cool, transitional weather (4 to 15C, moderate rain) brings late valley cherry blossoms, though alpine hiking trails stay snow-covered.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Late Hokkaido sakura bloom in early-to-mid May around Kutchan and Makkari against a snowcapped Mount Yotei, while fresh green asparagus debuts on Zaborin's spring menu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Mount Yotei Sakura & Scenic Foothills Drive",
+            "scope": "concierge-access",
+            "detail": "Tour blooming cherry groves in Kutchan and Makkari framed by lingering mountain snow."
+          },
+          {
+            "title": "Spring Asparagus & Mountain Vegetable Kita-Kaiseki",
+            "scope": "on-property",
+            "detail": "Celebrate Hokkaido's awakening earth with sweet local asparagus and delicate spring broths."
+          }
+        ],
+        "insiderTip": "Rent a car in May if you wish to explore coastal Otaru or Lake Toya, as resort shuttles operate on lighter off-season schedules."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Mild, mostly dry forest days (9 to 20C, low rain) avoid mainland Japan's monsoon with lush green birches, cool onsen air, and rafting.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "low"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Hokkaido's dry June turns Zaborin's birch grove emerald green, pairing crisp 10C mornings for outdoor soaking with snowmelt rafting and peak green-season asparagus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shiribetsu River Spring Rafting",
+            "scope": "concierge-access",
+            "detail": "Navigate clear, snowmelt-fed rapids through silent birch valleys with a private guide."
+          },
+          {
+            "title": "Morning Forest Birdsong & Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Soak in crisp June morning air surrounded by blooming forest undergrowth and mountain birdsong."
+          },
+          {
+            "title": "Early-Summer Kita-Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Savor freshly harvested Niseko vegetables, Hokkaido scallops, and local artisanal dairy."
+          }
+        ],
+        "insiderTip": "June is a hidden gem for escaping Tokyo's rainy season at far lower nightly rates than winter while enjoying cool soaking temperatures."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy mountain days (14 to 24C, moderate rain) offer a tranquil alpine sanctuary with peak Shakotan sea urchin and cool nights.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "July unlocks Shakotan Peninsula's legendary summer sea urchin (uni) harvest, blooming wildflower meadows, and Bruce Munro's Mountain Lights illumination minutes away at Hanazono.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Sea Urchin Kita-Kaiseki",
+            "scope": "on-property",
+            "detail": "Indulge in sweet, creamy Hokkaido summer uni and peak farm-grown produce crafted by Chef Seno."
+          },
+          {
+            "title": "Shakotan Peninsula Coastal & Uni Day Trip",
+            "scope": "concierge-access",
+            "detail": "Drive 70 minutes northwest for cobalt-blue sea cliffs and coastal fishing-village lunches."
+          },
+          {
+            "title": "Evening Gondola Over Hanazono Mountain Lights",
+            "scope": "nearby-cultural",
+            "detail": "Ride 10 minutes to Hanazono after dusk to glide above 180,000 illuminated fiber-optic stems."
+          }
+        ],
+        "insiderTip": "Keep sliding screen doors closed at dusk in summer to prevent forest moths and insects from being drawn to your illuminated villa."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Refreshing mountain warmth (15 to 25C, moderate rain) makes Zaborin an ideal summer sanctuary for golf, hiking, and peak Hokkaido melons.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Peak summer sweet corn, Yubari melons, and Niseko tomatoes star in Chef Seno's kitchen, while crisp 16C evenings keep private outdoor volcanic baths inviting even in mid-August.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Guided Hike to Shinsen-numa Subalpine Marsh",
+            "scope": "concierge-access",
+            "detail": "Walk wooden boardwalks through misty alpine wetlands surrounded by Niseko's volcanic peaks."
+          },
+          {
+            "title": "Morning Round at Hanazono Golf",
+            "scope": "nearby-cultural",
+            "detail": "Tee off on lush birch-lined fairways 10 minutes away in cool, dry Hokkaido mountain air."
+          },
+          {
+            "title": "Twilight Rotenburo Soak Beneath Starry Skies",
+            "scope": "on-property",
+            "detail": "Unwind in mineral-rich volcanic water as evening temperatures drop to a refreshing 16C."
+          }
+        ],
+        "insiderTip": "Plan check-in between 2 PM and 5 PM so you have unhurried time for a pre-dinner forest soak before your evening kita-kaiseki sitting."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, comfortable days (10 to 20C, moderate rain) deliver Hokkaido's bountiful autumn harvest, Yoichi winery tours, and serene villa privacy.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Hokkaido's autumn harvest arrives with fresh salmon roe (ikura), pumpkins, wild mushrooms, and Yoichi grape harvests just as crisp soaking temperatures return.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yoichi Wine Country & Nikka Whisky Excursion",
+            "scope": "concierge-access",
+            "detail": "Arrange a private driver 60 minutes north to visit boutique Pinot Noir wineries and Nikka's historic distillery."
+          },
+          {
+            "title": "Autumn Harvest Kita-Kaiseki & Wine Pairing",
+            "scope": "on-property",
+            "detail": "Pair Chef Seno's early-autumn Hokkaido dishes with rare local Yoichi wines from Zaborin's cellar."
+          },
+          {
+            "title": "Quiet Morning Tea & Library Reflection",
+            "scope": "on-property",
+            "detail": "Enjoy the ryokan's Zen principle of 'zabo' (sitting and forgetting) amid peaceful September woods."
+          }
+        ],
+        "insiderTip": "September is a standout month for wine lovers—ask Zaborin's sommelier to pour hard-to-find Yoichi natural wines alongside your kaiseki."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Brisk, invigorating days (3 to 14C, moderate rain) bathe Zaborin's surrounding silver-birch forest in brilliant gold and crimson foliage.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Peak koyo autumn foliage turns Zaborin's private birch grove luminous gold in mid-October, paired with crisp 5C evenings for steaming rotenburo baths and peak autumn mushroom and seafood menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Golden Birch Foliage Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Soak in steaming volcanic spring water while bright yellow birch leaves drift down around your private stone bath."
+          },
+          {
+            "title": "Niseko Panorama Line Foliage Drive",
+            "scope": "concierge-access",
+            "detail": "Wind over the mountain pass past glowing red rowan trees, golden birches, and steaming volcanic vents."
+          },
+          {
+            "title": "Autumn Mushroom & Ikura Kita-Kaiseki",
+            "scope": "on-property",
+            "detail": "Celebrate peak autumn with fragrant Hokkaido mushrooms, fresh salmon roe, and warm junmai sake."
+          }
+        ],
+        "insiderTip": "Book October 5-20 well in advance for peak birch foliage; note that the Niseko Panorama Line closes for winter in late October."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, sleety pre-winter weather (-3 to 6C, high rain/snow) sees autumn foliage gone and ski lifts not yet open, favoring purely indoor stays.",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Bare birch trunks and early snow flurries create a stark, poetic zen backdrop as the ryokan prepares for winter ski season and early winter seafood arrives.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Restorative Two-Bath Onsen Immersion",
+            "scope": "on-property",
+            "detail": "Retreat from sleety November weather into heated stone floors and steaming indoor-outdoor volcanic baths."
+          },
+          {
+            "title": "Early-Winter Kita-Kaiseki Tasting",
+            "scope": "on-property",
+            "detail": "Enjoy warming dashi broths, root vegetables, and cold-water Hokkaido fish in serene privacy."
+          }
+        ],
+        "insiderTip": "Skip November if you want skiing or foliage; winter snow tires are mandatory on all Hokkaido rental cars by early November."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Snowy, festive days (-8 to 0C, high snowfall) blanket the birch forest in fresh powder and open Hanazono's ski slopes.",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 0,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Fresh December snow transforms the 15 villas into a monochrome winter painting as Hanazono ski lifts open in early December and winter crab and Hokkaido wagyu anchor festive menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "First-Powder Skiing via Zaborin Shuttle",
+            "scope": "concierge-access",
+            "detail": "Take the 10-minute resort shuttle to Hanazono's newly opened slopes for early-season powder turns."
+          },
+          {
+            "title": "Festive Winter Kita-Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Celebrate Christmas and year-end with Hokkaido crab, wagyu, and celebratory sake pairings."
+          },
+          {
+            "title": "Snowy Nighttime Soak in Your Private Onsen",
+            "scope": "on-property",
+            "detail": "Watch silent December snow accumulate on dark volcanic rocks from the warmth of your open-air bath."
+          }
+        ],
+        "insiderTip": "Early December (Dec 1-15) offers calmer availability and lower rates before Christmas-to-New-Year's peak pricing and minimum-stay rules kick in."
+      }
+    }
+  },
+  {
+    "hotelId": 64,
+    "hotelName": "Nishimuraya Honkan",
+    "city": "Kinosaki",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 4, 11, 12],
+    "shoulderMonths": [3, 5, 9, 10],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "Founded over 165 years ago in the willow-lined hot-spring town of Kinosaki Onsen (Toyooka, Hyogo), this Two-Michelin-Key Relais & Châteaux ryokan surrounds a classical Japanese garden with 29 serene tatami suites, three thermal baths, and in-room kaiseki by Head Chef Etsunobu Takahashi. Winter Matsuba crab season (Nov-Mar) and spring riverside cherry blossoms are its undisputed highlights.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, often snow-dusted winter days (0 to 7C, high precipitation/snow) represent the pinnacle of Kinosaki's steaming onsen atmosphere and Matsuba crab season.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "Snow dusts the willow-lined Otani River bridges while Matsuba crab (male Sea of Japan snow crab, Nov 7-Mar 31) hits peak sweetness, served sashimi, grilled, boiled, and in umami-rich hot pot in your room.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Full-Course Matsuba Crab In-Room Kaiseki",
+            "scope": "on-property",
+            "detail": "Feast on locally tagged Tsuiyama Port Matsuba crab prepared multiple ways, finishing with crab-infused rice porridge."
+          },
+          {
+            "title": "Bamboo-Garden Soak at Kichi-no-yu",
+            "scope": "on-property",
+            "detail": "Relax in the ryokan's hinoki indoor bath and lit open-air bamboo-garden thermal pool (open until 12:30 AM)."
+          },
+          {
+            "title": "Yukata Sotoyu Bath-Hopping Tour",
+            "scope": "nearby-cultural",
+            "detail": "Don Nishimuraya's tailored yukata and haori coat to stroll snowy streets using your complimentary pass to Kinosaki's public baths."
+          }
+        ],
+        "insiderTip": "Note that Nishimuraya Honkan welcomes guests aged 10 and older only; book the highest-tier Matsuba crab and Tajima beef course months ahead, and remember in-room tubs use heated tap water while the 3 shared baths use genuine spring water."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cold, snowy Sea of Japan winter weather (0 to 8C, high precipitation/snow) delivers peak Matsuba crab feasts and magical snow-lit bathhouse hopping.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "Peak winter snowfall transforms Nishimuraya's central garden into an ink painting while Matsuba crab and Tajima beef kaiseki warm guests after evening walks along the steaming canal.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Forest Onsen Spa at Shogetsutei",
+            "scope": "concierge-access",
+            "detail": "Take the complimentary shuttle to sister property Shogetsutei for a 70-minute private open-air forest bath and rock sauna."
+          },
+          {
+            "title": "Hyogo Artisanal Sake Tasting in the Sake Room",
+            "scope": "on-property",
+            "detail": "Sample rare local Hyogo junmai sakes curated to pair with delicate winter crab and Tajima wagyu."
+          },
+          {
+            "title": "Early-Morning Open-Air Soak at Kono-yu",
+            "scope": "nearby-cultural",
+            "detail": "Walk to Kinosaki's oldest forest-backed public bathhouse (newly renovated in late 2026) at 7 AM."
+          }
+        ],
+        "insiderTip": "Check each public bathhouse's weekly maintenance day before planning your sotoyu route (Sato-no-yu remains closed for rebuilding, leaving 6 public baths rotating weekly)."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cool, brightening spring days (3 to 12C, moderate rain) offer the final weeks of Matsuba crab season with easing snow and thinner winter crowds.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Matsuba crab season concludes on March 31, making March your final chance to savor winter snow crab alongside budding willow shoots and early spring Sea of Japan firefly squid.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Final-Season Matsuba Crab & Tajima Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Enjoy one last winter feast of sweet snow crab and melt-in-your-mouth Tajima beef served course by course in your room."
+          },
+          {
+            "title": "Kinosaki Ropeway & Onsenji Temple Ascent",
+            "scope": "nearby-cultural",
+            "detail": "Ride the cable car to Mount Taishi's summit for panoramic Sea of Japan views and visit the town's ancient guardian temple."
+          },
+          {
+            "title": "Hiratakan Sukiya Architecture Appreciation",
+            "scope": "on-property",
+            "detail": "Admire the 1960 Hiratakan annex designed by master sukiya architect Masaya Hirata and soak in its quiet Shou-no-yu bath."
+          }
+        ],
+        "insiderTip": "Mid-to-late March gives you Matsuba crab luxury without mid-winter rail snow delays or peak February pricing."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild, pleasant spring days (8 to 18C, moderate rain) dress Kiyamachi Street in cherry blossoms and host the historic Kinosaki Onsen Festival.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "Hundreds of cherry trees bloom along Kiyamachi Street and the willow-lined canal in early April, followed by the traditional Kinosaki Onsen Matsuri (April 23-24) honoring the town's founder Dochi Shonin.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Evening Yozakura Yukata Stroll on Kiyamachi Street",
+            "scope": "nearby-cultural",
+            "detail": "Walk beneath illuminated cherry blossom canopies arching over the canal in traditional wooden geta sandals."
+          },
+          {
+            "title": "Spring Kaiseki Featuring Firefly Squid & Bamboo Shoots",
+            "scope": "on-property",
+            "detail": "Savor Chef Takahashi's vibrant spring menu pairing tender Tajima bamboo shoots, Sea of Japan flatfish, and Tajima beef."
+          },
+          {
+            "title": "Kinosaki Onsen Matsuri Procession (April 23-24)",
+            "scope": "nearby-cultural",
+            "detail": "Witness monks and townspeople in period attire celebrating the 8th-century founding of Kinosaki's healing springs."
+          }
+        ],
+        "insiderTip": "Request a Garden View suite or one of the renovated open-air-bath suites (Horai, Kangetsu, or Honjin) months ahead for early-April sakura bloom."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, fresh days (13 to 23C, moderate rain) showcase swaying emerald willows, calm bathhouses after Golden Week, and serene garden views.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "Fresh emerald willow fronds trail over Kinosaki's stone bridges while nearby Genbudo Park's basalt caves and Toyooka's Oriental White Stork sanctuary shine in mild spring sun.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Genbudo Park Basalt Caves & Stork Park Excursion",
+            "scope": "concierge-access",
+            "detail": "Take a short private ride to marvel at towering hexagonal volcanic caves and Japan's endangered Oriental White Storks."
+          },
+          {
+            "title": "Open-Air Rock Bath at Fuku-no-yu",
+            "scope": "on-property",
+            "detail": "Soak beneath lush green garden trees in Nishimuraya's tranquil rock-lined rotenburo."
+          },
+          {
+            "title": "Kinosaki Straw Craft (Mugiwara Zaiku) Workshop",
+            "scope": "nearby-cultural",
+            "detail": "Learn Kinosaki's 300-year-old colored barley-straw mosaic craft from local artisans along the canal."
+          }
+        ],
+        "insiderTip": "Avoid early May's Golden Week surge; mid-to-late May delivers peaceful bath-hopping and significantly lower nightly rates than crab season."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent showers and rising humidity (17 to 26C, high rain), dampening open-air yukata strolling between bathhouses.",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Rain-slicked stone bridges and blooming hydrangeas give Kinosaki a melancholic literary charm, while Nishimuraya Honkan's private garden and quiet indoor baths offer serene refuge.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Garden Viewing & Matcha Welcome",
+            "scope": "on-property",
+            "detail": "Listen to monsoon rain patter on moss and lanterns in the 165-year-old central garden from your tatami veranda."
+          },
+          {
+            "title": "Kinosaki Literature Museum (Bungeikan) Visit",
+            "scope": "nearby-cultural",
+            "detail": "Duck indoors to explore the town's literary heritage, including Naoya Shiga's classic story 'At Kinosaki'."
+          },
+          {
+            "title": "Early-Summer Abalone & Tajima Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Dine in your room on fresh Sea of Japan abalone, river sweetfish, and charcoal-seared Tajima beef."
+          }
+        ],
+        "insiderTip": "Borrow Nishimuraya's traditional wagasa paper umbrellas for short walks to Mandara-yu (just 2 minutes away) during light rain."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid summer weather (22 to 30C, high rain) makes hot-spring soaking warm, though festive late-July summer fireworks enliven the nights.",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "extreme-heat", "monsoon-risk"],
+        "seasonalHighlights": "Kinosaki Onsen's Summer Story (Yume Hanabi) launches nightly weekday fireworks over the willow-lined canal from late July through August, paired with summer night markets and Tajima beef feasts.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yume Hanabi Canal Fireworks in Yukata",
+            "scope": "nearby-cultural",
+            "detail": "Stroll out at 9 PM on late-July weekdays to watch colorful fireworks burst directly over the historic wooden bridges."
+          },
+          {
+            "title": "Summer Abalone, Sweetfish & Tajima Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Savor chilled Sea of Japan sashimi, grilled ayu sweetfish, and rich Tajima wagyu in cool tatami comfort."
+          },
+          {
+            "title": "Takeno Beach Coastal Morning Trip",
+            "scope": "concierge-access",
+            "detail": "Take a 15-minute train or taxi north to swim in the clear turquoise waters of the San'in Kaigan UNESCO Global Geopark."
+          }
+        ],
+        "insiderTip": "Save your sotoyu bath-hopping for early morning (7 AM) or after 9:30 PM when summer humidity dips."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering summer heat (23 to 32C, moderate rain) makes thermal bathing intense, balanced by lively summer fireworks and Obon lantern floating.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "Weekday Yume Hanabi fireworks illuminate the town through late August alongside the Furusato Matsuri (early August) and Toro Nagashi floating-lantern ceremony along the Otani River.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Evening Yume Hanabi Fireworks & Night Fair",
+            "scope": "nearby-cultural",
+            "detail": "Enjoy nostalgic Japanese festival stalls, shaved ice, and evening fireworks along the willow-shaded canal."
+          },
+          {
+            "title": "Late-Night Thermal Soak at Kichi-no-yu",
+            "scope": "on-property",
+            "detail": "Wait until 11 PM when night breezes cool the bamboo garden for a peaceful, unhurried soak."
+          },
+          {
+            "title": "Sanpou Nishimuraya Craft Lunch",
+            "scope": "nearby-cultural",
+            "detail": "Visit Nishimuraya's stylish sister restaurant on main street for hearth-grilled Tajima delicacies and local craft beers."
+          }
+        ],
+        "insiderTip": "Remember that Nishimuraya Honkan does not accept children under 10; families with younger kids should book sister property Nishimuraya Hotel Shogetsutei instead."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm days with occasional typhoon showers (19 to 27C, high rain) transition into mild evenings and early autumn red snow crab harvests.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "Kasumi red snow crab (beni-zuwaigani) season opens in September alongside freshly harvested Tajima Konotori rice, Japanese chestnuts, and quieter post-summer bathhouses.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Red Snow Crab & Matsutake Kaiseki",
+            "scope": "on-property",
+            "detail": "Be among the first to enjoy sweet autumn red snow crab, fragrant mushrooms, and newly harvested Tajima rice."
+          },
+          {
+            "title": "Quiet Weekday Sotoyu Bath Circuit",
+            "scope": "nearby-cultural",
+            "detail": "Enjoy Kinosaki's six open public bathhouses—including Goshono-yu's waterfall rotenburo—with minimal September crowds."
+          },
+          {
+            "title": "Izushi Castle Town Soba Day Trip",
+            "scope": "concierge-access",
+            "detail": "Drive 35 minutes south to 'Little Kyoto of Tajima' for historic samurai streets and traditional sara-soba plates."
+          }
+        ],
+        "insiderTip": "Late September offers a tranquil sweet spot of crisp evening bathing weather and autumn harvest cuisine before winter crab surcharges begin."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, comfortable autumn days (12 to 21C, moderate rain) are ideal for yukata strolling, Kinosaki's Danjiri Festival, and matsutake kaiseki.",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "The dramatic Kinosaki Danjiri Autumn Festival (October 14-15) fills the narrow streets with clashing wooden mikoshi floats and taiko drums, while matsutake mushrooms and chestnuts peak.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kinosaki Danjiri Autumn Festival (Oct 14-15)",
+            "scope": "nearby-cultural",
+            "detail": "Witness the thrilling, centuries-old ritual of rival wooden floats clashing along Kinosaki's historic streets."
+          },
+          {
+            "title": "Autumn Matsutake & Tajima Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Dine in-room on aromatic matsutake dobin-mushi broth, chestnuts, and marbled Tajima beef."
+          },
+          {
+            "title": "Kinosaki Ropeway & Early Autumn Ridge Views",
+            "scope": "nearby-cultural",
+            "detail": "Ride to Mount Taishi's summit terrace for crisp October panoramas over the Maruyama River estuary."
+          }
+        ],
+        "insiderTip": "Book early if targeting the October 14-15 Danjiri Festival, as local festival enthusiasts fill Kinosaki's top ryokans."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Cool, crisp days (7 to 16C, moderate rain) unite peak crimson autumn foliage around Onsenji Temple with the opening of Matsuba crab season on November 7.",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Matsuba crab season officially opens on November 7, celebrated with the Kinosaki Crab Thanksgiving Festival (late Nov), while fiery red maples frame Nishimuraya's garden and Onsenji Temple.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Opening-Season Matsuba Crab Kaiseki Feast",
+            "scope": "on-property",
+            "detail": "Celebrate the arrival of fresh Sea of Japan Matsuba crab served raw, grilled, and simmered in dashi in your suite."
+          },
+          {
+            "title": "Autumn Maple Viewing at Onsenji & Nishimuraya Garden",
+            "scope": "nearby-cultural",
+            "detail": "Admire crimson maples illuminating the forested slopes behind Onsenji Temple and the ryokan's moss garden."
+          },
+          {
+            "title": "Post-Dinner Soak at Mandara-yu & Fuku-no-yu",
+            "scope": "on-property",
+            "detail": "Step into steaming outdoor thermal baths under crisp 8C autumn skies."
+          }
+        ],
+        "insiderTip": "Book November stays on or after November 7 at least 4-6 months in advance—the overlap of autumn foliage and opening crab season is Kinosaki's hottest ticket."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Chilly, festive early-winter days (2 to 10C, high precipitation/snow) pair steaming thermal baths with peak Matsuba crab and early snowfall.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "festivals"],
+        "seasonalHighlights": "First snowfalls often dust Kinosaki's tiled rooftops in mid-to-late December, creating classic winter onsen scenery alongside peak Matsuba crab banquets and traditional New Year's Eve preparations.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Matsuba Crab & Tajima Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Indulge in Chef Takahashi's signature winter banquet served beside glowing shoji screens in your room."
+          },
+          {
+            "title": "Evening Thermal Soak at Kichi-no-yu",
+            "scope": "on-property",
+            "detail": "Warm up in the lit bamboo-garden open-air bath as crisp December night air settles over the town."
+          },
+          {
+            "title": "Limited Express Kinosaki Scenic Winter Train",
+            "scope": "concierge-access",
+            "detail": "Arrive directly from Kyoto (2.5 hours) through misty cedar mountains to Kinosaki Onsen Station, then ride the free ryokan shuttle."
+          }
+        ],
+        "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, and check-in by 4 PM so you can enjoy at least two public baths before your 6 PM crab dinner."
+      }
+    }
+  }
+]

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg182"
+   width="29.6264"
+   height="29.333332"
+   viewBox="0 0 29.6264 29.333332"
+   sodipodi:docname="been-there-on_black.svg"
+   inkscape:version="1.2.2 (b0a8486, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs186">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath198">
+      <path
+         d="M 0,22 H 22.22 V 0 H 0 Z"
+         id="path196" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath206">
+      <path
+         d="M 0.109894,22 H 22.1099 V 0 H 0.109894 Z"
+         id="path204" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath220">
+      <path
+         d="M 0.109894,22 H 22.1099 V 0.0109406 H 0.109894 Z"
+         id="path218" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview184"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="8.0454549"
+     inkscape:cx="14.79096"
+     inkscape:cy="14.666666"
+     inkscape:window-width="1419"
+     inkscape:window-height="456"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g190">
+    <inkscape:page
+       x="0"
+       y="0"
+       id="page188"
+       width="29.6264"
+       height="29.333332" />
+  </sodipodi:namedview>
+  <g
+     id="g190"
+     inkscape:groupmode="layer"
+     inkscape:label="Page 1"
+     transform="matrix(1.3333333,0,0,-1.3333333,0,29.333333)">
+    <g
+       id="g192">
+      <g
+         id="g194"
+         clip-path="url(#clipPath198)">
+        <g
+           id="g200">
+          <g
+             id="g202" />
+          <g
+             id="g212">
+            <g
+               clip-path="url(#clipPath206)"
+               opacity="0"
+               id="g210">
+              <path
+                 d="m 0.11,22 h 22 V 0 h -22 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="path208" />
+            </g>
+          </g>
+        </g>
+        <g
+           id="g214">
+          <g
+             id="g216" />
+          <g
+             id="g228">
+            <g
+               clip-path="url(#clipPath220)"
+               opacity="0.850006"
+               id="g226">
+              <g
+                 transform="translate(9.9038,5.6994)"
+                 id="g224">
+                <path
+                   d="m 0,0 c -0.288,0 -0.517,0.116 -0.734,0.401 l -2.98,3.57 c -0.127,0.172 -0.209,0.362 -0.209,0.556 0,0.382 0.302,0.689 0.677,0.689 0.246,0 0.433,-0.079 0.64,-0.349 l 2.572,-3.164 5.04,7.986 C 5.17,9.933 5.39,10.074 5.611,10.074 5.978,10.074 6.322,9.806 6.322,9.42 6.322,9.24 6.22,9.046 6.123,8.877 L 0.704,0.401 C 0.524,0.135 0.284,0 0,0 m 1.204,-5.688 c 6.031,0 11.002,4.977 11.002,10.994 0,6.025 -4.979,10.995 -11.009,10.995 -6.02,0 -10.991,-4.97 -10.991,-10.995 0,-6.017 4.979,-10.994 10.998,-10.994"
+                   style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="path222" />
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1091 @@
+[
+  {
+    "hotelId": 97,
+    "hotelName": "JW Marriott Hotel Nara",
+    "city": "Nara",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Nara's first international luxury hotel blends warm timber craftsmanship and deer-motif artistry with Japanese dining at Azekura, Silk Road Dining, the Flying Stag lobby lounge, an indoor pool, and Spa by JW. Its ancient-capital rhythm peaks during March's Omizutori fire rituals, April cherry blossoms, and November's Shosoin Exhibition and maple foliage, while summer brings oppressive inland basin heat.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, cold winter days (0 to 9°C, low rain) feature Nara's dramatic Wakakusa Yamayaki mountain burning and Silk Road Dining's New Year menu with calm post-holiday rates.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Silk Road Dining serves its Year-End & New Year Exclusive Course through January 4, 2027. On the fourth Saturday of January, Mount Wakakusa erupts in flames and fireworks for the centuries-old Wakakusa Yamayaki festival, visible across Nara's winter sky.",
+        "oneTimeEvents": [
+          {
+            "title": "Year-End & New Year Exclusive Course at Silk Road Dining",
+            "startDate": "2026-12-27",
+            "endDate": "2027-01-04",
+            "note": "On-property celebratory lunch and dinner courses blending Eastern and Western seasonal flavors."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Wakakusa Yamayaki Mountain Burning & Fireworks",
+            "scope": "nearby-cultural",
+            "detail": "Witness 33 hectares of Mount Wakakusa set ablaze following a winter fireworks display on the fourth Saturday of January."
+          },
+          {
+            "title": "Kaiseki, Sushi & Teppanyaki at Azekura",
+            "scope": "on-property",
+            "detail": "Warm up with winter Nara-sourced kaiseki and Yamato beef seared live at the intimate teppan counter."
+          },
+          {
+            "title": "Spa by JW & 4th-Floor Heated Indoor Pool",
+            "scope": "on-property",
+            "detail": "Unwind in the heated lap pool, jacuzzi, and dry sauna after brisk winter temple walks."
+          }
+        ],
+        "insiderTip": "Book an Executive Room for 2nd-floor Executive Lounge access with generous evening hors d'oeuvres and complimentary Nara sake."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry days (1 to 10°C, low rain) deliver uncrowded UNESCO temple visits, Kasuga Taisha's glowing Setsubun lantern festival, and peak Nara Kotoka strawberry afternoon teas.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "On February 3, Kasuga Taisha illuminates all 3,000 of its bronze and stone lanterns for Setsubun Mantoro. Inside Flying Stag, winter afternoon tea celebrates Nara's prized, ultra-sweet Kotoka strawberries.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kasuga Taisha Setsubun Mantoro Lantern Festival",
+            "scope": "nearby-cultural",
+            "detail": "Walk beneath 3,000 flickering vermilion and stone lanterns at dusk on February 3."
+          },
+          {
+            "title": "Nara Kotoka Strawberry Afternoon Tea at Flying Stag",
+            "scope": "on-property",
+            "detail": "Savor locally harvested winter Kotoka strawberries and artisanal teas beneath Nara-inspired lobby art."
+          }
+        ],
+        "insiderTip": "Take the hotel's complimentary shuttle bus to JR Nara and Kintetsu-Nara stations to save a 15-minute walk in chilly winter air."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild early-spring temperatures (4 to 14°C, moderate rain) feature Todai-ji's 1,250-year-old Omizutori fire festival and late-March cherry blossoms across Nara Park.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "cherry-blossom", "art-design"],
+        "seasonalHighlights": "Every evening from March 1 to 14, monks swing giant flaming pine torches along the wooden balcony of Todai-ji's Nigatsu-do Hall for Omizutori—heralding spring's arrival in Nara—followed by late-March sakura.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Todai-ji Nigatsu-do Omizutori Fire Ritual",
+            "scope": "nearby-cultural",
+            "detail": "Watch blazing 8-meter pine torches shower sparks over the hillside temple every night from March 1–14."
+          },
+          {
+            "title": "Private Morning Deer & Todai-ji Walk",
+            "scope": "concierge-access",
+            "detail": "Visit the Great Buddha Hall right at opening before day-tripper buses arrive from Kyoto and Osaka."
+          }
+        ],
+        "insiderTip": "For Omizutori, attend between March 2 and 11 (or March 13) to avoid the massive March 12 crush, and wear wool or cotton layers."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant spring days (9 to 20°C, moderate rain) pair 1,700 blooming cherry trees in Nara Park with iconic day trips to Mount Yoshino's 30,000 mountainside sakura.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "Nara Park's weeping cherry trees frame roaming deer and ancient pagodas in early April, while Mount Yoshino (an hour south by Kintetsu train) blankets entire mountain ridges in pink blossoms.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Mount Yoshino Cherry Blossom Excursion",
+            "scope": "concierge-access",
+            "detail": "Arrange a private car or Kintetsu express to Japan's most celebrated mountainside sakura pilgrimage."
+          },
+          {
+            "title": "Spring Yamato Kaiseki at Azekura",
+            "scope": "on-property",
+            "detail": "Celebrate spring bamboo shoots, sea bream, and traditional Nara vegetables paired with local sake."
+          }
+        ],
+        "insiderTip": "Book April stays 4 to 6 months ahead—Nara is a serene, high-value alternative to Kyoto's sold-out sakura hotels, just 35 minutes away by Kintetsu Limited Express."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, sunny days (14 to 24°C, moderate rain) showcase Kasuga Taisha's blooming wisteria and fresh emerald temple forests once Golden Week crowds clear.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "art-design"],
+        "seasonalHighlights": "Kasuga Taisha's Manyo Botanical Garden blooms with 20 varieties of fragrant purple wisteria in early-to-mid May, while Nara's historic Naramachi merchant quarter stays breezy and walkable.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kasuga Taisha Manyo Botanical Garden Wisteria",
+            "scope": "nearby-cultural",
+            "detail": "Stroll beneath cascading purple and white wisteria trellises in fresh May sunshine."
+          },
+          {
+            "title": "JW Garden Herb & Cocktail Workshop",
+            "scope": "on-property",
+            "detail": "Sample signature botanical cocktails crafted with herbs grown on property at Flying Stag."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week); mid-to-late May weekdays offer tranquil temple grounds and easy Marriott Bonvoy suite upgrades."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy tsuyu rainy-season downpours and rising humidity (18 to 27°C, high rain) dampen outdoor temple walking, though mossy gardens and hydrangeas glow in the mist.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "wildlife-nature"],
+        "seasonalHighlights": "Hasedera Temple and Yatadera (Nara's 'Hydrangea Temple') burst into 10,000 rain-kissed blue and purple blossoms, while Nara National Museum provides a dry cultural refuge.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spa by JW Rainy-Day Holistic Ritual",
+            "scope": "on-property",
+            "detail": "Retreat indoors during June downpours for aromatherapy massages, dry sauna, and lap swimming."
+          },
+          {
+            "title": "Nara National Museum Buddhist Sculpture Hall",
+            "scope": "nearby-cultural",
+            "detail": "Explore Japan's finest collection of ancient Buddhist statues completely sheltered from rain."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy offers the year's best value on Griffin Suites and Executive Rooms."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Oppressive inland basin heat and humidity (23 to 32°C, high rain) make midday sightseeing exhausting, favoring early-morning temple visits and air-conditioned dining.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Silk Road Dining introduces refreshing Southeast Asian-inspired summer menus featuring chilled spicy capellini and tropical fruits, while lotus blossoms bloom at Toshodai-ji Temple.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Lotus Viewing at Toshodai-ji Temple",
+            "scope": "nearby-cultural",
+            "detail": "Visit the 8th-century UNESCO temple 10 minutes west at opening to see pink lotus blossoms before heat peaks."
+          },
+          {
+            "title": "Summer Asian Promotion Lunch at Silk Road Dining",
+            "scope": "on-property",
+            "detail": "Cool down in the open-kitchen dining room with bright, citrus-accented summer dishes."
+          }
+        ],
+        "insiderTip": "Schedule all Nara Park and Naramachi walks before 9:30 AM in July, returning to the indoor pool during peak afternoon heat."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering basin temperatures (24 to 33°C, high rain) and typhoon risk make daytime exploring grueling, though Nara's magical Tokae candle festival illuminates August nights.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 33,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "For ten evenings in early-to-mid August, Nara Tokae illuminates Nara Park with 20,000 flickering hand-lit candles, followed by Kasuga Taisha's Chugen Mantoro (3,000 lit lanterns) on August 14–15.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nara Tokae Candlelight Festival Evening",
+            "scope": "nearby-cultural",
+            "detail": "Stroll after sunset through Nara Park as 20,000 glowing candles illuminate historic pagodas and deer."
+          },
+          {
+            "title": "Executive Lounge & Indoor Pool Midday Escape",
+            "scope": "on-property",
+            "detail": "Stay cool indoors enjoying chilled drinks and pool laps until evening temperatures ease."
+          }
+        ],
+        "insiderTip": "Book early for August 14–15 (Obon and Chugen Mantoro), and use taxis rather than walking during humid summer afternoons."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Lingering warmth and peak typhoon rainfall (19 to 28°C, high rain) create unpredictable weather, though harvest-moon ceremonies at Sarusawa Pond add poetic autumn charm.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Mid-to-late September brings Uneme Matsuri (harvest moon dragon-boat procession on Sarusawa Pond), while Azekura begins introducing early-autumn mushrooms and Nara persimmons.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Kaiseki at Azekura",
+            "scope": "on-property",
+            "detail": "Taste the seasonal transition toward matsutake mushrooms, chestnuts, and Nara's famed persimmons."
+          },
+          {
+            "title": "Naramachi Craft & Sake Brewery Walk",
+            "scope": "nearby-cultural",
+            "detail": "Duck into historic wooden machiya townhouses for local Harushika sake tastings between showers."
+          }
+        ],
+        "insiderTip": "Keep Kintetsu rail plans to Kyoto or Osaka flexible during September typhoon advisories."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, sunny autumn days (13 to 22°C, moderate rain) make exploring Nara's ancient temples effortless and launch the world-renowned annual Shosoin Exhibition.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "art-design", "culinary-peak"],
+        "seasonalHighlights": "In late October, Nara National Museum opens its coveted 17-day annual Shosoin Exhibition, displaying 8th-century Silk Road imperial treasures from Todai-ji's repository—perfectly echoing Silk Road Dining's theme.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Annual Shosoin Imperial Treasures Exhibition",
+            "scope": "nearby-cultural",
+            "detail": "Reserve timed tickets to see priceless 8th-century Silk Road artifacts displayed only once a year."
+          },
+          {
+            "title": "Signature JW Nara Burger & Autumn Dinner",
+            "scope": "on-property",
+            "detail": "Sample Nara persimmon-glazed dishes and seasonal Silk Road creations at Silk Road Dining."
+          }
+        ],
+        "insiderTip": "Book timed-entry tickets for the Shosoin Exhibition weeks in advance through the concierge—walk-up tickets sell out daily."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Dry, crisp autumn days (7 to 17°C, low rain) paint Nara Park, Todai-ji, and Isuien Garden in blazing crimson maples and golden ginkgos alongside the Shosoin Exhibition finale.",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Fiery red maples and golden ginkgo leaves carpet Nara Park and tranquil Isuien Garden throughout November, offering Kyoto-caliber autumn foliage with noticeably more breathing room.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Isuien & Yoshikien Garden Maple Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll two serene Meiji-era landscape gardens glowing with crimson maples framing Todai-ji's roof."
+          },
+          {
+            "title": "Peak Autumn Teppanyaki at Azekura",
+            "scope": "on-property",
+            "detail": "Indulge in marbled Yamato beef and autumn mushrooms paired with rare Nara sake."
+          }
+        ],
+        "insiderTip": "Book November stays 4 to 6 months ahead, and walk Nara Park at 7:30 AM for golden morning light and quiet deer encounters."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, dry early-winter days (2 to 11°C, low rain) bring Kasuga Wakamiya On-Matsuri (Dec 15–18), Silk Road Dining's Christmas Course, and Samarkand holiday cocktails at Flying Stag.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "Kasuga Taisha holds its 880-year-old Wakamiya On-Matsuri festival (Dec 15–18) with torchlit classical dances. Inside, Silk Road Dining serves its 2026 Christmas Course (Dec 20–26) and Flying Stag pours Samarkand-inspired Christmas cocktails.",
+        "oneTimeEvents": [
+          {
+            "title": "2026 Christmas Course at Silk Road Dining",
+            "startDate": "2026-12-20",
+            "endDate": "2026-12-26",
+            "note": "On-property festive lunch and dinner courses celebrating holiday flavors."
+          },
+          {
+            "title": "Year-End & New Year Exclusive Course at Silk Road Dining",
+            "startDate": "2026-12-27",
+            "endDate": "2027-01-04",
+            "note": "On-property celebratory year-end dining experience at Silk Road Dining."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Kasuga Wakamiya On-Matsuri Festival",
+            "scope": "nearby-cultural",
+            "detail": "Witness historic Heian-era processions and sacred dances at Kasuga Taisha on December 17."
+          },
+          {
+            "title": "Samarkand Christmas Cocktails at Flying Stag",
+            "scope": "on-property",
+            "detail": "Sip spiced, Nara-botanical holiday cocktails beside the glowing lobby fireplace."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers crisp skies, historic On-Matsuri rituals, and calmer rates before New Year's week."
+      }
+    }
+  },
+  {
+    "hotelId": 99,
+    "hotelName": "ANA InterContinental Appi Kogen Resort",
+    "city": "Hachimantai",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 8, 10],
+    "shoulderMonths": [3, 7, 9, 12],
+    "avoidMonths": [4, 5, 6, 11],
+    "annualOverview": "Crowned Japan's Best Ski Hotel 2026 at the World Ski Awards, this ultra-luxury 38-room ski-in/ski-out sanctuary in Iwate's Tohoku highlands pairs private hinoki-and-rock natural onsen baths, complimentary daily afternoon tea and apero hour, and Restaurant Shiratsuyu. Its mountain rhythm peaks during January–February 'aspirin snow' powder skiing, August's cool highland escape, and October's fiery Hachimantai autumn foliage.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Sub-zero, dry powder days (-10 to -2°C, high snow) deliver Appi Kogen's legendary ultra-light 'aspirin snow' ski-in/ski-out conditions, steaming open-air onsen, and festive Club InterContinental perks.",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "January is the heart of Tohoku's powder season across Appi's 21 groomed and tree-run courses, with far fewer lift lines than Niseko. Every guest enjoys complimentary Afternoon Tea and evening Apero Hour at Bar Mocco before Iwate-terroir dinners at Restaurant Shiratsuyu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "First-Track Ski-In/Ski-Out Powder Session",
+            "scope": "on-property",
+            "detail": "Step directly from the hotel's ski valet onto untouched, feather-light Tohoku powder runs."
+          },
+          {
+            "title": "Hinoki & Rock Natural Onsen After-Ski Soak",
+            "scope": "on-property",
+            "detail": "Melt away mountain fatigue in steaming open-air hot spring baths surrounded by deep snowdrifts."
+          },
+          {
+            "title": "Complimentary Apero Hour & Shiratsuyu Dinner",
+            "scope": "on-property",
+            "detail": "Toast the slopes with complimentary Champagne and canapés before Iwate Maesawa beef and Sanriku seafood."
+          }
+        ],
+        "insiderTip": "Book winter dinner tables at Restaurant Shiratsuyu and neighboring Appi restaurants months in advance—resort dining slots fill completely during peak ski weeks."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Deep, dry alpine snow (-10 to -1°C, high snow) maintains peak backcountry tree-run conditions and snow-monster views on Mount Maemori alongside cozy fireside luxury.",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "February delivers Appi's deepest snowpack and prime snowshoeing through rime-ice beech forests, paired with warming Lavila Spa treatments and evening whisky flights at Bar Mocco.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Guided Cat-Skiing or Tree-Run Powder Tour",
+            "scope": "concierge-access",
+            "detail": "Access pristine, uncrowded backcountry birch glades with an Appi mountain guide."
+          },
+          {
+            "title": "Lavila Spa Aprés-Ski Recovery Treatment",
+            "scope": "on-property",
+            "detail": "Soothe ski-weary muscles with bespoke herbal therapies before soaking in the natural onsen."
+          }
+        ],
+        "insiderTip": "Take the Tohoku Shinkansen from Tokyo to Morioka Station (2 hours 10 minutes), followed by a 50-minute resort shuttle or private transfer—do not self-drive in deep February snow."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Sun-drenched spring skiing (-6 to 4°C, moderate rain) offers longer bluebird days and softer snow through late March before the winter season winds down.",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 4,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Bluebird March skies frame panoramic views of Mount Iwate from the summit gondola, while spring ski-and-stay packages offer strong value through March 28, 2027.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Bluebird Spring Cruiser Skiing",
+            "scope": "on-property",
+            "detail": "Carve wide, sunlit 5-kilometer runs under crisp blue Tohoku skies with minimal lift queues."
+          },
+          {
+            "title": "Afternoon Tea Overlooking the Slopes",
+            "scope": "on-property",
+            "detail": "Enjoy complimentary tiered pastries and teas watching skiers glide down Mount Maemori."
+          }
+        ],
+        "insiderTip": "Book a Premier Suite with a private cypress hot-spring bath for unhurried spring-ski mornings."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Melting snow, muddy trails, and limited lift operations (-1 to 10°C, moderate rain) mark Appi's quiet transition between ski and green seasons, though lower Morioka blooms with sakura late in the month.",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "seasonal-closure", "wellness-retreat"],
+        "seasonalHighlights": "Ski lifts wind down in early-to-mid April and several seasonal slope restaurants close until summer. In mid-April, the famous Hachimantai Aspite Line reopens through towering 8-meter snow corridors.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Hachimantai Aspite Line Snow Corridor Drive",
+            "scope": "nearby-cultural",
+            "detail": "Drive 30 minutes to pass between dramatic towering snow walls once the mountain highway reopens mid-April."
+          },
+          {
+            "title": "Quiet Onsen & Culinary Reset",
+            "scope": "on-property",
+            "detail": "Enjoy the 38-room hotel in near-total solitude with daily afternoon tea and apero service."
+          }
+        ],
+        "insiderTip": "Check exact April lift and restaurant operating schedules with the concierge before booking, as Appi transitions to green season."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Cool, breezy highland weather (5 to 17°C, moderate rain) brings emerging mountain greenery and Dragon Eye snowmelt at Hachimantai, though many resort summer activities remain closed until July.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "In late May, Hachimantai's Kagaminuma crater pond melts into the mystical turquoise 'Dragon Eye' phenomenon, while Appi's beech forests leaf out in tender spring green.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Hachimantai 'Dragon Eye' Snowmelt Hike",
+            "scope": "nearby-cultural",
+            "detail": "Hike 40 minutes away in late May to witness the fleeting turquoise ring of melting alpine snow."
+          },
+          {
+            "title": "Spring Sansai Kaiseki at Shiratsuyu",
+            "scope": "on-property",
+            "detail": "Taste freshly foraged Tohoku mountain vegetables and Sanriku coastal seafood."
+          }
+        ],
+        "insiderTip": "Pack warm layers and waterproof hiking boots in May—highland trails remain snowy and damp at upper elevations."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Rainy-season clouds and cool mountain fog (10 to 21°C, high rain) frequently veil the peaks, favoring quiet golf, indoor onsen soaking, and unhurried dining.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 21,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Appi Kogen Golf Club's 36 lush highland holes are open in calm June air, while misty forest rains enhance the serenity of the hotel's natural hot spring baths.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Appi Kogen Golf Club Highland Round",
+            "scope": "nearby-cultural",
+            "detail": "Play 18 uncrowded holes surrounded by misty white birch forests between June showers."
+          },
+          {
+            "title": "Rainy-Day Onsen & Afternoon Tea",
+            "scope": "on-property",
+            "detail": "Relax indoors with complimentary daily sweets, Champagne apero, and mineral soaking."
+          }
+        ],
+        "insiderTip": "June's low occupancy offers the year's softest rates and effortless upgrades to spacious Suites."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Refreshingly cool highland air (15 to 25°C, high rain) makes Appi a welcome green-season retreat from Tokyo's heat, with the summit gondola and cloud-sea viewing opening.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["wildlife-nature", "wellness-retreat", "monsoon-risk"],
+        "seasonalHighlights": "Summer green season launches with dawn gondola rides to Mount Maemori's summit to view the dramatic Sea of Clouds (Unkai), cool alpine golf, and forest bathing in Japan's largest secondary beech woods.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Gondola Sea of Clouds Viewing",
+            "scope": "nearby-cultural",
+            "detail": "Ride the morning gondola to 1,304 meters for coffee above a sweeping blanket of alpine clouds."
+          },
+          {
+            "title": "Appi Beech Forest Guided Walk",
+            "scope": "concierge-access",
+            "detail": "Stroll cool, shaded trails beneath towering beech trees in refreshing 22°C highland air."
+          }
+        ],
+        "insiderTip": "Check dawn cloud-sea probability forecasts with the concierge the evening before riding the early gondola."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, breezy mountain days (16 to 26°C, moderate rain) make Appi Kogen an idyllic summer escape from lowland heatwaves, paired with Morioka's Sansa Odori festival and starry skies.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 26,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "festivals", "wellness-retreat"],
+        "seasonalHighlights": "While Tokyo swelters, Appi Kogen stays cool and breezy for highland golf, stargazing gondolas, and evening onsen soaks. Nearby Morioka hosts the Guinness-record Sansa Odori taiko-drum festival on August 1–4.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Morioka Sansa Odori Festival Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Head 50 minutes south on August 1–4 to witness thousands of taiko drummers parading through Morioka."
+          },
+          {
+            "title": "Stargazing & Night Gondola Experience",
+            "scope": "nearby-cultural",
+            "detail": "Ascend Mount Maemori after dark to admire unpolluted summer Milky Way skies."
+          }
+        ],
+        "insiderTip": "Book August stays 3 months ahead, as Tohoku's summer festivals and cool alpine climate draw discerning domestic travelers."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, cooling temperatures (11 to 21°C, high rain) bring the first blush of autumn color to Hachimantai's upper peaks, though passing typhoons can bring heavy rain.",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 21,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Late September brings Japan's earliest mainland autumn foliage along Hachimantai's high alpine marshes, while Restaurant Shiratsuyu introduces Iwate's prized autumn matsutake mushrooms.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Hachimantai Marshland Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk wooden boardwalks as alpine grasses and rowan trees turn crimson and gold."
+          },
+          {
+            "title": "Iwate Matsutake & Sanriku Dinner at Shiratsuyu",
+            "scope": "on-property",
+            "detail": "Savor peak Tohoku autumn harvest paired with Iwate craft sake and fine wines."
+          }
+        ],
+        "insiderTip": "Target late September to catch the start of Hachimantai's foliage before peak October weekend traffic."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, sunny autumn days (5 to 15°C, moderate rain) ignite Appi's beech forests and the Hachimantai Aspite Line in one of Japan's most spectacular red-and-gold foliage displays.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Throughout October, golden beech forests surround the resort and the scenic Hachimantai Aspite Line blazes with crimson and amber foliage—perfectly paired with steaming open-air onsen baths.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Hachimantai Aspite Line Foliage Drive",
+            "scope": "nearby-cultural",
+            "detail": "Drive 30 minutes along Japan's premier mountain autumn-leaf highway overlooking glowing valleys."
+          },
+          {
+            "title": "Autumn Foliage Gondola & Onsen Circuit",
+            "scope": "on-property",
+            "detail": "Glide above golden-red birch slopes before soaking in steaming natural hot spring water."
+          }
+        ],
+        "insiderTip": "Book October stays 4 months ahead and rent a car from Morioka Station to explore Hachimantai's scenic autumn passes."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, bare pre-winter days (-1 to 8°C, moderate rain) bring the winter closure of the Hachimantai Aspite Line and golf course before ski slopes open in December.",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "seasonal-closure", "wellness-retreat"],
+        "seasonalHighlights": "The Hachimantai Aspite Line closes for winter in early November and golf wraps up, leaving Appi Kogen in hushed pre-snow stillness ideal only for pure indoor onsen and dining retreats.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Quiet Pre-Winter Onsen & Spa Retreat",
+            "scope": "on-property",
+            "detail": "Unwind in near-total tranquility with daily afternoon tea, apero hour, and mineral baths."
+          },
+          {
+            "title": "Morioka Castle Park Late Foliage Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Head 50 minutes south to catch lingering crimson maples in lower Morioka."
+          }
+        ],
+        "insiderTip": "Wait until December's ski opening unless you specifically want rock-bottom rates for a quiet indoor onsen reset."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Cold, snowy early-winter days (-7 to 1°C, high snow) celebrate APPI's 45th Anniversary ski season opening (Dec 5, 2026) and festive Christmas powder runs, though early-month base depth varies.",
+        "weather": {
+          "tempMinC": -7,
+          "tempMaxC": 1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "festivals"],
+        "seasonalHighlights": "APPI Snow Mountain Resort celebrates its 45th Anniversary in December 2026 (opening Dec 5, with a special Anniversary Event on Dec 15, 2026), followed by full winter lift-and-dining packages starting December 19.",
+        "oneTimeEvents": [
+          {
+            "title": "APPI 45th Anniversary Event",
+            "startDate": "2026-12-15",
+            "endDate": "2026-12-15",
+            "note": "Resort-wide 45th-anniversary celebration on the slopes of APPI Snow Mountain Resort."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Early-Season First Turns & 45th Anniversary Skiing",
+            "scope": "on-property",
+            "detail": "Carve fresh December snow directly from the ski valet with early-season lift passes."
+          },
+          {
+            "title": "Festive Winter Dinner at Restaurant Shiratsuyu",
+            "scope": "on-property",
+            "detail": "Celebrate Christmas and year-end with Iwate Wagyu, Sanriku seafood, and Champagne."
+          }
+        ],
+        "insiderTip": "Target December 19 onward for deeper snow coverage and full winter restaurant operations."
+      }
+    }
+  },
+  {
+    "hotelId": 100,
+    "hotelName": "Conrad Nagoya",
+    "city": "Nagoya",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Opened July 31, 2026 atop floors 31–40 of The Landmark Nagoya Sakae with direct underground access to Sakae Station, Conrad Nagoya pairs 170 spacious rooms (starting at 50 sqm) and a dedicated 32nd-floor wellness floor with six dining and bar venues including Casa Oliva, 40th-floor sushi and teppanyaki counters, Sundrop lobby jazz lounge, and open-air rooftop bar House of Mon. Its sky-high perch peaks in crisp spring and autumn, while winter shines with clear skyline views.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny winter days (1 to 9°C, low rain) deliver clear views across Sakae and Nagoya Castle, warming 32nd-floor indoor pool laps, and calm post-holiday rates.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "Dry winter air frames sparkling views from the 40th-floor sushi and teppanyaki counters, while Atsuta Shrine (15 minutes south on the Meijo Line) welcomes millions for New Year Hatsumode prayers.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "32nd-Floor Wellness Pool & Private Spa Suite",
+            "scope": "on-property",
+            "detail": "Swim in the sleek 18-meter sky-high indoor pool and unwind in one of four private treatment rooms."
+          },
+          {
+            "title": "Live Jazz & Evening Cocktails at Sundrop",
+            "scope": "on-property",
+            "detail": "Settle into the 31st-floor lobby lounge for artisanal cocktails accompanied by nightly live jazz."
+          },
+          {
+            "title": "Atsuta Shrine New Year Hatsumode Visit",
+            "scope": "nearby-cultural",
+            "detail": "Ride the Meijo Line directly from Sakae Station downstairs to one of Shinto's most sacred forested shrines."
+          }
+        ],
+        "insiderTip": "Book a Premium Room for panoramic city views directly from your soaking tub, or an Executive Room for high-floor Executive Lounge access."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry skies (2 to 11°C, low rain) offer uncrowded access to Tokugawa Art Museum's historic Hinamatsuri doll exhibition and cozy Italian dining at Casa Oliva.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "The acclaimed Tokugawa Art Museum (15 minutes away) opens its annual Owari Tokugawa Family Hinamatsuri Doll Exhibition in early February, while Songbird serves artisanal winter pastries and specialty coffee.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Tokugawa Art Museum Hinamatsuri Exhibition",
+            "scope": "nearby-cultural",
+            "detail": "Admire centuries-old shogunate bridal dolls and samurai heirlooms in quiet winter galleries."
+          },
+          {
+            "title": "Italian Dinner at Casa Oliva",
+            "scope": "on-property",
+            "detail": "Enjoy seasonal Italian cuisine crafted with Aichi winter produce on the 31st floor."
+          }
+        ],
+        "insiderTip": "Take the Meitetsu Airport Express from Centrair to Nagoya Station and transfer 2 stops on the Higashiyama Line directly into Sakae Station beneath the hotel."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild spring temperatures (5 to 15°C, moderate rain) reopen breezy evening drinks on House of Mon's 40th-floor open-air terrace alongside late-March cherry blossoms at Nagoya Castle.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Late March ignites Nagoya Castle's 1,000 cherry trees (2 stops north on the Meijo Line) and the Yamazaki River sakura promenade, while House of Mon's 40th-floor terrace warms up for sunset cocktails.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nagoya Castle & Hommaru Palace Sakura Visit",
+            "scope": "nearby-cultural",
+            "detail": "Ride the Meijo Line 2 stops north to see blooming cherry trees framing gilded Edo-period palace interiors."
+          },
+          {
+            "title": "40th-Floor Sunset Aperitivo at House of Mon",
+            "scope": "on-property",
+            "detail": "Sip bespoke cocktails on the open-air rooftop terrace overlooking Sakae's MIRAI TOWER and skyline."
+          }
+        ],
+        "insiderTip": "Check current operating days for the 40th-floor sushi, teppanyaki, and House of Mon venues when booking, as select venues operate on curated schedules."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant spring days (10 to 20°C, moderate rain) deliver peak sakura around Nagoya Castle and Tsuruma Park alongside effortless open-air rooftop evenings.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Early April brings peak blossoms across Nagoya Castle's moats and Hisaya-odori Park right outside the hotel, while Sundrop serves spring-themed afternoon tea.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Afternoon Tea at Sundrop",
+            "scope": "on-property",
+            "detail": "Savor seasonal spring pastries and specialty teas 31 floors above downtown Sakae."
+          },
+          {
+            "title": "40th-Floor Sushi & Teppanyaki Dinner",
+            "scope": "on-property",
+            "detail": "Experience peak spring Ise Bay seafood and prime Japanese beef at the top-floor counters."
+          }
+        ],
+        "insiderTip": "Book April stays 3 to 4 months ahead, as Conrad Nagoya's fresh 2026 debut and Sakae location drive high spring demand."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy weather (15 to 25°C, moderate rain) makes strolling Hisaya-odori Park and visiting Ghibli Park or Inuyama Castle effortless once Golden Week clears.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Fresh May greenery lines Hisaya-odori Park and MIRAI TOWER just steps from the hotel, while balmy evenings make House of Mon's 40th-floor outdoor terrace shine.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Open-Air Evening Cocktails at House of Mon",
+            "scope": "on-property",
+            "detail": "Unwind 40 floors above central Nagoya in mild May breezes."
+          },
+          {
+            "title": "Inuyama Castle & Kiso River Day Trip",
+            "scope": "nearby-cultural",
+            "detail": "Take a 30-minute Meitetsu train north to Japan's oldest original wooden castle keep."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week); mid-to-late May weekdays offer calm wellness-floor hours and easy dining reservations."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy tsuyu rainy-season downpours and humidity (19 to 27°C, high rain) close House of Mon's open-air terrace, though direct underground access to Sakae Station keeps commuting completely dry.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "Direct basement connections link The Landmark Nagoya Sakae to Sakae Station, Matsuzakaya and Mitsukoshi department stores, and vast underground arcades completely umbrella-free.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "32nd-Floor Rainy-Day Spa & Pool Retreat",
+            "scope": "on-property",
+            "detail": "Spend a misty afternoon swimming 32 floors up and enjoying a bespoke spa treatment."
+          },
+          {
+            "title": "Toyota Commemorative Museum of Industry & Technology",
+            "scope": "nearby-cultural",
+            "detail": "Explore Aichi's industrial heritage in expansive, rain-sheltered brick halls 15 minutes away."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy offers strong Hilton Honors upgrade odds to spacious Corner Suites."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Intense urban heat and humidity (23 to 32°C, high rain) make midday walking taxing, though Nagoya's famous July Grand Sumo Tournament brings electric cultural energy.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "Nagoya hosts the 15-day Grand Sumo Tournament (Nagoya Basho) every July at IG Arena—just 2 stops north on the Meijo Line—making Conrad Nagoya a premier luxury base for sumo fans.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "July Grand Sumo Tournament (Nagoya Basho)",
+            "scope": "nearby-cultural",
+            "detail": "Attend Japan's thrilling summer sumo tournament just 10 minutes north by subway or taxi."
+          },
+          {
+            "title": "Evening Jazz & Chilled Cocktails at Sundrop",
+            "scope": "on-property",
+            "detail": "Cool down 31 floors above Sakae after exciting sumo bouts with live jazz and craft drinks."
+          }
+        ],
+        "insiderTip": "Reserve Grand Sumo Tournament tickets the day they go on sale in May, and book July rooms early for the 15-day basho."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Sweltering temperatures (25 to 34°C, high rain) and typhoon risk make daytime sightseeing exhausting, turning the 32nd-floor wellness sanctuary and indoor Sakae arcades into a cool oasis.",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 34,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "Nagoya's late-August Domatsuri dance festival brings lively street energy to Hisaya-odori Park, while Conrad's air-conditioned 31st–40th floors offer hushed refuge.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Executive Lounge All-Day Escape",
+            "scope": "on-property",
+            "detail": "Spend peak afternoon heat enjoying chilled drinks, light bites, and sweeping skyline panoramas."
+          },
+          {
+            "title": "Iced Coffee & Pastries at Songbird",
+            "scope": "on-property",
+            "detail": "Cool down midday with artisanal sweets before an evening swim on the 32nd floor."
+          }
+        ],
+        "insiderTip": "Use Sakae's vast air-conditioned underground shopping network directly beneath the tower during midday August heat."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 29°C, high rain) limit outdoor rooftop reliability at House of Mon, though Aichi's autumn art and dining seasons open.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "culinary-peak"],
+        "seasonalHighlights": "As summer heat fades in late September, Casa Oliva and the 40th-floor Japanese counters introduce early-autumn mushrooms and seasonal Ise Bay seafood.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Aichi Prefectural Museum of Art Visit",
+            "scope": "nearby-cultural",
+            "detail": "Walk 5 minutes to Oasis 21's cultural complex for modern art exhibitions sheltered from September rain."
+          },
+          {
+            "title": "Early-Autumn Italian Dinner at Casa Oliva",
+            "scope": "on-property",
+            "detail": "Savor seasonal handmade pastas and fine wines overlooking the misty Sakae skyline."
+          }
+        ],
+        "insiderTip": "Keep Tokaido Shinkansen plans at Nagoya Station (2 stops west) flexible during September typhoon advisories."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, comfortable autumn air (14 to 23°C, moderate rain) makes House of Mon's 40th-floor open-air terrace, Nagoya Festival parades, and exploring Tokugawa Garden effortless.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Mid-October brings the grand Nagoya Festival right down Sakae's main boulevard with samurai processions honoring Oda Nobunaga, Toyotomi Hideyoshi, and Tokugawa Ieyasu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nagoya Festival Samurai Parade Viewing",
+            "scope": "nearby-cultural",
+            "detail": "Step directly outside onto Sakae's avenues in mid-October to witness historic feudal-lord parades."
+          },
+          {
+            "title": "Autumn Sunset Cocktails at House of Mon",
+            "scope": "on-property",
+            "detail": "Toast crisp 18°C autumn twilight on the 40th-floor open-air terrace."
+          }
+        ],
+        "insiderTip": "Book October stays 3 months ahead, as autumn is peak season for both business and leisure travel in Nagoya."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny autumn days (8 to 18°C, low rain) frame fiery maples at Tokugawa Garden and nearby Korankei Gorge alongside crisp 40th-floor skyline views.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "art-design"],
+        "seasonalHighlights": "Tokugawa Garden's pond glows with illuminated crimson maples 15 minutes away, while Korankei Gorge (1 hour east) showcases 4,000 blazing Japanese maples—the Chubu region's premier foliage spectacle.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Tokugawa Garden Illuminated Autumn Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll the historic daimyo landscape garden as crimson maples reflect in the tranquil pond."
+          },
+          {
+            "title": "Autumn Teppanyaki & Sake on the 40th Floor",
+            "scope": "on-property",
+            "detail": "Indulge in peak autumn Japanese beef and seasonal seafood high above sparkling Sakae."
+          }
+        ],
+        "insiderTip": "Hire a private car via the concierge for a midweek morning excursion to Korankei Gorge to beat weekend foliage traffic."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny winter days (3 to 12°C, low rain) bring sparkling Sakae and Hisaya-odori winter illuminations, festive menus at Casa Oliva, and lively jazz evenings at Sundrop.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "festivals", "art-design"],
+        "seasonalHighlights": "Hisaya-odori Park and MIRAI TOWER right outside glow with winter illuminations and Nagoya's Christmas Market, while Conrad Nagoya celebrates its inaugural December holiday season across all six venues.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Festive Dinner at Casa Oliva & Jazz at Sundrop",
+            "scope": "on-property",
+            "detail": "Celebrate December 31 floors up with seasonal Italian holiday courses and live jazz."
+          },
+          {
+            "title": "Hisaya-odori Christmas Market & Illuminations",
+            "scope": "nearby-cultural",
+            "detail": "Walk 3 minutes outside for mulled wine, holiday stalls, and glittering tower views."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers full Sakae illuminations and calmer rates before December 23–31 peak holiday pricing."
+      }
+    }
+  }
+]

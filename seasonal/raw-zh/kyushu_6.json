@@ -1,0 +1,1638 @@
+[
+  {
+    "hotelId": 231,
+    "hotelName": "御宿 竹林亭 (Onyado Chikurintei)",
+    "city": "武雄",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "隱身於佐賀縣佔地 15 萬坪的江戶時代池泉迴遊式名園「御船山樂園」之中，御宿 竹林亭是一座僅設 11 間數寄屋造套房的頂級旅館，以皇室御用、絲滑柔潤的武雄「美肌之湯」鹼性溫泉，以及佐賀牛與有明海懷石聞名。住客獨享姊妹館御船山樂園酒店內 teamLab 常設光影藝術的免費入場禮遇，於春櫻、五月杜鵑與十一月夜楓點燈時節最為璀璨。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽冬日（1–10°C）降雨稀少，帶來靜謐的御船山樂園清晨與正值巔峰的冬季佐賀懷石。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "art-design"],
+        "seasonalHighlights": "白雪偶爾輕覆御船山壯麗斷崖，姊妹館御船山樂園酒店內的 teamLab「呼應燈森林」亦換上冬季「雪與冬椿」色調。冬季懷石主打鮮甜有明海貝類、寒鰤與油花細緻的佐賀和牛。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "24 小時免費暢遊 teamLab 呼應燈森林與 EN TEA HOUSE",
+            "scope": "on-property",
+            "detail": "享住客專屬免費禮遇，欣賞冬日色調的燈海奇景並體驗茶碗中花朵無限綻放的幻花亭茶道。"
+          },
+          {
+            "title": "私人武雄鹼性「美肌之湯」暖浴",
+            "scope": "on-property",
+            "detail": "浸潤於套房專屬露天風呂，感受武雄著名的碳酸氫鈉泉帶來絲滑柔嫩的膚觸。"
+          },
+          {
+            "title": "冬季佐賀牛與有明海懷石晚宴",
+            "scope": "on-property",
+            "detail": "於私密客房內品嚐以博物館級有田燒與唐津燒盛裝的佐賀冬季珍饈。"
+          }
+        ],
+        "insiderTip": "建議預訂坐擁私人庭園與露天風呂的旗艦「秀水亭」套房，並善用自 JR 武雄溫泉站（西九州新幹線）出發僅 5 分鐘的計程車接駁。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷氣候（2–11°C）結合武雄全年最靜謐的月份，以及御船山樂園內盛開的 3,000 株梅林。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "二月中下旬，御船山樂園歷史悠久的「梅林」在竹林亭林間小徑外綻放 3,000 株粉白梅花，暗香浮動。靜謐的冬日亦最適合驅車向西 20 分鐘前往有田從容尋訪名窯磁器。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "御船山梅林清晨私密散策",
+            "scope": "on-property",
+            "detail": "趁日間遊客入園前，直接自旅館步入 3,000 株梅樹盛開的芬芳花海。"
+          },
+          {
+            "title": "有田燒與伊萬里燒百年窯元私人探訪",
+            "scope": "concierge-access",
+            "detail": "搭乘私人專車向西 20 分鐘，於無春季人潮干擾下細賞傳承 400 年的磁器名窯。"
+          },
+          {
+            "title": "武雄神社與 3,000 年大楠古木參拜",
+            "scope": "nearby-cultural",
+            "detail": "前往 5 分鐘車程外的武雄神社後方，仰望充滿神聖靈氣的三千年巨型神木。"
+          }
+        ],
+        "insiderTip": "二月是在較短預訂期內最容易入手竹林亭 11 間套房的月份，極適合搭配有田磁器採購之旅。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和的 5–15°C 春日搭配適中降雨，喚醒御船山樂園 2,000 株櫻花並揭開九州最大夜櫻點燈序幕。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "三月中下旬，御船山樂園「花祭」點亮 2,000 株盛開櫻花，花影在御船山斷崖映襯下倒映於古池之中。鮮嫩春筍與有明海春季海味亦陸續登上竹林亭懷石菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "御船山樂園夜櫻點燈鑑賞",
+            "scope": "on-property",
+            "detail": "晚宴後自套房直接漫步入園，欣賞 2,000 株點燈櫻花倒映於江戶古池的夢幻絕景。"
+          },
+          {
+            "title": "有田燒盛裝春季佐賀懷石",
+            "scope": "on-property",
+            "detail": "於私密榻榻米客房內品嚐鮮嫩春筍、櫻鯛與頂級佐賀牛。"
+          },
+          {
+            "title": "武雄溫泉朱紅樓門與百年大浴場散策",
+            "scope": "nearby-cultural",
+            "detail": "於清朗春陽下前往 5 分鐘車程外，細賞辰野金吾於 1915 年設計的經典朱紅樓門。"
+          }
+        ],
+        "insiderTip": "三月下旬至四月套房請提前 5 至 6 個月預訂——入住竹林亭可享清晨搶在觀光巴士抵達前獨步御船山樂園的珍貴特權。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人的 10–20°C 氣候自四月初滿開櫻花無縫過渡至 20 萬株繽紛杜鵑花海。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "四月是御船山樂園百花齊放的最高潮：上旬由滿開櫻花主導，中旬起則由 20 萬株紅、粉、白三色杜鵑鋪滿御船山腳下的整片山谷。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "杜鵑花谷清晨私密散策",
+            "scope": "on-property",
+            "detail": "清晨 6:30 步入 15 萬坪名園，於靜謐晨光中獨享 20 萬株盛開杜鵑。"
+          },
+          {
+            "title": "圍牆庭園露天風呂與午後抹茶",
+            "scope": "on-property",
+            "detail": "正午花祭人潮高峰時退回私密套房，浸潤溫泉並品飲現刷抹茶。"
+          },
+          {
+            "title": "有田陶器市搶先尋寶（四月下旬）",
+            "scope": "nearby-cultural",
+            "detail": "4 月 29 日起前往西側 20 分鐘車程處，朝聖全日本規模最大的有田陶器市。"
+          }
+        ],
+        "insiderTip": "除非專程參加有田陶器市，否則建議避開 4 月 29 日至 5 月 5 日的黃金週，屆時周邊道路與鐵路將達年度最擁擠高峰。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "晴暖的 14–24°C 日子月初仍可見最後一波杜鵑與 170 年古紫藤，黃金週後則轉為清幽新綠。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "五月初展現御船山樂園 170 年樹齡的大藤棚與季末杜鵑，並銜接有田陶器市（至 5 月 5 日止）。5 月 6 日過後則由透亮的新綠青楓與靜謐套房犒賞平季旅人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "170 年古紫藤棚與新綠庭園散策",
+            "scope": "on-property",
+            "detail": "於 22°C 清朗陽光下漫步於垂瀑般的紫藤花與翡翠新楓之下。"
+          },
+          {
+            "title": "私人庭園溫泉與佐賀名酒品飲",
+            "scope": "on-property",
+            "detail": "浸潤絲滑鹼性美肌泉後，細品享譽國際的佐賀純米大吟釀。"
+          },
+          {
+            "title": "武雄市圖書館與嬉野茶屋探訪",
+            "scope": "nearby-cultural",
+            "detail": "造訪著名的武雄市建築美學圖書館，並品飲鄰近的嬉野玉綠茶。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有清幽的園區步道與竹林亭 11 間套房最從容的訂房空間。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 18–26°C 九州梅雨季豪雨限制庭園漫步，惟煙雨青苔與室內 teamLab 藝術依然迷人。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "onsen-season"],
+        "seasonalHighlights": "六月豪雨將御船山樂園的古老巨岩、300 年大楠木與青苔小徑浸潤得充滿靈氣。賓客可全程留守乾爽室內，享受私人溫泉與 teamLab 常設的廢墟光影及呼應燈展。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日 teamLab 廢墟大浴場與呼應燈沉浸體驗",
+            "scope": "on-property",
+            "detail": "於充滿神秘氛圍的廢棄浴場遺跡與燈海森林中探索互動數位藝術。"
+          },
+          {
+            "title": "遮雨竹林露天風呂暖浴",
+            "scope": "on-property",
+            "detail": "聆聽梅雨輕敲竹簷，浸潤於柔滑的武雄天然礦泉。"
+          },
+          {
+            "title": "初夏有明海懷石晚宴",
+            "scope": "on-property",
+            "detail": "無須踏出房門，細品佐賀季節海味與冰鎮高湯佳餚。"
+          }
+        ],
+        "insiderTip": "六月房價為全年最親民時段，若偏好室內藝術與泡湯宅度假，性價比極高。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "濕熱的 23–31°C 氣候伴隨月初豪雨令白天步行吃力，惟七月中旬揭開 teamLab 經典的夜間神明森林展。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["art-design", "monsoon-risk", "extreme-heat"],
+        "seasonalHighlights": "七月中旬起，享譽全球的年度大展「teamLab：神明居住之森」於日落後照亮御船山樂園 50 萬平方公尺原始森林，將巨石、古池與峭壁化作奇幻數位藝術。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "teamLab「神明居住之森」夏夜漫遊",
+            "scope": "on-property",
+            "detail": "日落後直接自竹林亭步入九州最負盛名的戶外光影數位森林。"
+          },
+          {
+            "title": "正午套房靜修與冰鎮嬉野冷泡茶",
+            "scope": "on-property",
+            "detail": "於 31°C 正午高溫時段留守涼爽榻榻米套房，俯瞰濃蔭竹林。"
+          },
+          {
+            "title": "夏季佐賀牛與冰鎮清酒懷石",
+            "scope": "on-property",
+            "detail": "以爽口冰鎮佐賀清酒搭配季節夏季美饌。"
+          }
+        ],
+        "insiderTip": "夜間漫步 teamLab 森林步道務必攜帶防蚊液並穿著舒適包鞋。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "炎熱的 24–32°C 白晝伴隨颱風風險需妥善安排室內避暑，但每晚登場的 teamLab「神明居住之森」令夏夜無比魔幻。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "extreme-heat", "monsoon-risk"],
+        "seasonalHighlights": "八月以黃昏為主角：正午於 32°C 高溫時退守涼爽室內，日落後則漫遊御船山樂園發光的數位瀑布、錦鯉投影古池與巨石光影。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "深度沉浸 teamLab「神明居住之森」",
+            "scope": "on-property",
+            "detail": "親賞古池水面流動的發光錦鯉與傾瀉於神聖巨石上的數位瀑布。"
+          },
+          {
+            "title": "EN TEA HOUSE 幻花亭冰茶儀式",
+            "scope": "on-property",
+            "detail": "於涼爽室內凝望冰鎮綠茶碗中無限綻放的數位花朵。"
+          },
+          {
+            "title": "深夜私人美肌溫泉星夜泡湯",
+            "scope": "on-property",
+            "detail": "結束夜遊歸來後，於盛夏星空下浸潤柔滑鹼性泉徹底放鬆。"
+          }
+        ],
+        "insiderTip": "八月請密切留意九州颱風預報——強風豪雨可能導致戶外 teamLab 展區臨時暫停開放。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（20–28°C），月初雖有颱風風險，但九月下旬於微風中漫步 teamLab 森林格外舒適。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["art-design", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "隨著九月下旬暑濕消退，漫步「teamLab：神明居住之森」較八月涼爽且人潮稀少許多。佐賀初秋新米與秋茸亦相繼進入廚房。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋風微涼的 teamLab 森林夜遊",
+            "scope": "on-property",
+            "detail": "趁平季遊客稀少，從容沉浸於點燈古池與巨石光影之間。"
+          },
+          {
+            "title": "初秋佐賀新米與和牛懷石",
+            "scope": "on-property",
+            "detail": "品嚐剛收割的佐賀新米、初秋蕈菇與油花豐美的佐賀牛。"
+          },
+          {
+            "title": "秋夜晴空下的武雄美肌溫泉",
+            "scope": "on-property",
+            "detail": "伴隨微涼九月下旬晚風，浸潤於絲滑天然泉水中。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風機率大減，更是整季 teamLab 夜遊體感最舒適的黃金空檔。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的 14–22°C 晴日降雨稀少，結合 teamLab 戶外森林展最終週與豐盛的佐賀秋日美饌。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十月為「teamLab：神明居住之森」（通常展至十一月初）帶來全年最完美的乾爽秋夜，白晝則可悠閒漫步御船山樂園並品嚐極品松茸與佐賀牛懷石。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "teamLab「神明居住之森」最終展期夜遊",
+            "scope": "on-property",
+            "detail": "於 16°C 清朗無蚊蟲的完美秋夜中，盡情探索光影森林。"
+          },
+          {
+            "title": "秋季松茸與佐賀牛懷石晚宴",
+            "scope": "on-property",
+            "detail": "於百年有田燒磁器上細品佐賀盛秋山海珍味。"
+          },
+          {
+            "title": "唐津城與祐德稻荷神社秋日兜風",
+            "scope": "nearby-cultural",
+            "detail": "於和煦秋陽下駕車 30 至 40 分鐘，探訪佐賀海濱古城與壯麗朱紅山腰神社。"
+          }
+        ],
+        "insiderTip": "十月週末請提前 4 至 6 個月訂房——這是能同時享有乾爽秋氣與戶外 teamLab 大展的夢幻交會期。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "乾爽清冽的 8–17°C 日子將 170 年大楓樹與 15 萬坪御船山樂園點燃成九州最壯觀的夜楓點燈。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月初至十二月初，御船山樂園舉辦全日本規模最大的夜楓點燈，竹林亭大門外的緋紅楓海與 170 年樹齡巨型紅楓璀璨發光。住客更享有清晨獨步園區的特權。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "御船山樂園盛大夜楓點燈鑑賞",
+            "scope": "on-property",
+            "detail": "步出大門即置身九州最負盛名的夜楓奇景，紅楓倒映江戶古池美不勝收。"
+          },
+          {
+            "title": "開園前清晨私密賞楓散策",
+            "scope": "on-property",
+            "detail": "在無任何外來遊客的晨光中，獨享 170 年巨型紅楓的靜謐震撼。"
+          },
+          {
+            "title": "夜楓歸來後的私人武雄溫泉與佐賀地酒",
+            "scope": "on-property",
+            "detail": "結束微寒秋夜漫步後，浸入絲滑礦泉徹底回暖。"
+          }
+        ],
+        "insiderTip": "全館僅設 11 間套房，十一月中下旬紅葉祭期間極速售罄，務必提前 6 至 9 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冽的 3–11°C 氣候，結合十二月初殘存夜楓、靜謐冬日溫泉與節慶佐賀懷石。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "art-design"],
+        "seasonalHighlights": "御船山樂園的夜楓點燈延續至十二月首週，隨後 teamLab 呼應燈森林於 12 月 7 日換上冬季「雪與冬椿」夢幻色調。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晚秋夜楓點燈最終章（十二月初）",
+            "scope": "on-property",
+            "detail": "捕捉緋紅落葉鋪滿園徑的最後幾夜璀璨點燈。"
+          },
+          {
+            "title": "teamLab 呼應燈森林冬季限定色調",
+            "scope": "on-property",
+            "detail": "12 月 7 日起欣賞燈海化作靜謐優雅的冬日山茶花色系。"
+          },
+          {
+            "title": "霜冷空氣中的私人溫泉與冬季懷石",
+            "scope": "on-property",
+            "detail": "感受清冷十二月空氣與柔滑武雄熱湯、暖心佐賀和牛的極致療癒。"
+          }
+        ],
+        "insiderTip": "十二月初（12 月 1–10 日）是隱藏版甜蜜期——既能趕上晚楓點燈尾聲，人潮又遠較十一月中旬稀少。"
+      }
+    }
+  },
+  {
+    "hotelId": 281,
+    "hotelName": "旅亭 半水盧 (Ryotei Hansuiro)",
+    "city": "雲仙",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [5, 10, 11],
+    "shoulderMonths": [1, 2, 3, 4, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "座落於海拔 700 公尺的雲仙溫泉、佔地 16,500 平方公尺的數寄屋造森林庭園之中，旅亭 半水盧僅設 14 棟獨棟兩層樓離館，以客房內逐道奉上的米其林星級月替「本懷石」與乳白色硫磺泉聞名。清涼的火山高原位置於五月仁田峠粉紅杜鵑、十月底至十一月紅楓與冬日「霧冰（樹冰）」奇景時節最為耀眼。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "寒冷山日（-2–6°C）帶來雲仙岳罕見的冬日「霧冰（樹冰）」奇觀與熱氣騰騰的乳白色硫磺泉。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 6,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "刺骨火山寒風為雲仙岳樹梢披上晶瑩剔透的「霧冰（花ぼうろ）」，搭乘雲仙纜車即可近距離仰望。兩層樓數寄屋離館內，米其林星級冬季本懷石端出橘灣虎河豚、長崎名產唐墨（烏魚子）與長崎和牛。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "客房米其林星級冬季本懷石",
+            "scope": "on-property",
+            "detail": "於俯瞰庭園的一樓榻榻米房內，細品橘灣河豚、唐墨（烏魚子）與頂級長崎和牛。"
+          },
+          {
+            "title": "雲仙乳白色硫磺泉暖浴",
+            "scope": "on-property",
+            "detail": "浸潤於療效卓著的雲仙酸性硫磺礦泉，被清冽冬日山氣環抱。"
+          },
+          {
+            "title": "雲仙纜車冬日「霧冰（樹冰）」奇景",
+            "scope": "nearby-cultural",
+            "detail": "於零下晴晨驅車 15 分鐘登上仁田峠，欣賞冰晶包裹的純白森林。"
+          }
+        ],
+        "insiderTip": "一、二月自駕上山至海拔 700 公尺的雲仙溫泉強制要求配備雪胎或雪鍊；若追求私人露天風呂與桑拿，務必預訂「特別室」。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冷山區氣候（-1–7°C）結合雲仙全年最靜謐的月份、璀璨的雲仙燈籠夜與翻騰的火山地獄白煙。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 7,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "festivals", "ski-snow"],
+        "seasonalHighlights": "二月迎來「雲仙燈籠夜祭」，照亮距半水盧僅 5 分鐘步程、硫磺白煙滾滾的雲仙地獄溫泉。高處火山峰頂亦持續展現霧冰奇景。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲仙地獄溫泉冬煙與燈籠夜遊",
+            "scope": "nearby-cultural",
+            "detail": "自旅館步行 5 分鐘，欣賞濃厚白色硫磺蒸氣在零下空氣中戲劇性翻騰。"
+          },
+          {
+            "title": "兩層樓數寄屋離館品茗與賞庭",
+            "scope": "on-property",
+            "detail": "於微寒冬日午後細賞壁龕季節掛軸與茶室建築工藝之美。"
+          },
+          {
+            "title": "冬季橘灣海味與長崎牛本懷石",
+            "scope": "on-property",
+            "detail": "品嚐隨月令更迭、匯集島原半島冬收珍饈的頂級本懷石。"
+          }
+        ],
+        "insiderTip": "雲仙溫泉為純正強酸性硫磺泉，入池前務必取下所有銀飾，以免礦物質瞬間使其氧化變黑。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "微寒漸暖的高原春日（2–12°C）伴隨適中降雨，從冬日硫磺暖浴優雅過渡至初春山野旬味。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "隨著山間寒霜退去，橘灣春季真鯛與島原鮮嫩春筍陸續登上月替本懷石。5,000 坪森林庭園的青苔小徑亦悄然甦醒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "庭園榻榻米房春季本懷石",
+            "scope": "on-property",
+            "detail": "細品現撈橘灣櫻鯛與春季山野菜。"
+          },
+          {
+            "title": "雲仙地獄木棧道晨間散策",
+            "scope": "nearby-cultural",
+            "detail": "步行 5 分鐘探訪沸騰泥漿池與歷史悠久的切支丹殉教紀念碑。"
+          },
+          {
+            "title": "島原城與鯉魚泳街一日遊",
+            "scope": "nearby-cultural",
+            "detail": "下山駕車 30 分鐘，欣賞早開櫻花映襯潔白島原城的春日畫卷。"
+          }
+        ],
+        "insiderTip": "即使到了三月仍請攜帶保暖外套——海拔 700 公尺的雲仙常較長崎海濱冷約 5°C。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清涼宜人的山間氣候（7–17°C）帶來晚開高原山櫻，成為遠離平地擁擠城市的靜謐避風港。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "受惠於高海拔，國立公園內的野生山櫻延續至四月中旬盛放。溫和白晝最適合漫步半水盧 16,500 平方公尺森林莊園，或前往歷史悠久的明治時代高爾夫球場揮桿。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "日本最古老「雲仙高爾夫球場（1913 年）」揮桿",
+            "scope": "nearby-cultural",
+            "detail": "於距旅館僅 10 分鐘車程的百年歷史球場，在春日松林間優雅擊球。"
+          },
+          {
+            "title": "獨棟離館茶道與春季和菓子",
+            "scope": "on-property",
+            "detail": "於寬敞數寄屋離館內細品季節和菓子與現刷抹茶。"
+          },
+          {
+            "title": "春日晴空下的乳白色硫磺露天風呂",
+            "scope": "on-property",
+            "detail": "浸潤於療癒礦泉中，欣賞四周初綻新綠。"
+          }
+        ],
+        "insiderTip": "若計畫駕車前往仁田峠，建議避開 4 月 29 日至 5 月 5 日的黃金週，屆時早開杜鵑車潮湧現。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清朗晴暖的 12–21°C 高原日子將仁田峠與雲仙地獄染成 10 萬株火紅粉豔的「深山霧島杜鵑」花海。",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "五月是雲仙最具代表性的春季奇景：逾 10 萬株日本國家天然紀念物「深山霧島杜鵑」於五月初至月底鋪滿仁田峠、妙見岳與雲仙地獄周邊山坡。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "仁田峠與雲仙纜車野生杜鵑花海巡禮",
+            "scope": "nearby-cultural",
+            "detail": "五月中旬上山 15 分鐘，親睹整片火山坡地化作粉紅花毯的壯麗奇景。"
+          },
+          {
+            "title": "5,000 坪莊園新綠青楓漫步",
+            "scope": "on-property",
+            "detail": "漫步半水盧私人林地，細賞透亮新綠楓葉與青苔石徑。"
+          },
+          {
+            "title": "初夏橘灣海味本懷石晚宴",
+            "scope": "on-property",
+            "detail": "於靜謐一樓餐室品嚐橘灣當令鮮魚與長崎和牛。"
+          }
+        ],
+        "insiderTip": "鎖定五月中旬（5 月 8–22 日）黃金週剛過時造訪，既享仁田峠杜鵑極盛花海，山道行車亦順暢許多。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "涼爽潮濕的 16–23°C 梅雨季伴隨豪雨與濃霧，常遮蔽火山景致，惟迷霧硫磺泉格外療癒。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "六月梅雨雲霧直接飄過海拔 700 公尺的雲仙高原，與滾滾硫磺白煙交織出極致神秘氛圍。在兩層樓數寄屋離館內享受米其林星級料理與療癒礦泉，雨天即是純粹的休憩。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "煙雨迷霧硫磺溫泉靜修",
+            "scope": "on-property",
+            "detail": "浸潤於乳白色雲仙名泉，靜賞山嵐在庭園蒼松間緩緩流轉。"
+          },
+          {
+            "title": "雲仙琉璃美術館（Vidro Museum）賞藝",
+            "scope": "nearby-cultural",
+            "detail": "步行 5 分鐘躲入室內，細賞 19 世紀波希米亞與長崎古董玻璃工藝。"
+          },
+          {
+            "title": "雨日客房逐道奉上本懷石",
+            "scope": "on-property",
+            "detail": "足不出戶細品多道式長崎季節頂級佳餚。"
+          }
+        ],
+        "insiderTip": "六月雲仙山路濃霧偶爾會令能見度降至數公尺，強烈建議安排於黃昏前抵達辦理入住。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "潮濕的 20–26°C 高原氣候伴隨月初梅雨，惟雲仙仍較酷熱的長崎平地涼爽約 5°C。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "onsen-season"],
+        "seasonalHighlights": "雲仙自明治時代起即為外國駐日名流避暑的首選高原勝地，七月空氣明顯清爽許多。夏季本懷石主打冰鎮橘灣刺身與島原名產手延素麵。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲仙地獄涼爽高原散策",
+            "scope": "nearby-cultural",
+            "detail": "當九州平地酷熱難耐時，於 24°C 林蔭火山步道悠閒漫步。"
+          },
+          {
+            "title": "島原手延素麵夏季本懷石",
+            "scope": "on-property",
+            "detail": "於涼爽榻榻米餐室品嚐冰鎮在地珍饈與爽口長崎清酒。"
+          },
+          {
+            "title": "高原微風中的暮色硫磺暖湯",
+            "scope": "on-property",
+            "detail": "日落後伴隨降臨 5,000 坪庭園的涼爽山氣泡湯。"
+          }
+        ],
+        "insiderTip": "七、八月黃昏務必緊閉離館紗門，以防山林昆蟲飛入室內。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "舒爽的 21–27°C 高原白晝讓雲仙成為遠離 35°C 九州平地酷暑的經典避暑勝地，惟仍需留意颱風。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 27,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "海拔 700 公尺的雲仙不負百年避暑名山美譽。晴朗八月夏夜擁有 21°C 清涼晚風，最適合參加夜間提燈導覽走進煙霧瀰漫的雲仙地獄。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲仙地獄夏夜提燈導覽",
+            "scope": "nearby-cultural",
+            "detail": "於清涼山夜星空下，參加氣氛十足的提燈漫步穿越嘶鳴地熱噴氣口。"
+          },
+          {
+            "title": "兩層樓離館二樓起居室慢活避暑",
+            "scope": "on-property",
+            "detail": "於微風穿堂的二樓私密空間靜讀小憩，徹底遠離暑氣。"
+          },
+          {
+            "title": "長崎和牛與盛夏海味本懷石",
+            "scope": "on-property",
+            "detail": "細品以島原半島夏收食材打造的米其林星級晚宴。"
+          }
+        ],
+        "insiderTip": "八月請密切關注九州颱風預報——強颱期間山區道路與島原—熊本渡輪皆可能暫停通行。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "涼爽宜人的 16–23°C 高原日子雖有月初颱風風險，但九月下旬迎來清朗秋氣與初採松茸。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "隨著九月中下旬暑濕消散，清爽山氣重返雲仙火山脊線。半水盧廚房亦率先端出初秋松茸、秋栗與長崎新米「Nikomaru」。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋松茸與長崎新米本懷石",
+            "scope": "on-property",
+            "detail": "搶先品嚐香氣馥郁的初採松茸與剛收割的長崎特產新米。"
+          },
+          {
+            "title": "鴛鴦池（Oshidori Pond）秋初靜遊",
+            "scope": "nearby-cultural",
+            "detail": "於 20°C 清朗秋陽下，前往 10 分鐘車程外的森林秘境湖泊漫步。"
+          },
+          {
+            "title": "秋夜晴空下的乳白色硫磺溫泉",
+            "scope": "on-property",
+            "detail": "伴隨涼爽秋夜回歸，浸潤於溫潤硫磺名泉。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、人潮稀少且較容易預訂理想離館。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的 10–18°C 高原晴日降雨稀少，迎來仁田峠早紅楓葉與極品松茸本懷石。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十月下旬，海拔 1,080 公尺的仁田峠率先綻放逾 120 種秋葉色彩——堪稱九州最早且最豐富的紅葉盛景。回到半水盧，頂級松茸則以炭烤、涮涮鍋與土鍋炊飯驚豔味蕾。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "仁田峠與雲仙纜車早秋紅葉巡禮",
+            "scope": "nearby-cultural",
+            "detail": "十月下旬上山 15 分鐘，飽覽紅黃交織的山脊一路綿延至大海的絕景。"
+          },
+          {
+            "title": "主廚本田幸一極品松茸本懷石",
+            "scope": "on-property",
+            "detail": "品嚐享譽盛名的秋季松茸全席與頂級長崎和牛。"
+          },
+          {
+            "title": "雲仙地獄秋日晨間漫步",
+            "scope": "nearby-cultural",
+            "detail": "欣賞潔白硫磺蒸氣在蔚藍秋空下壯觀升騰。"
+          }
+        ],
+        "insiderTip": "仁田峠楓紅較長崎平地提早見頃，十月下旬離館務必提前 5 至 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "乾爽清冽的 5–14°C 高原日子將半水盧 5,000 坪數寄屋庭園與雲仙火山坡地染成極盛緋紅。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月上中旬是半水盧的視覺巔峰：熾熱緋紅楓葉在您一樓餐室窗外的 16,500 平方公尺數寄屋庭園中如火燃燒，鄰近的三十路苑與仁田峠亦盡數染上秋色。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "私人庭園賞楓與客房米其林本懷石",
+            "scope": "on-property",
+            "detail": "透過數寄屋障子窗框景獨享極盛紅楓，同時細品米其林星級秋宴。"
+          },
+          {
+            "title": "緋紅落葉中的乳白色硫磺露天風呂",
+            "scope": "on-property",
+            "detail": "於微寒十一月秋氣中浸潤乳白礦泉，靜賞紅楓飄落庭園。"
+          },
+          {
+            "title": "仁田峠與妙見岳清晨賞楓探訪",
+            "scope": "nearby-cultural",
+            "detail": "趕在週末收費山道塞車前早起出發，俯瞰壯闊的秋色破火山口全景。"
+          }
+        ],
+        "insiderTip": "全館僅 14 棟獨棟離館，十一月上中旬賞楓季極速售罄，務必提前 6 至 9 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冷乾爽的山間冬日（0–9°C）帶來初冬寒霜、熱騰騰乳白色硫磺泉與靜謐歲末本懷石。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "霜冷的十二月清晨為雲仙岳峰頂帶來第一抹霧冰，雲仙地獄的白煙在冷空氣中更顯濃厚。暖心冬季本懷石與滾燙硫磺泉交織出雋永的冬日慰藉。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬日硫磺溫泉與獨棟離館靜修",
+            "scope": "on-property",
+            "detail": "感受零度十二月山氣與深層暖身的乳白色礦泉對比。"
+          },
+          {
+            "title": "歲末橘灣河豚與長崎牛本懷石",
+            "scope": "on-property",
+            "detail": "於完全私密的空間中，以米其林星級冬日珍饈歡慶十二月。"
+          },
+          {
+            "title": "雲仙溫泉街歲末清幽散策",
+            "scope": "nearby-cultural",
+            "detail": "漫步於蒸氣瀰漫、無人喧囂的古街，品嚐現烤名物「湯仙貝」。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 5–22 日）人潮稀少且尚未進入跨年週；自駕上山前請務必確認雪胎需求。"
+      }
+    }
+  },
+  {
+    "hotelId": 282,
+    "hotelName": "天草 TAYUTA (TAYUTA)",
+    "city": "天草",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "座落於雲仙天草國立公園內靜謐的樋合島上，TAYUTA 是一座極致私密的全套房海濱聖地，每間套房皆坐擁俯瞰天草群島與遊艇碼頭的專屬天然礦物溫泉。搭配 Restaurant U 以手拉天草磁器盛裝伊勢龍蝦、海膽與黑鮑魚的「天草款待美學」料理，於春、秋微風徐徐的海濱季節最為耀眼。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和清朗的海濱冬日（4–12°C）降雨稀少，帶來平靜海面、私人溫泉暖意與極品天草冬日海鮮。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "天草溫和的海洋氣候明顯較熊本內陸暖和。Restaurant U 的「天草冬日美饌」端出清甜車蝦、冬季生蠔、黑鮑魚與幻之地雞「天草大王」，並以在地天草白磁盛裝。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Restaurant U 天草冬日海味晚宴",
+            "scope": "on-property",
+            "detail": "於手拉島嶼白磁上，細品現撈天草海鮮、在地柑橘與頂級和牛。"
+          },
+          {
+            "title": "俯瞰遊艇碼頭的私人天然溫泉與桑拿",
+            "scope": "on-property",
+            "detail": "於完全私密的空間浸潤絲滑硫磺鈉鹽泉，靜賞冬日光影灑落平靜海灣。"
+          },
+          {
+            "title": "野生瓶鼻海豚賞鯨豚遊船",
+            "scope": "nearby-cultural",
+            "detail": "天草海域全年棲息著約 200 頭野生海豚，平靜的冬日清晨能見度格外清澈。"
+          }
+        ],
+        "insiderTip": "追求極致奢華首選 119 平方公尺、附私人無邊際泳池、桑拿與露天溫泉的「AMAKUSA 套房」，或選擇直面遊艇碼頭的「HARBOR SAUNA 套房」。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和乾爽的海濱氣候（5–13°C）結合天草全年最靜謐的月份、私人磁器窯元探訪與極甜冬季柑橘。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "天草著名的凸頂柑（Dekopon）與椪柑於二月甜度達巔峰。靜謐冬日午後最適合探訪鄰近的天草磁器窯元——日本最頂級白磁陶石的產地——並從容享受私人溫泉。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "天草磁器窯元與職人工作室私訪",
+            "scope": "concierge-access",
+            "detail": "拜訪運用天草珍貴白磁陶石為 TAYUTA 打造訂製器皿的在地陶藝家。"
+          },
+          {
+            "title": "全套房慢活靜修與 24 小時私人溫泉",
+            "scope": "on-property",
+            "detail": "於靜謐冬日午後在酒廊靜讀，隨時浸潤天然礦泉。"
+          },
+          {
+            "title": "天草五橋跨海景觀自駕",
+            "scope": "nearby-cultural",
+            "detail": "於清朗無車潮的冬日陽光下，馳騁串聯天草諸島的壯麗跨海大橋。"
+          }
+        ],
+        "insiderTip": "天草群島景點較為分散，建議自熊本機場或熊本車站租車自駕前來，最能從容探索海岸風光。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和的 8–17°C 海岸春日搭配適中降雨，正式揭開天草珍貴的春季「紫海膽」季與海濱春櫻。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "cherry-blossom", "onsen-season"],
+        "seasonalHighlights": "三月迎來天草享譽盛名的「紫海膽（Murasaki-uni）」解禁季——甘甜濃郁、自鄰近海域現撈直送 Restaurant U。三月下旬亦可見春櫻點綴翡翠群島。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Restaurant U 春季「紫海膽」極品晚宴",
+            "scope": "on-property",
+            "detail": "品嚐現採天草紫海膽搭配春季島蔬與熊本精選清酒。"
+          },
+          {
+            "title": "AMAKUSA 套房海景露台與露天溫泉",
+            "scope": "on-property",
+            "detail": "於陽光灑落的海濱躺椅上迎接溫柔春風。"
+          },
+          {
+            "title": "崎津聚落世界遺產「潛伏切支丹」教堂兜風",
+            "scope": "nearby-cultural",
+            "detail": "於和煦春氣中往南自駕，造訪矗立於靜謐漁港畔的哥德式木造教堂。"
+          }
+        ],
+        "insiderTip": "若想品嚐春季限定的天草紫海膽，建議提前 3 至 4 個月預訂春季客房。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "宜人的 12–21°C 海岸氣候帶來波光粼粼的群島海景、巔峰春季紫海膽與順暢的環島公路。",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "wildlife-nature", "onsen-season"],
+        "seasonalHighlights": "四月上旬將海濱櫻花與平靜陽光的蔚藍海域完美結合，最適合出海巡航賞海豚。Restaurant U 亦持續慶賀巔峰紫海膽、櫻鯛與島嶼香草的春日豐收。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "天草群島跳島與野生海豚巡航",
+            "scope": "nearby-cultural",
+            "detail": "於 20°C 暖陽下滑過平靜翡翠海域，近距離邂逅野生瓶鼻海豚。"
+          },
+          {
+            "title": "SUNSET 套房露台落日開胃酒",
+            "scope": "on-property",
+            "detail": "於私人露台靜賞金色夕陽緩緩融進有明海。"
+          },
+          {
+            "title": "Restaurant U 春季海味饗宴",
+            "scope": "on-property",
+            "detail": "於訂製島嶼磁器上細品現撈貝類與天草和牛。"
+          }
+        ],
+        "insiderTip": "避開 4 月 29 日至 5 月 5 日的黃金週，屆時天草五橋將面臨年度最嚴重的連假車潮。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "5 月 5 日黃金週過後，16–25°C 的晴暖日子造就絕佳私人泳池畔日光浴、海上獨木舟與澄澈海天。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "wildlife-nature", "shoulder-sweet-spot"],
+        "seasonalHighlights": "黃金週過後的五月擁有全年最棒的私人泳池氣候，澄澈藍天下最適合於 AMAKUSA 套房池畔放空，並划船穿梭雲仙天草國立公園松林密布的諸多小島。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "AMAKUSA 套房私人泳池與日光浴床靜修",
+            "scope": "on-property",
+            "detail": "於 24°C 舒爽午後交替享受私人泳池、桑拿與天然溫泉。"
+          },
+          {
+            "title": "松島群島海上獨木舟體驗",
+            "scope": "nearby-cultural",
+            "detail": "於雲仙天草國立公園平靜澄澈的內海划行，穿梭松影小島。"
+          },
+          {
+            "title": "Restaurant U 初夏黑鮑魚與海味晚宴",
+            "scope": "on-property",
+            "detail": "以五月豐盛的黑鮑魚、天草大王地雞與島蔬歡慶初夏。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有最理想的私人泳池水溫與順暢的環島公路。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 20–27°C 九州梅雨季豪雨限制出海與落日景致，惟天草最珍稀的夏季「赤海膽」正式解禁。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "儘管六月豪雨常令群島籠罩薄霧，行家饕客深知六月正是天草最珍稀夢幻的「赤海膽（Aka-uni）」解禁季——較春季海膽更為甘甜稀少——於 Restaurant U 即可搶鮮品嚐。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Restaurant U 珍稀夏季「赤海膽」品鑑",
+            "scope": "on-property",
+            "detail": "品嚐自天草近海現採、全年最頂級稀有的夢幻赤海膽。"
+          },
+          {
+            "title": "聽雨私人溫泉與桑拿",
+            "scope": "on-property",
+            "detail": "聆聽梅雨輕敲遊艇碼頭，浸潤於柔滑天然礦泉。"
+          },
+          {
+            "title": "酒廊靜讀與在地品茗午後",
+            "scope": "on-property",
+            "detail": "留守室內細賞天草木作工藝與手工白磁。"
+          }
+        ],
+        "insiderTip": "若您的首要目標是品嚐夢幻赤海膽而非晴朗出海行程，六月是極具內行品味且清幽的美食空檔。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "濕熱的 24–31°C 氣候伴隨月初梅雨令正午觀光略顯悶熱，惟私人泳池與極品赤海膽依然亮眼。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "七月正值赤海膽與黑鮑魚的極盛美味期。待月初梅雨放晴，波光粼粼的夏日海面最適合於 AMAKUSA 套房的私人泳池享受黃昏戲水。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "盛夏極品赤海膽與黑鮑魚晚宴",
+            "scope": "on-property",
+            "detail": "於 Restaurant U 盡享天草全年最豐饒的夏季貝類饗宴。"
+          },
+          {
+            "title": "暮色私人泳池與碼頭晚風",
+            "scope": "on-property",
+            "detail": "日落時分於泳池畔吹拂海風，俯瞰璀璨群島。"
+          },
+          {
+            "title": "清晨首班賞海豚遊船",
+            "scope": "nearby-cultural",
+            "detail": "趁正午烈日前搭乘清晨首航，於平靜夏海邂逅野生海豚。"
+          }
+        ],
+        "insiderTip": "所有海岸觀光請排在上午 10:00 前，正午烈日時段則退回冷氣套房與私人泳池消暑。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "炎熱的 25–32°C 海島白晝伴隨海風，適合池畔度假並迎來八月下旬「伊勢龍蝦」解禁，惟仍需留意颱風。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "culinary-peak", "monsoon-risk"],
+        "seasonalHighlights": "八月下旬迎來天草舉島歡慶的「伊勢龍蝦（Ise-ebi）」捕撈解禁季（通常為 8 月 21 日），於 Restaurant U 揭開九州最頂級的海岸美食盛宴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "解禁首週天草「伊勢龍蝦」盛宴",
+            "scope": "on-property",
+            "detail": "搶先於八月下旬品嚐肉質彈牙鮮甜的天草現撈伊勢龍蝦。"
+          },
+          {
+            "title": "私人泳池與星夜溫泉度假",
+            "scope": "on-property",
+            "detail": "白天沉醉於私人池畔，入夜則於繁星下浸潤絲滑礦泉。"
+          },
+          {
+            "title": "妙見浦海蝕斷崖黃昏兜風",
+            "scope": "nearby-cultural",
+            "detail": "於黃金時刻飽覽東海壯闊夕陽與海蝕奇岩。"
+          }
+        ],
+        "insiderTip": "八月請密切關注九州颱風預報——強風可能臨時取消賞海豚遊船與海岸渡輪。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（21–28°C），月初雖有颱風風險，但九月下旬將伊勢龍蝦祭與平靜海面完美結合。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "九月是全島盛大舉行的「天草伊勢龍蝦祭」黃金月，Restaurant U 端出龍蝦刺身、炭烤龍蝦尾與濃郁龍蝦濃湯，伴隨逐漸消散的暑濕格外迷人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Restaurant U 天草伊勢龍蝦極品晚宴",
+            "scope": "on-property",
+            "detail": "預訂 TAYUTA 專屬伊勢龍蝦方案，盡享多道式島嶼奢華美饌。"
+          },
+          {
+            "title": "平靜群島之上的日落露天風呂",
+            "scope": "on-property",
+            "detail": "於九月下旬微涼晚風中享受私人露天泡湯。"
+          },
+          {
+            "title": "天草切支丹館與歷史教堂靜遊",
+            "scope": "nearby-cultural",
+            "detail": "趁暑假人潮散去，深入探索天草深邃的 16 世紀潛伏切支丹歷史。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、伊勢龍蝦正值巔峰且碼頭清晨格外寧靜。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 15–23°C 海岸晴日降雨稀少，帶來極致銳利的群島落日與巔峰伊勢龍蝦美饌。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "乾爽澄澈的十月晴空將天草群島的每場夕陽化作流動液態金。Restaurant U 的伊勢龍蝦季亦達全盛，佐以秋日島蔬與熊本葡萄酒相得益彰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Restaurant U 盛秋伊勢龍蝦晚宴",
+            "scope": "on-property",
+            "detail": "於手拉島嶼白磁上細品鮮甜飽滿的天草伊勢龍蝦。"
+          },
+          {
+            "title": "黃金時刻私人露台與露天溫泉",
+            "scope": "on-property",
+            "detail": "於專屬湯池靜賞澄澈十月夕陽將群島染成深紅。"
+          },
+          {
+            "title": "天草磁器窯元海岸巡禮",
+            "scope": "concierge-access",
+            "detail": "於 20°C 和煦秋陽下沿海岸公路拜訪在地陶藝大師。"
+          }
+        ],
+        "insiderTip": "澄澈落日與伊勢龍蝦季交會的十月是 TAYUTA 最搶手的黃金月份，週末務必提前 4 至 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冽的 10–19°C 海岸日子帶來澄澈觀星夜空、季末伊勢龍蝦與從容的私人溫泉時光。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "低濕度、極澄澈的十一月夜空讓樋合島上空繁星閃耀，天草伊勢龍蝦季亦延續至深秋。溫和海濱氣溫讓露天泡湯與環島自駕無比愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "澄澈秋夜觀星露天溫泉與桑拿",
+            "scope": "on-property",
+            "detail": "於清澈十一月星空下浸潤絲滑天然礦泉。"
+          },
+          {
+            "title": "深秋伊勢龍蝦與天草和牛晚宴",
+            "scope": "on-property",
+            "detail": "於 Restaurant U 歡慶秋末豐饒海味。"
+          },
+          {
+            "title": "搭乘跨海渡輪串聯島原與雲仙賞楓",
+            "scope": "nearby-cultural",
+            "detail": "結合天草海濱寧靜與 30 分鐘渡輪航程，順道探訪雲仙岳秋楓。"
+          }
+        ],
+        "insiderTip": "極力推薦透過僅 30 分鐘的「鬼池—口之津」渡輪，將兩晚天草 TAYUTA 與雲仙「旅亭 半水盧」串聯成完美的九州山海奢華之旅。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和清朗的 6–14°C 海岸冬日，結合潛伏切支丹歷史教堂的聖誕點燈、冬季海鮮與熱騰騰私人溫泉。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "festivals"],
+        "seasonalHighlights": "十二月天草歷史悠久的潛伏切支丹教堂——包含崎津教堂與大江天主堂——點亮溫馨聖誕燈飾，Restaurant U 亦轉入冬季生蠔、車蝦與節慶晚宴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "天草歷史教堂聖誕夜間點燈",
+            "scope": "nearby-cultural",
+            "detail": "黃昏往南兜風，欣賞世界遺產崎津教堂於漁港畔靜靜綻放聖誕微光。"
+          },
+          {
+            "title": "Restaurant U 冬季海味節慶晚宴",
+            "scope": "on-property",
+            "detail": "以清甜天草冬季貝類、和牛與精選美酒溫暖歲末。"
+          },
+          {
+            "title": "私人溫泉與碼頭冬日晨曦",
+            "scope": "on-property",
+            "detail": "於寧靜冬晨浸潤天然溫泉，俯瞰平靜如鏡的海灣。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 5–22 日）兼享靜謐海岸與溫馨教堂聖誕點燈，且完全避開旺季人潮。"
+      }
+    }
+  },
+  {
+    "hotelId": 93,
+    "hotelName": "五島 溫故知新 Retreat ray (Goto Retreat ray by Onko Chishin)",
+    "city": "五島",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "雄踞福江島壯麗火山熔岩海岸並俯瞰東海，由橋本夕紀夫操刀設計、榮獲米其林星鑰的五島 Retreat ray，讓全部 26 間海景客房皆配備引自五島唯一溫泉源頭「荒川溫泉」的 24 小時天然露天風呂。其「祈禱之島、光之聖域」氣韻於冬春山茶花（椿）季、澄澈秋日海平線與夏日白沙灘最為耀眼，唯冬季強風與夏季颱風偶爾可能影響離島航班與高速船。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清朗微風的海島冬日（5–11°C）帶來初綻野生山茶花（椿）與肥美東海冬魚，惟強風偶爾可能延誤渡輪。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "福江島素有日本「山茶花（椿）之島」美譽，一月起海岸林間陸續綻放嫣紅野生山茶花。ray dining 冬季懷石主打肥美東海寒鰤、珍稀五島牛與滑順五島烏龍麵，ray spa 則以純正島嶼山茶花油呵護冬日肌膚。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "東海日出海景私人露天風呂",
+            "scope": "on-property",
+            "detail": "於客房 24 小時源泉掛流的荒川天然溫泉中，直擊朝陽自東海海平線躍升。"
+          },
+          {
+            "title": "ray spa 純正五島山茶花油（椿油）芳療",
+            "scope": "on-property",
+            "detail": "以冷壓福江島山茶花油與客製芳療深度滋養冬日肌膚。"
+          },
+          {
+            "title": "ray dining 冬季島嶼懷石晚宴",
+            "scope": "on-property",
+            "detail": "品嚐一本釣東海冬魚、稀有五島和牛與在地島嶼葡萄酒。"
+          }
+        ],
+        "insiderTip": "酒店未設免費接駁車，建議提前預訂固定費率計程車（福江機場 2,200 日圓／福江港 2,900 日圓）或館內 Toyota Car Share 共享租車。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冷微風的海岸氣候（6–12°C）展現福江島最盛大的「五島山茶花（椿）祭」花海，且遊客稀少。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "二月中旬至三月初為「五島山茶花（椿）祭」，數十萬株野生紅山茶花點綴整座福江島。旅人可體驗手作鮮榨山茶花油、巡禮世界遺產潛伏切支丹教堂，並於海景露天風呂暖身。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "五島山茶花（椿）林探訪與手作榨油體驗",
+            "scope": "concierge-access",
+            "detail": "於花祭巔峰深入盛開的野生山茶花林，親手榨取純正五島椿油。"
+          },
+          {
+            "title": "世界遺產潛伏切支丹教堂靜心巡禮",
+            "scope": "nearby-cultural",
+            "detail": "於靜謐冬日中探訪歷史悠久的堂崎天主堂與水之浦教堂。"
+          },
+          {
+            "title": "入口露台欣賞鬼岳（Mt. Onidake）落日剪影",
+            "scope": "on-property",
+            "detail": "靜賞清朗冬日暮色勾勒出福江島最具代表性的草坡火山錐。"
+          }
+        ],
+        "insiderTip": "冬季海象較易影響高速船停航，建議優先搭乘飛往五島福江機場的航班（長崎飛 30 分鐘／福岡飛 40 分鐘）。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和的 8–15°C 海島春日搭配適中降雨，兼賞季末山茶花與初綻早櫻，海運航班亦趨於平穩。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "三月初仍保有極盛山茶花，三月下旬則由鬼岳與石田城跡周邊的春櫻接力盛放。ray dining 亦端出春季東海櫻鯛與島嶼山野菜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "ray dining 春季懷石與五島酒莊搭餐",
+            "scope": "on-property",
+            "detail": "以現撈島魚、五島牛與珍稀五島酒莊（Goto Winery）佳釀歡慶春臨。"
+          },
+          {
+            "title": "彩繪玻璃職人手作坊",
+            "scope": "concierge-access",
+            "detail": "致敬五島教堂經典彩繪玻璃窗，隨在地職人親手製作專屬玻璃紀念品。"
+          },
+          {
+            "title": "鬼岳火山口草坡散策",
+            "scope": "nearby-cultural",
+            "detail": "於清朗春陽下前往 10 分鐘車程外的福江島地標，漫步遼闊火山草坡。"
+          }
+        ],
+        "insiderTip": "建議安排 2 至 3 晚連住，方能從容走訪福江島教堂群、鎧瀨熔岩海岸與大瀨崎燈塔。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "宜人的 12–19°C 海島氣候帶來鬼岳翠綠草坡、平靜鈷藍海水與絕佳單車騎行條件。",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "art-design"],
+        "seasonalHighlights": "四月將鬼岳染成鮮嫩翡翠草坡，清澈鈷藍海水輕拍福江島斷崖。18°C 舒爽氣溫最適合騎乘電動輔助單車沿酒店下方的鎧瀨熔岩海岸漫遊。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鎧瀨熔岩海岸電動單車巡禮",
+            "scope": "concierge-access",
+            "detail": "直接自度假村出發，騎行經過壯觀火山熔岩地形與幽靜漁灣。"
+          },
+          {
+            "title": "海景私人露天風呂日出暖浴",
+            "scope": "on-property",
+            "detail": "於 24 小時荒川天然溫泉中迎接春日東海朝陽。"
+          },
+          {
+            "title": "館內光影建築與琉璃庵玻璃工藝鑑賞",
+            "scope": "on-property",
+            "detail": "細賞橋本夕紀夫屢獲大賞的光影空間與五島手作琉璃藝術品。"
+          }
+        ],
+        "insiderTip": "避開 4 月 29 日至 5 月 5 日的黃金週，屆時福江島有限的航班與租車往往數月前即售罄。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "5 月 5 日黃金週過後，16–23°C 的晴暖日子展現絕美松石綠海灘、翠綠火山丘陵與澄澈海平線。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "wildlife-nature", "shoulder-sweet-spot"],
+        "seasonalHighlights": "黃金週過後的五月是福江島最閃耀的季節：高濱海灘的純白細砂與松石綠海水在晴空下熠熠生輝，鬼岳一片蒼翠，平靜海面更適合私人包船跳島。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "高濱海灘與大瀨崎燈塔絕景自駕",
+            "scope": "nearby-cultural",
+            "detail": "往西駕車 45 分鐘，探訪日本最令人屏息的白砂海灣與斷崖燈塔。"
+          },
+          {
+            "title": "西海國立公園私人遊艇跳島巡航",
+            "scope": "concierge-access",
+            "detail": "於平靜澄澈的五月海域滑過海蝕洞穴與無人秘境小島。"
+          },
+          {
+            "title": "ray dining 初夏五島懷石晚宴",
+            "scope": "on-property",
+            "detail": "品嚐當令島嶼海味、五島烏龍麵與冰鎮九州白葡萄酒。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，既可獨享最夢幻的松石綠海灘色澤，又免受盛夏酷暑與颱風干擾。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 19–25°C 梅雨季豪雨與低空海霧易影響離島小飛機起降與海岸視野。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "六月豪雨與濃密海霧經常席捲福江島，偶爾導致東方空橋（ORC）航班延誤。館內橋本夕紀夫沉靜的光影設計、海霧露天風呂與山茶花油水療則構築出靜謐庇護。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "海霧露天風呂與 ray spa 芳療靜修",
+            "scope": "on-property",
+            "detail": "聆聽梅雨浪濤拍打熔岩海岸，浸潤於溫潤的荒川天然溫泉。"
+          },
+          {
+            "title": "五島民謠與島嶼工藝室內文化體驗",
+            "scope": "concierge-access",
+            "detail": "留守乾爽室內，深度探索五島島嶼歷史與手作玻璃工藝。"
+          },
+          {
+            "title": "ray dining 雨日島嶼懷石饗宴",
+            "scope": "on-property",
+            "detail": "從容享用多道式季節五島懷石與珍稀島嶼佳釀。"
+          }
+        ],
+        "insiderTip": "六月造訪建議於長崎或福岡前後各預留一晚緩衝，以因應海霧可能造成的離島航班延誤。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "濕熱的 24–30°C 氣候伴隨月初梅雨與漸增的颱風風險，與極致迷人的高濱海灘戲水季形成對比。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["beach-weather", "monsoon-risk", "extreme-heat"],
+        "seasonalHighlights": "待七月初雨勢放晴，高濱海灘迎來絕佳的松石綠海水游泳與浮潛季。自陽光海灣歸來後浸入清涼海景套房與私人露天風呂，洋溢純粹海島度假氣息。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "高濱海灘清晨松石綠海水暢游",
+            "scope": "nearby-cultural",
+            "detail": "趁正午烈日前，於翠綠峭壁環抱的澄澈海灣中盡情戲水。"
+          },
+          {
+            "title": "暮色海風私人露天風呂",
+            "scope": "on-property",
+            "detail": "吹拂徐徐海風，靜賞夏夜暮色緩緩降臨東海。"
+          },
+          {
+            "title": "ray dining 夏季五島海鮮與冰鎮粉紅酒",
+            "scope": "on-property",
+            "detail": "品嚐現撈島魚佐冰鎮五島酒莊粉紅酒。"
+          }
+        ],
+        "insiderTip": "七月起東海颱風季升溫，務必備妥旅遊不便險並保持航班與高速船行程彈性。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "炎熱的 25–31°C 氣候迎來海灘人潮高峰，且為東海颱風導致航班與高速船停航風險最高的月份。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "monsoon-risk", "extreme-heat"],
+        "seasonalHighlights": "八月迎來充滿活力的盂蘭盆節海島傳統——包含聯合國教科文組織無形文化遺產「五島念佛踊（Chan-koko）」——以及海灘戲水高峰，唯東海颱風可能造成多日海空交通中斷。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "盂蘭盆節傳統「五島念佛踊（Chan-Koko）」觀禮",
+            "scope": "nearby-cultural",
+            "detail": "八月中旬親睹福江島傳承數百年、莊嚴而震撼的祭祖鼓舞。"
+          },
+          {
+            "title": "高濱或香珠子海灘清晨浮潛",
+            "scope": "nearby-cultural",
+            "detail": "趁午後高溫前享受溫暖澄澈的松石綠海灣。"
+          },
+          {
+            "title": "熔岩海岸之上的星夜露天風呂",
+            "scope": "on-property",
+            "detail": "於私人陽台仰望深邃東海之上的璀璨銀河。"
+          }
+        ],
+        "insiderTip": "八月出發前 5 天務必緊盯颱風路徑——一旦風暴逼近，福江機場航班與長崎高速船皆會全面停航。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（21–27°C），月初雖有颱風風險，但九月下旬迎來平靜海面與空無一人的絕美沙灘。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "暑假人潮散去後，福江島的純白沙灘與潛伏切支丹教堂重歸深邃寧靜。九月下旬迎來涼爽秋風，初秋島嶼豐收亦相繼現身 ray dining。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "高濱海灘與大瀨崎無人秘境散策",
+            "scope": "nearby-cultural",
+            "detail": "於九月下旬溫暖海風中獨享幾乎不見其他遊客的絕美海岸。"
+          },
+          {
+            "title": "ray dining 初秋五島懷石晚宴",
+            "scope": "on-property",
+            "detail": "品嚐現撈秋魚、五島牛與島嶼自產旬蔬。"
+          },
+          {
+            "title": "鬼岳落日與海景私人溫泉",
+            "scope": "on-property",
+            "detail": "伴隨清爽秋夜海風橫掃火山海岸，於熱湯中徹底放鬆。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、環島公路清幽且享親民平季房價。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 16–23°C 海島晴日降雨稀少，帶來極致銳利的東海海平線，以及單車與高爾夫的理想氣候。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "乾爽澄澈的十月晴空為五島帶來最銳利的東海日出與鬼岳金色夕陽。20°C 清朗陽光讓海島高爾夫、海岸騎行與教堂巡禮無比愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "海島高爾夫與鬼岳電動單車巡禮",
+            "scope": "concierge-access",
+            "detail": "於清朗秋陽下暢打海島果嶺，或騎行穿越福江島壯麗火山內陸。"
+          },
+          {
+            "title": "ray dining 秋季五島懷石與年份佳釀",
+            "scope": "on-property",
+            "detail": "細品盛秋東海漁獲與頂級五島和牛。"
+          },
+          {
+            "title": "海景私人露天風呂日出暖浴",
+            "scope": "on-property",
+            "detail": "於 24 小時天然礦泉中欣賞澄澈十月朝陽躍出海面。"
+          }
+        ],
+        "insiderTip": "十月公認為福江島全年氣候最完美的單一月份，海景套房請務必提前 3 至 5 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽舒適的 11–18°C 海岸日子將靜謐教堂巡禮、金黃秋日山丘與熱氣騰騰的荒川溫泉完美結合。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "金黃秋草鋪滿鬼岳，15°C 清朗白晝讓探訪福江島潛伏切支丹世界遺產倍顯莊嚴沉靜。入夜後於璀璨秋星下浸潤荒川溫泉，令人永生難忘。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "潛伏切支丹世界遺產教堂深度巡禮",
+            "scope": "nearby-cultural",
+            "detail": "於清朗無人的十一月陽光下，細細探訪堂崎、井持浦與水之浦等歷史教堂。"
+          },
+          {
+            "title": "星夜私人露天風呂與五島山茶花工藝琴酒",
+            "scope": "on-property",
+            "detail": "於深邃海浪之上品飲島上蒸餾的清香「五島椿琴酒（Goto Tsubaki Gin）」。"
+          },
+          {
+            "title": "ray dining 盛秋五島牛與海味懷石",
+            "scope": "on-property",
+            "detail": "以豐盛的季節島嶼珍饈溫暖微涼秋夜。"
+          }
+        ],
+        "insiderTip": "別忘了請禮賓部安排品飲或代購以福江島山茶花籽精釀的限量「五島椿琴酒（Goto Tsubaki Gin）」。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清朗微風的 7–13°C 海島冬日，結合初綻山茶花、溫馨聖誕點燈教堂與熱騰騰私人溫泉。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "festivals", "culinary-peak"],
+        "seasonalHighlights": "十二月為福江島歷史天主教堂點亮溫馨聖誕燈火——在日本這座「祈禱之島」上格外動人——同時迎來第一批嫣紅山茶花苞與肥美東海冬魚。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "聖誕夜與十二月歷史教堂點燈巡禮",
+            "scope": "nearby-cultural",
+            "detail": "造訪在清冷冬日海空下散發溫暖微光的福江島百年教堂。"
+          },
+          {
+            "title": "冬日山茶花油水療與海景露天溫泉",
+            "scope": "on-property",
+            "detail": "感受清冷十二月海風與深層暖身的荒川溫泉、ray spa 芳療對比。"
+          },
+          {
+            "title": "ray dining 歲末冬季懷石與年份香檳",
+            "scope": "on-property",
+            "detail": "以肥美東海寒鰤、五島牛與香檳歡慶佳節。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 5–22 日）洋溢動人的教堂聖誕氛圍與靜謐奢華感；歲末航班席次有限，務必提早預訂。"
+      }
+    }
+  }
+]

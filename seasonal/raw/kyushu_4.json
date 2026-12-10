@@ -1,0 +1,1285 @@
+[
+  {
+    "hotelId": 87,
+    "hotelName": "ANA InterContinental Beppu Resort & Spa",
+    "city": "Beppu",
+    "country": "Japan",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "Perched on a steaming Myoban hillside overlooking Beppu Bay, this 89-room hilltop resort pairs an iconic infinity pool and Myoban-sourced mineral rotenburo with refined Oita gastronomy at Atelier and the 8-seat Bungomae Musui sushi counter. Its elevated vistas shine during spring blossoms, autumn foliage, and crisp winter sunrises, though guests rely on hotel shuttles or taxis to reach downtown Beppu.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, mostly dry winter days (2–10°C) bring crystal-clear sunrises over Beppu Bay and peak winter seafood at Bungomae Musui.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Steam billows dramatically from Myoban's sulfur vents against crisp blue winter skies. Bungomae Musui showcases peak winter Bungo Channel fugu, Seki-saba mackerel, and yellowtail, while Elements serves its winter semi-buffet through February 28.",
+        "oneTimeEvents": [
+          {
+            "title": "Selected Works of Sumitomo Collection",
+            "startDate": "2026-11-23",
+            "endDate": "2027-01-17",
+            "note": "Masterpiece exhibition at Oita Prefectural Museum of Art, 25 minutes south."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "8-Seat Omakase at Bungomae Musui",
+            "scope": "on-property",
+            "detail": "Savor peak-season Bungo Channel winter fish at the resort's intimate counter overlooking the bay."
+          },
+          {
+            "title": "Sunrise Myoban Onsen Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Watch golden winter light climb over Beppu Bay while soaking in steaming mineral spring water."
+          },
+          {
+            "title": "Jigoku-Mushi Geothermal Steam Cooking in Kannawa",
+            "scope": "nearby-cultural",
+            "detail": "Take a 10-minute taxi downhill to steam winter vegetables and seafood over natural volcanic vents."
+          }
+        ],
+        "insiderTip": "Book Bungomae Musui and Atelier counter seats weeks ahead—Musui has only eight seats—and pack a warm layer for the hilltop wind."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Chilly, dry weather (3–11°C) pairs Beppu's quietest month with unhurried HARNN Heritage Spa rituals and clear bay views.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Quiet February days invite slow alternation between the resort's Myoban mineral baths, private family onsen, and HARNN Heritage Spa. Down in Myoban village, traditional straw-thatched yunohana huts harvest natural mineral bath crystals.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "HARNN Heritage Spa Botanical Ritual",
+            "scope": "on-property",
+            "detail": "Warm up on brisk winter afternoons with Thai-inspired aromatherapy and hot-stone bodywork."
+          },
+          {
+            "title": "Myoban Yunohana Thatched-Hut Village Walk",
+            "scope": "nearby-cultural",
+            "detail": "Explore centuries-old sulfur-crystal harvesting huts five minutes uphill and sample steamed onsen pudding."
+          },
+          {
+            "title": "Fine-Dining Oita Wagyu Course at Atelier",
+            "scope": "on-property",
+            "detail": "Enjoy counter-side open-kitchen gastronomy paired with rare Kyushu wines."
+          }
+        ],
+        "insiderTip": "Note that the heated outdoor infinity pool can feel brisk in February winds; reserve the resort's private onsen suite if you prefer sheltered soaking."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild 6–15°C days with moderate rain bring early spring warmth to the infinity pool deck and late-March cherry blossoms.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Late March awakens cherry trees along Beppu Park and the hillside approach to Kannawa. Atelier debuts spring Beppu Bay squid and Oita bamboo shoots, while Aqua's poolside terrace reopens for sunny afternoon drinks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spring Tasting Menu at Atelier",
+            "scope": "on-property",
+            "detail": "Taste Beppu Bay spring squid, Oita wagyu consommé, and seasonal charcoal-grilled cuts."
+          },
+          {
+            "title": "Beppu Hells (Jigoku Meguri) Morning Circuit",
+            "scope": "nearby-cultural",
+            "detail": "Visit cobalt-blue Umi Jigoku and steaming Kannawa hot springs 10 minutes downhill in crisp spring air."
+          },
+          {
+            "title": "Afternoon Tea at The Lounge",
+            "scope": "on-property",
+            "detail": "Savor seasonal Oita strawberry patisserie overlooking the waking hillside."
+          }
+        ],
+        "insiderTip": "Use the resort's complimentary shuttle to Beppu Station to explore downtown toriten (chicken tempura) spots without worrying about hillside parking."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant 10–19°C weather showcases peak cherry blossoms, the Beppu Hatto Onsen Festival, and the dramatic Ogiyama Mountain Fire Festival.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "Early April celebrates the Beppu Hatto Onsen Festival, culminating in the dramatic Ogiyama Fire Festival—where the entire grassy slope of nearby Mt. Ogiyama is set ablaze in controlled flames visible right from the resort's hillside.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Ogiyama Mountain Fire Festival Viewing",
+            "scope": "on-property",
+            "detail": "Watch flames sweep across the face of Mt. Ogiyama in early April from the resort's elevated terraces."
+          },
+          {
+            "title": "Beppu Hatto Onsen Festival & Historic Takegawara Bath",
+            "scope": "nearby-cultural",
+            "detail": "Experience Beppu's iconic 1879 wooden bathhouse and sand-bath traditions during the city's annual spring festival."
+          },
+          {
+            "title": "Sunset Craft Gin at The Bar",
+            "scope": "on-property",
+            "detail": "Sip Kyushu botanical gins and Japanese whiskies overlooking twilight across Beppu Bay."
+          }
+        ],
+        "insiderTip": "Book early-April Bay View rooms 4 to 6 months ahead to catch both peak cherry blossoms and the Ogiyama Fire Festival."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Warm, sunny 15–23°C days after Golden Week (May 5) deliver prime infinity-pool lounging and clear Mt. Tsurumi ropeway views.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Post-Golden Week May brings ideal 22°C poolside weather and blooming Kyushu azaleas (miyama-kirishima) along Mt. Tsurumi's summit. Aqua poolside lounge shines for sunlit afternoon aperitifs.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Infinity Pool & Aqua Terrace Lounging",
+            "scope": "on-property",
+            "detail": "Swim above the steaming Myoban valley in crisp 22°C sunshine with uninterrupted bay panoramas."
+          },
+          {
+            "title": "Beppu Ropeway Azalea Excursion on Mt. Tsurumi",
+            "scope": "nearby-cultural",
+            "detail": "Ride 10 minutes up to 1,375 meters in late May to see wild pink azaleas blanketing the volcanic summit."
+          },
+          {
+            "title": "Spring-to-Summer Omakase at Bungomae Musui",
+            "scope": "on-property",
+            "detail": "Taste sweet Bungo Channel horse mackerel (Seki-aji) and seasonal shellfish."
+          }
+        ],
+        "insiderTip": "Avoid April 29–May 5 (Golden Week) when Beppu Hells and the infinity pool deck hit peak family-holiday congestion."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Humid 19–26°C weather with heavy Kyushu tsuyu monsoon downpours often shrouds Beppu Bay in fog, though indoor spa and dining shine.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "onsen-season"],
+        "seasonalHighlights": "June monsoon clouds drift directly through the Myoban hills, turning the outdoor rotenburo into a misty, atmospheric cocoon. With five on-site dining venues and HARNN Heritage Spa, rainy stays remain effortlessly comfortable.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rain-Watched Myoban Onsen & Sauna Circuit",
+            "scope": "on-property",
+            "detail": "Listen to monsoon rain on cedar eaves while soaking in silky mineral spring water."
+          },
+          {
+            "title": "HARNN Heritage Spa Half-Day Retreat",
+            "scope": "on-property",
+            "detail": "Spend stormy afternoons enjoying aromatherapy massages and botanical wraps."
+          },
+          {
+            "title": "Glowing Friday Lunch Semi-Buffet at Elements",
+            "scope": "on-property",
+            "detail": "Pair a leisurely Oita lunch with afternoon onsen access and botanical sangria."
+          }
+        ],
+        "insiderTip": "June delivers the softest room rates and easiest Club InterContinental upgrades of the year."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid weather (23–30°C) with early-month rain makes midday sightseeing muggy, though evening poolside breezes and bay fireworks shine.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "festivals"],
+        "seasonalHighlights": "Late July brings the Beppu Summer Evening Festival and waterfront fireworks over Beppu Bay, visible from the resort's elevated hilltop. Midday hours are best spent rotating between the infinity pool and air-conditioned lounges.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Twilight Infinity Pool & Beppu Bay Views",
+            "scope": "on-property",
+            "detail": "Cool down at dusk above the humid city streets with chilled cocktails from Aqua."
+          },
+          {
+            "title": "Beppu Summer Fireworks Viewing",
+            "scope": "on-property",
+            "detail": "Watch late-July fireworks burst over Beppu Bay from your hilltop balcony without fighting waterfront crowds."
+          },
+          {
+            "title": "Chilled Summer Sushi at Bungomae Musui",
+            "scope": "on-property",
+            "detail": "Escape peak humidity with crisp Bungo Channel fish and chilled Oita sake."
+          }
+        ],
+        "insiderTip": "Book a Club InterContinental Bay View room in summer so you can enjoy air-conditioned afternoon tea and evening cocktails without leaving the hilltop."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Hot 24–32°C days with sea breezes make the hilltop infinity pool a prime summer resort escape, though typhoon risk persists.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "Unlike inland cities, the resort's elevated coastal perch catches steady sea breezes off Beppu Bay. Families and couples gravitate to the infinity pool by day and refined dining at Atelier by night.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Full-Day Infinity Pool & Cabana Retreat",
+            "scope": "on-property",
+            "detail": "Make the hilltop pool your primary daytime destination overlooking shimmering summer waters."
+          },
+          {
+            "title": "Evening Craft Shochu & Gin at The Bar",
+            "scope": "on-property",
+            "detail": "Sample Oita's prized barley shochu and refreshing kabosu citrus cocktails after sunset."
+          },
+          {
+            "title": "Morning Bamboo-Craft Visit at Beppu Traditional Crafts Center",
+            "scope": "nearby-cultural",
+            "detail": "Spend peak midday heat indoors admiring Beppu's UNESCO-caliber woven bamboo artistry."
+          }
+        ],
+        "insiderTip": "Monitor Kyushu typhoon forecasts in August and keep Oita Airport or Sonic Express train schedules flexible."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm, moderating 20–27°C days carry early-month typhoon risk, but late September brings crisp breezes and calm poolside days.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "As summer humidity breaks late in the month, Oita's fresh green kabosu citrus harvest arrives across Atelier, Elements, and The Bar. Thinner crowds make the infinity pool and Myoban rotenburo feel wonderfully unhurried.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Kabosu & Seafood Dinner at Atelier",
+            "scope": "on-property",
+            "detail": "Taste aromatic green Oita kabosu paired with autumn Bungo Channel fish and wagyu."
+          },
+          {
+            "title": "Late-September Infinity Pool & Onsen Contrast",
+            "scope": "on-property",
+            "detail": "Enjoy comfortable 24°C afternoons alternating between the outdoor pool and steaming mineral baths."
+          },
+          {
+            "title": "Quiet Afternoon in Kannawa Onsen Village",
+            "scope": "nearby-cultural",
+            "detail": "Stroll steaming cobblestone lanes and historic steam-bath houses without peak-season tour groups."
+          }
+        ],
+        "insiderTip": "Target the final ten days of September for lower typhoon risk, calm resort occupancy, and softer rates."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny 14–22°C weather with low rainfall delivers razor-sharp views across Beppu Bay and peak autumn gastronomy.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "Clear October skies reveal sweeping views across Beppu Bay to Shikoku on the horizon. Mt. Tsurumi's upper slopes begin turning crimson by late October while Oita mushrooms and chestnuts star at Atelier.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Foliage Ropeway Ride Up Mt. Tsurumi",
+            "scope": "nearby-cultural",
+            "detail": "Catch early mountain foliage at 1,375 meters just 15 minutes from the resort."
+          },
+          {
+            "title": "Autumn Omakase at Bungomae Musui",
+            "scope": "on-property",
+            "detail": "Savor peak-season Bungo Channel mackerel, sea bream, and autumn Kyushu sake."
+          },
+          {
+            "title": "Golden-Hour Drinks at Aqua Terrace",
+            "scope": "on-property",
+            "detail": "Watch crisp October twilight settle over the steaming valley below."
+          }
+        ],
+        "insiderTip": "Request a high-floor Bay View King or Suite in October for unobstructed sunrise panoramas."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, crisp 9–17°C days pair glowing autumn foliage in the Myoban hills with steaming mineral baths and clear skies.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Mid-November paints the Myoban hillsides and nearby Yufuin mountain pass in scarlet and gold, while thick white geothermal steam rises dramatically in the crisp autumn air. Alternating between brisk sightseeing and the hilltop rotenburo is unbeatable.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Evening Myoban Rotenburo Under Crisp Autumn Stars",
+            "scope": "on-property",
+            "detail": "Soak in hot mineral water overlooking illuminated Beppu city lights and bay reflections."
+          },
+          {
+            "title": "Scenic Autumn Drive Over the Yamanami Pass to Yufuin",
+            "scope": "nearby-cultural",
+            "detail": "Take a 30-minute drive west through crimson mountain foliage to Lake Kinrin."
+          },
+          {
+            "title": "Peak-Autumn Wagyu Dinner at Atelier",
+            "scope": "on-property",
+            "detail": "Celebrate autumn with charcoal-grilled Oita Bungo beef and fine red wines."
+          }
+        ],
+        "insiderTip": "Book November weekends 4 to 6 months ahead, as Beppu's autumn onsen season draws heavy domestic and international demand."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, dry 4–12°C weather pairs Beppu's famous winter Christmas fireworks over the bay with festive dining at Elements.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Late December brings Beppu Christmas Fantasia—two nights of dazzling winter fireworks synchronized to music over Beppu Bay. Inside the resort, Elements serves its Festive Season Semi-Buffet (December 19–January 3) alongside steaming winter onsen.",
+        "oneTimeEvents": [
+          {
+            "title": "Selected Works of Sumitomo Collection",
+            "startDate": "2026-11-23",
+            "endDate": "2027-01-17",
+            "note": "Masterpiece exhibition at Oita Prefectural Museum of Art, 25 minutes south."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Beppu Christmas Fantasia Winter Fireworks",
+            "scope": "on-property",
+            "detail": "Watch winter fireworks burst over Beppu Bay in late December directly from your hilltop bay-view balcony."
+          },
+          {
+            "title": "Festive Season Dinner at Elements",
+            "scope": "on-property",
+            "detail": "Celebrate between December 19 and January 3 with holiday Oita specialties and fine wines."
+          },
+          {
+            "title": "Steaming Winter Onsen & HARNN Spa",
+            "scope": "on-property",
+            "detail": "Contrast chilly December coastal air with hot Myoban mineral waters."
+          }
+        ],
+        "insiderTip": "Mid-December (December 5–18) offers calm pre-holiday rates before the Festive Season pricing begins on December 19."
+      }
+    }
+  },
+  {
+    "hotelId": 228,
+    "hotelName": "Beppu Shinsen",
+    "city": "Beppu",
+    "country": "Japan",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "Opened in July 2026 in quiet Minami-tateishi by the esteemed family behind Takachiho's Ryokan Shinsen, this adults-only, four-suite Ryokan Collection masterpiece sets a new benchmark for ultra-private Beppu hospitality. Each palatial 122–183 sqm suite features a private Japanese garden, open-air natural hot spring, bedrock bath (ganbanyoku), study, and Kyoto-style kaiseki spotlighting prized Ozaki beef and Bungo Channel seafood.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, mostly dry winter days (2–10°C) with low crowds highlight private bedrock baths, open-air onsen, and peak winter fugu kaiseki.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "With just four adults-only suites (Seiryoden, Zuikoden, Shishinden, and Hooden), winter at Beppu Shinsen feels utterly timeless. Guests alternate between private open-air hot springs and warm stone bedrock baths before dining on winter Kyoto-style kaiseki featuring Bungo Channel fugu and Miyazaki Ozaki beef.",
+        "oneTimeEvents": [
+          {
+            "title": "Selected Works of Sumitomo Collection",
+            "startDate": "2026-11-23",
+            "endDate": "2027-01-17",
+            "note": "Masterpiece exhibition at Oita Prefectural Museum of Art, 25 minutes south."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Private Open-Air Onsen & Bedrock Bath (Ganbanyoku) Circuit",
+            "scope": "on-property",
+            "detail": "Warm deeply from the core by alternating between heated stone bedrock therapy and your private garden rotenburo."
+          },
+          {
+            "title": "Winter Kyoto-Style Kaiseki & Ozaki Beef Shabu-Shabu",
+            "scope": "on-property",
+            "detail": "Savor legendary Miyazaki Ozaki beef and peak winter Bungo Channel seafood in total privacy."
+          },
+          {
+            "title": "Quiet Morning at Beppu Park & Historic Takegawara",
+            "scope": "nearby-cultural",
+            "detail": "Explore Beppu's pine-shaded parkland and 1879 bathhouse 10 minutes downhill without crowds."
+          }
+        ],
+        "insiderTip": "Note that Beppu Shinsen is strictly adults-only; for maximum space, book the 183-sqm Hooden or 162-sqm Seiryoden suite."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Chilly, dry weather (3–11°C) pairs Beppu's quietest month with unhurried in-suite wellness and effortless four-suite reservations.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Designed as a self-contained restorative sanctuary, each suite's private study, massage chair, bedrock bath, and Japanese garden shine during brisk February days when slow indoor-outdoor living is the entire point.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "In-Suite Private Study & Garden Contemplation",
+            "scope": "on-property",
+            "detail": "Spend quiet winter afternoons reading, enjoying artisanal teas, and admiring your private moss-and-pine garden."
+          },
+          {
+            "title": "Winter Bungo Channel Seki-Saba Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste fatty winter Seki mackerel alongside refined Kyoto-inspired dashi courses."
+          },
+          {
+            "title": "Myoban Yunohana Village Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Take a 15-minute taxi uphill to see traditional thatched mineral-harvesting huts steaming in winter air."
+          }
+        ],
+        "insiderTip": "February offers the best chance to secure your exact preferred suite among the four—check in right at 2:00 PM to enjoy a full 21-hour sanctuary stay."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild 6–15°C days with moderate rain bring early spring blossoms to your private Japanese garden and neighboring Beppu Park.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Late March awakens cherry trees across nearby Beppu Park and softens the air around your private garden rotenburo. The kitchen shifts to spring bamboo shoots, wild herbs, and Bungo Channel sea bream.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spring Kyoto-Style Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Experience delicate spring bamboo shoots, mountain vegetables, and Ozaki beef plated with museum-grade tableware."
+          },
+          {
+            "title": "Late-March Sakura Stroll at Beppu Park",
+            "scope": "nearby-cultural",
+            "detail": "Take a 10-minute taxi downhill to walk beneath blooming cherry trees and towering century-old pines."
+          },
+          {
+            "title": "Morning Open-Air Bath in Crisp Spring Air",
+            "scope": "on-property",
+            "detail": "Greet birdsong and waking spring foliage from your private garden bath."
+          }
+        ],
+        "insiderTip": "With only four suites, book late-March and April stays 6+ months ahead."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant 10–19°C weather pairs peak cherry blossoms and the Ogiyama Fire Festival with absolute four-suite tranquility.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "Early April brings peak sakura and the fiery Ogiyama Mountain Fire Festival right above Beppu. Away from Kannawa's tourist buses, Minami-tateishi's quiet residential hillside keeps your private garden blissfully serene.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Beppu Hatto Onsen Festival & Ogiyama Fire Festival",
+            "scope": "nearby-cultural",
+            "detail": "Witness the dramatic early-April mountain burning before retreating to your silent private garden."
+          },
+          {
+            "title": "Private Garden Tea & Spring Wagashi",
+            "scope": "on-property",
+            "detail": "Enjoy seasonal Kyoto-style sweets and Oita green tea overlooking blooming spring greenery."
+          },
+          {
+            "title": "Beppu Traditional Bamboo Craft Gallery Visit",
+            "scope": "nearby-cultural",
+            "detail": "Discover master-woven Beppu bamboo baskets and artworks 10 minutes away."
+          }
+        ],
+        "insiderTip": "Avoid April 29–May 5 (Golden Week) if you plan to tour the Beppu Hells, as day-tripper traffic peaks."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Warm, sunny 15–23°C days after Golden Week (May 5) turn each suite's private Japanese garden luminous emerald green.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Post-Golden Week May bathes the private Japanese gardens in fresh-green maples (shinryoku) and brings blooming wild azaleas to nearby Mt. Tsurumi. Mild 20°C evenings make open-air soaking effortless.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shinryoku Garden Soaking & Bedrock Therapy",
+            "scope": "on-property",
+            "detail": "Alternate between your private open-air bath and stone bedrock spa surrounded by fresh emerald foliage."
+          },
+          {
+            "title": "Mt. Tsurumi Ropeway Azalea Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Take a 10-minute taxi to the ropeway base in late May for summit views and wild pink azaleas."
+          },
+          {
+            "title": "Early-Summer Seki-Aji & Ozaki Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Savor prime Bungo Channel horse mackerel and tender Kyushu wagyu."
+          }
+        ],
+        "insiderTip": "Target mid-to-late May (after May 6) for ideal garden weather and calm local sightseeing."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Humid 19–26°C weather with heavy Kyushu tsuyu rain limits outdoor touring, though private moss gardens and bedrock baths shine.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "onsen-season"],
+        "seasonalHighlights": "Heavy June rain turns each suite's private Japanese garden into a glistening green oasis. Because every wellness amenity—open-air bath, bedrock bath, and massage chair—sits inside your suite, monsoon weather feels deeply restorative.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rain-Watched Private Rotenburo & Ganbanyoku",
+            "scope": "on-property",
+            "detail": "Listen to steady monsoon rain on garden foliage without ever stepping outside your private sanctuary."
+          },
+          {
+            "title": "Early-Summer Hamo & Oita Kaiseki",
+            "scope": "on-property",
+            "detail": "Enjoy delicate Kyoto-style summer pike conger and chilled dashi courses."
+          },
+          {
+            "title": "Covered Geothermal Steam Experience in Kannawa",
+            "scope": "nearby-cultural",
+            "detail": "Visit historic roofed steam baths 10 minutes north during passing showers."
+          }
+        ],
+        "insiderTip": "June is a quiet value window if you want a pure in-suite wellness retreat with easier four-suite availability."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid weather (23–30°C) with early-month rain makes midday sightseeing taxing, though private air-conditioned suites stay serene.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "Escape July's midday humidity inside 122–183 sqm of cool, handcrafted timber serenity. Summer kaiseki showcases chilled Bungo Channel sashimi, sweetfish, and refreshing citrus accents.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Chilled Summer Kaiseki & Kyushu Sake",
+            "scope": "on-property",
+            "detail": "Cool down indoors with pristine Oita seafood and crisp chilled sake pairings."
+          },
+          {
+            "title": "Twilight Garden Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Wait until sunset to soak outdoors as coastal breezes soften the summer air."
+          },
+          {
+            "title": "Beppu Summer Evening Fireworks",
+            "scope": "nearby-cultural",
+            "detail": "Head toward the waterfront in late July for festive bay fireworks."
+          }
+        ],
+        "insiderTip": "Keep garden doors closed at dusk in July and August to keep summer insects out of your suite."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Hot 24–32°C days with typhoon risk require indoor midday pacing, though ultra-private suites offer effortless cool refuge.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "With palatial suites designed for lingering indoors, August stays revolve around morning sightseeing before 10:00 AM, midday rest in your private study and bedrock spa, and late-evening soaking under summer stars.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Midday In-Suite Sanctuary & Massage Chair Recovery",
+            "scope": "on-property",
+            "detail": "Wait out 32°C midday heat in cool, whisper-quiet luxury."
+          },
+          {
+            "title": "Ozaki Beef & Summer Vegetable Kaiseki",
+            "scope": "on-property",
+            "detail": "Indulge in Miyazaki's rarest wagyu paired with sun-ripened Kyushu produce."
+          },
+          {
+            "title": "Cool Highland Day Trip to Yufuin",
+            "scope": "nearby-cultural",
+            "detail": "Take a 30-minute scenic taxi over the mountain pass to Yufuin's cooler 450m basin."
+          }
+        ],
+        "insiderTip": "Watch Kyushu typhoon forecasts in August and confirm private airport/station transfers with the okami's team."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm, moderating 20–27°C days carry early-month typhoon risk, but late September brings crisp breezes and kabosu harvest menus.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Late September brings Oita's aromatic green kabosu citrus harvest and early autumn mushrooms into the Kyoto-style kaiseki kitchen. Cooler evenings restore the joy of long private garden soaks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Kabosu & Seafood Kaiseki",
+            "scope": "on-property",
+            "detail": "Sample fresh green kabosu-scented dashi paired with Bungo Channel fish and Ozaki beef."
+          },
+          {
+            "title": "Evening Open-Air Onsen & Bedrock Bath",
+            "scope": "on-property",
+            "detail": "Unwind as late-September humidity breaks into crisp autumn nights."
+          },
+          {
+            "title": "Quiet Afternoon at Beppu Art & Craft Studios",
+            "scope": "nearby-cultural",
+            "detail": "Explore local bamboo weavers and ceramicists without peak-season crowds."
+          }
+        ],
+        "insiderTip": "Target the final ten days of September for lower typhoon risk and easier availability across the four suites."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny 14–22°C weather with low rainfall delivers ideal garden-soaking temperatures and peak autumn kaiseki.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Crisp, dry October weather makes your private Japanese garden and open-air hot spring shine from dawn to midnight. Autumn matsutake mushrooms, chestnuts, and rich Kyushu sake anchor the evening kaiseki.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Matsutake & Ozaki Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Savor fragrant autumn mushrooms alongside legendary Miyazaki Ozaki beef shabu-shabu."
+          },
+          {
+            "title": "Mt. Tsurumi Early Foliage Ropeway",
+            "scope": "nearby-cultural",
+            "detail": "Ride up to the volcanic summit in crisp 18°C sunshine as upper maples begin to turn."
+          },
+          {
+            "title": "Twilight Garden Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Enjoy cool October twilight rising over your illuminated private Japanese garden."
+          }
+        ],
+        "insiderTip": "Book October stays 4 to 6 months ahead—with only four suites, weekend dates fill rapidly."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, crisp 9–17°C days frame glowing autumn foliage in your private garden alongside steaming mineral baths.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Mid-November turns the surrounding Beppu hills and each suite's private garden crimson and gold. Crisp air makes alternating between the heated stone bedrock bath and open-air rotenburo deeply restorative.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Autumn-Garden Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Soak in free-flowing natural hot-spring water beneath glowing autumn foliage in total seclusion."
+          },
+          {
+            "title": "Peak-Autumn Kyoto-Style Kaiseki",
+            "scope": "on-property",
+            "detail": "Celebrate koyo season with artistically plated seasonal delicacies and Kyushu sake."
+          },
+          {
+            "title": "Scenic Foliage Drive to Yufuin & Lake Kinrin",
+            "scope": "nearby-cultural",
+            "detail": "Take a 30-minute morning drive west through scarlet mountain passes."
+          }
+        ],
+        "insiderTip": "Reserve mid-November 6 to 9 months in advance; this four-suite sanctuary is one of Kyushu's most exclusive autumn stays."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, dry 4–12°C weather pairs winter fugu and Ozaki beef kaiseki with steaming bedrock and open-air baths.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Chilly December air elevates the warmth of your private bedrock bath and garden rotenburo, while winter Bungo Channel fugu and hearty shabu-shabu anchor celebratory year-end dinners.",
+        "oneTimeEvents": [
+          {
+            "title": "Selected Works of Sumitomo Collection",
+            "startDate": "2026-11-23",
+            "endDate": "2027-01-17",
+            "note": "Masterpiece exhibition at Oita Prefectural Museum of Art, 25 minutes south."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Winter Solstice Yuzu & Bedrock Bath Ritual",
+            "scope": "on-property",
+            "detail": "Contrast frosty December air with deep-core stone warmth and steaming mineral soaking."
+          },
+          {
+            "title": "Year-End Ozaki Beef & Winter Fugu Kaiseki",
+            "scope": "on-property",
+            "detail": "Indulge in Kyushu's finest winter gastronomy in complete privacy."
+          },
+          {
+            "title": "Beppu Christmas Fantasia Fireworks",
+            "scope": "nearby-cultural",
+            "detail": "Head toward Beppu Bay in late December for dazzling winter waterfront fireworks."
+          }
+        ],
+        "insiderTip": "Mid-December (December 5–22) is a serene luxury sweet spot with low crowds before New Year's week surcharges."
+      }
+    }
+  },
+  {
+    "hotelId": 223,
+    "hotelName": "Takefue",
+    "city": "Kurokawa Onsen",
+    "country": "Japan",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 3, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "Hidden inside a 5,000-tsubo bamboo forest in Shirakawa Onsen ten minutes from Kurokawa Onsen, Takefue pairs 12 standalone villas with 21 self-sustaining natural mineral open-air baths, irori-hearth dining rooms, and its signature floating sake-bar trays. Its 700-meter Aso highland setting shines during autumn maples, winter snow-and-bamboo-lantern season, and cool summer escapes, though winter snow requires winter tires.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold highland days (-3–6°C) with frequent snow bring magical snow-draped bamboo baths and Kurokawa's nightly Yuakari bamboo-lantern festival.",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 6,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "Snow frequently blankets Takefue's bamboo forest and giant stone rotenburo, creating Japan's quintessential yukimi-buro (snow-viewing bath). Ten minutes away, Kurokawa Onsen's 15th Yuakari festival illuminates 300 handmade bamboo spheres along the river nightly from 5:00 PM to 9:30 PM.",
+        "oneTimeEvents": [
+          {
+            "title": "Kurokawa Onsen Yuakari Bamboo Lantern Festival (15th Season)",
+            "startDate": "2026-12-19",
+            "endDate": "2027-03-31",
+            "note": "300 handmade bamboo lanterns lit nightly (17:00–21:30) along Kurokawa River, 10 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Snow-Viewing Rotenburo with Floating Sake Tray",
+            "scope": "on-property",
+            "detail": "Soak in your villa's massive boulder-framed bath (or reserve Takejo-no-ma) while sipping warm Kumamoto sake from a floating bamboo tray."
+          },
+          {
+            "title": "Kurokawa Onsen Yuakari Nightly Lantern Walk",
+            "scope": "nearby-cultural",
+            "detail": "Take a 10-minute ride after dinner to stroll past 300 glowing bamboo lanterns reflecting in the snowy river."
+          },
+          {
+            "title": "Irori-Hearth Winter Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Gather around your villa's sunken hearth for Kumamoto Akaushi beef, horse sashimi (basashi), and steaming winter hotpots."
+          }
+        ],
+        "insiderTip": "Winter tires or chains are strictly mandatory for driving the Aso highland roads to Takefue in January–February—otherwise take the direct bus to Kurokawa Onsen and use Takefue's free shuttle."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Chilly highland weather (-2–8°C) offers peak snow-on-bamboo-lantern odds and unhurried access to Takefue's private forest baths.",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "February delivers the sharpest cold-air contrast for Takefue's 21 free-flowing mineral baths and Kurokawa Onsen's nightly Yuakari bamboo lanterns. On Saturdays, Kurokawa's Yuakari Yokocho serves complimentary bamboo-warmed sake (kappo-zake).",
+        "oneTimeEvents": [
+          {
+            "title": "Kurokawa Onsen Yuakari Bamboo Lantern Festival (15th Season)",
+            "startDate": "2026-12-19",
+            "endDate": "2027-03-31",
+            "note": "Nightly bamboo-lantern river illumination in Kurokawa Onsen, 10 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Private Reserved Forest Bath (Takejo-no-ma or Sasa-bune)",
+            "scope": "on-property",
+            "detail": "Reserve Takefue's iconic giant bamboo-shaded baths for 45 minutes of steaming winter solitude."
+          },
+          {
+            "title": "Saturday Yuakari Yokocho & Kappo-Zake in Kurokawa",
+            "scope": "nearby-cultural",
+            "detail": "Taste warm sake poured from charred bamboo tubes alongside glowing river lanterns."
+          },
+          {
+            "title": "In-Villa Irori Foot-Spa & Tea Ritual",
+            "scope": "on-property",
+            "detail": "Warm up in suites like Omachi-an featuring a private irori table with a flowing hot-spring foot spa underneath."
+          }
+        ],
+        "insiderTip": "Book Sayo or Kokyu-an for the largest private stone rotenburo (Sayo's is big enough to swim laps), or Tenku for elevated bamboo-grove views."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, warming highland days (1–13°C) offer the final month of Yuakari bamboo lanterns alongside dramatic Aso spring grassland burning (Noyaki).",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 13,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "March brings Aso's millennium-old Noyaki—controlled spring burning of the volcanic caldera grasslands to regenerate fresh grass—while Kurokawa Onsen's Yuakari bamboo lanterns glow nightly through March 31.",
+        "oneTimeEvents": [
+          {
+            "title": "Kurokawa Onsen Yuakari Bamboo Lantern Festival (15th Season)",
+            "startDate": "2026-12-19",
+            "endDate": "2027-03-31",
+            "note": "Final month of the nightly bamboo-lantern illumination in Kurokawa Onsen."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Final-Month Yuakari Bamboo Lantern Walk",
+            "scope": "nearby-cultural",
+            "detail": "Catch the closing weeks of Kurokawa's 300 glowing river lanterns in milder early-spring evenings."
+          },
+          {
+            "title": "Spring Mountain-Vegetable & Akaushi Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste Kumamoto's first wild spring sansai herbs and charcoal-grilled Akaushi beef beside your irori hearth."
+          },
+          {
+            "title": "Scenic Drive Across the Aso Caldera",
+            "scope": "nearby-cultural",
+            "detail": "Witness the dramatic blackened volcanic hills of post-Noyaki Aso beginning to sprout spring green."
+          }
+        ],
+        "insiderTip": "Check Aso Noyaki dates if driving the Milk Road in March, as temporary road closures occur during controlled burns."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant 6–18°C highland weather brings late-blooming mountain cherry blossoms and vivid emerald grass across the Aso caldera.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "At 700 meters elevation, cherry trees in Kurokawa and Minamioguni bloom later into early-to-mid April, framed by Aso's newly sprouted emerald volcanic meadows. Takefue's bamboo grove shimmers in crisp spring sunshine.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kurokawa Onsen Bath-Hopping Pass (Nyuto Tegata)",
+            "scope": "nearby-cultural",
+            "detail": "Stroll Kurokawa's blooming riverside lanes using the wooden pass to sample three historic open-air baths."
+          },
+          {
+            "title": "Private Bamboo-Grove Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Enjoy crisp 15°C spring afternoons soaking beneath swaying emerald bamboo and emerging maple leaves."
+          },
+          {
+            "title": "Spring Kumamoto Kaiseki in Your Irori Room",
+            "scope": "on-property",
+            "detail": "Savor fresh bamboo shoots, river trout, and Kumamoto Akaushi beef."
+          }
+        ],
+        "insiderTip": "Book April villas 6 months ahead—with only 12 standalone villas, Takefue sells out fast for spring blossom weeks."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Warm, sunny 11–22°C highland days after Golden Week (May 5) showcase luminous fresh-green bamboo and Aso's brightest volcanic pastures.",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Post-Golden Week May turns Takefue's 5,000-tsubo bamboo forest and overhanging maples electric green (shinryoku). Nearby Daikanbo Lookout and Kusasenri-ga-hama offer breathtaking spring views of Mt. Aso's steaming crater.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shinryoku Bamboo Forest & Private Bath Immersion",
+            "scope": "on-property",
+            "detail": "Spend unhurried hours soaking beneath luminous green bamboo and maple boughs."
+          },
+          {
+            "title": "Daikanbo & Mt. Aso Caldera Scenic Drive",
+            "scope": "nearby-cultural",
+            "detail": "Drive 30 minutes south in crystal-clear May sunshine for panoramic views of the world's largest volcanic caldera."
+          },
+          {
+            "title": "Early-Summer Kumamoto Kaiseki",
+            "scope": "on-property",
+            "detail": "Dine on tender highland vegetables, mountain river fish, and local shochu."
+          }
+        ],
+        "insiderTip": "Avoid April 29–May 5 (Golden Week), when Kurokawa Onsen's narrow mountain lanes become heavily congested."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Humid 15–24°C highland weather with heavy Kyushu tsuyu downpours can limit caldera views, though misty bamboo baths and fireflies shine.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "onsen-season"],
+        "seasonalHighlights": "Heavy June rain turns Takefue's bamboo forest and mossy boulders electric green, while wild fireflies glow along the Shirakawa stream at dusk. Sheltered wooden indoor baths complement the misty rotenburo.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rain-Watched Bamboo Forest Rotenburo",
+            "scope": "on-property",
+            "detail": "Listen to monsoon rain drumming on bamboo leaves while soaking in steaming mineral water."
+          },
+          {
+            "title": "Dusk Firefly Spotting Along Shirakawa Stream",
+            "scope": "on-property",
+            "detail": "Step outside after warm June showers to watch wild fireflies flicker near the forested water."
+          },
+          {
+            "title": "Slow-Paced In-Villa Spa & Dining",
+            "scope": "on-property",
+            "detail": "Enjoy private room-service meals and complimentary ice cream/drinks without leaving your villa."
+          }
+        ],
+        "insiderTip": "Heavy June rain can occasionally trigger mountain landslide advisories around Aso; check road updates before driving."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, humid weather (19–27°C) with early-month monsoon rain and dense forest insects can be muggy, though nights stay cooler than lowland Kumamoto.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "onsen-season"],
+        "seasonalHighlights": "At 700 meters elevation, Shirakawa's bamboo forest stays noticeably cooler than sweltering lowland Kumamoto or Fukuoka. Summer kaiseki highlights sweet highland corn, chilled mountain vegetables, and river ayu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Twilight Rotenburo with Chilled Sake Tray",
+            "scope": "on-property",
+            "detail": "Soak after sunset in cool highland air with chilled Kumamoto sake floating beside you."
+          },
+          {
+            "title": "Summer Highland Kaiseki Dinner",
+            "scope": "on-property",
+            "detail": "Cool down in your air-conditioned irori room over seasonal river fish and crisp summer vegetables."
+          },
+          {
+            "title": "Nabegataki Waterfall Morning Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Drive 20 minutes west to walk behind a misty curtain of cool waterfall spray."
+          }
+        ],
+        "insiderTip": "Keep villa doors closed at dusk in July and August—the lush bamboo forest naturally attracts summer beetles and mosquitoes."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant 20–28°C highland days make Takefue a coveted cool-air summer retreat from 35°C lowland Kyushu, though typhoon risk persists.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "Shaded by 5,000 tsubo of rustling bamboo at 700 meters elevation, Takefue offers genuine summer relief from lowland Kyushu heat. Clear highland nights reward late-evening bathers with bright summer stars.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Starlit Bamboo-Forest Onsen Soak",
+            "scope": "on-property",
+            "detail": "Enjoy refreshing 20°C mountain nights soaking beneath towering bamboo and clear summer skies."
+          },
+          {
+            "title": "Morning Visit to Kurokawa Onsen Cafes & Bakeries",
+            "scope": "nearby-cultural",
+            "detail": "Stroll Kurokawa's shaded riverside lanes for Jersey-milk cream puffs and iced coffee."
+          },
+          {
+            "title": "Akaushi Beef & Summer Harvest Dinner",
+            "scope": "on-property",
+            "detail": "Savor Kumamoto's lean, flavorful red wagyu grilled over charcoal."
+          }
+        ],
+        "insiderTip": "Book mid-August Obon week months ahead and monitor Kyushu typhoon alerts if relying on highway buses from Fukuoka or Kumamoto."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Pleasant, cooling 15–25°C highland days carry early-month typhoon risk, but late September brings crisp air and silver pampas grass.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "As summer humidity breaks in late September, silver susuki pampas grass begins waving across the Aso caldera, and early autumn mushrooms and chestnuts debut in Takefue's irori dining rooms.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Irori Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste Kumamoto chestnuts, wild mushrooms, and Akaushi beef as crisp highland nights return."
+          },
+          {
+            "title": "Private Reserved Bath Hopping Across the Estate",
+            "scope": "on-property",
+            "detail": "Take advantage of thinner September occupancy to reserve Takefue's signature forest baths effortlessly."
+          },
+          {
+            "title": "Quiet Afternoon in Kurokawa Onsen",
+            "scope": "nearby-cultural",
+            "detail": "Explore Kurokawa's wooded bathhouses without autumn-peak crowds."
+          }
+        ],
+        "insiderTip": "Target the final ten days of September for lower typhoon risk, easier villa selection, and crisp evening soaking."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, sunny 9–19°C highland weather with low rainfall brings golden Aso grasslands, early maple color, and prime open-air bathing.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "autumn-foliage", "culinary-peak"],
+        "seasonalHighlights": "At 700 meters elevation, maples overhanging Takefue's boulder-lined rotenburo begin turning crimson by late October. Clear skies deliver razor-sharp views of golden pampas grass and Mt. Aso's smoking crater.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Foliage Rotenburo with Floating Sake Tray",
+            "scope": "on-property",
+            "detail": "Soak in 12°C evening air beneath turning maple boughs and swaying emerald bamboo."
+          },
+          {
+            "title": "Autumn Matsutake & Akaushi Beef Kaiseki",
+            "scope": "on-property",
+            "detail": "Indulge in rich autumn Kumamoto harvests beside your sunken irori hearth."
+          },
+          {
+            "title": "Golden Pampas Grass Drive Along Aso Milk Road",
+            "scope": "nearby-cultural",
+            "detail": "Drive 25 minutes south to see shimmering golden susuki grasslands blanketing the caldera rim."
+          }
+        ],
+        "insiderTip": "Book October stays 6 months ahead—Takefue's 12 villas are among the fastest-booking luxury ryokans in Kyushu."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Dry, crisp 3–14°C highland days ignite Takefue's overhanging maple boughs and Kurokawa's wooded gorge in peak scarlet foliage.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Early-to-mid November is Takefue's visual pinnacle: fiery scarlet maples arch directly over the steaming rock pools of Kokyu-an and Omachi-an, contrasting vividly against the surrounding emerald bamboo forest.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Crimson Maple Rotenburo Immersion",
+            "scope": "on-property",
+            "detail": "Watch scarlet maple leaves drift across your steaming stone bath amid total bamboo-forest seclusion."
+          },
+          {
+            "title": "Kurokawa Onsen Autumn Gorge Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Walk Kurokawa's wooden bridges at dawn as autumn mist rises through crimson canyon trees."
+          },
+          {
+            "title": "Peak-Autumn Irori Kaiseki & Kumamoto Shochu",
+            "scope": "on-property",
+            "detail": "Warm up after crisp 8°C twilight walks with hearth-cooked local delicacies."
+          }
+        ],
+        "insiderTip": "Reserve early-to-mid November 9 to 12 months ahead; Takefue's foliage peaks earlier than lowland cities."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, cold highland weather (-1–8°C) brings early winter snow dustings and the December 19 opening of Kurokawa's Yuakari bamboo lanterns.",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 8,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "festivals", "ski-snow"],
+        "seasonalHighlights": "On December 19, Kurokawa Onsen lights its 15th annual Yuakari bamboo-lantern festival along the river ten minutes away. Back at Takefue, frosty air and occasional early snow make steaming private rotenburo and irori hotpots unforgettable.",
+        "oneTimeEvents": [
+          {
+            "title": "Kurokawa Onsen Yuakari Bamboo Lantern Festival (15th Season)",
+            "startDate": "2026-12-19",
+            "endDate": "2027-03-31",
+            "note": "Opening weeks of 300 glowing bamboo lanterns along Kurokawa River (17:00–21:30 nightly)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Opening Weeks of Kurokawa Yuakari Lantern Walk",
+            "scope": "nearby-cultural",
+            "detail": "Visit after December 19 to see 300 handmade bamboo spheres illuminate the winter river."
+          },
+          {
+            "title": "Frosty-Air Rotenburo with Warm Floating Sake",
+            "scope": "on-property",
+            "detail": "Contrast freezing December mountain air with piping-hot natural mineral water."
+          },
+          {
+            "title": "Winter Irori Hotpot & Akaushi Beef Dinner",
+            "scope": "on-property",
+            "detail": "Gather around the sunken hearth for hearty Kumamoto winter fare."
+          }
+        ],
+        "insiderTip": "Visit after December 19 to catch the Yuakari bamboo lanterns, and ensure your rental car has winter tires for icy mountain passes."
+      }
+    }
+  }
+]

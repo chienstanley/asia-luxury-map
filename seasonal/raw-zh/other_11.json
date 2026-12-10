@@ -1,0 +1,1134 @@
+[
+  {
+    "hotelId": 254,
+    "hotelName": "石岩之家旅館 (Shishi-Iwa House Karuizawa)",
+    "city": "輕井澤",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [5, 7, 8, 10],
+    "shoulderMonths": [4, 9, 11, 12],
+    "avoidMonths": [1, 2, 3, 6],
+    "annualOverview": "隱身於輕井澤靜謐北側松林間，這座30間客房建築秘境集結普立茲克建築獎得主坂茂（SSH No. 01 與 No. 02）及西澤立衛（SSH No. 03）三棟作品，並由主打產地餐桌日法料理的餐廳 Shola 坐鎮；涼爽高原夏日、明媚五月新綠與雲場池十月紅葉構成其最迷人的季節[span_0](start_span)[span_0](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "嚴寒結冰的高原冬日（-8～2°C、低降雨／降雪）讓輕井澤不少鎮上咖啡館進入冬休，較適合純粹的室內建築靜休[span_1](start_span)[span_1](end_span)。",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 2,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "wellness-retreat", "ski-snow"],
+        "seasonalHighlights": "清冽晴朗的冬晨為木構閣樓外的覆雪落葉松勾勒輪廓，輕井澤王子大飯店滑雪場亦已開放，Shola 則以暖心冬季根菜料理溫暖餐桌[span_2](start_span)[span_2](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shola 冬季日法品嚐套餐",
+            "scope": "on-property",
+            "detail": "於坂茂高挑木桁架天花板下，品味主廚岡本雅志以長野冬旬食材打造的暖心菜色[span_3](start_span)[span_3](end_span)。"
+          },
+          {
+            "title": "葡萄酒與威士忌酒吧珍稀佳釀夜話",
+            "scope": "on-property",
+            "detail": "於私密藏書酒吧與雪茄室中，細品陳年日本單一麥芽威士忌與吉姆·蕭（Jim Shaw）藝術作品[span_4](start_span)[span_4](end_span)。"
+          },
+          {
+            "title": "SSH No. 03 私人浴屋與茶室",
+            "scope": "on-property",
+            "detail": "入住西澤立衛炭化木建築的住客可尊享靜謐數寄屋造風格浴屋與茶室[span_5](start_span)[span_5](end_span)。"
+          }
+        ],
+        "insiderTip": "若想使用專屬浴屋與茶室可選擇 SSH No. 03，冬季建議搭乘北陸新幹線（自東京約1小時）而非自駕行駛結冰高原道路[span_6](start_span)[span_6](end_span)。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "-8～3°C零下山間晨氣讓輕井澤維持冬日靜謐，空氣乾燥且觀光人潮稀少[span_7](start_span)[span_7](end_span)。",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 3,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "wellness-retreat", "ski-snow"],
+        "seasonalHighlights": "湛藍冬空下可見白雪覆頂的淺間山，輕井澤冰壺公園亦有冰上活動，數分鐘車程外的星野溫泉蜻蛉之湯則提供熱氣露天風呂[span_8](start_span)[span_8](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "三座普立茲克建築深度沉浸",
+            "scope": "on-property",
+            "detail": "於二月靜謐氛圍中，細細感受坂茂格柵木作與西澤立衛武士宅邸靈感亭閣之美[span_9](start_span)[span_9](end_span)。"
+          },
+          {
+            "title": "體能恢復與生物養生療程",
+            "scope": "on-property",
+            "detail": "搭配無電子干擾的低科技客房，享受策展式恢復護理與深層心靈沉澱[span_10](start_span)[span_10](end_span)。"
+          },
+          {
+            "title": "星野溫泉蜻蛉之湯露天泡湯",
+            "scope": "nearby-cultural",
+            "detail": "往中輕井澤車程約5分鐘，於雪石環抱的熱氣檜木浴池中暖身[span_11](start_span)[span_11](end_span)。"
+          }
+        ],
+        "insiderTip": "二月請先確認鎮上餐廳冬休日期，餐飲可優先安排於 Shola 與星野春榆露台用餐[span_12](start_span)[span_12](end_span)。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "-4～8°C處於冬雪與春花交替的過渡期，落葉松林尚未吐綠[span_13](start_span)[span_13](end_span)。",
+        "weather": {
+          "tempMinC": -4,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "林間積雪漸漸消融，各美術館為春季開館做準備，Shola 亦開始迎來首批長野山菜芽[span_14](start_span)[span_14](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shola 早春品嚐菜單",
+            "scope": "on-property",
+            "detail": "在明亮高原光線下，品味信州肉品與當季首批山野草[span_15](start_span)[span_15](end_span)。"
+          },
+          {
+            "title": "千住博美術館參訪",
+            "scope": "nearby-cultural",
+            "detail": "步行或騎行數分鐘，於西澤立衛波浪狀玻璃建築中欣賞瀑布畫作[span_16](start_span)[span_16](end_span)。"
+          }
+        ],
+        "insiderTip": "三月高原仍可能出現突發陣雪，請備妥保暖衣物，若租車請確認配備雪胎[span_17](start_span)[span_17](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "1～14°C清爽漸暖的春日，於四月最後一週迎來輕井澤較晚開的高原櫻花[span_18](start_span)[span_18](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "輕井澤高海拔櫻花約較東京晚近一個月於四月下旬綻放，藝廊、烘焙坊與高爾夫球場亦陸續迎來溫暖季節[span_19](start_span)[span_19](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "騎乘免費單車穿梭甦醒林徑",
+            "scope": "on-property",
+            "detail": "借用館內單車，沿著青苔小徑經過歷史別墅與四月下旬櫻花[span_20](start_span)[span_20](end_span)。"
+          },
+          {
+            "title": "石之教堂與輕井澤高原教會散步",
+            "scope": "nearby-cultural",
+            "detail": "往中輕井澤車程約5分鐘，走訪肯德里克·班斯·凱洛格（Kendrick Bangs Kellogg）石與玻璃建築[span_21](start_span)[span_21](end_span)。"
+          },
+          {
+            "title": "森林露台特色楓葉茶時光",
+            "scope": "on-property",
+            "detail": "當溫和春午後到來，於戶外享用抹茶卡布奇諾與特製楓葉茶[span_22](start_span)[span_22](end_span)。"
+          }
+        ],
+        "insiderTip": "若想捕捉輕井澤晚開櫻花並避開黃金週車潮，可鎖定四月最後一週[span_23](start_span)[span_23](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "6～19°C清爽晴朗的高原春日，讓輕井澤森林染上明亮新綠（新綠），空氣格外清新[span_24](start_span)[span_24](end_span)。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "鮮嫩的落葉松與楓葉新綠讓三棟建築四周煥然一新，Duca Farm 春季時蔬與長野賞鳥步道皆充滿生機[span_25](start_span)[span_25](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Duca Farm 參訪與 Shola 晚餐方案",
+            "scope": "on-property",
+            "detail": "走訪合作農場 Duca Farm 認識當季春蔬後，於晚間由岡本主廚呈獻入菜美饌[span_26](start_span)[span_26](end_span)。"
+          },
+          {
+            "title": "野鳥之森 Picchio 導覽散步",
+            "scope": "nearby-cultural",
+            "detail": "於中輕井澤林木保護區中尋找春季候鳥與飛鼠蹤跡[span_27](start_span)[span_27](end_span)。"
+          },
+          {
+            "title": "SSH 日本阿爾卑斯山脈一日健行",
+            "scope": "concierge-access",
+            "detail": "參加量身策劃的長野歷史山徑深度健行體驗[span_28](start_span)[span_28](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月初黃金週車潮，改選五月中旬至下旬，可享明亮新綠、安靜林徑與較易預約的 Shola 席位[span_29](start_span)[span_29](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "12～22°C梅雨帶來山間霧氣與陣雨，限制戶外騎行與淺間山視野[span_30](start_span)[span_30](end_span)。",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "wellness-retreat"],
+        "seasonalHighlights": "厚重山霧流轉於 SSH No. 01 至 No. 03 松林間，讓無電子干擾的客房與圖書室化為沉靜的雨天避風港[span_31](start_span)[span_31](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨霧林間閱讀與品茶儀式",
+            "scope": "on-property",
+            "detail": "在坂茂木構酒廊中聆聽雨落杉木屋頂，搭配和菓子靜心放空[span_32](start_span)[span_32](end_span)。"
+          },
+          {
+            "title": "輕井澤現當代美術館巡禮",
+            "scope": "nearby-cultural",
+            "detail": "雨天可室內造訪千住博美術館與輕井澤新美術館[span_33](start_span)[span_33](end_span)。"
+          }
+        ],
+        "insiderTip": "六月具備較平穩的綠季房價，適合以建築、閱讀與餐飲為主的靜心行程[span_34](start_span)[span_34](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "16～25°C涼爽宜人的高原氣溫，在月中旬雨勢緩和後成為逃離東京酷暑的理想避暑地[span_35](start_span)[span_35](end_span)。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "位處海拔約1,000公尺，氣溫較東京涼爽約8至10°C，適合林蔭單車、白絲瀑布水氣與長野夏季莓果及番茄旬味[span_36](start_span)[span_36](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晨間騎行前往白絲瀑布",
+            "scope": "concierge-access",
+            "detail": "沿著林蔭山路騎行，感受弧形瀑布升騰的清涼山泉水氣[span_37](start_span)[span_37](end_span)。"
+          },
+          {
+            "title": "Shola 夏季收穫晚宴",
+            "scope": "on-property",
+            "detail": "品嚐爽脆高原夏蔬、長野水蜜桃與肉品，並搭配長野葡萄酒[span_38](start_span)[span_38](end_span)。"
+          },
+          {
+            "title": "森林露台黃昏小酌",
+            "scope": "on-property",
+            "detail": "於約18°C清爽暮色中，以梅子莫希托等植物系調酒放鬆[span_39](start_span)[span_39](end_span)。"
+          }
+        ],
+        "insiderTip": "七、八月建議提前4至6個月預訂，晚間氣溫約16°C，請備妥輕薄針織外套[span_40](start_span)[span_40](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "17～26°C清爽微風的高原夏日，搭配教堂燭光之夜與林蔭涼意，是經典避暑時節[span_41](start_span)[span_41](end_span)。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 26,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "wildlife-nature", "art-design"],
+        "seasonalHighlights": "八月期間輕井澤高原教會舉行夏日燭光之夜，數千盞燈火點亮林間；長野白桃、甜玉米與高原高爾夫亦處於盛期[span_42](start_span)[span_42](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "輕井澤高原教會夏日燭光之夜",
+            "scope": "nearby-cultural",
+            "detail": "距飯店約5分鐘車程，於約2,000盞燭光映照的森林中漫步[span_43](start_span)[span_43](end_span)。"
+          },
+          {
+            "title": "長野高原威士忌酒廠行程",
+            "scope": "concierge-access",
+            "detail": "透過館內策劃的烈酒體驗，探索長野高原威士忌工藝[span_44](start_span)[span_44](end_span)。"
+          },
+          {
+            "title": "林蔭散步與下午茶",
+            "scope": "on-property",
+            "detail": "於西澤立衛或坂茂通風亭閣中，享用抹茶與當令長野果物點心[span_45](start_span)[span_45](end_span)。"
+          }
+        ],
+        "insiderTip": "八月中旬盂蘭盆節期間主要道路車流較多，可多加利用飯店單車前往中輕井澤[span_46](start_span)[span_46](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "13～22°C溫和清爽的天候帶來暑後清幽林徑與長野葡萄收穫，惟偶有初秋陣雨[span_47](start_span)[span_47](end_span)。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "暑假人潮散去後，香印麝香葡萄、蘋果與野菇登上 Shola 餐桌，晨間空氣亦轉為秋涼[span_48](start_span)[span_48](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "東御與千曲川谷葡萄酒品鑑",
+            "scope": "concierge-access",
+            "detail": "葡萄採收季往西驅車約40分鐘，品嚐在地黑皮諾與夏多內佳釀[span_49](start_span)[span_49](end_span)。"
+          },
+          {
+            "title": "Shola 初秋菇蕈菜單",
+            "scope": "on-property",
+            "detail": "細品現採長野林間菇蕈，搭配舊世界與在地酒款[span_50](start_span)[span_50](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬白日銀週過後，適合安排安靜的美術館參訪與露台時光[span_51](start_span)[span_51](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "6～16°C清爽晴朗的秋日讓輕井澤楓葉與金黃落葉松绚爛盛開，是日本具代表性的秋景之一[span_52](start_span)[span_52](end_span)。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "十月中旬至下旬，雲場池映照火紅楓葉，玻璃帷幕四周飄落金黃落葉松針葉，信州松茸亦進入盛期[span_53](start_span)[span_53](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲場池紅葉倒影晨間散步",
+            "scope": "nearby-cultural",
+            "detail": "趁團體人潮抵達前於上午7:00造訪，捕捉火紅楓葉倒映水面的畫面[span_54](start_span)[span_54](end_span)。"
+          },
+          {
+            "title": "Shola 秋季松茸與野味晚宴",
+            "scope": "on-property",
+            "detail": "以野菇、栗子與細膩日法醬汁禮讚長野深秋旬味[span_55](start_span)[span_55](end_span)。"
+          },
+          {
+            "title": "三笠通落葉松大道單車騎行",
+            "scope": "on-property",
+            "detail": "騎乘館內單車穿越金黃日本落葉松隧道[span_56](start_span)[span_56](end_span)。"
+          }
+        ],
+        "insiderTip": "十月中旬至下旬建議提前5至6個月預訂，可優先挑選 SSH No. 01 或 No. 02 高樓層客房，與秋色樹冠齊平[span_57](start_span)[span_57](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "0～10°C清冽晴朗的天候可在十一月初捕捉晚開金黃落葉松，隨後轉為安靜初冬[span_58](start_span)[span_58](end_span)。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "十一月初雲場池與春榆露台仍留有金黃秋色餘韻，隨後迎來清晰淺間山視野與溫暖威士忌夜話[span_59](start_span)[span_59](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "十一月初金黃落葉松林間散步",
+            "scope": "nearby-cultural",
+            "detail": "於乾爽清冽的高原空氣中，走過鋪滿琥珀色針葉的小徑[span_60](start_span)[span_60](end_span)。"
+          },
+          {
+            "title": "酒吧壁爐旁日本威士忌品鑑",
+            "scope": "on-property",
+            "detail": "於微涼十一月夜晚，搭配長野與埼玉單一麥芽威士忌暖身[span_61](start_span)[span_61](end_span)。"
+          }
+        ],
+        "insiderTip": "若想欣賞秋色建議鎖定十一月一日至十日；十一月中旬後夜間氣溫常降至冰點以下[span_62](start_span)[span_62](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "-5～5°C寒冷乾燥且具節慶氣息的冬日，伴隨輕井澤高原教會聖誕燭光之夜與私密節慶晚宴[span_63](start_span)[span_63](end_span)。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 5,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "art-design", "culinary-peak"],
+        "seasonalHighlights": "十二月期間輕井澤高原教會舉行聖誕燭光之夜，春榆露台亦有節慶燈飾，Shola 亦推出冬季節慶品嚐菜單[span_64](start_span)[span_64](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "輕井澤高原教會聖誕燭光之夜",
+            "scope": "nearby-cultural",
+            "detail": "距飯店約5分鐘車程，於覆雪松林間漫步於數千盞溫暖冬夜燭光下[span_65](start_span)[span_65](end_span)。"
+          },
+          {
+            "title": "Shola 節慶品嚐套餐",
+            "scope": "on-property",
+            "detail": "以長野冬旬食材與陳年香檳歡慶聖誕或跨年夜[span_66](start_span)[span_66](end_span)。"
+          }
+        ],
+        "insiderTip": "聖誕週與跨年夜檔期建議及早預約，晚間前往高原教會請穿著全套冬裝保暖[span_67](start_span)[span_67](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 255,
+    "hotelName": "湯田中溫泉清風莊 (Shoraiso)",
+    "city": "山之內",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 5, 10, 12],
+    "shoulderMonths": [3, 4, 7, 8, 9, 11],
+    "avoidMonths": [6],
+    "annualOverview": "於2024年3月開幕並連續兩年獲米其林一星鑰肯定，這座位於湯田中溫泉、僅接待13歲以上賓客的五間套房秘境，每間套房皆配私人天然溫泉露天風呂，並可完整體驗相鄰萬屋（Yorozuya）登錄有形文化財「桃山風呂」；冬日地獄谷雪猴泡湯、志賀高原粉雪與十月高山紅葉構成其最具魅力的季節[span_68](start_span)[span_68](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "-6～2°C覆雪清冽的天候伴隨較高降雪，帶來地獄谷雪猴泡湯盛景與志賀高原深厚粉雪[span_69](start_span)[span_69](end_span)。",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 2,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "ski-snow", "wildlife-nature"],
+        "seasonalHighlights": "距此約15分鐘車程的地獄谷野猿公苑每日可見野生日本獼猴於白雪圍繞的熱氣池中泡湯，志賀高原擁有日本規模龐大的滑雪場群，館內鈉氯化物硫酸鹽泉亦溫暖身心[span_70](start_span)[span_70](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "地獄谷野猿公苑晨間賞猴行程",
+            "scope": "concierge-access",
+            "detail": "趁正午團體人潮抵達前於9:00開園時造訪，欣賞覆雪獼猴在熱氣火山池中泡湯[span_71](start_span)[span_71](end_span)。"
+          },
+          {
+            "title": "歷史桃山風呂與私人露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "體驗相鄰萬屋氣勢宏偉的木造桃山風呂，並搭配套房私人天然溫泉露天風呂[span_72](start_span)[span_72](end_span)。"
+          },
+          {
+            "title": "酒廊「Den」免費信州清酒與私密晚宴",
+            "scope": "on-property",
+            "detail": "於酒廊暢飲在地長野清酒與手工飲品後，在客房或包廂享用信州冬旬懷石料理[span_73](start_span)[span_73](end_span)。"
+          }
+        ],
+        "insiderTip": "僅接待13歲以上賓客且全館僅五間套房，一月建議提前6至9個月預訂；前往地獄谷約30分鐘林徑請穿著具冰爪或止滑功能的防水靴[span_74](start_span)[span_74](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "-6～3°C零下雪季天候延續雪猴泡湯、志賀高原粉雪與富有氛圍的溫泉體驗[span_75](start_span)[span_75](end_span)。",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 3,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "ski-snow", "wildlife-nature"],
+        "seasonalHighlights": "深冬積雪映襯澀溫泉燈籠石板巷弄與地獄谷熱氣猴池，信州和牛與冬日根菜亦為晚間懷石料理增添暖意[span_76](start_span)[span_76](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "120分鐘私人水療與芬蘭浴桑拿體驗",
+            "scope": "on-property",
+            "detail": "預約相鄰萬屋私人水療空間，體驗芬蘭浴與蒸氣桑拿、冷水池、私人溫泉與刨冰[span_77](start_span)[span_77](end_span)。"
+          },
+          {
+            "title": "志賀高原高海拔粉雪滑雪",
+            "scope": "concierge-access",
+            "detail": "車程約30分鐘上山，於志賀高原18座相連雪區享受乾燥高海拔長野粉雪[span_78](start_span)[span_78](end_span)。"
+          },
+          {
+            "title": "雪夜澀溫泉散步",
+            "scope": "nearby-cultural",
+            "detail": "沿著山谷步行約15分鐘，欣賞白雪映照下的歷史木造旅館立面[span_79](start_span)[span_79](end_span)。"
+          }
+        ],
+        "insiderTip": "二月雪勢較大時，建議搭乘長野電鐵至湯田中站並預約免費接駁（約15:00～18:30），避免自行駕車[span_80](start_span)[span_80](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "-2～8°C漸暖晴朗的春日提供志賀高原春雪滑雪與較為清幽的賞猴步道[span_81](start_span)[span_81](end_span)。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "shoulder-sweet-spot"],
+        "seasonalHighlights": "三月清冷晨間仍常見雪猴泡湯，志賀高原迎來明亮春雪滑雪，套房訂房亦較隆冬從容[span_82](start_span)[span_82](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "志賀高原晴空春雪滑雪",
+            "scope": "concierge-access",
+            "detail": "於開闊雪道滑行，遠眺北日本阿爾卑斯山脈全景[span_83](start_span)[span_83](end_span)。"
+          },
+          {
+            "title": "小布施葛飾北齋館與酒藏一日遊",
+            "scope": "nearby-cultural",
+            "detail": "搭乘地方鐵道往西約25分鐘，欣賞葛飾北齋晚年傑作並造訪枡一市村酒造[span_84](start_span)[span_84](end_span)。"
+          }
+        ],
+        "insiderTip": "若有飲食忌口或過敏需求，請務必於抵達前至少一週告知，以便廚房調整多道式晚餐[span_85](start_span)[span_85](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "3～15°C涼爽漸暖的春日帶來四月中旬山谷櫻花，志賀高原高處仍留有殘雪[span_86](start_span)[span_86](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "四月中旬夜間瀨川與鄰近小布施櫻花綻放，志賀草津高原路線亦常於四月下旬重新開放[span_87](start_span)[span_87](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "湯田中與小布施賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "在志賀高原仍覆白雪的山峰映襯下，欣賞粉紅谷地櫻花[span_88](start_span)[span_88](end_span)。"
+          },
+          {
+            "title": "早春山菜懷石晚宴",
+            "scope": "on-property",
+            "detail": "品味現採長野山菜、信州鮭魚與在地蘋果[span_89](start_span)[span_89](end_span)。"
+          }
+        ],
+        "insiderTip": "若希望擁有私人庭園露台可選一樓「菊」或「萩」，若偏好和室搭配西式雙床則可考慮「撫子」[span_90](start_span)[span_90](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "9～21°C清爽晴朗的高原春日展現明亮新綠、地獄谷小猴萌態與高山雪壁[span_91](start_span)[span_91](end_span)。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "五月是地獄谷小猴誕生的季節，志賀草津國道亦穿越海拔最高達2,172公尺的春季雪壁與翠綠火山湖泊[span_92](start_span)[span_92](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "地獄谷小猴觀賞",
+            "scope": "nearby-cultural",
+            "detail": "於清爽山間空氣中走訪杉木林徑，觀察依偎在母猴身旁的小獼猴[span_93](start_span)[span_93](end_span)。"
+          },
+          {
+            "title": "志賀草津高原雪壁景觀兜風",
+            "scope": "concierge-access",
+            "detail": "行駛日本最高國道，經過高聳春雪壁與碧綠火山湖[span_94](start_span)[span_94](end_span)。"
+          },
+          {
+            "title": "私人露台晨間品茶與露天泡湯",
+            "scope": "on-property",
+            "detail": "於露台享用長野綠茶後，浸入湯田中柔潤鹼性泉水[span_95](start_span)[span_95](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月初黃金週人潮，改選五月中旬至下旬，可享明亮新綠與較易預約的五間套房[span_96](start_span)[span_96](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "14～24°C梅雨帶來山間陣雨與潮濕步道，適合以室內浴池與桑拿為主的靜休[span_97](start_span)[span_97](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "雨勢加深私人庭園苔原綠意，志賀高原高海拔濕地亦開始綻放高山植物[span_98](start_span)[span_98](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日桃山風呂與私人桑拿巡禮",
+            "scope": "on-property",
+            "detail": "於陣雨午後在歷史木造浴池、芬蘭浴桑拿與酒廊「Den」間從容休憩[span_99](start_span)[span_99](end_span)。"
+          },
+          {
+            "title": "玉村本店清酒與志賀高原精釀啤酒品鑑",
+            "scope": "nearby-cultural",
+            "detail": "於山之內室內造訪知名精釀啤酒廠與擁有200年歷史的酒藏[span_100](start_span)[span_100](end_span)。"
+          }
+        ],
+        "insiderTip": "六月適合安靜、自給自足的溫泉與桑拿假期，訂房較為從容[span_101](start_span)[span_101](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "19～28°C山谷日間略暖，但聯合國教科文組織生物圈保護區志賀高原約18°C涼氣帶來宜人避暑[span_102](start_span)[span_102](end_span)。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "志賀高原大沼池與高山花草甸涼爽宜人，七月下旬石之湯池更有日本海拔較高的源氏螢火蟲飛舞[span_103](start_span)[span_103](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "志賀高原石之湯池高山賞螢之夜",
+            "scope": "concierge-access",
+            "detail": "日落後前往海拔約1,650公尺處，欣賞山澗上方飛舞的螢火蟲[span_104](start_span)[span_104](end_span)。"
+          },
+          {
+            "title": "湛藍大沼池森林健行",
+            "scope": "concierge-access",
+            "detail": "穿行於涼爽原生山毛櫸林，前往志賀高原火山湖[span_105](start_span)[span_105](end_span)。"
+          }
+        ],
+        "insiderTip": "七月建議上午9:00前前往志賀高原，私人露天泡湯則可留待涼爽的晚間[span_106](start_span)[span_106](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "20～30°C夏季山谷日間較暖，但志賀高原山風、星空與長野水蜜桃增添魅力[span_107](start_span)[span_107](end_span)。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 30,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "長野白桃、油桃與高原時蔬登上夏季菜單，車程約20分鐘外龍王山公園 SORA Terrace 亦可在海拔1,770公尺欣賞雲海夕陽[span_108](start_span)[span_108](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "龍王 SORA Terrace 夕陽與雲海",
+            "scope": "nearby-cultural",
+            "detail": "搭乘大型空中纜車前往海拔1,770公尺，享受涼爽山風與夕陽雲海[span_109](start_span)[span_109](end_span)。"
+          },
+          {
+            "title": "夏季信州懷石與冰涼清酒",
+            "scope": "on-property",
+            "detail": "於私密用餐空間品味冰涼長野夏旬菜色與香甜在地水蜜桃[span_110](start_span)[span_110](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開八月中旬盂蘭盆節車流高峰，套房露天浴池於清晨泡湯格外清爽[span_111](start_span)[span_111](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "15～25°C舒適清爽的秋氣迎來小布施栗子收穫與長野葡萄[span_112](start_span)[span_112](end_span)。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "鄰近小布施迎來知名秋栗產季，現擠蒙布朗甜點與信州蘋果、香印麝香葡萄皆處於美味時節[span_113](start_span)[span_113](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "小布施栗子收穫與蒙布朗行程",
+            "scope": "nearby-cultural",
+            "detail": "九月中旬造訪小布施歷史製菓店，品嚐期間限定的新鮮栗子甜點[span_114](start_span)[span_114](end_span)。"
+          },
+          {
+            "title": "初秋收穫懷石與酒廊暢飲",
+            "scope": "on-property",
+            "detail": "於靜謐氛圍中享用長野菇蕈、葡萄與在地清酒[span_115](start_span)[span_115](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬位於暑假人潮與十月高山紅葉高峰之間，節奏較為從容[span_116](start_span)[span_116](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "8～18°C清爽晴朗的秋日讓志賀高原染上绚爛紅葉，是日本具代表性的秋景之一[span_117](start_span)[span_117](end_span)。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "紅葉自十月上旬至中旬志賀高原橫手山與琵琶池一路染紅至十月下旬湯田中山谷，並搭配信州松茸與爽脆蘋果[span_118](start_span)[span_118](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "志賀高原高山紅葉與湖畔散步",
+            "scope": "concierge-access",
+            "detail": "欣賞火紅花楸與金黃白樺映照於志賀高原火山湖面[span_119](start_span)[span_119](end_span)。"
+          },
+          {
+            "title": "秋日桃山風呂與私人露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "高原健行後，於歷史木造浴池與套房湯池中暖身放鬆[span_120](start_span)[span_120](end_span)。"
+          },
+          {
+            "title": "秋季松茸與信州和牛懷石",
+            "scope": "on-property",
+            "detail": "以馥郁野菇與油花細緻的在地牛肉禮讚長野秋收[span_121](start_span)[span_121](end_span)。"
+          }
+        ],
+        "insiderTip": "志賀高原海拔較高，紅葉較京都或東京早開，十月五日至二十五日檔期建議提前數月預約[span_122](start_span)[span_122](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "2～11°C微寒清冽的初冬可在十一月初捕捉山谷殘楓，隨後山區道路逐步進入冬休[span_123](start_span)[span_123](end_span)。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "autumn-foliage", "wellness-retreat"],
+        "seasonalHighlights": "十一月初湯田中與長野善光寺仍可見秋色尾聲，志賀草津高原路線則於月中旬起進入冬季封閉，山頂亦迎來初雪[span_124](start_span)[span_124](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初雪時分地獄谷野猿公苑散步",
+            "scope": "nearby-cultural",
+            "detail": "十一月氣溫降至冰點附近時，獼猴常再度回到熱氣溫泉池中[span_125](start_span)[span_125](end_span)。"
+          },
+          {
+            "title": "私人桑拿與泉湯靜休",
+            "scope": "on-property",
+            "detail": "於冬雪來臨前的安靜時光，享受私人湯池與萬屋歷史浴池[span_126](start_span)[span_126](end_span)。"
+          }
+        ],
+        "insiderTip": "志賀草津高原路線於十一月中旬起冬季封閉，十一月下旬山區自駕請務必換裝雪胎[span_127](start_span)[span_127](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "-3～5°C覆雪且具節慶氣息的冬日，迎來志賀高原滑雪季與白雪圍繞的地獄谷猴池[span_128](start_span)[span_128](end_span)。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 5,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "ski-snow", "wildlife-nature"],
+        "seasonalHighlights": "志賀高原滑雪纜車於十二月上旬開放，十二月中旬起厚雪覆蓋地獄谷猴谷，呈現經典的冬日溫泉景致[span_129](start_span)[span_129](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初雪地獄谷雪猴行程",
+            "scope": "concierge-access",
+            "detail": "於十二月新雪映襯下，欣賞獼猴在火山熱湯中泡湯[span_130](start_span)[span_130](end_span)。"
+          },
+          {
+            "title": "志賀高原季初滑雪",
+            "scope": "concierge-access",
+            "detail": "於日本海拔較高的滑雪度假區體驗十二月初冬粉雪[span_131](start_span)[span_131](end_span)。"
+          },
+          {
+            "title": "歲末冬季懷石與酒廊「Den」清酒",
+            "scope": "on-property",
+            "detail": "搭配免費在地清酒，以信州冬旬料理歡慶佳節[span_132](start_span)[span_132](end_span)。"
+          }
+        ],
+        "insiderTip": "十二月一日至十五日訂房較為從容且房價較平穩，聖誕至跨年檔期則建議提前6個月以上預約[span_133](start_span)[span_133](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 256,
+    "hotelName": "BYAKU Narai",
+    "city": "奈良井",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 3, 7, 8, 9, 12],
+    "avoidMonths": [6],
+    "annualOverview": "由四棟擁有200年歷史的中山道奈良井宿古建築修復而成，BYAKU Narai 將雅緻木構客房與長谷川在佑監修的在地料理餐廳 kura、杉森酒造現榨清酒及引流信濃川源頭山泉的浴場 SAN-SEN 相融；春日與深秋鳥居峠健行及白雪覆蓋的宿場冬景皆別具韻味[span_134](start_span)[span_134](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "-7～2°C覆雪清冽的冬日，讓奈良井宿綿延約1公里的江戶街景化作靜謐黑白畫卷[span_135](start_span)[span_135](end_span)。",
+        "weather": {
+          "tempMinC": -7,
+          "tempMaxC": 2,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "culinary-peak", "art-design"],
+        "seasonalHighlights": "白雪輕覆日本保存最長的宿場町深色杉木屋簷，杉森酒造供應冬日現榨奈良井清酒，餐廳 kura 亦呈獻暖心木曾谷冬旬菜色[span_136](start_span)[span_136](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "餐廳 kura 冬季在地套餐",
+            "scope": "on-property",
+            "detail": "於擁有200年歷史的清酒釀造廠改建空間中，品味長谷川在佑監修的木曾谷冬旬料理[span_137](start_span)[span_137](end_span)。"
+          },
+          {
+            "title": "TASTING BAR suginomori 現榨清酒品鑑",
+            "scope": "on-property",
+            "detail": "於味噌倉庫改建空間中，品嚐隔壁釀造的珍稀生酒信州清酒[span_138](start_span)[span_138](end_span)。"
+          },
+          {
+            "title": "SAN-SEN 山泉浴場泡湯",
+            "scope": "on-property",
+            "detail": "於引流信濃川源頭的加溫山泉浴池中暖身（開放時間15:00～24:00、6:00～10:00）[span_139](start_span)[span_139](end_span)。"
+          }
+        ],
+        "insiderTip": "冬季建議搭乘 JR 中央本線直達奈良井站（步行約5分鐘即達）；SAN-SEN 為加溫山泉水而非天然火山溫泉，113與115號房另設私人山景露天浴池[span_140](start_span)[span_140](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "-7～3°C零下雪季天候，讓奈良井宿冰燈祭於木造街屋間閃耀動人光芒[span_141](start_span)[span_141](end_span)。",
+        "weather": {
+          "tempMinC": -7,
+          "tempMaxC": 3,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "ski-snow", "art-design"],
+        "seasonalHighlights": "每年二月初（節分夜）舉行的奈良井宿冰燈祭，於整條江戶宿場町點亮逾2,000座手工冰燈，冬夜星空下格外迷人[span_142](start_span)[span_142](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "奈良井宿冰燈祭晚間散步",
+            "scope": "nearby-cultural",
+            "detail": "步出旅館即可漫步於約1公里長的冰燈光影之中，映照覆雪江戶街屋[span_143](start_span)[span_143](end_span)。"
+          },
+          {
+            "title": "Hoihoi 藝廊木曾漆器探索",
+            "scope": "on-property",
+            "detail": "於館內策展藝廊中欣賞傳承數百年的在地木作與漆器工藝[span_144](start_span)[span_144](end_span)。"
+          },
+          {
+            "title": "餐廳 kura 冬季清酒與火爐晚宴",
+            "scope": "on-property",
+            "detail": "搭配杉森酒造清酒，享用木曾谷野味、根菜與發酵旬味[span_145](start_span)[span_145](end_span)。"
+          }
+        ],
+        "insiderTip": "二月初冰燈祭檔期建議及早預約，全館以成人旅客為主要客群（18歲以上較為合適）[span_146](start_span)[span_146](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "-3～8°C漸暖晴朗的春日，在中山道健行客湧現前提供安靜的宿場町漫步時光[span_147](start_span)[span_147](end_span)。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "木曾谷積雪逐步消融，歷史「中村邸」與漆器工坊在三月維持較清幽的參觀節奏[span_148](start_span)[span_148](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "歷史中村邸與宿場町建築散步",
+            "scope": "nearby-cultural",
+            "detail": "走訪保存完好的1830年代梳具商宅邸，近賞江戶建築工藝[span_149](start_span)[span_149](end_span)。"
+          },
+          {
+            "title": "私人露天山泉泡湯",
+            "scope": "on-property",
+            "detail": "於島屋（Shimamoya）套房露天浴池中眺望殘雪木曾山坡[span_150](start_span)[span_150](end_span)。"
+          }
+        ],
+        "insiderTip": "三月中山道鳥居峠步道仍可能結冰或泥濘，前往藪原前請先向櫃檯確認路況[span_151](start_span)[span_151](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "2～15°C清爽宜人的春日開啟中山道健行季，並於四月中旬至下旬迎來木曾谷櫻花[span_152](start_span)[span_152](end_span)。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "四月中旬至下旬奈良井鎮守社與木曾川橋樑周邊櫻花綻放，中山道健行旅人亦陸續走上鳥居峠步道[span_153](start_span)[span_153](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "跨越鳥居峠中山道健行",
+            "scope": "nearby-cultural",
+            "detail": "自藪原沿著約6公里古石階步道翻越鳥居峠，一路走進奈良井宿[span_154](start_span)[span_154](end_span)。"
+          },
+          {
+            "title": "餐廳 kura 早春山菜晚宴",
+            "scope": "on-property",
+            "detail": "品味現採木曾山菜、溪魚與呼應 Den 風格的創意呈現[span_155](start_span)[span_155](end_span)。"
+          },
+          {
+            "title": "SAN-SEN 山泉泡湯舒緩",
+            "scope": "on-property",
+            "detail": "健行後於加溫信濃川源頭泉水中放鬆雙腿[span_156](start_span)[span_156](end_span)。"
+          }
+        ],
+        "insiderTip": "若有飲食限制請至少提前七天告知，並於訂房時確認餐廳 kura 晚餐時段（多為18:00～19:30間）[span_157](start_span)[span_157](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "8～20°C清爽晴朗的高山春日，在翠綠杉木林間帶來理想的中山道健行天氣[span_158](start_span)[span_158](end_span)。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "明亮新綠（新綠）覆蓋四周木曾群山，五月是往返奈良井、藪原、妻籠與馬籠健行的亮眼月份[span_159](start_span)[span_159](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "清晨漫步無人的江戶奈良井宿",
+            "scope": "nearby-cultural",
+            "detail": "趁一日遊人潮抵達前於6:30出門，聆聽山鳥與水場（Mizuba）潺潺泉水[span_160](start_span)[span_160](end_span)。"
+          },
+          {
+            "title": "木曾平澤漆器職人街行程",
+            "scope": "nearby-cultural",
+            "detail": "往北步行或騎行約10分鐘，走訪傳承百年的漆器工坊[span_161](start_span)[span_161](end_span)。"
+          },
+          {
+            "title": "杉森清酒品鑑與晚間饗宴",
+            "scope": "on-property",
+            "detail": "搭配餐廳 kura 當令山菜，品嚐清爽春榨奈良井清酒[span_162](start_span)[span_162](end_span)。"
+          }
+        ],
+        "insiderTip": "中山道健行需求熱絡，五月檔期建議提前4至6個月預訂[span_163](start_span)[span_163](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "13～23°C梅雨帶來陣雨與潮濕山徑，但六月初宿場祭颇具特色[span_164](start_span)[span_164](end_span)。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "art-design"],
+        "seasonalHighlights": "六月首個週末舉行的奈良井宿宿場祭暨木曾漆器祭重現江戶茶壺道中古裝行列，其後則進入多雨梅雨週[span_165](start_span)[span_165](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "奈良井宿宿場祭古裝行列（六月初）",
+            "scope": "nearby-cultural",
+            "detail": "欣賞傳統茶壺道中行列並逛逛木曾漆器市集[span_166](start_span)[span_166](end_span)。"
+          },
+          {
+            "title": "雨日木構建築與清酒品鑑",
+            "scope": "on-property",
+            "detail": "於擁有200年歷史的杉木屋簷下聽雨，搭配杉森酒造清酒[span_167](start_span)[span_167](end_span)。"
+          }
+        ],
+        "insiderTip": "若六月造訪可鎖定首個週末的宿場祭，雨天石板路請穿著防水鞋履[span_168](start_span)[span_168](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "18～27°C山谷日間略暖，但海拔約940公尺讓夜晚較東京或京都涼爽，杉木林徑亦具蔭涼[span_169](start_span)[span_169](end_span)。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "monsoon-risk"],
+        "seasonalHighlights": "海拔約940公尺帶來清爽晚風，木曾川香魚與高山時蔬亦為餐廳 kura 增添夏意[span_170](start_span)[span_170](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "清晨鳥居峠林蔭健行",
+            "scope": "nearby-cultural",
+            "detail": "趁正午暑氣升起前，走訪高聳木曾檜木林蔭步道[span_171](start_span)[span_171](end_span)。"
+          },
+          {
+            "title": "餐廳 kura 夏季木曾谷套餐",
+            "scope": "on-property",
+            "detail": "品味冰涼信州夏旬料理、烤溪魚與冰鎮奈良井清酒[span_172](start_span)[span_172](end_span)。"
+          }
+        ],
+        "insiderTip": "建築由歷史木構修復而成，晚間請放低音量以維繫寧靜的宿場町氛圍[span_173](start_span)[span_173](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "19～28°C清爽山間夏溫，搭配鎮守社夏祭與約19°C涼爽晚風[span_174](start_span)[span_174](end_span)。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 28,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "八月十一日至十二日鎮守社夏祭於奈良井宿老街抬行神轎，晚間約19°C氣溫適合散步[span_175](start_span)[span_175](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鎮守社夏祭神轎巡遊（八月十一日至十二日）",
+            "scope": "nearby-cultural",
+            "detail": "於江戶街景中欣賞傳統神轎與夏日祭典氛圍[span_176](start_span)[span_176](end_span)。"
+          },
+          {
+            "title": "松本城與美術館一日遊",
+            "scope": "concierge-access",
+            "detail": "往北搭火車或自駕約45分鐘，造訪國寶松本城與草間彌生美術館[span_177](start_span)[span_177](end_span)。"
+          }
+        ],
+        "insiderTip": "海拔約940公尺使日落後氣溫明顯下降，夏季晚間穿著浴衣散步十分舒適[span_178](start_span)[span_178](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～24°C溫和清爽的秋氣迎來秋蕎麥收穫、長野葡萄與較清幽的步道[span_179](start_span)[span_179](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "木曾谷蕎麥花開並迎來秋收，早秋野菇與信州葡萄亦陸續登場[span_180](start_span)[span_180](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "餐廳 kura 初秋木曾收穫晚宴",
+            "scope": "on-property",
+            "detail": "品味新收穫山野食材與長谷川在佑監修的創意在地料理[span_181](start_span)[span_181](end_span)。"
+          },
+          {
+            "title": "中山道宿場町串遊（妻籠與馬籠）",
+            "scope": "concierge-access",
+            "detail": "搭乘 JR 中央本線往南，走訪木曾谷其他知名木造宿場町[span_182](start_span)[span_182](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬兼具舒適健行氣溫與較易預約的客房選擇[span_183](start_span)[span_183](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "7～17°C清爽晴朗的秋日讓鳥居峠與奈良井宿周邊山稜染上火紅與金黃紅葉[span_184](start_span)[span_184](end_span)。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "十月中旬至下旬木曾群山迎來紅葉盛期，信州松茸、栗子與新蕎麥亦處於美味時節[span_185](start_span)[span_185](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鳥居峠紅葉中山道健行",
+            "scope": "nearby-cultural",
+            "detail": "於火紅楓葉與金黃山毛櫸林間走訪古石階中山道[span_186](start_span)[span_186](end_span)。"
+          },
+          {
+            "title": "餐廳 kura 秋季松茸與清酒佐餐",
+            "scope": "on-property",
+            "detail": "以野菇與杉森酒造清酒盡享木曾谷秋旬饗宴[span_187](start_span)[span_187](end_span)。"
+          },
+          {
+            "title": "SAN-SEN 清冽秋夜泡湯",
+            "scope": "on-property",
+            "detail": "當8°C秋夜降臨山谷，於加溫信濃川源頭泉水中暖身[span_188](start_span)[span_188](end_span)。"
+          }
+        ],
+        "insiderTip": "十月住宿建議提前5至6個月預訂，尤其是島屋（Shimamoya）附設私人山景露天浴池的稀缺房型[span_189](start_span)[span_189](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "2～11°C涼爽清爽的秋日可在十一月初捕捉晚開紅楓，並享清幽的宿場町晨光[span_190](start_span)[span_190](end_span)。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "art-design"],
+        "seasonalHighlights": "十一月上旬至中旬奈良井川與鎮守社仍留有火紅秋色，並可品嚐現磨新蕎麥與清冽山氣[span_191](start_span)[span_191](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鎮守社與奈良井大橋紅葉散步",
+            "scope": "nearby-cultural",
+            "detail": "於晚秋楓葉與檜木林相伴下，走過拱形檜木橋樑[span_192](start_span)[span_192](end_span)。"
+          },
+          {
+            "title": "新蕎麥與杉森清酒品鑑",
+            "scope": "on-property",
+            "detail": "將在地秋蕎麥風味與少量木曾谷清酒相搭[span_193](start_span)[span_193](end_span)。"
+          }
+        ],
+        "insiderTip": "若想欣賞較低海拔的秋色建議鎖定十一月一日至十五日，晚間氣溫接近冰點請備妥保暖外套[span_194](start_span)[span_194](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "-4～5°C寒冷清幽的初冬為深色杉木屋簷覆上初雪，並帶來歲末餐飲[span_195](start_span)[span_195](end_span)。",
+        "weather": {
+          "tempMinC": -4,
+          "tempMaxC": 5,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "culinary-peak", "art-design"],
+        "seasonalHighlights": "初雪讓宿場町轉為沉靜冬景，杉森酒造展開冬釀，餐廳 kura 亦呈獻暖心歲末木曾谷套餐[span_196](start_span)[span_196](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初雪江戶街屋暮色散步",
+            "scope": "nearby-cultural",
+            "detail": "於新雪與溫暖紙燈籠光影交織下漫步歷史木造店舖[span_197](start_span)[span_197](end_span)。"
+          },
+          {
+            "title": "歲末懷石與冬釀清酒",
+            "scope": "on-property",
+            "detail": "在擁有200年歷史的木構空間中，以信州冬味與新釀清酒歡慶佳節[span_198](start_span)[span_198](end_span)。"
+          }
+        ],
+        "insiderTip": "辦理入住截止時間多為19:00（最後晚餐時段約19:30），冬季自名古屋或松本搭火車請預留充足時間[span_199](start_span)[span_199](end_span)。"
+      }
+    }
+  }
+]

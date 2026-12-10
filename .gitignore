@@ -1,21 +1,8 @@
-# OS files
+node_modules/
+build/
+dist/
+coverage/
 .DS_Store
-Thumbs.db
-# Editor files
-*.swp
-*.swo
-*~
-.idea/
-.vscode/
-# Logs
 *.log
-# Temp files
-*.tmpbackups/
-backups/
-seasonal/raw/
-seasonal/raw-zh/
-seasonal/kyoto_cards_zh.json
-seasonal/kyushu_cards_zh.json
-seasonal/japan_cards_zh_1.json
-seasonal/japan_cards_zh_2.json
-seasonal/japan_cards_zh_3.json
+.env*
+!.env.example

@@ -1,0 +1,1195 @@
+{
+  "jp": {
+    "64": {
+      "name": "Nishimuraya Honkan",
+      "gsi": [
+        35.62791,
+        134.80388,
+        "兵庫県豊岡市城崎町湯島４６９番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "66": {
+      "name": "ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu",
+      "gsi": [
+        35.24266,
+        139.06465,
+        "神奈川県箱根町宮ノ下７２番地"
+      ],
+      "nom": null,
+      "pho": [
+        35.24247,
+        139.06324,
+        "Espacio 箱根迎賓館 麟鳳亀龍, 箱根町"
+      ],
+      "dist_km": null
+    },
+    "69": {
+      "name": "The Hiramatsu Hotels & Resorts Sengokuhara",
+      "gsi": [
+        35.25642,
+        138.99677,
+        "神奈川県箱根町仙石原１２４５番地"
+      ],
+      "nom": null,
+      "pho": [
+        26.48627,
+        128.0005,
+        "THE HIRAMATSU HOTELS & RESORTS 宜野座, 宜野座村"
+      ],
+      "dist_km": null
+    },
+    "83": {
+      "name": "Hoshino Resorts Hoshinoya Taketomi Island",
+      "gsi": [
+        24.32612,
+        124.08908,
+        "沖縄県竹富町竹富"
+      ],
+      "nom": [
+        24.32155,
+        124.0961,
+        "星のや竹富島, 竹富町, 八重山郡, 沖縄県, 907-1101, 日本"
+      ],
+      "pho": [
+        24.32155,
+        124.0961,
+        "星のや竹富島, 八重山郡"
+      ],
+      "dist_km": 0.87
+    },
+    "87": {
+      "name": "ANA InterContinental Beppu Resort & Spa",
+      "gsi": [
+        33.28472,
+        131.4911,
+        "大分県別府市"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "90": {
+      "name": "ENOWA Yufu",
+      "gsi": [
+        33.27644,
+        131.35582,
+        "大分県由布市湯布院町川上５４４番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "103": {
+      "name": "THE KUKUNA",
+      "gsi": [
+        35.51356,
+        138.77216,
+        "山梨県富士河口湖町浅川７０番地"
+      ],
+      "nom": [
+        51.24865,
+        -0.76638,
+        "Kukuna, 190, Victoria Road, Cargate, North Town, Aldershot, "
+      ],
+      "pho": [
+        -37.76114,
+        175.274,
+        "The Kukutāruhe Community Garden, Hamilton"
+      ],
+      "dist_km": 9590.77
+    },
+    "106": {
+      "name": "Azumi Setoda",
+      "gsi": [
+        34.30407,
+        133.0851,
+        "広島県尾道市瀬戸田町瀬戸田２６９番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "108": {
+      "name": "The Kahala Hotel & Resort Yokohama",
+      "gsi": [
+        35.45944,
+        139.63625,
+        "神奈川県横浜市西区みなとみらい一丁目１番"
+      ],
+      "nom": [
+        35.46231,
+        139.63424,
+        "ザ・カハラ・ホテル＆リゾート 横浜, 3, みなとみらい一丁目, 西区, 横浜市, 神奈川県, 220-0012, 日本"
+      ],
+      "pho": [
+        35.46231,
+        139.63424,
+        "ザ・カハラ・ホテル＆リゾート 横浜, 横浜市"
+      ],
+      "dist_km": 0.37
+    },
+    "110": {
+      "name": "TIAD Autograph Collection",
+      "gsi": [
+        35.16386,
+        136.90968,
+        "愛知県名古屋市中区栄五丁目１５番１９号"
+      ],
+      "nom": [
+        35.16399,
+        136.90992,
+        "TIAD，オートグラフコレクション, 19, 栄五丁目, 栄, 中区, 名古屋市, 愛知県, 460-8787, 日本"
+      ],
+      "pho": [
+        40.75594,
+        -73.98235,
+        "The Algonquin Hotel Times Square Autograph Collection, New York"
+      ],
+      "dist_km": 0.03
+    },
+    "226": {
+      "name": "Sanso Murata",
+      "gsi": [
+        33.27388,
+        131.36922,
+        "大分県由布市湯布院町川上１２６４番地"
+      ],
+      "nom": [
+        33.27578,
+        131.36975,
+        "山荘 無量塔, 鳥越湯布院線, 湯布院町川上, 由布市, 大分県, 879-5101, 日本"
+      ],
+      "pho": [
+        33.27578,
+        131.36975,
+        "山荘 無量塔, 由布市"
+      ],
+      "dist_km": 0.22
+    },
+    "227": {
+      "name": "KAI Yufuin",
+      "gsi": [
+        33.28009,
+        131.36029,
+        "大分県由布市湯布院町川上"
+      ],
+      "nom": [
+        39.97286,
+        116.42069,
+        "中日友好医院本部, 樱花巷, 和平街街道, 朝阳区, 北京市, 100029, 中国"
+      ],
+      "pho": null,
+      "dist_km": 1523.89
+    },
+    "228": {
+      "name": "Beppu Shinsen",
+      "gsi": [
+        33.28472,
+        131.4911,
+        "大分県別府市"
+      ],
+      "nom": [
+        33.28458,
+        131.49131,
+        "別府市, 大分県, 日本"
+      ],
+      "pho": [
+        33.28787,
+        131.48585,
+        "大分県立別府翔青高等学校, 別府市"
+      ],
+      "dist_km": 0.02
+    },
+    "231": {
+      "name": "Onyado Chikurintei",
+      "gsi": [
+        33.1861,
+        130.01775,
+        "佐賀県武雄市武雄町武雄４１００番地"
+      ],
+      "nom": [
+        33.18198,
+        130.01711,
+        "御宿 竹林亭, 国道34号, 東川登町大字永野, 武雄市, 佐賀県, 843-0233, 日本"
+      ],
+      "pho": [
+        33.18198,
+        130.01711,
+        "御宿 竹林亭, 武雄市"
+      ],
+      "dist_km": 0.46
+    },
+    "232": {
+      "name": "Gora Kadan Fuji",
+      "gsi": [
+        35.36847,
+        138.86139,
+        "静岡県小山町須走１１０番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "234": {
+      "name": "Kanamean Nishitomiya",
+      "gsi": [
+        35.01,
+        135.75139,
+        "京都府京都市中京区"
+      ],
+      "nom": [
+        32.79961,
+        108.98085,
+        "付家河大桥, 包茂高速, 七里碥, 汉滨区, 安康市, 汉滨区, 陕西省, 中国"
+      ],
+      "pho": null,
+      "dist_km": 2475.37
+    },
+    "236": {
+      "name": "SHIGUCHI",
+      "gsi": [
+        42.89563,
+        140.65726,
+        "北海道倶知安町花園"
+      ],
+      "nom": null,
+      "pho": [
+        33.00954,
+        130.62012,
+        "志口永, 和水町"
+      ],
+      "dist_km": null
+    },
+    "237": {
+      "name": "MUWA NISEKO",
+      "gsi": [
+        42.86149,
+        140.70216,
+        "北海道倶知安町ニセコひらふ一条三丁目"
+      ],
+      "nom": [
+        42.86339,
+        140.6997,
+        "Muwa Niseko, Kaikan, 山田, Hirafu West Village, 倶知安町, 虻田郡, 後志総"
+      ],
+      "pho": [
+        42.86339,
+        140.6997,
+        "Muwa Niseko, 倶知安町"
+      ],
+      "dist_km": 0.29
+    },
+    "239": {
+      "name": "OSTERIA SINCERITA",
+      "gsi": [
+        38.04856,
+        140.17052,
+        "山形県南陽市赤湯３００５番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "240": {
+      "name": "Yamagata-za Takinami",
+      "gsi": [
+        38.04856,
+        140.17052,
+        "山形県南陽市赤湯３００５番地"
+      ],
+      "nom": null,
+      "pho": [
+        38.04822,
+        140.17056,
+        "山形屋 瀧波, 南陽市"
+      ],
+      "dist_km": null
+    },
+    "241": {
+      "name": "Kinugawa Keisui",
+      "gsi": [
+        36.81307,
+        139.70844,
+        "栃木県日光市鬼怒川温泉大原３３４番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "242": {
+      "name": "Bettei Senjuan",
+      "gsi": [
+        36.78521,
+        138.95796,
+        "群馬県みなかみ町谷川６１４番地"
+      ],
+      "nom": [
+        34.96131,
+        137.11192,
+        "社会福祉法人觀寿々会　特別養護老人ホーム安寿の郷ホーム, 岡崎半田線, 別郷町, 安城市, 愛知県, 446-0027,"
+      ],
+      "pho": null,
+      "dist_km": 262.28
+    },
+    "243": {
+      "name": "Auberge Tokito",
+      "gsi": [
+        35.69332,
+        139.42296,
+        "東京都立川市錦町一丁目２４番２６号"
+      ],
+      "nom": null,
+      "pho": [
+        35.67746,
+        139.69465,
+        "Yoyogi Youth Hostel, 東京都"
+      ],
+      "dist_km": null
+    },
+    "246": {
+      "name": "The Tokyo Station Hotel",
+      "gsi": [
+        35.68125,
+        139.76724,
+        "東京都千代田区丸の内一丁目９番"
+      ],
+      "nom": [
+        35.681,
+        139.76586,
+        "東京ステーションホテル, 1, 丸の内一丁目, 丸の内, 千代田区, 東京都, 100-0005, 日本"
+      ],
+      "pho": [
+        35.681,
+        139.76586,
+        "東京ステーションホテル, 千代田区"
+      ],
+      "dist_km": 0.13
+    },
+    "247": {
+      "name": "TRUNK(HOTEL) YOYOGI PARK",
+      "gsi": [
+        35.66695,
+        139.69234,
+        "東京都渋谷区富ケ谷一丁目１５番２号"
+      ],
+      "nom": null,
+      "pho": [
+        22.35896,
+        91.78252,
+        "Hotel Swiss park Residential, Dhaka Trunk Rd, Chattogram, চট্টগ্রাম"
+      ],
+      "dist_km": null
+    },
+    "249": {
+      "name": "Satoyama Jujo",
+      "gsi": [
+        37.02102,
+        138.80241,
+        "新潟県南魚沼市大沢１２０９番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "250": {
+      "name": "Araya Totoan",
+      "gsi": [
+        36.28868,
+        136.36168,
+        "石川県加賀市山代温泉十八１１９甲番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "251": {
+      "name": "Hitotsu Notojima",
+      "gsi": [
+        37.10841,
+        136.96423,
+        "石川県七尾市能登島須曽町"
+      ],
+      "nom": [
+        37.14071,
+        136.98523,
+        "能登デザイン室, 能登島曲町, 七尾市, 石川県, 926-0216, 日本"
+      ],
+      "pho": null,
+      "dist_km": 4.05
+    },
+    "252": {
+      "name": "Beniya Mukayu",
+      "gsi": [
+        36.28987,
+        136.36304,
+        "石川県加賀市山代温泉"
+      ],
+      "nom": null,
+      "pho": [
+        35.24857,
+        139.1597,
+        "国道1号, 小田原市"
+      ],
+      "dist_km": null
+    },
+    "253": {
+      "name": "Beniya Kofuyuden",
+      "gsi": [
+        36.22532,
+        136.19318,
+        "福井県あわら市温泉四丁目５１０番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "254": {
+      "name": "Shishi-Iwa House Karuizawa",
+      "gsi": [
+        36.36521,
+        138.58644,
+        "長野県軽井沢町長倉２１４７番地"
+      ],
+      "nom": null,
+      "pho": [
+        34.27878,
+        132.32542,
+        "獅子岩展望台, 廿日市市"
+      ],
+      "dist_km": null
+    },
+    "255": {
+      "name": "Shoraiso",
+      "gsi": [
+        36.74229,
+        138.42836,
+        "長野県山ノ内町平穏３１３７番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "257": {
+      "name": "Fufu Karuizawa Yoko no Kaze",
+      "gsi": [
+        36.33245,
+        138.60512,
+        "長野県軽井沢町長倉５６８番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "258": {
+      "name": "Fufu Kyu-Karuizawa Seiyo no Mori",
+      "gsi": [
+        36.34955,
+        138.62712,
+        "長野県軽井沢町軽井沢１２９９番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "259": {
+      "name": "Wanosato",
+      "gsi": [
+        36.0524,
+        137.20126,
+        "岐阜県高山市一之宮町"
+      ],
+      "nom": [
+        37.5539,
+        126.92822,
+        "마녀커리크림치킨2호점, 133, 와우산로, 홍대거리, 서교동, 마포구, 서울특별시, 04053, 대한민국"
+      ],
+      "pho": null,
+      "dist_km": 929.26
+    },
+    "260": {
+      "name": "Numazu Club",
+      "gsi": [
+        35.08368,
+        138.8579,
+        "静岡県沼津市千本港町"
+      ],
+      "nom": [
+        31.85597,
+        117.26201,
+        "俱乐部, 庐阳路, 稻香楼宾馆, 三里庵街道, 蜀山区, 合肥市, 安徽省, 230061, 中国"
+      ],
+      "pho": null,
+      "dist_km": 2030.86
+    },
+    "261": {
+      "name": "Fugaku Gunjo",
+      "gsi": [
+        34.88769,
+        138.76338,
+        "静岡県伊豆市八木沢２４６１番地"
+      ],
+      "nom": [
+        31.87235,
+        117.45236,
+        "吾悦华府, 唐杨街道, 店埠镇, 肥东县, 合肥市, 安徽省, 231600, 中国"
+      ],
+      "pho": null,
+      "dist_km": 2003.02
+    },
+    "262": {
+      "name": "The Tower Hotel Nagoya",
+      "gsi": [
+        35.17216,
+        136.90773,
+        "愛知県名古屋市中区錦三丁目６番１５号"
+      ],
+      "nom": null,
+      "pho": [
+        43.07904,
+        -79.0821,
+        "The Tower Hotel, Niagara Falls"
+      ],
+      "dist_km": null
+    },
+    "263": {
+      "name": "Oyado The Earth",
+      "gsi": [
+        34.44143,
+        136.91774,
+        "三重県鳥羽市石鏡町"
+      ],
+      "nom": null,
+      "pho": [
+        3.04955,
+        101.66989,
+        "The Earth, Kuala Lumpur"
+      ],
+      "dist_km": null
+    },
+    "264": {
+      "name": "THE HIRAMATSU HOTELS & RESORTS Kashikojima",
+      "gsi": [
+        34.31886,
+        136.80437,
+        "三重県志摩市阿児町鵜方３６１８番地"
+      ],
+      "nom": null,
+      "pho": [
+        26.48627,
+        128.0005,
+        "THE HIRAMATSU HOTELS & RESORTS 宜野座, 宜野座村"
+      ],
+      "dist_km": null
+    },
+    "265": {
+      "name": "Kifune Ugenta",
+      "gsi": [
+        35.12271,
+        135.76265,
+        "京都府京都市左京区鞍馬貴船町７６番地"
+      ],
+      "nom": [
+        35.1242,
+        135.76377,
+        "右源太, 上黒田貴船線, 鞍馬貴船町, 鞍馬, 左京区, 京都市, 京都府, 601-1112, 日本"
+      ],
+      "pho": null,
+      "dist_km": 0.19
+    },
+    "271": {
+      "name": "Hotel The Celestine Kyoto Gion",
+      "gsi": [
+        34.99896,
+        135.77245,
+        "京都府京都市東山区小松町５７２番地"
+      ],
+      "nom": [
+        34.99848,
+        135.7737,
+        "ホテル ザ セレスティン京都祇園, 八坂道, 玉水町, 辰巳町, 東山区, 京都市, 京都府, 605-0811, 日本"
+      ],
+      "pho": [
+        34.99848,
+        135.7737,
+        "ホテル ザ セレスティン京都祇園, 京都市"
+      ],
+      "dist_km": 0.13
+    },
+    "273": {
+      "name": "Fufu Nara",
+      "gsi": [
+        34.6789,
+        135.83885,
+        "奈良県奈良市高畑町１１８４番地"
+      ],
+      "nom": [
+        34.67967,
+        135.84917,
+        "夫婦國大社, 上の禰宜道, 春日野町, 奈良市, 奈良県, 630-8212, 日本"
+      ],
+      "pho": null,
+      "dist_km": 0.95
+    },
+    "274": {
+      "name": "Izumo Hotel The Cliff",
+      "gsi": [
+        35.28841,
+        132.65128,
+        "島根県出雲市多伎町久村"
+      ],
+      "nom": null,
+      "pho": [
+        51.23123,
+        -3.83497,
+        "The North Cliff Hotel, North Devon"
+      ],
+      "dist_km": null
+    },
+    "275": {
+      "name": "SIMOSE ART GARDEN VILLA",
+      "gsi": [
+        34.24045,
+        132.2265,
+        "広島県大竹市晴海二丁目１０番地"
+      ],
+      "nom": null,
+      "pho": [
+        34.24041,
+        -116.91137,
+        "Art Garden, Big Bear Lake"
+      ],
+      "dist_km": null
+    },
+    "276": {
+      "name": "Ryokan Onomichi Nishiyama",
+      "gsi": [
+        34.41281,
+        133.23071,
+        "広島県尾道市山波町６７８番地"
+      ],
+      "nom": [
+        34.91319,
+        135.68858,
+        "西山天王山, 京都縦貫自動車道;京都第二外環状道路, 川原, 友岡, 長岡京市, 乙訓郡, 京都府, 617-0845,"
+      ],
+      "pho": null,
+      "dist_km": 231.57
+    },
+    "277": {
+      "name": "Bettei Otozure",
+      "gsi": [
+        34.33134,
+        131.18822,
+        "山口県長門市深川湯本２２０８番地"
+      ],
+      "nom": [
+        22.27894,
+        114.17118,
+        "東亞銀行港灣中心 Bank of East Asia Harbour View Centre, 56, 灣仔 Wan C"
+      ],
+      "pho": null,
+      "dist_km": 2132.52
+    },
+    "278": {
+      "name": "Naoshima Ryokan Roka",
+      "gsi": [
+        34.4598,
+        133.99559,
+        "香川県香川郡直島町"
+      ],
+      "nom": [
+        34.45981,
+        133.99568,
+        "直島町, 香川郡, 香川県, 日本"
+      ],
+      "pho": null,
+      "dist_km": 0.01
+    },
+    "279": {
+      "name": "Setouchi Retreat Aonagi by Onko Chishin",
+      "gsi": [
+        33.92586,
+        132.83066,
+        "愛媛県松山市柳谷町"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "281": {
+      "name": "Ryotei Hansuiro",
+      "gsi": [
+        32.73198,
+        130.25383,
+        "長崎県雲仙市小浜町雲仙３８０番地"
+      ],
+      "nom": [
+        32.73463,
+        130.25939,
+        "旅亭半水盧, 国道57号, 小浜町雲仙, 雲仙市, 長崎県, 854-0621, 日本"
+      ],
+      "pho": null,
+      "dist_km": 0.6
+    },
+    "282": {
+      "name": "TAYUTA",
+      "gsi": [
+        32.5083,
+        130.42248,
+        "熊本県上天草市松島町合津"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "283": {
+      "name": "Yufuin Tamanoyu",
+      "gsi": [
+        33.26531,
+        131.36267,
+        "大分県由布市湯布院町川上２７３１番地"
+      ],
+      "nom": [
+        33.26561,
+        131.36302,
+        "玉の湯, 湯之坪街道, 湯布院町川上, 由布市, 大分県, 879-5102, 日本"
+      ],
+      "pho": [
+        33.26561,
+        131.36302,
+        "玉の湯, 由布市"
+      ],
+      "dist_km": 0.05
+    },
+    "284": {
+      "name": "sankara hotel & spa Yakushima",
+      "gsi": [
+        30.26475,
+        130.60135,
+        "鹿児島県屋久島町麦生"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "285": {
+      "name": "Myoken Ishiharaso",
+      "gsi": [
+        31.81753,
+        130.73274,
+        "鹿児島県霧島市隼人町嘉例川"
+      ],
+      "nom": [
+        33.60355,
+        130.42161,
+        "妙見, 千代一丁目, 東公園, 博多区, 福岡市, 福岡県, 812-0044, 日本"
+      ],
+      "pho": null,
+      "dist_km": 200.72
+    },
+    "286": {
+      "name": "THE HIRAMATSU HOTELS & RESORTS Ginoza",
+      "gsi": [
+        26.5049,
+        127.9844,
+        "沖縄県宜野座村松田"
+      ],
+      "nom": [
+        26.48627,
+        128.0005,
+        "THE HIRAMATSU HOTELS & RESORTS 宜野座, 県道234号漢那松田線, 宜野座村, 国頭郡, "
+      ],
+      "pho": [
+        26.48627,
+        128.0005,
+        "THE HIRAMATSU HOTELS & RESORTS 宜野座, 宜野座村"
+      ],
+      "dist_km": 2.62
+    },
+    "287": {
+      "name": "Hyakuna Garan",
+      "gsi": [
+        26.14111,
+        127.79699,
+        "沖縄県南城市玉城百名１２９９番地"
+      ],
+      "nom": [
+        34.95203,
+        135.82308,
+        "神忌菅公一千百年祭大祭 氏子志納御芳名, 醍醐大津線, 醍醐伽藍町, 伏見区, 京都市, 京都府, 601-1351, "
+      ],
+      "pho": null,
+      "dist_km": 1244.18
+    },
+    "288": {
+      "name": "One Suite The Grand",
+      "gsi": [
+        26.70435,
+        128.0181,
+        "沖縄県今帰仁村古宇利"
+      ],
+      "nom": null,
+      "pho": [
+        14.55156,
+        121.04639,
+        "The Suites at One Bonifacio High Street, Taguig"
+      ],
+      "dist_km": null
+    },
+    "334": {
+      "name": "GAJOEN (Myoken Onsen)",
+      "gsi": [
+        31.81396,
+        130.75732,
+        "鹿児島県霧島市牧園町宿窪田４２３０番地"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "335": {
+      "name": "AZUMA FARM Koiwai",
+      "gsi": [
+        39.73444,
+        141.00723,
+        "岩手県雫石町丸谷地３６番地"
+      ],
+      "nom": null,
+      "pho": [
+        39.75279,
+        141.01907,
+        "小岩井農場まきば園, 雫石町"
+      ],
+      "dist_km": null
+    },
+    "336": {
+      "name": "Casa CABaN HAYAMA",
+      "gsi": [
+        35.28357,
+        139.56722,
+        "神奈川県葉山町堀内９５５番地"
+      ],
+      "nom": null,
+      "pho": [
+        43.51568,
+        1.87469,
+        "Le Cabanial, "
+      ],
+      "dist_km": null
+    },
+    "337": {
+      "name": "FUFU Tokyo Ginza",
+      "gsi": [
+        35.67401,
+        139.76776,
+        "東京都中央区銀座一丁目７番１０号"
+      ],
+      "nom": null,
+      "pho": [
+        35.67201,
+        139.76472,
+        "銀座, 東京都"
+      ],
+      "dist_km": null
+    },
+    "339": {
+      "name": "Hotel Biaclyn Hakodate",
+      "gsi": [
+        41.76763,
+        140.70227,
+        "北海道函館市船見町１７番３号"
+      ],
+      "nom": null,
+      "pho": [
+        41.77445,
+        140.72819,
+        "函館 ホテル駅前, 函館市"
+      ],
+      "dist_km": null
+    },
+    "340": {
+      "name": "JIVANA Miyakojima",
+      "gsi": [
+        24.83527,
+        125.18604,
+        "沖縄県宮古島市伊良部"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    },
+    "342": {
+      "name": "Tsuruko",
+      "gsi": [
+        36.57004,
+        136.65268,
+        "石川県金沢市高岡町６番５号"
+      ],
+      "nom": null,
+      "pho": null,
+      "dist_km": null
+    }
+  },
+  "non_jp": {
+    "114": {
+      "name": "Fairmont Ambassador Seoul",
+      "old": [
+        37.51,
+        127.099
+      ],
+      "pho": [
+        37.52516,
+        126.92903,
+        "페어몬트 앰배서더 서울, 서울특별시"
+      ],
+      "nom2": [
+        37.52516,
+        126.92903,
+        "페어몬트 앰배서더 서울, 여의나루로, 여의도동, 여의동, 영등포구, 서울특별시, 07336, 대한민국"
+      ]
+    },
+    "131": {
+      "name": "The Ritz-Carlton, Millenia Singapore",
+      "old": [
+        1.293,
+        103.859
+      ],
+      "pho": [
+        1.29053,
+        103.86007,
+        "The Ritz-Carlton, Millenia Singapore, Singapore"
+      ],
+      "nom2": null
+    },
+    "138": {
+      "name": "Four Seasons Hotel Bangkok at Chao Phraya River",
+      "old": [
+        13.723,
+        100.514
+      ],
+      "pho": null,
+      "nom2": null
+    },
+    "143": {
+      "name": "Samujana Villas",
+      "old": [
+        9.548,
+        100.061
+      ],
+      "pho": [
+        9.5719,
+        100.01534,
+        "Fair House Villas & Spa, Koh Samui, เกาะสมุย"
+      ],
+      "nom2": null
+    },
+    "150": {
+      "name": "Four Seasons Resort Bali at Sayan",
+      "old": [
+        -8.507,
+        115.262
+      ],
+      "pho": [
+        -8.50167,
+        115.24279,
+        "Four Seasons, Ubud"
+      ],
+      "nom2": null
+    },
+    "152": {
+      "name": "Capella Ubud",
+      "old": [
+        -8.507,
+        115.262
+      ],
+      "pho": [
+        -8.44842,
+        115.26819,
+        "Api Jiwa at Capella Ubud, Tegallalang"
+      ],
+      "nom2": [
+        -8.44842,
+        115.26819,
+        "Api Jiwa at Capella Ubud, Jalan Raya Dalem, Pacung, Keliki, "
+      ]
+    },
+    "154": {
+      "name": "St. Regis Bali Resort",
+      "old": [
+        -8.803,
+        115.227
+      ],
+      "pho": [
+        -8.8129,
+        115.22764,
+        "The St. Regis Bali Resort, Nusa Dua"
+      ],
+      "nom2": null
+    },
+    "155": {
+      "name": "The Apurva Kempinski Bali",
+      "old": [
+        -8.803,
+        115.227
+      ],
+      "pho": [
+        -8.82908,
+        115.21647,
+        "The Apurva Kempinski Bali, Kuta Selatan"
+      ],
+      "nom2": [
+        -8.82908,
+        115.21647,
+        "The Apurva Kempinski Bali, Benoa, Kuta Selatan, Badung, Bali"
+      ]
+    },
+    "161": {
+      "name": "Amanoi",
+      "old": [
+        12.05,
+        109.2
+      ],
+      "pho": [
+        21.11775,
+        107.41681,
+        "Sân bay quốc tế Vân Đồn, Quảng Ninh"
+      ],
+      "nom2": [
+        52.2324,
+        20.98883,
+        "Amanoi, Łucka, Browary Warszawskie, Mirów, Wola, Warszawa, w"
+      ]
+    },
+    "166": {
+      "name": "InterContinental HCMC",
+      "old": [
+        10.777,
+        106.701
+      ],
+      "pho": [
+        10.80259,
+        106.74458,
+        "Đường sắt đô thị số 1 Thành phố Hồ Chí Minh (Phân đoạn Bến Thành - Suối Tiên), Thành phố Hồ Chí Minh"
+      ],
+      "nom2": [
+        10.48462,
+        107.45512,
+        "The Grand Ho Tram - InterContinental, Đường ven biển Vũng Tà"
+      ]
+    },
+    "174": {
+      "name": "The Grand Hotel",
+      "old": [
+        25.048,
+        121.517
+      ],
+      "pho": [
+        25.07877,
+        121.52621,
+        "圓山大飯店, Taipei"
+      ],
+      "nom2": [
+        40.74715,
+        -73.9878,
+        "The Grand Hotel, 1234, Broadway, Koreatown, Manhattan Commun"
+      ]
+    },
+    "184": {
+      "name": "El Nido Resorts Lagen Island",
+      "old": [
+        11.183,
+        119.398
+      ],
+      "pho": [
+        11.12806,
+        119.33569,
+        "El Nido Resorts - Entalula Island, El Nido"
+      ],
+      "nom2": null
+    },
+    "191": {
+      "name": "Banyan Tree Langkawi",
+      "old": [
+        6.35,
+        99.8
+      ],
+      "pho": [
+        6.36542,
+        99.79197,
+        "The Mother Tree, Kampung Padang Gaong"
+      ],
+      "nom2": null
+    },
+    "211": {
+      "name": "Six Senses Samui",
+      "old": [
+        9.548,
+        100.061
+      ],
+      "pho": [
+        9.59127,
+        100.06772,
+        "Six Senses Samui, เกาะสมุย"
+      ],
+      "nom2": [
+        9.59127,
+        100.06772,
+        "Six Senses Samui, 9, เทศบาลนครเกาะสมุย, อำเภอเกาะสมุย, จังหว"
+      ]
+    },
+    "215": {
+      "name": "Six Senses Bali",
+      "old": [
+        -8.83,
+        115.085
+      ],
+      "pho": [
+        -8.84457,
+        115.12993,
+        "Six Senses Uluwatu, Bali, Kuta Selatan"
+      ],
+      "nom2": [
+        -8.84457,
+        115.12993,
+        "Six Senses Uluwatu, Bali, The Boulevard, Pecatu, Kuta Selata"
+      ]
+    },
+    "216": {
+      "name": "Six Senses Krabey Island",
+      "old": [
+        10.833,
+        103.167
+      ],
+      "pho": [
+        10.50984,
+        103.56511,
+        "Six Senses Krabey Island, សង្កាត់បិតត្រាំង"
+      ],
+      "nom2": [
+        10.50984,
+        103.56511,
+        "Six Senses Krabey Island, វិថីឆ្នេរពយជំទាវម៉ៅ, សង្កាត់បិតត្រ"
+      ]
+    },
+    "217": {
+      "name": "Six Senses Bhutan",
+      "old": [
+        27.43,
+        89.633
+      ],
+      "pho": [
+        27.42331,
+        89.43826,
+        "Six Senses Paro, Paro"
+      ],
+      "nom2": [
+        27.41827,
+        89.66305,
+        "Six Senses, Thimphu, Chunyiding Lam, Sibsi, Gangchhe_Talakha"
+      ]
+    }
+  }
+}

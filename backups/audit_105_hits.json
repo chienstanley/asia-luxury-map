@@ -1,0 +1,287 @@
+[
+  {
+    "id": 243,
+    "name": "Auberge Tokito",
+    "city": "Tachikawa",
+    "stored": [
+      35.69332,
+      139.42296
+    ],
+    "new": [
+      35.67746,
+      139.69465
+    ],
+    "dist_m": 24601,
+    "src": "PHOTON(Auberge TOKITO -> Yoyogi Youth Hostel)"
+  },
+  {
+    "id": 391,
+    "name": "The Racha",
+    "city": "Phuket",
+    "stored": [
+      7.6048,
+      98.3665
+    ],
+    "new": [
+      7.82051,
+      98.34363
+    ],
+    "dist_m": 24118,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 68,
+    "name": "Fufu Hakone",
+    "city": "Hakone",
+    "stored": [
+      35.238,
+      139.106
+    ],
+    "new": [
+      35.25331,
+      139.04003
+    ],
+    "dist_m": 6228,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 72,
+    "name": "Fufu Kawaguchiko",
+    "city": "Fujikawaguchiko",
+    "stored": [
+      35.505,
+      138.76
+    ],
+    "new": [
+      35.5295,
+      138.7532
+    ],
+    "dist_m": 2793,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 285,
+    "name": "Myoken Ishiharaso",
+    "city": "Kirishima",
+    "stored": [
+      31.81753,
+      130.73274
+    ],
+    "new": [
+      31.80969,
+      130.75823
+    ],
+    "dist_m": 2561,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 143,
+    "name": "Samujana Villas",
+    "city": "Koh Samui",
+    "stored": [
+      9.55,
+      100.06667
+    ],
+    "new": [
+      9.5683,
+      100.0681
+    ],
+    "dist_m": 2041,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 96,
+    "name": "Fufu Nikko",
+    "city": "Nikko",
+    "stored": [
+      36.744,
+      139.601
+    ],
+    "new": [
+      36.7516,
+      139.58901
+    ],
+    "dist_m": 1362,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 279,
+    "name": "Setouchi Retreat Aonagi by Onko Chishin",
+    "city": "Matsuyama",
+    "stored": [
+      33.92586,
+      132.83066
+    ],
+    "new": [
+      33.92291,
+      132.81703
+    ],
+    "dist_m": 1300,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 226,
+    "name": "Sanso Murata",
+    "city": "Yufuin",
+    "stored": [
+      33.27578,
+      131.36975
+    ],
+    "new": [
+      33.2714,
+      131.3578
+    ],
+    "dist_m": 1213,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 374,
+    "name": "Kerem Luxury Beachfront Villas",
+    "city": "Koh Samui",
+    "stored": [
+      9.5795,
+      100.0705
+    ],
+    "new": [
+      9.58916,
+      100.06634
+    ],
+    "dist_m": 1167,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 293,
+    "name": "Mandarin Oriental, Desaru Coast",
+    "city": "Desaru Coast, Johor",
+    "stored": [
+      1.5295,
+      104.2672
+    ],
+    "new": [
+      1.53086,
+      104.27685
+    ],
+    "dist_m": 1083,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 396,
+    "name": "Villa Mahabhirom",
+    "city": "Chiang Mai",
+    "stored": [
+      18.7755,
+      98.9524
+    ],
+    "new": [
+      18.78348,
+      98.95664
+    ],
+    "dist_m": 993,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 378,
+    "name": "MASON Pattaya",
+    "city": "Pattaya",
+    "stored": [
+      12.7965,
+      100.9095
+    ],
+    "new": [
+      12.79837,
+      100.91739
+    ],
+    "dist_m": 880,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 16,
+    "name": "Fairmont Tokyo",
+    "city": "Tokyo",
+    "stored": [
+      35.658,
+      139.758
+    ],
+    "new": [
+      35.6509,
+      139.7576
+    ],
+    "dist_m": 790,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 101,
+    "name": "Espacio Nagoya Castle",
+    "city": "Nagoya",
+    "stored": [
+      35.185,
+      136.9
+    ],
+    "new": [
+      35.18521,
+      136.89577
+    ],
+    "dist_m": 385,
+    "src": "PHOTON(エスパシオ -> エスパシオ ナゴヤキャッスル)"
+  },
+  {
+    "id": 349,
+    "name": "Villa 32",
+    "city": "Taipei",
+    "stored": [
+      25.1378,
+      121.5112
+    ],
+    "new": [
+      25.13772,
+      121.50818
+    ],
+    "dist_m": 304,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 337,
+    "name": "FUFU Tokyo Ginza",
+    "city": "Tokyo",
+    "stored": [
+      35.67401,
+      139.76776
+    ],
+    "new": [
+      35.67415,
+      139.76495
+    ],
+    "dist_m": 254,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 204,
+    "name": "Hoshinoya Bali",
+    "city": "Ubud",
+    "stored": [
+      -8.4769,
+      115.3038
+    ],
+    "new": [
+      -8.47573,
+      115.3024
+    ],
+    "dist_m": 202,
+    "src": "SITE_GEO"
+  },
+  {
+    "id": 273,
+    "name": "Fufu Nara",
+    "city": "Nara",
+    "stored": [
+      34.6789,
+      135.83885
+    ],
+    "new": [
+      34.67934,
+      135.83722
+    ],
+    "dist_m": 157,
+    "src": "SITE_GEO"
+  }
+]

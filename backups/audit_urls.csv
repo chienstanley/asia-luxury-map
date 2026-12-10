@@ -1,0 +1,407 @@
+id,name,country,website,status,code,final_url,note
+10,The Peninsula Tokyo,Japan,https://www.peninsula.com/en/tokyo,BOT_BLOCKED_REVIEW,403,https://www.peninsula.com/en/tokyo,Forbidden
+100,Conrad Nagoya,Japan,https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/,BOT_BLOCKED_REVIEW,403,https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/,Forbidden
+11,JANU Tokyo,Japan,https://www.marriott.com/hotels/travel/tyoju-janu-tokyo,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/tyoju-janu-tokyo/overview/,Forbidden
+110,TIAD Autograph Collection,Japan,https://www.marriott.com/en-us/hotels/ngota-tiad-autograph-collection/,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/ngota-tiad-autograph-collection/overview/,Forbidden
+112,Four Seasons Hotel Seoul,South Korea,https://www.fourseasons.com/seoul,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/seoul,Forbidden
+115,Josun Palace,South Korea,https://www.marriott.com/hotels/travel/seljp-josun-palace,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/seljp-josun-palace/overview/,Forbidden
+116,JW Marriott Jeju Resort & Spa,South Korea,https://www.marriott.com/hotels/travel/cjujm-jw-marriott-jeju,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/cjujm-jw-marriott-jeju/overview/,Forbidden
+12,The Tokyo EDITION,Japan,https://www.marriott.com/hotels/travel/tyoei-the-tokyo-edition-toranomon,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/tyoei-the-tokyo-edition-toranomon/overview/,Forbidden
+120,Park Hyatt Seoul,South Korea,https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-seoul/selph,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-seoul/selph,Forbidden
+122,Grand Hyatt Seoul,South Korea,https://www.hyatt.com/en-US/hotel/south-korea/grand-hyatt-seoul/selgh,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/south-korea/grand-hyatt-seoul/selgh,Forbidden
+123,Andaz Seoul Gangnam,South Korea,https://www.hyatt.com/en-US/hotel/south-korea/andaz-seoul-gangnam,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/south-korea/andaz-seoul-gangnam,Forbidden
+124,Park Hyatt Busan,South Korea,https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-busan,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-busan,Forbidden
+127,Capella Singapore,Singapore,https://www.capellahotels.com/singapore,BOT_BLOCKED_REVIEW,403,https://www.capellahotels.com/singapore,Forbidden
+128,Four Seasons Hotel Singapore,Singapore,https://www.fourseasons.com/singapore,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/singapore,Forbidden
+132,St. Regis Singapore,Singapore,https://www.marriott.com/hotels/travel/sinst-the-st-regis-singapore,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/sinst-the-st-regis-singapore/overview/,Forbidden
+135,Duxton Reserve,Singapore,https://www.ihg.com/vignette/hotels/singapore,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/vignette/hotels/singapore,Forbidden
+138,Four Seasons Hotel Bangkok at Chao Phraya River,Thailand,https://www.fourseasons.com/bangkok,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/bangkok,Forbidden
+139,The St. Regis Bangkok,Thailand,https://www.marriott.com/hotels/travel/bkkst-the-st-regis-bangkok,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/bkkst-the-st-regis-bangkok/overview/,Forbidden
+141,Four Seasons Resort Chiang Mai,Thailand,https://www.fourseasons.com/chiangmai,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/chiangmai,Forbidden
+144,Anantara Siam Bangkok Hotel,Thailand,https://www.anantara.com/en/siam-bangkok,BOT_BLOCKED_REVIEW,403,https://www.anantara.com/en/siam-bangkok,Forbidden
+145,The Athenee Hotel,Thailand,https://www.marriott.com/hotels/travel/bkkat-the-athenee-hotel,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/bkkat-the-athenee-hotel/overview/,Forbidden
+149,Bulgari Resort Bali,Indonesia,https://www.bulgarihotels.com/bali,BOT_BLOCKED_REVIEW,403,https://www.bulgarihotels.com/bali,Forbidden
+15,Shangri-La Tokyo,Japan,https://www.shangri-la.com/tokyo,BOT_BLOCKED_REVIEW,403,https://www.shangri-la.com/tokyo,Forbidden
+150,Four Seasons Resort Bali at Sayan,Indonesia,https://www.fourseasons.com/sayan,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/sayan,Forbidden
+151,Four Seasons Resort Bali at Jimbaran Bay,Indonesia,https://www.fourseasons.com/jimbaranbay,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/jimbaranbay,Forbidden
+152,Capella Ubud,Indonesia,https://www.capellahotels.com/ubud,BOT_BLOCKED_REVIEW,403,https://www.capellahotels.com/ubud,Forbidden
+154,St. Regis Bali Resort,Indonesia,https://www.marriott.com/hotels/travel/dpsst-the-st-regis-bali,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/dpsst-the-st-regis-bali/overview/,Forbidden
+158,COMO Uma Canggu,Indonesia,https://www.comohotels.com/umacanggu,BOT_BLOCKED_REVIEW,403,https://www.comohotels.com/umacanggu,Forbidden
+159,W Bali - Seminyak,Indonesia,https://www.marriott.com/hotels/travel/dpswi-w-bali,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/dpswi-w-bali/overview/,Forbidden
+162,Four Seasons Resort Nam An Bang,Vietnam,https://www.fourseasons.com/namancuanbang,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/namancuanbang,Forbidden
+163,JW Marriott Marriott Resort & Spa Da Nang,Vietnam,https://www.marriott.com/hotels/travel/dadja-jw-marriott,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/dadja-jw-marriott/overview/,Forbidden
+164,Park Hyatt Saigon,Vietnam,https://www.hyatt.com/en-US/hotel/vietnam/park-hyatt-saigon/saopg,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/vietnam/park-hyatt-saigon/saopg,Forbidden
+165,InterContinental Asia Ho Tram,Vietnam,https://www.ihg.com/intercontinental/hotels/hotram,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/hotram,Forbidden
+166,InterContinental HCMC,Vietnam,https://www.ihg.com/intercontinental/hotels/hcmc,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/hcmc,Forbidden
+168,Four Seasons Hotel Kuala Lumpur,Malaysia,https://www.fourseasons.com/kuala-lumpur,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/kuala-lumpur,Forbidden
+169,The St. Regis Kuala Lumpur,Malaysia,https://www.marriott.com/hotels/travel/kulst-the-st-regis-kuala-lumpur,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/kulst-the-st-regis-kuala-lumpur/overview/,Forbidden
+170,W Kuala Lumpur,Malaysia,https://www.marriott.com/hotels/travel/kulwi-w-kuala-lumpur,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/kulwi-w-kuala-lumpur/overview/,Forbidden
+171,Shangri-La at the Fort,Philippines,https://www.shangri-la.com/manila,BOT_BLOCKED_REVIEW,403,https://www.shangri-la.com/manila,Forbidden
+172,The Peninsula Manila,Philippines,https://www.peninsula.com/manila,BOT_BLOCKED_REVIEW,403,https://www.peninsula.com/manila,Forbidden
+175,The St. Regis Taipei,Taiwan,https://www.marriott.com/hotels/travel/tpest-the-st-regis-taipei,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/tpest-the-st-regis-taipei/overview/,Forbidden
+176,W Taipei,Taiwan,https://www.marriott.com/hotels/travel/tpeew-w-taipei,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/tpeew-w-taipei/overview/,Forbidden
+177,Grand Hyatt Taipei,Taiwan,https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh,Forbidden
+18,Grand Hyatt Tokyo,Japan,https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh,Forbidden
+181,Capella Bangkok,Thailand,https://www.capellahotels.com/bangkok,BOT_BLOCKED_REVIEW,403,https://www.capellahotels.com/bangkok,Forbidden
+182,Capella Hanoi,Vietnam,https://www.capellahotels.com/hanoi,BOT_BLOCKED_REVIEW,403,https://www.capellahotels.com/hanoi,Forbidden
+189,Shangri-La Mactan,Philippines,https://www.shangri-la.com/mactan,BOT_BLOCKED_REVIEW,403,https://www.shangri-la.com/mactan,Forbidden
+190,Park Hyatt Siem Reap,Cambodia,https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap,Forbidden
+191,Banyan Tree Langkawi,Malaysia,https://www.banyantree.com/langkawi,BOT_BLOCKED_REVIEW,403,https://www.banyantree.com/langkawi,Forbidden
+192,JW Marriott Kuala Lumpur,Malaysia,https://www.marriott.com/hotels/travel/kulja-jw-marriott,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/kulja-jw-marriott/overview/,Forbidden
+197,InterContinental Yokohama Pier 8,Japan,https://www.ihg.com/intercontinental/hotels/jp/yokohama/yokpi/,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/jp/yokohama/yokpi/,Forbidden
+2,Palace Hotel Tokyo,Japan,https://www.marriott.com/hotels/travel/tyops-palace-hotel-tokyo,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/tyops-palace-hotel-tokyo/overview/,Forbidden
+20,The Prince Gallery Tokyo Kioicho,Japan,https://www.marriott.com/hotels/travel/tyoat-the-prince-gallery-tokyo,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/tyoat-the-prince-gallery-tokyo/overview/,Forbidden
+205,Hotel Toranomon Hills,Japan,https://www.hyatt.com/en-US/hotel/japan,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan,Forbidden
+206,Hyatt Centric Ginza,Japan,https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza,Forbidden
+21,JW Marriott Hotel Tokyo,Japan,https://www.marriott.com/hotels/travel/tyojw-jw-marriott-hotel-tokyo,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/tyojw-jw-marriott-hotel-tokyo/overview/,Forbidden
+211,Six Senses Samui,Thailand,https://www.sixsenses.com/samui,BOT_BLOCKED_REVIEW,403,https://www.sixsenses.com/samui,Forbidden
+212,Six Senses Yao Noi,Thailand,https://www.sixsenses.com/yaonoi,BOT_BLOCKED_REVIEW,403,https://www.sixsenses.com/yaonoi,Forbidden
+213,Six Senses Con Dao,Vietnam,https://www.sixsenses.com/condao,BOT_BLOCKED_REVIEW,403,https://www.sixsenses.com/condao,Forbidden
+214,Six Senses Ninh Van Bay,Vietnam,https://www.sixsenses.com/ninhvanbay,BOT_BLOCKED_REVIEW,403,https://www.sixsenses.com/ninhvanbay,Forbidden
+215,Six Senses Bali,Indonesia,https://www.sixsenses.com/bali,BOT_BLOCKED_REVIEW,403,https://www.sixsenses.com/bali,Forbidden
+216,Six Senses Krabey Island,Cambodia,https://www.sixsenses.com/krabeyisland,BOT_BLOCKED_REVIEW,403,https://www.sixsenses.com/krabeyisland,Forbidden
+217,Six Senses Bhutan,Bhutan,https://www.sixsenses.com/bhutan,BOT_BLOCKED_REVIEW,403,https://www.sixsenses.com/bhutan,Forbidden
+219,Four Seasons Hotel Tokyo at Marunouchi,Japan,https://www.fourseasons.com/marunouchi,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/marunouchi,Forbidden
+22,Conrad Tokyo,Japan,https://www.hilton.com/en/hotels/tyocici-conrad-tokyo,BOT_BLOCKED_REVIEW,403,https://www.hilton.com/en/hotels/tyocici-conrad-tokyo,Forbidden
+230,Capella Taipei,Taiwan,https://www.capellahotels.com/taipei,BOT_BLOCKED_REVIEW,403,https://www.capellahotels.com/taipei,Forbidden
+24,The Strings by InterContinental Tokyo,Japan,https://www.ihg.com/intercontinental,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental,Forbidden
+25,Kimpton Shinjuku Tokyo,Japan,https://www.ihg.com/kimpton/hotels/tokyo,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/kimpton/hotels/tokyo,Forbidden
+290,Four Seasons Resort Langkawi,Malaysia,https://www.fourseasons.com/langkawi/,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/langkawi/,Forbidden
+294,Park Hyatt Kuala Lumpur,Malaysia,https://www.hyatt.com/park-hyatt/en-US/kulph-park-hyatt-kuala-lumpur,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/park-hyatt/en-US/kulph-park-hyatt-kuala-lumpur,Forbidden
+297,Anantara Desaru Coast Resort & Villas,Malaysia,https://www.anantara.com/en/desaru-coast,BOT_BLOCKED_REVIEW,403,https://www.anantara.com/en/desaru-coast,Forbidden
+3,Park Hyatt Tokyo,Japan,https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph,Forbidden
+30,Park Hyatt Kyoto,Japan,https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk,Forbidden
+304,The Singapore EDITION,Singapore,https://www.editionhotels.com/singapore/,BOT_BLOCKED_REVIEW,403,https://www.editionhotels.com/singapore/,Forbidden
+306,Conrad Singapore Marina Bay,Singapore,https://www.hilton.com/en/hotels/sincici-conrad-centennial-singapore/,BOT_BLOCKED_REVIEW,403,https://www.hilton.com/en/hotels/sincici-conrad-centennial-singapore/,Forbidden
+308,Mandai Rainforest Resort by Banyan Tree,Singapore,https://www.banyantree.com/singapore/mandai-rainforest-resort-by-banyan-tree,BOT_BLOCKED_REVIEW,403,https://www.banyantree.com/singapore/mandai-rainforest-resort-by-banyan-tree,Forbidden
+31,"ROKU KYOTO, LXR Hotels & Resorts",Japan,https://www.hilton.com/en/hotels/rokukl-roku-kyoto,BOT_BLOCKED_REVIEW,403,https://www.hilton.com/en/hotels/rokukl-roku-kyoto,Forbidden
+310,Shangri-La Singapore,Singapore,https://www.shangri-la.com/singapore/shangrila/,BOT_BLOCKED_REVIEW,403,https://www.shangri-la.com/singapore/shangrila/,Forbidden
+319,Anantara Golden Triangle Elephant Camp & Resort,Thailand,https://www.anantara.com/en/golden-triangle-chiang-rai,BOT_BLOCKED_REVIEW,403,https://www.anantara.com/en/golden-triangle-chiang-rai,Forbidden
+32,Six Senses Kyoto,Japan,https://www.sixsenses.com/kyoto,BOT_BLOCKED_REVIEW,403,https://www.sixsenses.com/kyoto,Forbidden
+320,Banyan Tree Krabi,Thailand,https://www.banyantree.com/thailand/krabi,BOT_BLOCKED_REVIEW,403,https://www.banyantree.com/thailand/krabi,Forbidden
+321,Banyan Tree Samui,Thailand,https://www.banyantree.com/thailand/samui,BOT_BLOCKED_REVIEW,403,https://www.banyantree.com/thailand/samui,Forbidden
+323,Four Seasons Resort Koh Samui,Thailand,https://www.fourseasons.com/kohsamui/,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/kohsamui/,Forbidden
+326,Park Hyatt Bangkok,Thailand,https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok,Forbidden
+34,Four Seasons Hotel Kyoto,Japan,https://www.fourseasons.com/kyoto,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/kyoto,Forbidden
+343,"SHISUI, a Luxury Collection Hotel, Nara",Japan,https://marriott.com,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/default.mi,Forbidden
+35,Banyan Tree Higashiyama Kyoto,Japan,https://www.banyantree.com/japan/kyoto,BOT_BLOCKED_REVIEW,403,https://www.banyantree.com/japan/kyoto,Forbidden
+353,"Shangri-La Far Eastern, Taipei",Taiwan,https://www.shangri-la.com/taipei/fareasternplazashangrila/,BOT_BLOCKED_REVIEW,403,https://www.shangri-la.com/taipei/fareasternplazashangrila/,Forbidden
+355,Aleenta Hua Hin - Pranburi Resort & Spa,Thailand,https://www.aleenta.com/huahin/,BOT_BLOCKED_REVIEW,403,https://www.aleenta.com/huahin/,Forbidden
+356,Aleenta Phuket - Phang Nga Resort & Spa,Thailand,https://www.aleenta.com/phuket/,BOT_BLOCKED_REVIEW,403,https://www.aleenta.com/phuket/,Forbidden
+357,Aleenta Retreat Chiang Mai,Thailand,https://www.aleenta.com/chiang-mai/,BOT_BLOCKED_REVIEW,403,https://www.aleenta.com/chiang-mai/,Forbidden
+358,Anantara Hua Hin Resort,Thailand,https://www.anantara.com/en/hua-hin,BOT_BLOCKED_REVIEW,403,https://www.anantara.com/en/hua-hin,Forbidden
+359,Anantara Lawana Koh Samui Resort,Thailand,https://www.anantara.com/en/lawana-koh-samui,BOT_BLOCKED_REVIEW,403,https://www.anantara.com/en/lawana-koh-samui,Forbidden
+360,Anantara Rasananda Koh Phangan Villas,Thailand,https://www.anantara.com/en/rasananda-koh-phangan,BOT_BLOCKED_REVIEW,403,https://www.anantara.com/en/rasananda-koh-phangan,Forbidden
+362,Andaz One Bangkok,Thailand,https://www.hyatt.com/,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/,Forbidden
+363,Andaz Pattaya Jomtien Beach,Thailand,https://www.hyatt.com/andaz/en-US/utpaz-andaz-pattaya-jomtien-beach,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/andaz/en-US/utpaz-andaz-pattaya-jomtien-beach,Forbidden
+364,"Cape Fahn Hotel, Koh Samui",Thailand,https://www.capefahnhotel.com/,BOT_BLOCKED_REVIEW,403,https://www.capefahnhotel.com/,Forbidden
+371,Garrya Tongsai Bay Samui,Thailand,https://www.garrya.com/en/destinations/samui,BOT_BLOCKED_REVIEW,403,https://www.garrya.com/en/destinations/samui,Forbidden
+376,Kimpton Maa-Lai Bangkok,Thailand,https://www.kimptonmaalaibangkok.com/,BOT_BLOCKED_REVIEW,403,https://www.kimptonmaalaibangkok.com/,Forbidden
+377,Maison Mystique Khao Yai,Thailand,https://maisonmystique.com/,BOT_BLOCKED_REVIEW,403,https://www.hugedomains.com/domain_profile.cfm?d=maisonmystique.com,Forbidden
+38,Suiran,Japan,https://www.marriott.com/hotels/travel/tyolc-suiran,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/tyolc-suiran/overview/,Forbidden
+39,Ace Hotel Kyoto,Japan,https://www.acehotel.com/kyoto,BOT_BLOCKED_REVIEW,403,https://www.acehotel.com/kyoto,Forbidden
+390,The Peninsula Bangkok,Thailand,https://www.peninsula.com/en/bangkok/,BOT_BLOCKED_REVIEW,403,https://www.peninsula.com/en/bangkok/,Forbidden
+392,The Retreat Koh Chang,Thailand,https://www.theretreatkohchang.com/,BOT_BLOCKED_REVIEW,403,https://www.theretreatkohchang.com/,Forbidden
+397,Banyan Tree Phuket,Thailand,https://www.banyantree.com/thailand/phuket,BOT_BLOCKED_REVIEW,403,https://www.banyantree.com/thailand/phuket,Forbidden
+399,Four Seasons Tented Camp Golden Triangle,Thailand,https://www.fourseasons.com/goldentriangle/,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/goldentriangle/,Forbidden
+4,Bvlgari Hotel Tokyo,Japan,https://www.bulgarihotels.com/en_US/tokyo,BOT_BLOCKED_REVIEW,403,https://www.bulgarihotels.com/en_US/tokyo,Forbidden
+48,Conrad Osaka,Japan,https://www.hilton.com/en/hotels/osakcn-conrad-osaka,BOT_BLOCKED_REVIEW,403,https://www.hilton.com/en/hotels/osakcn-conrad-osaka,Forbidden
+5,Four Seasons Hotel Tokyo at Otemachi,Japan,https://www.fourseasons.com/otemachi,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/otemachi,Forbidden
+50,W Osaka,Japan,https://www.marriott.com/hotels/travel/osawa-w-osaka,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/osawa-w-osaka/overview/,Forbidden
+51,Waldorf Astoria Osaka,Japan,https://www.hilton.com/en/hotels/osawa-waldorf-astoria-osaka,BOT_BLOCKED_REVIEW,403,https://www.hilton.com/en/hotels/osawa-waldorf-astoria-osaka,Forbidden
+52,St. Regis Osaka,Japan,https://www.marriott.com/hotels/travel/osaks-the-st-regis-osaka,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/osaks-the-st-regis-osaka/overview/,Forbidden
+53,Four Seasons Hotel Osaka,Japan,https://www.fourseasons.com/osaka,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/osaka,Forbidden
+54,InterContinental Osaka,Japan,https://www.ihg.com/intercontinental/hotels/osaka,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/osaka,Forbidden
+56,Capella Osaka,Japan,https://www.capellahotels.com/osaka/,BOT_BLOCKED_REVIEW,403,https://www.capellahotels.com/osaka/,Forbidden
+57,Hyatt Regency Osaka,Japan,https://www.hyatt.com/en-US/hotel/japan/hyatt-regency-osaka/osare,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan/hyatt-regency-osaka/osare,Forbidden
+60,Park Hyatt Niseko Hanazono,Japan,https://www.hyatt.com/en-US/hotel/japan/park-hyatt-niseko-hanazono,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan/park-hyatt-niseko-hanazono,Forbidden
+61,InterContinental Sapporo,Japan,https://www.ihg.com/intercontinental/hotels/jp/sapporo/sphjc/,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/jp/sapporo/sphjc/,Forbidden
+79,IRAPH SUI,Japan,https://www.marriott.com/hotels/travel/okoin-iraph-sui,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/okoin-iraph-sui/overview/,Forbidden
+81,Four Seasons Resort Okinawa,Japan,https://www.fourseasons.com/okinawa,BOT_BLOCKED_REVIEW,403,https://www.fourseasons.com/okinawa,Forbidden
+84,ANA InterContinental Ishigaki Resort,Japan,https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/,Forbidden
+85,ANA InterContinental Manza Beach Resort,Japan,https://www.ihg.com/intercontinental/hotels/okinawa,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/okinawa,Forbidden
+87,ANA InterContinental Beppu Resort & Spa,Japan,https://www.ihg.com/intercontinental/hotels/beppu,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/beppu,Forbidden
+89,Grand Hyatt Fukuoka,Japan,https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh,Forbidden
+9,Andaz Tokyo Toranomon Hills,Japan,https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota,BOT_BLOCKED_REVIEW,403,https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota,Forbidden
+97,JW Marriott Hotel Nara,Japan,https://www.marriott.com/hotels/travel/ijosn-jw-marriott-hotel-nara,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/ijosn-jw-marriott-hotel-nara/overview/,Forbidden
+98,Shisui,Japan,https://www.marriott.com/hotels/travel/ijosn-shisui,BOT_BLOCKED_REVIEW,403,https://www.marriott.com/en-us/hotels/ijosn-shisui/overview/,Forbidden
+99,ANA InterContinental Appi Kogen Resort,Japan,https://www.ihg.com/intercontinental/hotels/jp/hachimantai/appic/,BOT_BLOCKED_REVIEW,403,https://www.ihg.com/intercontinental/hotels/jp/hachimantai/appic/,Forbidden
+393,"The Ritz-Carlton, Bangkok",Thailand,https://www.ritzcarlton.com/en/hotels/bkkrr-the-ritz-carlton-bangkok/overview/,DEAD_HTTP_301,301,https://www.ritzcarlton.com/en/hotels/bkkrr-rayong-marriott-resort-and-spa/overview/,"The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Moved Permanently"
+184,El Nido Resorts Lagen Island,Philippines,https://www.elnidoresorts.com,DEAD_HTTP_308,308,https://www.elnidoresorts.com,Permanent Redirect
+102,Atami Izusan Karaku,Japan,https://www.karaku.jp/atami/,DEAD_HTTP_404,404,https://www.karaku.jp/atami/,Not Found
+114,Fairmont Ambassador Seoul,South Korea,https://www.fairmont.com/ambassador-seoul,DEAD_HTTP_404,404,https://www.fairmont.com/en/ambassador-seoul,Not Found
+142,Phulay Bay,Thailand,https://www.ritzcarlton.com/en/hotels/krabi,DEAD_HTTP_404,404,https://www.ritzcarlton.com/en/hotels/krabi/,Not Found
+195,Sofitel Bali Nusa Dua Beach Resort,Indonesia,https://www.sofitel.com/bali,DEAD_HTTP_404,404,https://sofitel.accor.com/en/bali,Not Found
+207,Fufu Kyotango,Japan,https://www.fufujapan.jp/en/kyotango/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/kyotango/,Not Found
+208,Fufu Beppu,Japan,https://www.fufujapan.jp/en/beppu/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/beppu/,Not Found
+209,Fufu Sengokuhara,Japan,https://www.fufujapan.jp/en/sengokuhara/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/sengokuhara/,Not Found
+210,Fufu Mishima,Japan,https://www.fufujapan.jp/en/mishima/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/mishima/,Not Found
+27,Fufu Marunouchi,Japan,https://www.fufujapan.jp/en/marunouchi/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/marunouchi/,Not Found
+312,"The Laurus, a Luxury Collection Resort, Singapore",Singapore,https://www.rwsentosa.com/en/hotels/the-laurus,DEAD_HTTP_404,404,https://www.rwsentosa.com/en/hotels/the-laurus,Not Found
+33,The Ritz-Carlton Kyoto,Japan,https://www.ritzcarlton.com/en/hotels/kyoto,DEAD_HTTP_404,404,https://www.ritzcarlton.com/en/hotels/kyoto/,Not Found
+383,SALA Samui Choengmon Beach Resort,Thailand,https://www.salahospitality.com/choengmon/,DEAD_HTTP_404,404,https://www.salahospitality.com/choengmon/,Not Found
+403,"Vana Belle, a Luxury Collection Resort, Koh Samui",Thailand,https://www.marriott.com/en-us/hotels/usmlc-vana-belle-a-luxury-collection-resort-koh-samui/overview/,DEAD_HTTP_404,404,https://www.marriott.com/en-us/hotels/usmlc-vana-belle-a-luxury-collection-resort-koh-samui/overview/,Not Found
+49,"The Ritz-Carlton, Osaka",Japan,https://www.ritzcarlton.com/en/hotels/osaka,DEAD_HTTP_404,404,https://www.ritzcarlton.com/en/hotels/osaka/,Not Found
+59,Higashiyama Niseko Village,Japan,https://www.ritzcarlton.com/en/hotels/niseko,DEAD_HTTP_404,404,https://www.ritzcarlton.com/en/hotels/niseko/,Not Found
+67,Hakone Gora Karaku,Japan,https://www.karaku.jp/hakone/,DEAD_HTTP_404,404,https://www.karaku.jp/hakone/,Not Found
+68,Fufu Hakone,Japan,https://www.fufujapan.jp/en/hakone/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/hakone/,Not Found
+72,Fufu Kawaguchiko,Japan,https://www.fufujapan.jp/en/kawaguchiko/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/kawaguchiko/,Not Found
+76,Fufu Gora,Japan,https://www.fufujapan.jp/en/gora/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/gora/,Not Found
+8,The Ritz-Carlton Tokyo,Japan,https://www.ritzcarlton.com/en/hotels/tokyo,DEAD_HTTP_404,404,https://www.ritzcarlton.com/en/hotels/tokyo/,Not Found
+80,The Ritz-Carlton Okinawa,Japan,https://www.ritzcarlton.com/en/hotels/okinawa,DEAD_HTTP_404,404,https://www.ritzcarlton.com/en/hotels/okinawa/,Not Found
+88,The Ritz-Carlton Fukuoka,Japan,https://www.ritzcarlton.com/en/hotels/fukuoka,DEAD_HTTP_404,404,https://www.ritzcarlton.com/en/hotels/fukuoka/,Not Found
+93,GOTO RETREAT by Onko Chishin,Japan,https://www.onko.jp/goto/,DEAD_HTTP_404,404,https://onko.jp/goto/,Not Found
+95,The Ritz-Carlton Nikko,Japan,https://www.ritzcarlton.com/en/hotels/nikko,DEAD_HTTP_404,404,https://www.ritzcarlton.com/en/hotels/nikko/,Not Found
+96,Fufu Nikko,Japan,https://www.fufujapan.jp/en/nikko/,DEAD_HTTP_404,404,https://www.fufujapan.jp/en/nikko/,Not Found
+101,Espacio Nagoya Castle,Japan,https://www.espacio-nagoya.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+104,Sekitei,Japan,https://www.sekitei.jp/,DNS_OR_CONN_ERROR,,,timed out
+105,Benesse House,Japan,https://www.benesse-house.co.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+107,THE HIRAMATSU Karuizawa Miyota,Japan,https://www.hiramatsu-hotels.jp/karuizawa/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+108,The Kahala Hotel & Resort Yokohama,Japan,https://www.kahala.co.jp/,DNS_OR_CONN_ERROR,,,timed out
+109,Fuji Speedway Hotel,Japan,https://www.fujispeedwayhotel.com/,DNS_OR_CONN_ERROR,,,[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)
+111,Signiel Seoul,South Korea,https://www.signielseoul.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+113,Signiel Busan,South Korea,https://www.signielbusan.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+117,Art Paradiso at Paradise City,South Korea,https://www.paradisecity.com,DNS_OR_CONN_ERROR,,,timed out
+118,The Shilla Seoul,South Korea,https://www.shillaseoul.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+119,Yuwonjae,South Korea,https://www.yuwonjae.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+125,The Plaza Hotel Seoul,South Korea,https://www.theplazaseoul.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+133,The Fullerton Hotel Singapore,Singapore,https://www.fullertonhotel.com,DNS_OR_CONN_ERROR,,,[Errno 61] Connection refused
+155,The Apurva Kempinski Bali,Indonesia,https://www.theapurvakempinski.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+157,Alila Ubud,Indonesia,https://www.alilaresorts.com/ubud,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+167,The Datai Langkawi,Malaysia,https://www.the-datai.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+173,Pangulasian Island Resort,Philippines,https://www.pangulasian.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+174,The Grand Hotel,Taiwan,https://www.grandhotel.com.tw,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+183,Sofitel Legend Metropole Hanoi,Vietnam,https://www.sofitellegend-metropole-hanoi.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+186,NUSTAR Hotel Cebu,Philippines,https://www.nustarhotel.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+187,Hotel Okura Manila at Newport World Resorts,Philippines,https://www.okura-manila.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+194,Alila Manggis,Indonesia,https://www.alilaresorts.com/manggis,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+198,Nikko Hotel Kaneyoshiro,Japan,https://www.kaneyoshiro.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+221,Takachiho Hanare no Yado Kamigakure,Japan,https://www.kamigakure.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+222,Ryokan Shinsen,Japan,https://www.shinsen-takachiho.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+224,Gekkoju Kurokawa,Japan,https://www.gekkoju.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+225,Angel Gran Villa Yufuin,Japan,https://angel-gran-villa.yufuin.jp/,DNS_OR_CONN_ERROR,,,[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)
+226,Sanso Murata,Japan,https://www.sanso-murata.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+228,Beppu Shinsen,Japan,https://ryokanshinsen-beppu.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+26,HIGASHIYA HONKAN,Japan,https://www.higashiya-honkan.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+289,Ochiairo,Japan,https://www.ochiairo.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+29,Hotel The Mitsui Kyoto,Japan,https://www.the-mitsui-kyoto.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+315,Grand InterContinental Seoul Parnas,South Korea,https://grandicparnas.com/eng/,DNS_OR_CONN_ERROR,,,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)
+334,GAJOEN (Myoken Onsen),Japan,https://gajouen.jp,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+336,Casa CABaN HAYAMA,Japan,https://caban.jp,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+345,Kimpton Da An Taipei,Taiwan,https://www.kimptondaanhotel.com/,DNS_OR_CONN_ERROR,,,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)
+374,Kerem Luxury Beachfront Villas,Thailand,https://www.keremsamui.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+388,The Okura Prestige Bangkok,Thailand,https://www.okurabangkok.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+40,Garrya Nijo Castle Kyoto,Japan,https://www.garrya.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+41,The Well Kyoto,Japan,https://www.thewellkyoto.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+42,Sowaka,Japan,https://www.sowaka.jp/,DNS_OR_CONN_ERROR,,,[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1129)
+43,Hakuya,Japan,https://www.hakuya.jp/,DNS_OR_CONN_ERROR,,,"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hakuya.jp'. (_ssl.c:1129)"
+46,The Hotel Azure Kyoto Kiyomizu,Japan,https://www.hotel-azure.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+47,Du Ceti Kyoto,Japan,https://www.duceti.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+55,Patina Osaka,Japan,https://www.patina-osaka.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+58,The Grand Hotel Naniwa B&B,Japan,https://www.grandhotel-naniwa.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+66,Espacio Hakone Geihinkan Rinpo Karyu,Japan,https://www.espacio-hakone.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+69,The Hiramatsu Hotels & Resorts Sengokuhara,Japan,https://www.hiramatsu-hotels.jp/sengokuhara/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+73,The East Hotel Hakone,Japan,https://www.theeasthotels.jp/hakone/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+74,Arcana Izu,Japan,https://www.arcanaizu.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+77,Halekulani Okinawa,Japan,https://www.halekulaniokinawa.com,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+86,Iriguniya Miyako,Japan,https://www.iriguniya.com/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+92,Shorensei-en,Japan,https://www.shorensei-en.jp/,DNS_OR_CONN_ERROR,,,"[Errno 8] nodename nor servname provided, or not known"
+231,Oyado Chikurintei,Japan,,MISSING,,,Empty URL
+232,Gora Kadan Fuji,Japan,,MISSING,,,Empty URL
+233,Capella Kyoto,Japan,,MISSING,,,Empty URL
+234,Kanamean Nishitomiya,Japan,,MISSING,,,Empty URL
+235,Sansui Niseko,Japan,,MISSING,,,Empty URL
+236,SHIGUCHI,Japan,,MISSING,,,Empty URL
+237,MUWA NISEKO,Japan,,MISSING,,,Empty URL
+238,Setsu Niseko,Japan,,MISSING,,,Empty URL
+239,OSTERIA SINCERITA,Japan,,MISSING,,,Empty URL
+240,Yamagata-za Takinami,Japan,,MISSING,,,Empty URL
+241,Kinugawa Keisui,Japan,,MISSING,,,Empty URL
+242,Bettei Senjuan,Japan,,MISSING,,,Empty URL
+243,Auberge Tokito,Japan,,MISSING,,,Empty URL
+244,K5,Japan,,MISSING,,,Empty URL
+245,The Aoyama Grand Hotel,Japan,,MISSING,,,Empty URL
+246,The Tokyo Station Hotel,Japan,,MISSING,,,Empty URL
+247,TRUNK(HOTEL) YOYOGI PARK,Japan,,MISSING,,,Empty URL
+248,Espacio Hakone Geihinkan Rinpo Kiroku,Japan,,MISSING,,,Empty URL
+249,Satoyama Jujo,Japan,,MISSING,,,Empty URL
+250,Araya Totoan,Japan,,MISSING,,,Empty URL
+251,Hitoshi Notojima,Japan,,MISSING,,,Empty URL
+252,Beniya Mukayu,Japan,,MISSING,,,Empty URL
+253,Kofuyupo Beniya,Japan,,MISSING,,,Empty URL
+254,Shishi-Iwa House Karuizawa,Japan,,MISSING,,,Empty URL
+255,Shoraiso,Japan,,MISSING,,,Empty URL
+256,BYAKU Narai,Japan,,MISSING,,,Empty URL
+257,Fufu Karuizawa Yoko no Kaze,Japan,,MISSING,,,Empty URL
+258,Fufu Kyu-Karuizawa Seiyo no Mori,Japan,,MISSING,,,Empty URL
+259,Yamanosato,Japan,,MISSING,,,Empty URL
+260,Numazu Club,Japan,,MISSING,,,Empty URL
+261,Fugaku Gunjo,Japan,,MISSING,,,Empty URL
+262,The Tower Hotel Nagoya,Japan,,MISSING,,,Empty URL
+263,Oyado The Earth,Japan,,MISSING,,,Empty URL
+264,THE HIRAMATSU HOTELS & RESORTS Kashikojima,Japan,,MISSING,,,Empty URL
+265,Kifune Ugenta,Japan,,MISSING,,,Empty URL
+266,Genji Kyoto,Japan,,MISSING,,,Empty URL
+267,The Hotel Seiryu Kyoto Kiyomizu,Japan,,MISSING,,,Empty URL
+268,Dusit Thani Kyoto,Japan,,MISSING,,,Empty URL
+269,Hiiragiya,Japan,,MISSING,,,Empty URL
+270,Fufu Kyoto,Japan,,MISSING,,,Empty URL
+271,Hotel The Celestine Kyoto Gion,Japan,,MISSING,,,Empty URL
+272,InterContinental Hotel Osaka,Japan,,MISSING,,,Empty URL
+273,Fufu Nara,Japan,,MISSING,,,Empty URL
+274,Izumo Hotel The Cliff,Japan,,MISSING,,,Empty URL
+275,SIMOSE ART GARDEN VILLA,Japan,,MISSING,,,Empty URL
+276,Ryokan Onomichi Nishiyama,Japan,,MISSING,,,Empty URL
+277,Bettei Otozure,Japan,,MISSING,,,Empty URL
+278,Naoshima Ryokan Roka,Japan,,MISSING,,,Empty URL
+279,Setouchi Retreat Aonagi by Onko Chishin,Japan,,MISSING,,,Empty URL
+280,Goto Retreat ray by Onko Chishin,Japan,,MISSING,,,Empty URL
+281,Ryotei Hansuiro,Japan,,MISSING,,,Empty URL
+282,TAYUTA,Japan,,MISSING,,,Empty URL
+283,Yufuin Tamanoyu,Japan,,MISSING,,,Empty URL
+284,sankara hotel & spa Yakushima,Japan,,MISSING,,,Empty URL
+285,Myoken Ishiharaso,Japan,,MISSING,,,Empty URL
+286,THE HIRAMATSU HOTELS & RESORTS Ginoza,Japan,,MISSING,,,Empty URL
+287,Hyakuna Garan,Japan,,MISSING,,,Empty URL
+288,One Suite The Grand,Japan,,MISSING,,,Empty URL
+335,AZUMA FARM Koiwai,Japan,,MISSING,,,Empty URL
+339,Hotel Hakurin Hakodate,Japan,,MISSING,,,Empty URL
+340,JIVANA Miyakojima,Japan,,MISSING,,,Empty URL
+342,Tsuruko,Japan,,MISSING,,,Empty URL
+324,Iniala Beach House,Thailand,https://www.inialathailand.com/,REDIRECT_DIFF_HOST,200,https://www.iniala.com/iniala-beach-house,inialathailand.com -> iniala.com
+130,Marina Bay Sands,Singapore,https://www.marinabaysands.com,TIMEOUT_OR_ERR,,,The read operation timed out
+1,Aman Tokyo,Japan,https://www.aman.com/hotels/aman-tokyo,OK,200,https://www.aman.com/hotels/aman-tokyo,
+106,Azumi Setoda,Japan,https://www.azumisetoda.com/,OK,200,https://www.azumisetoda.com/,
+126,Raffles Hotel Singapore,Singapore,https://www.raffles.com/singapore,OK,200,https://www.raffles.com/singapore/,
+129,"Mandarin Oriental, Singapore",Singapore,https://www.mandarinoriental.com/singapore,OK,200,https://www.mandarinoriental.com/singapore,
+13,"Mandarin Oriental, Tokyo",Japan,https://www.mandarinoriental.com/tokyo,OK,200,https://www.mandarinoriental.com/tokyo,
+134,Artyzen Singapore,Singapore,https://www.artyzen.com,OK,200,https://www.artyzen.com,
+136,"Mandarin Oriental, Bangkok",Thailand,https://www.mandarinoriental.com/bangkok,OK,200,https://www.mandarinoriental.com/bangkok,
+137,The Siam,Thailand,https://www.thesiamhotel.com,OK,200,https://www.thesiamhotel.com,
+14,The Okura Tokyo,Japan,https://theokuratokyo.jp/en/,OK,200,https://theokuratokyo.jp/en/,
+140,Amanpuri,Thailand,https://www.aman.com/resorts/amanpuri,OK,200,https://www.aman.com/resorts/amanpuri,
+143,Samujana Villas,Thailand,https://www.samujanavillas.com,OK,200,https://www.samujanavillas.com,
+146,137 Pillars House,Thailand,https://www.137pillars.com,OK,200,https://www.137pillars.com,
+147,137 Pillars Suites Bangkok,Thailand,https://www.137pillars.com/bangkok,OK,200,https://www.137pillars.com/bangkok,
+148,Keemala,Thailand,https://www.keemala.com,OK,200,https://www.keemala.com,
+153,Amanjiwo,Indonesia,https://www.aman.com/resorts/amanjiwo,OK,200,https://www.aman.com/resorts/amanjiwo,
+156,The Legian Bali,Indonesia,https://www.thelegianbali.com,OK,200,https://www.thelegianbali.com,
+161,Amanoi,Vietnam,https://www.aman.com/resorts/amanoi,OK,200,https://www.aman.com/resorts/amanoi,
+17,Bellustar Tokyo,Japan,https://www.panpacific.com,OK,200,https://www.panpacific.com,
+178,Amansara,Cambodia,https://www.aman.com/resorts/amansara,OK,200,https://www.aman.com/resorts/amansara,
+179,Raffles Hotel Le Royal,Cambodia,https://www.raffles.com/phnom-penh,OK,200,https://www.raffles.com/phnom-penh/,
+180,Amantaka,Laos,https://www.aman.com/resorts/amantaka,OK,200,https://www.aman.com/resorts/amantaka,
+185,Raffles Makati,Philippines,https://www.raffles.com/makati,OK,200,https://www.raffles.com/makati/,
+188,Manami Resort,Philippines,https://www.manamiresort.com,OK,200,https://www.manamiresort.com,
+19,1 Hotel Tokyo,Japan,https://www.1hotels.com/tokyo,OK,200,https://www.1hotels.com/tokyo,
+193,Amanwana,Indonesia,https://www.aman.com/resorts/amanwana,OK,200,https://www.aman.com/resorts/amanwana,
+196,The Mulia Bali,Indonesia,https://www.themulia.com,OK,200,https://www.themulia.com,
+199,Hoshinoya Karuizawa,Japan,https://hoshinoresorts.com/en/hotels/hoshinoyakaruizawa/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyakaruizawa/,
+200,Hoshinoya Nara Prison,Japan,https://hoshinoresorts.com/en/hotels/hoshinoyanarakangoku/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyanarakangoku/,
+201,Hoshinoya Asuka,Japan,https://hoshinoresorts.com/en/hotels/hoshinoyaasuka/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyaasuka/,
+202,Hoshinoya Okinawa,Japan,https://hoshinoresorts.com/en/hotels/hoshinoyaokinawa/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyaokinawa/,
+203,Hoshinoya Guguan,Taiwan,https://hoshinoresorts.com/en/hotels/hoshinoyaguguan/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyaguguan/,
+204,Hoshinoya Bali,Indonesia,https://hoshinoresorts.com/en/hotels/hoshinoyabali/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyabali/,
+220,ONE FUKUOKA HOTEL,Japan,https://onefukuokahotel.jp/en/,OK,200,https://onefukuokahotel.jp/en/,
+229,"Bellustar Tokyo, a Pan Pacific Hotel",Japan,https://www.panpacific.com,OK,200,https://www.panpacific.com,
+23,Hotel New Otani Tokyo Executive House Zen,Japan,https://www.newotani.co.jp,OK,200,https://www.newotani.co.jp,
+28,Aman Kyoto,Japan,https://www.aman.com/resorts/aman-kyoto,OK,200,https://www.aman.com/resorts/aman-kyoto,
+291,Cheong Fatt Tze - The Qing Suites,Malaysia,https://www.cheongfatttzemansion.com/the-qing-suites/,OK,200,https://www.cheongfatttzemansion.com/the-qing-suites/,
+292,Else Kuala Lumpur,Malaysia,https://www.elseretreats.com/,OK,200,https://www.elseretreats.com/,
+293,"Mandarin Oriental, Desaru Coast",Malaysia,https://www.mandarinoriental.com/en/desaru-coast/kota-tinggi,OK,200,https://www.mandarinoriental.com/en/desaru-coast/kota-tinggi,
+295,Soori Penang,Malaysia,https://sooripenang.com/,OK,200,https://sooripenang.com/,
+298,The St. Regis Langkawi,Malaysia,https://www.marriott.com/en-us/hotels/lgkxr-the-st-regis-langkawi/overview/,OK,200,https://www.marriott.com/en-us/hotels/lgkxr-the-st-regis-langkawi/overview/,
+299,Waldorf Astoria Kuala Lumpur,Malaysia,https://www.hilton.com/,OK,200,https://www.hilton.com/,
+300,METT Singapore,Singapore,https://www.metthotelsandresorts.com/singapore/,OK,200,https://www.metthotelsandresorts.com/singapore/,
+301,"PARKROYAL COLLECTION Pickering, Singapore",Singapore,https://www.panpacific.com/en/hotels-and-resorts/pr-collection-pickering.html,OK,200,https://www.panpacific.com/en/hotels-and-resorts/pr-collection-pickering.html,
+302,Raffles Sentosa Singapore,Singapore,https://www.raffles.com/sentosa/,OK,200,https://www.raffles.com/sentosa/,
+303,The Fullerton Bay Hotel Singapore,Singapore,https://www.fullertonhotels.com/fullerton-bay-hotel-singapore,OK,200,https://www.fullertonhotels.com/fullerton-bay-hotel-singapore,
+305,COMO Metropolitan Singapore,Singapore,https://www.comohotels.com/singapore/como-metropolitan-singapore,OK,200,https://www.comohotels.com/singapore/como-metropolitan-singapore,
+307,InterContinental Singapore Robertson Quay,Singapore,https://robertsonquay.intercontinental.com/,OK,200,https://robertsonquay.intercontinental.com/,
+309,Mondrian Singapore Duxton,Singapore,https://mondrianhotels.com/singapore-duxton/,OK,200,https://mondrianhotels.com/singapore-duxton/,
+311,The Capitol Kempinski Hotel Singapore,Singapore,https://www.kempinski.com/en/the-capitol-singapore,OK,200,https://www.kempinski.com/en/the-capitol-singapore,
+313,YOUONEJAE,South Korea,https://www.youonejae.com/eng/main/_index.html,OK,200,https://www.youonejae.com/eng/main/_index.html,
+314,Conrad Seoul,South Korea,https://www.hilton.com/en/hotels/selcici-conrad-seoul/,OK,200,https://www.hilton.com/en/hotels/selcici-conrad-seoul/,
+316,Mondrian Seoul Itaewon,South Korea,https://mondrianhotels.com/seoul-itaewon/,OK,200,https://mondrianhotels.com/seoul-itaewon/,
+317,Paradise Hotel Busan,South Korea,https://www.busanparadisehotel.co.kr/front?language=EN,OK,200,https://www.busanparadisehotel.co.kr/front?language=EN,
+318,Aman Nai Lert Bangkok,Thailand,https://www.aman.com/hotels/aman-nai-lert-bangkok,OK,200,https://www.aman.com/hotels/aman-nai-lert-bangkok,
+322,Dusit Thani Bangkok,Thailand,https://www.dusit.com/dusitthani-bangkok/,OK,200,https://www.dusit.com/dusitthani-bangkok/,
+325,InterContinental Phuket Resort,Thailand,https://phuket.intercontinental.com/,OK,200,https://phuket.intercontinental.com/,
+328,Rachamankha,Thailand,https://www.rachamankha.com/,OK,200,https://www.rachamankha.com/,
+329,Rosewood Bangkok,Thailand,https://www.rosewoodhotels.com/en/bangkok,OK,200,https://www.rosewoodhotels.com/en/bangkok,
+330,Rosewood Phuket,Thailand,https://www.rosewoodhotels.com/en/phuket,OK,200,https://www.rosewoodhotels.com/en/phuket,
+331,The Sarojin,Thailand,https://www.sarojin.com/,OK,200,https://www.sarojin.com/,
+333,Trisara,Thailand,https://trisara.com/,OK,200,https://trisara.com/,
+338,Hacienda Vison Hotel,Japan,https://vison-hotels.com,OK,200,https://vison-hotels.com,
+341,Tobira Onsen Myojinkan,Japan,https://tobira-group.com,OK,200,https://tobira-group.com,
+344,InterContinental Kaohsiung,Taiwan,https://ickaohsiung.com/en/,OK,200,https://ickaohsiung.com/en/,
+346,"Mandarin Oriental, Taipei",Taiwan,https://www.mandarinoriental.com/en/taipei/songshan,OK,200,https://www.mandarinoriental.com/en/taipei/songshan,
+347,"The Lalu, Sun Moon Lake",Taiwan,https://www.thelalu.com.tw/en/,OK,200,https://www.thelalu.com.tw/en/,
+348,The One Nanyuan,Taiwan,https://nanyuan.theonestyle.com/,OK,200,https://nanyuan.theonestyle.com/,
+349,Villa 32,Taiwan,https://www.villa32.com/en/,OK,200,https://www.villa32.com/en/,
+350,Gloria Manor,Taiwan,https://www.gloriamanor.com/en/,OK,200,https://www.gloriamanor.com/en,
+352,Regent Taipei,Taiwan,https://www.regenttaiwan.com/,OK,200,https://www.regenttaiwan.com/,
+354,"THE AMNIS, a Luxury Collection Hotel, Kaohsiung",Taiwan,https://www.theamnistlc.com/en,OK,200,https://www.theamnistlc.com/en,
+361,Andara Resort & Villas,Thailand,https://www.andaraphuket.com/,OK,200,https://www.andaraphuket.com/,
+367,COMO Metropolitan Bangkok,Thailand,https://www.comohotels.com/thailand/como-metropolitan-bangkok,OK,200,https://www.comohotels.com/thailand/como-metropolitan-bangkok,
+368,COMO Point Yamu,Thailand,https://www.comohotels.com/thailand/como-point-yamu,OK,200,https://www.comohotels.com/thailand/como-point-yamu,
+369,Devasom Hua Hin Resort,Thailand,https://www.devasom.com/huahin/,OK,200,https://www.devasom.com/huahin/,
+37,Hoshinoya Kyoto,Japan,https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/,
+370,Devasom Khao Lak Beach Resort & Villas,Thailand,https://www.devasom.com/khaolak/,OK,200,https://www.devasom.com/khaolak/,
+372,InterContinental Khao Yai Resort,Thailand,https://khaoyai.intercontinental.com/,OK,200,https://khaoyai.intercontinental.com/,
+375,Kimpton Kitalay Samui,Thailand,https://www.kimptonkitalaysamui.com/,OK,200,https://www.kimptonkitalaysamui.com/,
+378,MASON Pattaya,Thailand,https://www.masonpattaya.com/,OK,200,https://www.masonpattaya.com/,
+379,Onsen at Moncham,Thailand,https://www.onsenmoncham.com/,OK,200,https://www.onsenmoncham.com/,
+380,Oriental Residence Bangkok,Thailand,https://www.oriental-residence.com/,OK,200,https://www.oriental-residence.com/,
+385,Siri Sala Private Thai Villa,Thailand,https://www.sirisala.com/,OK,200,https://www.sirisala.com/,
+387,The Nai Harn Phuket,Thailand,https://www.thenaiharn.com/,OK,200,https://www.thenaiharn.com/,
+391,The Racha,Thailand,https://www.theracha.com/,OK,200,https://www.theracha.com/,
+394,The Slate,Thailand,https://www.theslatephuket.com/,OK,200,https://www.theslatephuket.com/,
+395,V Villas Hua Hin - MGallery,Thailand,https://www.vvillashuahin.com/,OK,200,https://www.vvillashuahin.com/,
+396,Villa Mahabhirom,Thailand,https://www.villamahabhirom.com/,OK,200,https://www.villamahabhirom.com/,
+398,Conrad Koh Samui,Thailand,https://www.hilton.com/en/hotels/usmksci-conrad-koh-samui/,OK,200,https://www.hilton.com/en/hotels/usmksci-conrad-koh-samui/,
+400,Siam Kempinski Hotel Bangkok,Thailand,https://www.kempinski.com/en/siam-hotel,OK,200,https://www.kempinski.com/en/siam-hotel,
+401,Sindhorn Kempinski Hotel Bangkok,Thailand,https://www.kempinski.com/en/sindhorn-hotel,OK,200,https://www.kempinski.com/en/sindhorn-hotel,
+402,"The Ritz-Carlton, Koh Samui",Thailand,https://www.ritzcarlton.com/en/hotels/usmrz-the-ritz-carlton-koh-samui/overview/,OK,200,https://www.ritzcarlton.com/en/hotels/usmrz-the-ritz-carlton-koh-samui/overview/,
+404,Waldorf Astoria Bangkok,Thailand,https://www.hilton.com/en/hotels/bkkwawa-waldorf-astoria-bangkok/,OK,200,https://www.hilton.com/en/hotels/bkkwawa-waldorf-astoria-bangkok/,
+44,Imperial Hotel Kyoto,Japan,https://www.imperialhotel.co.jp/kyoto/,OK,200,https://www.imperialhotel.co.jp/kyoto,
+6,The Capitol Hotel Tokyu,Japan,https://www.tokyuhotels.co.jp/en/global/capitol-h/index.html,OK,200,https://www.tokyuhotels.co.jp/en/global/capitol-h/index.html,
+64,Nishimuraya Honkan,Japan,https://www.nishimuraya.jp/,OK,200,https://www.nishimuraya.jp/,
+65,Gora Kadan,Japan,https://www.gorakadan.com/en/,OK,200,https://www.gorakadan.com/en/,
+7,Hoshinoya Tokyo,Japan,https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/,
+70,Hoshinoya Fuji,Japan,https://hoshinoresorts.com/en/hotels/hoshinoyafuji/,OK,200,https://hoshinoresorts.com/en/hotels/hoshinoyafuji/,
+75,Gajyoen,Japan,https://www.gajyoen.jp/,OK,200,https://www.gajyoen.jp/,
+82,Jusandi,Japan,https://jusandi.com/,OK,200,https://jusandi.com/,
+94,Amanemu,Japan,https://www.aman.com/resorts/amanemu,OK,200,https://www.aman.com/resorts/amanemu,
+103,SHIZUOKA KUKUNA,Japan,https://www.kukuna.jp/,OK_REDIRECT,200,https://kukuna.jp/,Same-host redirect
+121,Lotte Hotel Seoul,South Korea,https://www.lottehotel.com/seoul,OK_REDIRECT,200,https://www.lottehotel.com/seoul-grand/en,Same-host redirect
+131,"The Ritz-Carlton, Millenia Singapore",Singapore,https://www.ritzcarlton.com/en/hotels/singapore,OK_REDIRECT,200,https://www.ritzcarlton.com/en/hotels/sinrz-the-ritz-carlton-millenia-singapore/overview/,Same-host redirect
+16,Fairmont Tokyo,Japan,https://www.fairmont.com/tokyo,OK_REDIRECT,200,https://www.fairmont.com/en/hotels/tokyo/fairmont-tokyo.html,Same-host redirect
+160,The Ritz-Carlton Bali,Indonesia,https://www.ritzcarlton.com/en/hotels/bali,OK_REDIRECT,200,https://www.ritzcarlton.com/en/hotels-and-resorts/,Same-host redirect
+218,Amanoya,Japan,https://www.aman.com/resorts/amanoya,OK_REDIRECT,200,https://www.aman.com/,Same-host redirect
+223,Takefue,Japan,https://www.takefue.com/,OK_REDIRECT,200,https://www.takefue.com/en/,Same-host redirect
+227,KAI Yufuin,Japan,https://hoshinoresorts.com/en/hotels/kai-yufuin/,OK_REDIRECT,200,https://hoshinoresorts.com/en/,Same-host redirect
+296,The RuMa Hotel and Residences,Malaysia,https://theruma.com/,OK_REDIRECT,200,https://theruma.com/en/,Same-host redirect
+327,Pimalai Resort & Spa,Thailand,https://www.pimalai.com/,OK_REDIRECT,200,https://pimalai.com/,Same-host redirect
+332,The Sukhothai Bangkok,Thailand,https://www.sukhothai.com/bangkok/en,OK_REDIRECT,200,https://bangkok.sukhothai.com/en/,Same-host redirect
+337,FUFU Tokyo Ginza,Japan,https://fufujapan.jp,OK_REDIRECT,200,https://www.fufujapan.jp/,Same-host redirect
+351,Hotel Proverbs Taipei,Taiwan,https://www.hotel-proverbs.com/en/,OK_REDIRECT,200,https://www.hotel-proverbs.com/public/en,Same-host redirect
+36,The Shinmonzen,Japan,https://www.theshinmonzen.com/,OK_REDIRECT,200,https://theshinmonzen.com/,Same-host redirect
+365,Chakrabongse Villas,Thailand,https://www.chakrabongsevillas.com/,OK_REDIRECT,200,https://chakrabongsevillas.com/,Same-host redirect
+366,Chiva-Som Hua Hin,Thailand,https://www.chivasom.com/,OK_REDIRECT,200,https://www.chivasom.com/en/,Same-host redirect
+373,"Irene Pool Villa Resort, Koh Lipe",Thailand,https://www.ireneresort.com/,OK_REDIRECT,200,https://ireneresort.com/,Same-host redirect
+381,Raya Heritage,Thailand,https://www.rayaheritage.com/,OK_REDIRECT,200,https://www.rayaheritage.com/en/,Same-host redirect
+382,Rayavadee,Thailand,https://www.rayavadee.com/,OK_REDIRECT,200,https://www.rayavadee.com/en/,Same-host redirect
+384,Sela Chiangmai,Thailand,https://selachiangmai.com/,OK_REDIRECT,200,https://www.selachiangmai.com/,Same-host redirect
+386,Tamarind Village,Thailand,https://www.tamarindvillage.com/,OK_REDIRECT,200,https://www.tamarindvillage.com/en/,Same-host redirect
+389,"The Pavilions, Phuket",Thailand,https://www.pavilionshotels.com/phuket/,OK_REDIRECT,200,https://www.pavilionshotels.com/destinations/phuket/the-pavilions-phuket/,Same-host redirect
+45,Fashion Hotel Kyoto,Japan,https://www.fashionhotel.jp/,OK_REDIRECT,200,https://fashionhotel.jp/,Same-host redirect
+62,Hoshino Resorts RISONARE Tomamu,Japan,https://hoshinoresorts.com/en/hotels/risonare-tomamu/,OK_REDIRECT,200,https://hoshinoresorts.com/en/,Same-host redirect
+63,Zaborin,Japan,https://www.zaborin.com/,OK_REDIRECT,200,https://zaborin.com/,Same-host redirect
+71,Asaba,Japan,https://asaba.jp/,OK_REDIRECT,200,https://www.asaba.jp/,Same-host redirect
+78,Rosewood Miyakojima,Japan,https://www.rosewoodhotels.com/miyakojima,OK_REDIRECT,200,https://www.rosewoodhotels.com/en/miyakojima,Same-host redirect
+83,Hoshino Resorts Hoshinoya Taketomi Island,Japan,https://hoshinoresorts.com/en/hotels/hoshinoyataketomi/,OK_REDIRECT,200,https://hoshinoresorts.com/en/,Same-host redirect
+90,ENOWA Yufu,Japan,https://www.enowa.jp/,OK_REDIRECT,200,https://enowa.jp/,Same-host redirect
+91,Kamenoi Besso,Japan,https://www.kamenoi.jp/,OK_REDIRECT,200,https://kamenoi.jp/,Same-host redirect

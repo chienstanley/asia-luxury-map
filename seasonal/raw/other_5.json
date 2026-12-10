@@ -1,0 +1,1106 @@
+[
+  {
+    "hotelId": 107,
+    "hotelName": "THE HIRAMATSU Karuizawa Miyota",
+    "city": "Karuizawa",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [5, 7, 8, 10],
+    "shoulderMonths": [1, 2, 4, 9, 11, 12],
+    "avoidMonths": [3, 6],
+    "annualOverview": "A Two-MICHELIN-Key 'Grande Auberge' set across 60,000 square meters of quiet highland forest at the foot of Mount Asama, THE HIRAMATSU Karuizawa Miyota pairs 37 private-onsen suites and villas with French dining at Le Grand Lys, Italian at La Lumière Claire, and the open-air TAKIBI Lounge. Its cool 900-meter elevation shines during May greenery, breezy July–August escapes from Tokyo's heat, and fiery October autumn foliage, while sub-zero winters favor cozy fireside gastronomy.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Frigid, sunny highland days (-8 to 2°C, low rain) deliver crisp Mount Asama views, steaming semi-open-air private onsen baths, and winter French-Italian gastronomy, though icy roads require snow tires.",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 2,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "Snow dusts the surrounding larch forest while clear winter skies frame dramatic Mount Asama. Inside, the 'One Stay, One Full Course' philosophy shines with winter Shinshu game, truffles, and Nagano wines at Le Grand Lys and La Lumière Claire.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Degustation at Le Grand Lys",
+            "scope": "on-property",
+            "detail": "Savor Hiramatsu's signature French haute cuisine highlighting winter Nagano root vegetables, game, and cellar vintages."
+          },
+          {
+            "title": "Private Semi-Open-Air Onsen Soak",
+            "scope": "on-property",
+            "detail": "Open the wide bath windows to crisp sub-zero highland air while immersed in steaming mineral water."
+          },
+          {
+            "title": "TAKIBI Lounge Fireside Digestifs",
+            "scope": "on-property",
+            "detail": "Gather around the outdoor wood fire wrapped in blankets with warm drinks beneath crystal-clear winter stars."
+          }
+        ],
+        "insiderTip": "Take the Hokuriku Shinkansen from Tokyo to Karuizawa Station (70 minutes) and arrange a hotel transfer rather than self-driving on icy Miyota roads without winter tires."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry alpine weather (-8 to 3°C, low rain) offers serene 37-room privacy, unhurried Italian dining at La Lumière Claire, and easy access to Karuizawa skiing.",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 3,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "wellness-retreat"],
+        "seasonalHighlights": "Hushed winter mornings invite slow record-listening in the library and private spa treatments, while nearby Karuizawa Prince Hotel Ski Resort offers sunny, groomed slopes 20 minutes east.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Italian Dinner at La Lumière Claire",
+            "scope": "on-property",
+            "detail": "Enjoy handmade winter pastas, Shinshu beef, and Italian-Nagano wine pairings in warm timber elegance."
+          },
+          {
+            "title": "Villa Suite Fireplace & Onsen Retreat",
+            "scope": "on-property",
+            "detail": "Book a detached Villa Suite for total winter seclusion surrounded by snow-dusted pines."
+          }
+        ],
+        "insiderTip": "February is the calmest month to secure Terrace Villa Suites or Dog Villa Suites on short notice."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Chilly freeze-thaw transitions (-4 to 8°C, moderate rain) leave the highland forest bare and muddy before spring arrives, making this strictly an indoor culinary and onsen stay.",
+        "weather": {
+          "tempMinC": -4,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Snow melts gradually from the 60,000-sqm grounds while the kitchen begins introducing early spring herbs and Nagano mountain vegetables.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Wellness Programme & Forest Spa",
+            "scope": "on-property",
+            "detail": "Focus on restorative indoor bodywork and private hot spring soaking during quiet shoulder weekdays."
+          },
+          {
+            "title": "Art & Vinyl Library Afternoon",
+            "scope": "on-property",
+            "detail": "Spend a slow afternoon spinning vinyl records with espresso overlooking the hushed woods."
+          }
+        ],
+        "insiderTip": "Overnight black ice still forms in Miyota through late March; keep winter footwear and warm layers handy."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, brightening spring days (1 to 14°C, moderate rain) bring late-blooming sakura to neighboring Komoro Castle Ruins and the spring extension of TAKIBI Lounge hours.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "Mid-to-late April brings cherry blossoms to Komoro Castle Kaikoen (15 minutes west) and Karuizawa—weeks after Tokyo—while TAKIBI Lounge transitions to its extended spring-summer hours in late April.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Komoro Castle Kaikoen Sakura Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Drive 15 minutes west to see weeping cherry trees framing historic mossy stone castle walls."
+          },
+          {
+            "title": "Spring Sansai & Shinshu Wine Dinner",
+            "scope": "on-property",
+            "detail": "Pair freshly foraged Nagano mountain vegetables with crisp local Chardonnay at Le Grand Lys."
+          }
+        ],
+        "insiderTip": "Pack a warm coat for April evenings, as highland temperatures still drop near freezing after sunset."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sun-drenched highland weather (7 to 20°C, moderate rain) bursts with luminous emerald greenery and outdoor Table Nature dining once Golden Week clears.",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "Brilliant fresh greenery (shinryoku) carpets the 60,000-sqm Miyota forest, launching outdoor 'Table Nature' dining experiences and birdsong-filled morning walks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Table Nature Outdoor Forest Dining",
+            "scope": "on-property",
+            "detail": "Savor seasonal Hiramatsu gastronomy served outdoors immersed in Miyota's vibrant May greenery."
+          },
+          {
+            "title": "Guided Highland Forest Trekking",
+            "scope": "concierge-access",
+            "detail": "Explore wooded trails around Mount Asama's foothills in crisp 18°C spring sunshine."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week) when Karuizawa roads congest; mid-to-late May weekdays are sublime."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy tsuyu rainy-season mist and cool showers (12 to 22°C, high rain) dampen outdoor trekking and TAKIBI Lounge bonfires, favoring indoor culinary and onsen retreats.",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Misty June rains drift dramatically through the larch forest, creating a hushed, atmospheric backdrop for multi-course French and Italian dinners.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Private Onsen & Spa Retreat",
+            "scope": "on-property",
+            "detail": "Listen to steady rain in the forest canopy while soaking in your suite's natural hot spring."
+          },
+          {
+            "title": "MMoP (Miyota Museum of Photography) Visit",
+            "scope": "nearby-cultural",
+            "detail": "Drive 5 minutes to explore Miyota's acclaimed indoor photography galleries and artisan cafés."
+          }
+        ],
+        "insiderTip": "June's low occupancy is ideal for securing Miyota Suites at softer shoulder rates."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Refreshingly cool highland air (16 to 26°C, moderate rain) makes Miyota a breezy summer sanctuary from Tokyo's sweltering heat, paired with peak highland vegetables.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 26,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "While Tokyo swelters above 32°C, Miyota's 900-meter altitude stays crisp and breezy. Summer Shinshu vegetables, sweet highland corn, and stone fruit peak across both restaurants.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Cool-Air Morning Forest Walk & Breakfast",
+            "scope": "on-property",
+            "detail": "Stroll shaded pine paths in 20°C morning air before freshly baked pastries and highland produce."
+          },
+          {
+            "title": "Evening Bonfire & Chilled Nagano Wine",
+            "scope": "on-property",
+            "detail": "Unwind at the TAKIBI Lounge as cool highland breezes drop evening temperatures below 18°C."
+          }
+        ],
+        "insiderTip": "Book July stays 3 months ahead, as Tokyoites flock to Karuizawa and Miyota to escape lowland humidity."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Breezy, comfortable alpine days (17 to 27°C, moderate rain) deliver Japan's premier luxury summer resort climate without central Karuizawa's heavy traffic.",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 27,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Miyota sits 20 minutes west of bustling Kyu-Karuizawa, letting guests enjoy Karuizawa's famed cool summer climate and Nagano's peak peach and vegetable harvest in total woodland privacy.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Harvest Degustation at Le Grand Lys",
+            "scope": "on-property",
+            "detail": "Savor peak-season Nagano tomatoes, white peaches, and chilled local white wines."
+          },
+          {
+            "title": "Karuizawa Stone Church & Harunire Terrace Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Drive 15 minutes east in the morning to explore organic architecture and riverside shops."
+          }
+        ],
+        "insiderTip": "Reserve August dates 4 to 6 months in advance, and enjoy staying in Miyota to bypass downtown Karuizawa's summer gridlock."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, cooling temperatures (13 to 22°C, high rain) bring Nagano's celebrated grape and wine harvest, though typhoon bands can bring heavy rain.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "September is peak harvest across Nagano's Chikuma River Wine Valley, with Shine Muscat grapes, early wild mushrooms, and boutique local wineries shining on Hiramatsu's menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Chikuma River Valley Boutique Winery Tour",
+            "scope": "concierge-access",
+            "detail": "Visit nearby Nagano estates in Komoro and Tomi during the exhilarating autumn grape harvest."
+          },
+          {
+            "title": "Early-Autumn Mushroom Dinner at La Lumière Claire",
+            "scope": "on-property",
+            "detail": "Pair freshly foraged Shinshu forest mushrooms with cellar-aged Italian and Nagano reds."
+          }
+        ],
+        "insiderTip": "Monitor typhoon forecasts before traveling, as outdoor TAKIBI Lounge sessions shift indoors during heavy rain."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, sunny autumn days (7 to 16°C, moderate rain) ignite Miyota's larch forests and Karuizawa's Kumoba Pond in blazing gold and crimson alongside Shinshu wine celebrations.",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Mid-to-late October is Karuizawa and Miyota's visual climax: golden larches and crimson maples frame the entire estate, while annual Shinshu Wine Week celebrations spotlight Nagano's finest vintages.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kumoba Pond Dawn Foliage Walk",
+            "scope": "nearby-cultural",
+            "detail": "Drive 20 minutes east at 7:00 AM to see fiery red maples reflected in mirror-still 'Swan Lake'."
+          },
+          {
+            "title": "Autumn Foliage Onsen & Shinshu Wine Pairing",
+            "scope": "on-property",
+            "detail": "Soak overlooking glowing amber woods before a peak-autumn French tasting menu."
+          }
+        ],
+        "insiderTip": "Book October stays 4 to 6 months ahead and travel midweek to enjoy Karuizawa's autumn colors without weekend traffic."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Chilly, dry days (1 to 11°C, low rain) catch late golden larch needles in early November before settling into tranquil, starry pre-winter onsen weather.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "Early November retains golden larch foliage across the 60,000-sqm grounds, while crisp evenings make crackling bonfires at TAKIBI Lounge deeply atmospheric.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "TAKIBI Lounge Stargazing & Whisky",
+            "scope": "on-property",
+            "detail": "Warm up beside the wood fire under crystal-clear November skies."
+          },
+          {
+            "title": "Late-Autumn Game & Truffle Dinner",
+            "scope": "on-property",
+            "detail": "Savor rich autumn-to-winter French gastronomy at Le Grand Lys."
+          }
+        ],
+        "insiderTip": "Mid-to-late November offers peaceful occupancy and strong value before winter holiday rates arrive."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cold, dry early-winter days (-5 to 5°C, low rain) bring festive French-Italian holiday dinners, crisp snowy forest air, and steaming private onsen soaking.",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 5,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "Fresh December snow dusts Mount Asama and the forest villas, while Le Grand Lys and La Lumière Claire host celebratory Christmas and New Year's Eve tasting menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Festive Holiday Tasting at Le Grand Lys",
+            "scope": "on-property",
+            "detail": "Celebrate December with refined French haute cuisine and vintage Champagne pairings."
+          },
+          {
+            "title": "Karuizawa Kogen Church Candlelight Walk",
+            "scope": "nearby-cultural",
+            "detail": "Drive 15 minutes east to see thousands of glowing winter lanterns illuminating the forest church."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers serene snow-dusted luxury at calmer rates before New Year's week sells out."
+      }
+    }
+  },
+  {
+    "hotelId": 108,
+    "hotelName": "The Kahala Hotel & Resort Yokohama",
+    "city": "Yokohama",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Bringing Honolulu's storied island hospitality to Yokohama's Minato Mirai 21 waterfront, The Kahala Hotel & Resort Yokohama pairs Art Deco crystal-chandelier glamour with Italian dining at Ristorante OZIO, Japanese kaiseki at HANAGOYOMI, Teppanyaki HAMA, THE KAHALA Lounge's signature afternoon tea, and a serene indoor pool spa. Its harborfront rhythm peaks in spring blossoms and crisp autumn, while winter brings Chinatown's Lunar New Year and sparkling bay illuminations.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny bayfront winter days (3 to 10°C, low rain) deliver clear views across Yokohama Harbor, HANAGOYOMI's seasonal 'Shunka' lunch, and calm post-holiday rates.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "Japanese Restaurant HANAGOYOMI serves its winter-to-spring 'Shunka' seasonal course in private dining rooms overlooking the water garden, while THE KAHALA Lounge hosts weekly Aloha Friday Night and Saturday Lobby Hula.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "The Spa 20-Meter Heated Pool & Vitality Bath",
+            "scope": "on-property",
+            "detail": "Swim in the sleek crystal-lit indoor pool and warm up in the dry sauna overlooking Minato Mirai."
+          },
+          {
+            "title": "Private-Room Kaiseki at HANAGOYOMI",
+            "scope": "on-property",
+            "detail": "Savor seasonal winter Kanagawa seafood and delicate dashi beside the tranquil water basin."
+          },
+          {
+            "title": "Saturday Lobby Hula & Hawaiian Cocktails",
+            "scope": "on-property",
+            "detail": "Escape January chill 14 floors up with live hula performances and tropical mixology at THE KAHALA Lounge."
+          }
+        ],
+        "insiderTip": "Book a Harbor View room on the upper floors to watch cruise ships, Rinko Park, and Yokohama Bay Bridge glow against crisp winter skies."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cold, dry skies (3 to 11°C, low rain) coincide with Yokohama Chinatown's vibrant Lunar New Year Festival and Sankeien Garden's fragrant early plum blossoms.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "Yokohama Chinatown (10 minutes south) erupts with lion dances, lantern parades, and acrobatics for Lunar New Year, while Sankeien Garden's 600 plum trees bloom beside historic pagodas.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yokohama Chinatown Lunar New Year Parade",
+            "scope": "nearby-cultural",
+            "detail": "Experience Japan's largest Chinatown celebration with dragon dances and glowing red lanterns."
+          },
+          {
+            "title": "Italian Gastronomy at Ristorante OZIO",
+            "scope": "on-property",
+            "detail": "Dine in sculptural shell-shaped booths on inventive winter Italian courses and fine wines."
+          }
+        ],
+        "insiderTip": "Stop by THE KAHALA Collection boutique on the 1st floor early in the day to purchase the hotel's coveted, frequently sold-out Macadamia Nut Chocolates."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to Minato Mirai's Sakura-dori and Sankeien Garden right along the waterfront.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Late March transforms Minato Mirai's Sakura-dori (5 minutes away) and historic Sankeien Garden into glowing pink cherry blossom promenades, paired with spring afternoon tea at THE KAHALA Lounge.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Minato Mirai Sakura-dori & Rinko Park Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll directly outside along the harbor promenade beneath blooming spring cherry trees."
+          },
+          {
+            "title": "THE KAHALA Afternoon Tea",
+            "scope": "on-property",
+            "detail": "Enjoy seasonal spring pastries served on the hotel's iconic Ferris-wheel-inspired tea stand."
+          }
+        ],
+        "insiderTip": "Reserve THE KAHALA Afternoon Tea the moment bookings open—it is one of Yokohama's hardest-to-get tea seatings."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak sakura along the Ooka River and Sankeien Garden alongside breezy harborfront walks.",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Early April brings peak blossoms across Sankeien Garden's three-story pagoda and Yamashita Park's Garden Necklace Yokohama flower displays.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Sankeien Garden Spring Sakura Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Take a 15-minute taxi to stroll historic Edo-period teahouses framed by weeping cherry trees."
+          },
+          {
+            "title": "Teppanyaki Dinner at HAMA",
+            "scope": "on-property",
+            "detail": "Watch master chefs grill prime Japanese Wagyu and spring seafood live in sleek waterfront style."
+          }
+        ],
+        "insiderTip": "Book April stays 3 to 4 months ahead, as spring flower festivals draw weekend travelers from Tokyo."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy harbor weather (16 to 23°C, moderate rain) celebrates Yokohama Rose Week at Yamashita Park and Harbor View Park once Golden Week clears.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "festivals"],
+        "seasonalHighlights": "Yokohama's official city flower—the rose—peaks in mid-May across Yamashita Park and Harbor View Park (10 minutes south), paired with sunny harbor cruises.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yamashita Park & Harbor View Rose Walk",
+            "scope": "nearby-cultural",
+            "detail": "Wander through thousands of fragrant blooming roses overlooking Yokohama Port."
+          },
+          {
+            "title": "Hawaiian Breakfast & Thin Pancakes",
+            "scope": "on-property",
+            "detail": "Order The Kahala's signature rolled thin pancakes with maple butter via in-room dining or breakfast."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week); mid-to-late May weekdays offer calm spa pool hours and breezy waterfront strolling."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Rainy-season downpours and high humidity (19 to 25°C, high rain) dampen harbor walks, though early-June Yokohama Port Opening Festival fireworks and indoor spa rituals shine.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "wellness-retreat"],
+        "seasonalHighlights": "Yokohama celebrates its Port Opening Festival on June 2 with harbor fireworks right off Rinko Park, while rainy days invite unhurried indoor pool and spa sessions.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "June 2 Yokohama Port Opening Fireworks",
+            "scope": "on-property",
+            "detail": "Watch celebratory harbor fireworks from Harbor View rooms or adjacent Rinko Park."
+          },
+          {
+            "title": "Rainy-Day Spa & Hawaiian Lomi-Lomi Massage",
+            "scope": "on-property",
+            "detail": "Retreat indoors during June storms for island-inspired bodywork and vitality-pool soaking."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy offers the year's best availability for spacious Grand Harbor View Suites."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Intense urban heat and humidity (23 to 30°C, high rain) make midday walking taxing, favoring air-conditioned Hawaiian buffets, indoor museum visits, and evening bay breezes.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "THE KAHALA Hawaiian Buffet brings vibrant Honolulu flavors to the grand ballroom on select summer dates, while Yokohama Museum of Art offers cool indoor culture 5 minutes away.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "THE KAHALA Hawaiian Buffet",
+            "scope": "on-property",
+            "detail": "Enjoy poke, garlic shrimp, roasted meats, and Hawaiian desserts in air-conditioned comfort."
+          },
+          {
+            "title": "Aloha Friday Night Cocktails at THE KAHALA Lounge",
+            "scope": "on-property",
+            "detail": "Cool down 14 floors up with live music and chilled Mai Tais overlooking the sparkling port."
+          }
+        ],
+        "insiderTip": "Use taxis or the Minatomirai Line during midday July heat rather than walking across exposed waterfront plazas."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering temperatures (25 to 32°C, high rain), peak summer family crowds, and typhoon risk reduce daytime comfort, though Minato Mirai Smart Festival fireworks illuminate the bay.",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "Early August brings the Minato Mirai Smart Festival—launching 20,000 fireworks in 25 minutes directly off Rinko Park—right outside The Kahala's Harbor View windows.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Minato Mirai Smart Festival Fireworks",
+            "scope": "on-property",
+            "detail": "Enjoy front-row views of 20,000 rapid-fire harbor fireworks from a Harbor View room."
+          },
+          {
+            "title": "Indoor Pool & Chilled Suite Escape",
+            "scope": "on-property",
+            "detail": "Swim in the sleek 20-meter indoor pool during peak afternoon heat."
+          }
+        ],
+        "insiderTip": "Book Harbor View rooms months in advance for the early-August Minato Mirai Smart Festival night."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though autumn afternoon teas and museum exhibitions open.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "art-design"],
+        "seasonalHighlights": "THE KAHALA Lounge transitions to autumn-flavored afternoon teas and cocktails, while Yokohama Chinatown celebrates Mid-Autumn Festival with traditional mooncakes.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Afternoon Tea at THE KAHALA Lounge",
+            "scope": "on-property",
+            "detail": "Savor seasonal chestnut and fig pastries 14 floors above the misty harbor."
+          },
+          {
+            "title": "CupNoodles Museum & Red Brick Warehouse",
+            "scope": "nearby-cultural",
+            "detail": "Duck into Yokohama's playful indoor waterfront attractions 8 minutes away during September showers."
+          }
+        ],
+        "insiderTip": "Monitor typhoon forecasts if planning harbor cruises or outdoor walks along Osanbashi Pier."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny harbor days (15 to 22°C, moderate rain) make strolling Minato Mirai, Yamashita Park's autumn roses, and Yokohama Jazz Promenade effortless.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Yokohama hosts Japan's largest jazz festival (Yokohama Jazz Promenade) in mid-October, while autumn roses bloom a second time along Yamashita Park in crisp 20°C sun.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yokohama Jazz Promenade & Waterfront Walk",
+            "scope": "nearby-cultural",
+            "detail": "Enjoy live jazz across historic waterfront halls and plazas in comfortable October sunshine."
+          },
+          {
+            "title": "Autumn Degustation at Ristorante OZIO",
+            "scope": "on-property",
+            "detail": "Pair autumn mushrooms, truffles, and Kanagawa seafood with Italian vintages."
+          }
+        ],
+        "insiderTip": "October offers the ideal balance of crisp harbor views, live music, and calmer rates than Tokyo's peak autumn hotels."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) frame golden ginkgo avenues along Nihon-odori and fiery maples at Sankeien Garden alongside early winter illuminations.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Golden ginkgo trees line historic Nihon-odori and Yamashita Park, Sankeien Garden blazes with crimson maples, and Yokohama's famous 'Yorunoyo' waterfront light art begins late in the month.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Sankeien Garden & Nihon-odori Foliage Walk",
+            "scope": "nearby-cultural",
+            "detail": "Admire crimson maples and golden ginkgos framing Yokohama's historic port architecture."
+          },
+          {
+            "title": "Autumn Kaiseki at HANAGOYOMI",
+            "scope": "on-property",
+            "detail": "Savor peak autumn Japanese delicacies in a private dining room overlooking the water garden."
+          }
+        ],
+        "insiderTip": "Request an upper-floor Harbor View room in November to enjoy crisp sunsets and early winter harbor illuminations."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring Yokohama Night Flowers fireworks, the Red Brick Warehouse Christmas Market, and festive Hawaiian-style holiday dinners.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "Yokohama Red Brick Warehouse (8 minutes away) hosts one of Japan's most beloved German Christmas Markets, while the hotel celebrates with festive Christmas menus, Hawaiian Buffets, and Yokohama Night Flowers harbor fireworks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yokohama Red Brick Warehouse Christmas Market",
+            "scope": "nearby-cultural",
+            "detail": "Stroll 8 minutes along the waterfront for mulled wine, ornaments, and a towering Christmas tree."
+          },
+          {
+            "title": "Festive Dinner at Ristorante OZIO or HAMA",
+            "scope": "on-property",
+            "detail": "Celebrate December with special holiday courses and live music at THE KAHALA Lounge."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers full Christmas Market magic and Yorunoyo illuminations before December 23–31 peak holiday pricing."
+      }
+    }
+  },
+  {
+    "hotelId": 109,
+    "hotelName": "Fuji Speedway Hotel",
+    "city": "Fuji",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 11, 12],
+    "shoulderMonths": [3, 4, 5, 9, 10],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "A motorsport-meets-luxury Unbound Collection by Hyatt sanctuary perched directly beside Fuji Speedway's final corner in Oyama, Fuji Speedway Hotel pairs 120 circuit- or Mt. Fuji-facing rooms and private-garage villas with the on-site Fuji Motorsports Museum, Omika Wellness & Spa's natural onsen, TROFEO Italian, Robata OYAMA, and BAR 4563. Dry winter and late autumn deliver razor-sharp Mt. Fuji views, while major 2027 international races electrify spring and autumn weekends.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny winter days (-3 to 7°C, low rain) deliver the year's clearest snow-capped Mt. Fuji views from the natural onsen and balconies alongside the final month of the Fuji F1 50th Anniversary Exhibition.",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 7,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "art-design", "ski-snow"],
+        "seasonalHighlights": "The Fuji Motorsports Museum inside the hotel concludes its special 'Fuji F1 50th Anniversary Exhibition' on January 31, 2027. Dry winter skies reveal an unobstructed, snow-blanketed Mt. Fuji directly from Mt. Fuji View balconies and Omika Wellness & Spa's outdoor onsen.",
+        "oneTimeEvents": [
+          {
+            "title": "Fuji F1 50th Anniversary Exhibition",
+            "startDate": "2026-10-01",
+            "endDate": "2027-01-31",
+            "note": "On-property exhibition inside Fuji Motorsports Museum celebrating 50 years of Formula 1 at Fuji."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Fuji Motorsports Museum & F1 50th Anniversary",
+            "scope": "on-property",
+            "detail": "Explore 40+ historic race cars on the 1st and 2nd floors with complimentary staying-guest admission."
+          },
+          {
+            "title": "Omika Wellness & Spa Mt. Fuji View Onsen",
+            "scope": "on-property",
+            "detail": "Soak in natural Fuji-Oyama hot spring water facing a crystal-clear, snow-crowned Mt. Fuji."
+          },
+          {
+            "title": "Late-Night Craft Cocktails at BAR 4563",
+            "scope": "on-property",
+            "detail": "Sip motorsport-themed cocktails surrounded by vintage car models and glowing circuit memorabilia."
+          }
+        ],
+        "insiderTip": "Choose a Mt. Fuji View room in winter for guaranteed iconic vistas, or a Circuit View room if you want to watch winter track-day sports cars roar past."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry skies (-2 to 8°C, low rain) maintain peak Mt. Fuji clarity, uncrowded onsen soaking, and thrilling indoor racing-simulator sessions without race-weekend crowds.",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "Crystal-clear February mornings frame Mt. Fuji at its snowiest, while Robata OYAMA serves charcoal-grilled Shizuoka winter seafood and Fuji-foothill Wagyu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Full-Motion Racing Simulator Session",
+            "scope": "on-property",
+            "detail": "Test your lap times around virtual Fuji Speedway inside Omika Wellness & Spa's professional simulator."
+          },
+          {
+            "title": "Charcoal-Grilled Dinner at Robata OYAMA",
+            "scope": "on-property",
+            "detail": "Watch chefs grill winter Suruga Bay fish and local vegetables over glowing binchotan."
+          }
+        ],
+        "insiderTip": "Book a Villa with a private show-garage if driving a sports car—you can park your vehicle behind glass right beside your living room."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp mornings and mild afternoons (1 to 12°C, moderate rain) maintain strong Mt. Fuji visibility and launch spring track-day season and monthly Cars & Coffee Fuji meets.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "art-design"],
+        "seasonalHighlights": "Spring sunshine warms the circuit for weekend track days and Cars & Coffee Fuji gatherings, while TROFEO Lounge debuts seasonal spring afternoon tea overlooking the foothills.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "TROFEO Italian Spring Lunch & Wine",
+            "scope": "on-property",
+            "detail": "Savor Shizuoka-sourced Italian dishes in the sunlit 3rd-floor dining room."
+          },
+          {
+            "title": "Gotemba Premium Outlets Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Drive 15 minutes south to browse Japan's largest luxury outlet center framed by snow-capped Mt. Fuji."
+          }
+        ],
+        "insiderTip": "Reserve a Toyota GR performance test-drive experience through the concierge to take a sports car onto nearby mountain roads."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Mild spring days (6 to 17°C, moderate rain) feature the spectacular Mt Fuji Fireworks vs Speedway drift-and-fireworks festival on April 3, 2027 alongside blooming foothills sakura.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "cherry-blossom", "onsen-season"],
+        "seasonalHighlights": "On Saturday, April 3, 2027, Fuji Speedway hosts 'Mt Fuji Fireworks vs Speedway,' pairing Formula Drift Japan with four of Japan's top fireworks masters right outside the hotel.",
+        "oneTimeEvents": [
+          {
+            "title": "Mt Fuji Fireworks vs Speedway 2027",
+            "startDate": "2027-04-03",
+            "endDate": "2027-04-03",
+            "note": "Formula Drift Japan and massive fireworks show on the adjacent Fuji Speedway home straight."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Mt Fuji Fireworks vs Speedway Evening",
+            "scope": "nearby-cultural",
+            "detail": "Watch professional drifting and 60 cm fireworks light up the circuit sky on April 3, 2027."
+          },
+          {
+            "title": "Oyama & Gotemba Sakura Drive",
+            "scope": "nearby-cultural",
+            "detail": "Cruise scenic foothill roads lined with blooming spring cherry trees framing Mt. Fuji."
+          }
+        ],
+        "insiderTip": "Book April 3, 2027 rooms immediately if attending the fireworks-and-drift festival, as Circuit View balconies sell out months ahead."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "Warm, pleasant spring days (11 to 21°C, moderate rain) host the electric SUPER GT Golden Week Special on May 3–4, 2027, followed by tranquil green-season weekdays.",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "wildlife-nature", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Fuji Speedway roars to life on May 3–4, 2027 for Round 2 of the SUPER GT Series (Fuji GT 3 Hours Race GW Special), while mid-to-late May returns to calm, verdant foothill serenity.",
+        "oneTimeEvents": [
+          {
+            "title": "2027 SUPER GT Round 2: Fuji GT 3 Hours Race",
+            "startDate": "2027-05-03",
+            "endDate": "2027-05-04",
+            "note": "Japan's premier grand-touring championship race right outside the hotel during Golden Week."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "SUPER GT Balcony & Grandstand Viewing",
+            "scope": "on-property",
+            "detail": "Watch GT500 and GT300 race cars battle through the final corner on May 3–4, 2027."
+          },
+          {
+            "title": "Omika Wellness & Spa Indoor Pool & Onsen",
+            "scope": "on-property",
+            "detail": "Swim in the 20-meter indoor pool and soak in natural thermal water surrounded by lush May greenery."
+          }
+        ],
+        "insiderTip": "Avoid May 3–4 unless you are attending SUPER GT (expect race-engine noise and peak rates); target mid-May for peaceful luxury."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy rainy-season clouds and high humidity (15 to 23°C, high rain) frequently obscure Mt. Fuji completely, though the annual Fuji 24 Hours endurance race energizes early June.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "festivals"],
+        "seasonalHighlights": "The Super Taikyu Fuji 24 Hours endurance race brings round-the-clock engine sound and campsite fireworks in early June, while TROFEO Lounge launches its popular summer Peach Afternoon Tea mid-month.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Peach Afternoon Tea at TROFEO Lounge",
+            "scope": "on-property",
+            "detail": "Wait out June rainstorms over seasonal peach pastries and specialty teas."
+          },
+          {
+            "title": "Rainy-Day Motorsports Museum & Spa",
+            "scope": "on-property",
+            "detail": "Spend a misty afternoon indoors admiring historic race cars before a long onsen soak."
+          }
+        ],
+        "insiderTip": "June's calmer non-race weekdays offer strong World of Hyatt Globalist upgrade odds to spacious Circuit or Fuji View Suites."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Summer humidity and cloud cover (19 to 27°C, high rain) yield low Mt. Fuji visibility, though Super Formula racing and cool foothill evenings offer niche appeal.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Super Formula open-wheel racing visits Fuji Speedway in mid-July, while BAR 4563 serves refreshing summer herb cocktails and TROFEO highlights Shizuoka summer produce.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Herb Cocktails at BAR 4563",
+            "scope": "on-property",
+            "detail": "Cool down in the evening with bespoke botanical drinks inspired by the 4,563-meter circuit."
+          },
+          {
+            "title": "Dawn Mt. Fuji Watch from Your Balcony",
+            "scope": "on-property",
+            "detail": "Wake at 5:30 AM for your best summer chance of spotting a cloudless summit before afternoon haze builds."
+          }
+        ],
+        "insiderTip": "Use the hotel's complimentary shuttle from Gotemba Station or rent a car to explore nearby Hakone and Lake Yamanaka."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Warm, humid afternoons (20 to 28°C, high rain), peak summer family crowds, and heavy cloud cover obscure Mt. Fuji most days.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "Families pair the Fuji Motorsports Museum and racing simulator with shaded pool laps and evening Robata OYAMA dinners while staying slightly cooler than Tokyo.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Family Racing Simulator & Museum Tour",
+            "scope": "on-property",
+            "detail": "Enjoy air-conditioned motorsport immersion during peak midday August heat."
+          },
+          {
+            "title": "Evening Onsen & Chilled Shizuoka Sake",
+            "scope": "on-property",
+            "detail": "Unwind after dark as foothill breezes cool the open-air bath."
+          }
+        ],
+        "insiderTip": "Keep sliding balcony doors closed at dusk in summer to keep foothill insects outside your room."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Peak typhoon rainfall risk (16 to 24°C, high rain) is offset for motorsport fans by the world-class FIA WEC 6 Hours of Fuji endurance race on September 20–26, 2027.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "The FIA World Endurance Championship (WEC) 6 Hours of Fuji brings Ferrari, Porsche, Toyota, and Le Mans hypercars to Fuji Speedway on September 20–26, 2027, alongside the launch of TROFEO's Autumn Afternoon Tea.",
+        "oneTimeEvents": [
+          {
+            "title": "FIA WEC 6 Hours of Fuji 2027",
+            "startDate": "2027-09-20",
+            "endDate": "2027-09-26",
+            "note": "World Endurance Championship hypercar race held directly beside the hotel."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "FIA WEC 6 Hours of Fuji Race Weekend",
+            "scope": "on-property",
+            "detail": "Experience international endurance racing from your Circuit View balcony or paddock pass on Sept 20–26."
+          },
+          {
+            "title": "Autumn Afternoon Tea & Fuji Atlantic Salmon Dinner",
+            "scope": "on-property",
+            "detail": "Sample TROFEO Italian and Robata OYAMA's seasonal autumn menus."
+          }
+        ],
+        "insiderTip": "Book September 20–26, 2027 rooms the moment they release—WEC race teams and VIPs fill the entire hotel."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp autumn air (10 to 19°C, moderate rain) sharply improves Mt. Fuji visibility and hosts fan-favorite Super Formula and GT-R R's Meeting car festivals.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Mt. Fuji receives its first snow dusting in October, while Fuji Speedway hosts Super Formula autumn rounds and iconic JDM gatherings like R's Meeting.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Fuji Foothills Scenic Drive",
+            "scope": "nearby-cultural",
+            "detail": "Drive 20 minutes to Lake Yamanaka or Hakone's Sengokuhara pampas grass fields in crisp sun."
+          },
+          {
+            "title": "Fuji Atlantic Salmon & Autumn Robata Dinner",
+            "scope": "on-property",
+            "detail": "Indulge in locally raised Fuji spring-water salmon and autumn mushrooms at Robata OYAMA."
+          }
+        ],
+        "insiderTip": "October is the ideal shoulder month for combining crisp onsen views with lively weekend car culture."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, crisp autumn days (4 to 14°C, low rain) combine razor-sharp, snow-capped Mt. Fuji views with the 2027 SUPER GT Round 7 autumn race on November 6–7.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "festivals", "onsen-season"],
+        "seasonalHighlights": "In 2027, SUPER GT's second Fuji round moves to crisp autumn on November 6–7, pairing roaring GT500 action with blazing foothill maples and crystal-clear views of snow-capped Mt. Fuji.",
+        "oneTimeEvents": [
+          {
+            "title": "2027 SUPER GT Round 7: Fuji GT 300 km Race",
+            "startDate": "2027-11-06",
+            "endDate": "2027-11-07",
+            "note": "Autumn SUPER GT championship round held directly beside Fuji Speedway Hotel."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "SUPER GT Round 7 Autumn Race Weekend",
+            "scope": "on-property",
+            "detail": "Watch GT500 cars race beneath a snow-capped Mt. Fuji backdrop on November 6–7, 2027."
+          },
+          {
+            "title": "Crisp Dawn Onsen Facing Snow-Crowned Mt. Fuji",
+            "scope": "on-property",
+            "detail": "Soak in natural thermal water at sunrise under cloudless November skies."
+          }
+        ],
+        "insiderTip": "Book November 6–7, 2027 early for SUPER GT, or target mid-to-late November weekdays for serene foliage and clear Mt. Fuji panoramas."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cold, dry winter skies (-1 to 9°C, low rain) deliver extraordinary Mt. Fuji clarity, the Fuji F1 50th Anniversary Exhibition, and festive Italian dining at TROFEO.",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "art-design", "culinary-peak"],
+        "seasonalHighlights": "The Fuji F1 50th Anniversary Exhibition runs all month inside the Fuji Motorsports Museum, while dry winter skies deliver daily unobstructed views of snow-draped Mt. Fuji.",
+        "oneTimeEvents": [
+          {
+            "title": "Fuji F1 50th Anniversary Exhibition",
+            "startDate": "2026-10-01",
+            "endDate": "2027-01-31",
+            "note": "On-property museum exhibition celebrating 50 years of Formula 1 at Fuji Speedway."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Clear-Sky Sunrise Balcony Coffee & Onsen",
+            "scope": "on-property",
+            "detail": "Watch pink alpenglow illuminate snow-covered Mt. Fuji directly from your private terrace."
+          },
+          {
+            "title": "Festive Winter Dinner at TROFEO Italian",
+            "scope": "on-property",
+            "detail": "Celebrate December with Shizuoka winter seafood, handmade pasta, and fine Italian wines."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers guaranteed winter Mt. Fuji clarity and calmer rates before New Year's week sells out."
+      }
+    }
+  }
+]

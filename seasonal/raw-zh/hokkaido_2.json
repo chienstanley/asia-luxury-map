@@ -1,0 +1,1193 @@
+[
+  {
+    "hotelId": 62,
+    "hotelName": "星野集團 RISONARE Tomamu (Hoshino Resorts RISONARE Tomamu)",
+    "city": "占冠",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 7, 8],
+    "shoulderMonths": [3, 5, 6, 9, 10, 12],
+    "avoidMonths": [4, 11],
+    "annualOverview": "矗立於北海道中部靜謐針葉林山丘之上的全套房度假村，每間逾 100 平方公尺的寬敞套房皆配備展望按摩浴缸與私人桑拿，並以北義精緻餐飲 OTTO SETTE TOMAMU 坐鎮。冬季以滑進滑出頂級粉雪、霧冰平台與夜間愛絲冰城令人目眩神迷，夏季則吸引早起旅人登上舉世聞名的雲海平台。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "嚴寒酷冷的粉雪氣候（-15至-4°C，降雪豐沛）揭開夢幻愛絲冰城、冰之飯店與北海道內陸極致粉雪的序幕。",
+        "weather": {
+          "tempMinC": -15,
+          "tempMaxC": -4,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "culinary-peak", "festivals"],
+        "seasonalHighlights": "一月二十日起為 Tomamu 冬季最璀璨的巔峰期，冰之飯店（1月20日至2月20日）、冰之教堂（1月20日至2月14日）與早晨 7:45 發車的 SHIBARE TIME 霧冰纜車（1月20日至2月10日）同步登場，並伴隨夜間愛絲冰城與霧冰晨間午茶。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "愛絲冰城、冰之酒吧與冰之教堂夜遊",
+            "scope": "on-property",
+            "detail": "於晚間 5 至 10 點漫步純冰雕琢的發光圓頂聚落，以冰杯品飲調酒，並聆聽冰之教堂 15 分鐘的夜間演奏會。"
+          },
+          {
+            "title": "SHIBARE TIME 晨曦霧冰纜車首班體驗",
+            "scope": "on-property",
+            "detail": "一月二十日起搭乘清晨 7:45 纜車登上 1,088 公尺高空，見證日高山脈上閃耀的霧冰樹林與鑽石星塵。"
+          },
+          {
+            "title": "OTTO SETTE TOMAMU 冬季北義饗宴",
+            "scope": "on-property",
+            "detail": "於 31 樓高空品嚐主廚鈴木翔平打造的北海道北義套餐，招牌炙烤花咲蟹細扁麵令人回味無窮。"
+          }
+        ],
+        "insiderTip": "鎖定 1 月 20 日至 2 月 10 日前往，這是冰之飯店、冰之教堂、愛絲冰城與 7:45 霧冰纜車同時營運的唯一黃金窗口；OTTO SETTE TOMAMU 請務必提早預訂。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "清冽嚴寒的零下氣溫（-15至-3°C，降雪豐沛）帶來深厚乾爽粉雪、完整愛絲冰城體驗與晶瑩雪景。",
+        "weather": {
+          "tempMinC": -15,
+          "tempMaxC": -3,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "festivals", "culinary-peak"],
+        "seasonalHighlights": "愛絲冰城、冰之飯店（至2月20日）與冰之教堂（至2月14日）持續盛大開放，乾爽內陸粉雪每日刷新 29 條雪道及狩振岳雪貓（CAT）野雪行程。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "狩振岳雪貓（CAT）野雪探險之旅",
+            "scope": "concierge-access",
+            "detail": "搭乘暖氣雪貓深入無人觸碰的北海道秘境，在嚮導帶領下暢滑深厚粉雪並於蒙古包內享用精緻午餐。"
+          },
+          {
+            "title": "愛絲冰城冰屋下午茶體驗",
+            "scope": "on-property",
+            "detail": "於二月二十日前預約 40 分鐘席次，在零下冰穹內細品溫熱職人茗茶與冰點創作。"
+          },
+          {
+            "title": "房內展望按摩浴缸與私人桑拿",
+            "scope": "on-property",
+            "detail": "結束零下 15°C 的雪夜行程後，回到套房私人桑拿與落地林景按摩浴缸徹底驅寒。"
+          }
+        ],
+        "insiderTip": "從新千歲機場出發的 Resort Liner 接駁巴士須至少提前 9 天預約，冬季若無事先訂位班次將會取消。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "氣溫回暖且陽光充足的滑雪天氣（-10至2°C，降雪適中）雪道人潮較少，但愛絲冰城於三月十日閉幕。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": 2,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "愛絲冰城營業至三月十日止；明媚的春季滑雪、霧冰平台與微笑海灘（Mina-Mina Beach）恆溫室內造浪池則持續開放至月底。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晴空春季滑雪與霧冰平台觀景",
+            "scope": "on-property",
+            "detail": "在明媚的三月陽光下暢滑寬廣雪道，遠眺視野開闊的日高山脈。"
+          },
+          {
+            "title": "微笑海灘與木林之湯露天風呂",
+            "scope": "on-property",
+            "detail": "先在日本最大 30°C 室內造浪池戲水，再步出戶外浸泡於白雪環繞的露天風呂。"
+          },
+          {
+            "title": "森林自助餐廳 hal 螃蟹與鮭魚晚宴",
+            "scope": "on-property",
+            "detail": "於輕鬆開闊的餐廳內，盡享現做北海道鮮蟹、鮭魚料理與香濃乳製品甜點。"
+          }
+        ],
+        "insiderTip": "若必訪愛絲冰城請安排於三月十日前入住；三月下旬人潮較少且房價更親民，RISONARE Tomamu 將於四月一日中午起進入春季休館維修。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "RISONARE Tomamu 於 4 月 1 日至 22 日進行春季例行維修休館，4 月 23 日重新開館後仍處泥濘融雪期且雲海平台尚未開放。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["seasonal-closure", "wellness-retreat"],
+        "seasonalHighlights": "四月絕大多數期間館方因冬夏換季整備全面休館（2027年4月23日重新開館），雲海纜車則須待五月中旬方才啟用。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "四月下旬房內桑拿與靜謐森林假期",
+            "scope": "on-property",
+            "detail": "四月二十三日重新開館後，可幾乎獨享空曠的度假村園區、微笑海灘與房內私人桑拿。"
+          },
+          {
+            "title": "OTTO SETTE TOMAMU 春季開季饗宴",
+            "scope": "on-property",
+            "detail": "於四月底餐廳重新開放時，搶先品嚐鈴木主廚打造的北海道春季北義套餐。"
+          }
+        ],
+        "insiderTip": "建議完全避開四月——RISONARE Tomamu 自 4 月 1 日至 22 日休館，滑雪纜車皆已關閉，招牌雲海平台亦要到五月十三日才開放。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清朗微涼的春日氣息（3至16°C，降雨適中）迎來五月十三日眾所期待的雲海平台開幕與蔥鬱牧場草地。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "經典的雲海平台於 2027 年 5 月 13 日正式開季（清晨 5:00 至 7:00 纜車），同時星野農場牛群重返翠綠草坡，新鮮 Tomamu 牛奶義式冰淇淋亦同步登場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲海平台晨曦纜車與 Cloud Walk 漫步",
+            "scope": "on-property",
+            "detail": "五月十三日起於清晨五點搭纜車登高，手捧 Kumo Cafe 熱咖啡佇立於翻湧山谷的雲海之上。"
+          },
+          {
+            "title": "星野農場草地漫步與乳製品品鑑",
+            "scope": "on-property",
+            "detail": "在牛群漫步的牧場巨型牧草床歇息，品嚐現擠 Tomamu 鮮乳、霜淇淋與職人起司。"
+          },
+          {
+            "title": "森林餐廳 Nininupuri 晚宴",
+            "scope": "on-property",
+            "detail": "置身大片落地玻璃空間，被初春新綠的北海道白樺與松林環抱用餐。"
+          }
+        ],
+        "insiderTip": "五月入住請務必安排在 5 月 13 日之後以免錯過雲海平台，並備妥保暖羽絨衣——山頂清晨氣溫僅約 3 至 5°C。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和乾爽的山間氣候（9至20°C，降雨偏低）避開本州梅雨季，迎來晨間雲海觀賞與鮮嫩蘆筍盛產期。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "low"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "wellness-retreat"],
+        "seasonalHighlights": "雲海纜車調整為清晨 4:30 夏季營運時段，並搭配雲海瑜珈與六月中旬開放的 Tomamu 山頂健行步道，且北海道幾乎不受梅雨侵擾。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲海之上晨間瑜珈",
+            "scope": "on-property",
+            "detail": "隨著晨霧自日高群峰緩緩升騰，在山頂景觀木棧台上參與專業引導的清晨伸展。"
+          },
+          {
+            "title": "Tomamu 山頂晨間健行",
+            "scope": "on-property",
+            "detail": "六月中旬步道開放後，自纜車上站步行約 40 分鐘沿高山稜線登頂，飽覽 360 度北海道絕景。"
+          },
+          {
+            "title": "空知川春季泛舟之旅",
+            "scope": "concierge-access",
+            "detail": "由度假村安排專業嚮導，前往車程 30 分鐘處挑戰清澈湍急的山間溪流。"
+          }
+        ],
+        "insiderTip": "六月建議至少連住兩晚——雲海出現機率平均約為每日 40%，多留幾個清晨能大幅提升親睹壯麗雲海的機會。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫暖微風的山間日子（14至24°C，降雨適中）結合盛夏雲海奇觀、富良野薰衣草一日遊與涼爽高山夏夜。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "盛夏壯闊的雲海於破曉時分翻湧山谷，向北驅車 60 分鐘即達富良野著名紫色薰衣草花海，園區星野農場則推出夏季哈密瓜香檳露天酒吧。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "富良野與美瑛薰衣草花海私人包車一日遊",
+            "scope": "concierge-access",
+            "detail": "於七月中旬薰衣草盛開高峰，北上驅車 60 分鐘暢遊富田農場與美瑛拼布丘陵。"
+          },
+          {
+            "title": "星野農場哈密瓜與香檳露天派對",
+            "scope": "on-property",
+            "detail": "於黃昏草地間以冰涼年份香檳佐配當令甘甜的北海道紅肉哈密瓜。"
+          },
+          {
+            "title": "晨曦繫留熱氣球體驗",
+            "scope": "on-property",
+            "detail": "在靜謐的清晨氣流中緩緩升空，俯瞰 Tomamu 翠綠林海與遼闊牧場。"
+          }
+        ],
+        "insiderTip": "請於前一晚下午 5 點透過度假村系統預約雲海纜車時段，並於清晨 4 點先查看山頂即時影像再出發。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人的山間暖意（15至25°C，降雨適中）提供遠離本州酷暑的清涼避暑體驗，集結農場活動、泛舟與璀璨星空。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "雲海平台每日清晨 4:30 營運，園區充滿夏季親子探險、夜間野生動物導覽、香甜北海道玉米與哈密瓜，以及草地上空的夏夜煙火。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "OTTO SETTE TOMAMU 盛夏品鑑晚宴",
+            "scope": "on-property",
+            "detail": "於 31 樓細品當季北海道甜玉米、海膽與十勝牛，佐以自然酒餐酒搭配。"
+          },
+          {
+            "title": "夜間野生動物探索導覽",
+            "scope": "on-property",
+            "detail": "入夜後搭乘靜音電動車穿梭林間小徑，近距離尋覓野生蝦夷鹿與北狐蹤影。"
+          },
+          {
+            "title": "Cloud Pool 與 Cloud Bed 晨間雲端休憩",
+            "scope": "on-property",
+            "detail": "於海拔 1,088 公尺的巨型懸空網床悠然躺臥，看雲霧在腳下緩緩飄移。"
+          }
+        ],
+        "insiderTip": "八月（尤以盂蘭盆節週為最）是 Tomamu 夏季最繁忙的月份；訂房後請立即預約 OTTO SETTE TOMAMU 及館內 30 樓免費托育服務。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的舒適天氣（10至20°C，降雨適中）帶來極高雲海生成機率、秋收菜單與漸稀的暑期人潮。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "wildlife-nature", "shoulder-sweet-spot"],
+        "seasonalHighlights": "轉涼的九月夜晚易形成明顯溫差逆溫層，造就壯觀的晨間雲海；星野農場亦歡慶北海道馬鈴薯、南瓜與秋鮭的豐收季。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋日雲海平台與氣象導覽散步",
+            "scope": "on-property",
+            "detail": "清晨五點登高，伴隨現場氣象解說欣賞秋季逆溫層催生的磅礴雲海。"
+          },
+          {
+            "title": "OTTO SETTE 秋季北海道北義套餐",
+            "scope": "on-property",
+            "detail": "居高臨下俯瞰林海，品嚐新採十勝根莖時蔬、野生菇蕈與秋季海鮮。"
+          },
+          {
+            "title": "螢火蟲街（Hotalu Street）暮色餐酒漫步",
+            "scope": "on-property",
+            "detail": "沿著燈火點亮的山腰木棧街區，悠閒品嚐職人拉麵、湯咖哩與北海道葡萄酒。"
+          }
+        ],
+        "insiderTip": "九月擁有全年數一數二高的雲海出現機率，且纜車排隊人潮遠比七、八月少上許多。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽明朗的秋日（2至14°C，降雨適中）將 Tomamu 白樺林染成金紅交織，雲海平台營運至十月十七日止。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "十月初至中旬紅葉席捲日高山脈與 Tomamu 山坡，雲海平台則於 2027 年 10 月 17 日結束年度營運。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "季末紅葉與雲海纜車同框體驗",
+            "scope": "on-property",
+            "detail": "把握十月十七日前的最後數週，捕捉火紅秋山穿透翻湧晨霧的罕見奇景。"
+          },
+          {
+            "title": "金黃白樺林散步與農場咖啡館",
+            "scope": "on-property",
+            "detail": "漫步落葉鋪地的金黃林道，再以一杯香濃熱騰騰的 Tomamu 鮮奶可可暖心。"
+          },
+          {
+            "title": "套房展望按摩浴缸紅葉泡湯",
+            "scope": "on-property",
+            "detail": "從高樓層 RISONARE 套房的溫熱浴池俯瞰整片染紅的秋日樹海。"
+          }
+        ],
+        "insiderTip": "務必於 10 月 17 日前造訪以搭乘雲海纜車；度假村整體營業至 10 月 31 日後即進入十一月維修期。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "closed",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "RISONARE Tomamu 與整個星野 TOMAMU 度假村自 11 月 2 日至 30 日進行年度入冬前例行維修休館。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 5,
+          "rainLevel": "moderate"
+        },
+        "tags": ["seasonal-closure"],
+        "seasonalHighlights": "為籌備冬季滑雪營運，2027 年 11 月 2 日至 30 日期間度假村、纜車、微笑海灘與所有餐廳全面休館整備。",
+        "oneTimeEvents": [],
+        "topActivities": [],
+        "insiderTip": "切勿規劃十一月行程——本館於 11 月 2 日至 30 日休館，並於 12 月 1 日迎接滑雪季重新開館。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "白雪紛飛的零下冬日（-12至-2°C，降雪豐沛）於十二月一日開啟滑雪季，愛絲冰城則於十二月二十日開幕。",
+        "weather": {
+          "tempMinC": -12,
+          "tempMaxC": -2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "festivals", "culinary-peak"],
+        "seasonalHighlights": "滑雪纜車與霧冰平台（十二月霧冰生成率高達 72%，居全年之冠）於十二月一日同步開張，愛絲冰城於十二月二十日開幕，冰之甜點與精品店則於十二月三十日登場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "霧冰平台冬季盛大開幕",
+            "scope": "on-property",
+            "detail": "於霧冰生成率最高的十二月搭纜車登上 1,088 公尺，飽覽純白無瑕的高山銀白全景。"
+          },
+          {
+            "title": "早季滑雪與螢火蟲街滑雪後小憩",
+            "scope": "on-property",
+            "detail": "直接滑進日本首座滑進滑出木造街區的溫馨小店與咖啡館。"
+          },
+          {
+            "title": "冰之酒吧與冰之餐廳開幕之夜",
+            "scope": "on-property",
+            "detail": "十二月二十日後造訪全新雕琢的冰屋，在極寒中享用熱騰騰的起司拉麵與冰鎮調酒。"
+          }
+        ],
+        "insiderTip": "若欲體驗愛絲冰城請安排於 12 月 20 日之後抵達，並留意冰之教堂與冰之飯店須至一月二十日才開放。"
+      }
+    }
+  },
+  {
+    "hotelId": 63,
+    "hotelName": "坐忘林 (Zaborin)",
+    "city": "二世古",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 7, 8, 10],
+    "shoulderMonths": [3, 6, 9, 12],
+    "avoidMonths": [4, 5, 11],
+    "annualOverview": "隱身於二世古花園（北海道俱知安）靜謐白樺林中的現代奢華溫泉旅館，僅設 15 棟獨立別墅，每棟皆配備地暖石材地板以及室內與露天雙座源泉掛流火山溫泉浴池。主廚瀨野嘉寬匠心打造的「北懷石（Kita-Kaiseki）」貫穿四季，在深冬大雪、涼爽夏收與金黃十月楓紅間展現極致美學。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "零下暴雪氣候（-10至-2°C，降雪豐沛）帶來及腰的二世古粉雪，以及高聳雪牆環繞的夢幻私人露天風呂。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "連綿不斷的西伯利亞粉雪為白樺林覆上兩公尺厚的純白積雪，主廚瀨野嘉寬則以北海道毛蟹、海膽與白老和牛譜寫冬日北懷石饗宴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雪牆環繞的私人火山露天風呂",
+            "scope": "on-property",
+            "detail": "浸入別墅專屬的源泉掛流露天火山溫泉，靜賞一月粉雪悄然穿過打燈的白樺枝枒。"
+          },
+          {
+            "title": "主廚瀨野嘉寬冬日北懷石晚宴",
+            "scope": "on-property",
+            "detail": "在隱密獨立包廂中從容品嚐多道式北國懷石料理，佐以珍稀北海道清酒。"
+          },
+          {
+            "title": "專屬接駁車直達二世古花園滑雪",
+            "scope": "concierge-access",
+            "detail": "搭乘坐忘林專屬冬季接駁車，10 分鐘即達花園雪場暢滑未經觸碰的樹林粉雪。"
+          }
+        ],
+        "insiderTip": "一月別墅務必提前 9 至 12 個月預訂；請於入住前至少 3 天提交坐忘林飲食禁忌表，並為冬季暴雪預留充裕的機場接駁時間。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "清冽深冬氣候（-10至-1°C，降雪豐沛）兼具巔峰粉雪雪況與被白雪溫柔包覆的靜謐旅館隱居氛圍。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "厚實冬雪勾勒出極簡建築的純粹線條，私人包廂餐桌則正值冬季貝類、鱈魚白子與北海道清酒佐餐的極致時刻。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "野雪粉雪與雪鞋私人秘境導覽",
+            "scope": "concierge-access",
+            "detail": "由禮賓部安排私人嚮導深入二世古寂靜野雪樹林，歸來後立刻跳進熱氣氤氳的私人湯池。"
+          },
+          {
+            "title": "爐邊日本威士忌與清酒品鑑",
+            "scope": "on-property",
+            "detail": "於雪松與清水模交織的靜謐酒廊，細細品味珍稀北海道威士忌與精選在地佳釀。"
+          },
+          {
+            "title": "別墅內專屬指壓與芳療按摩",
+            "scope": "on-property",
+            "detail": "輪流浸泡室內外雙座火山溫泉後，於絕對私密的房內徹底舒緩滑雪後的肌肉緊繃。"
+          }
+        ],
+        "insiderTip": "預訂時請務必明確註明偏好「洋室（Yoshitsu，西式床鋪）」或「和室（Washitsu，榻榻米日式床墊）」別墅。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "回暖且晴朗的晚冬日子（-6至3°C，降雪適中）呈現清晰的羊蹄山遠景、春季滑雪與較充裕的訂房選擇。",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 3,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "日照漸長的晴朗三月天，讓白雪覆頂的羊蹄山在雪原彼端清晰現身，冬日北懷石亦悄然融入初春海味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "花園雪場晴空晨間滑雪",
+            "scope": "concierge-access",
+            "detail": "享受暖陽下的平整春雪與極短排隊人潮，午後回到坐忘林的靜謐森林懷抱。"
+          },
+          {
+            "title": "二世古蒸餾所與清酒廠私人參訪",
+            "scope": "concierge-access",
+            "detail": "午後短程驅車品嚐小批次北海道工藝琴酒、威士忌與春季鮮榨清酒。"
+          },
+          {
+            "title": "日式或西式晨曦饗宴早餐",
+            "scope": "on-property",
+            "detail": "伴隨陽光灑落白樺林，品嚐現炊北海道米飯、炭烤鮮魚與牧場新鮮乳製品。"
+          }
+        ],
+        "insiderTip": "三月房價相較一、二月滑雪巔峰期明顯親民，卻依然保有環繞露天風呂的深厚雪景。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "融雪與泥濘林道（-1至9°C，降雨適中）適逢花園滑雪纜車於四月初關閉，周邊區域進入極致沉靜期。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 9,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "隨著冬季纜車於四月初歇業，坐忘林化為純粹的避世之所，適合整日沉浸於溫泉、雪松圖書室閱讀與初春北海道貝類料理。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "全日室內外雙湯私人溫泉沉浸",
+            "scope": "on-property",
+            "detail": "在淡季極致寂靜的晨昏之間，於別墅兩座富含礦物質的浴池中忘卻時光。"
+          },
+          {
+            "title": "初春過渡期北懷石晚宴",
+            "scope": "on-property",
+            "detail": "搶先品嚐年度第一批野生山菜與冰冷海域的北海道鮮美海味。"
+          }
+        ],
+        "insiderTip": "此時二世古多數滑雪纜車與比羅夫季節餐廳皆未營業，建議將四月視為純粹的溫泉與美食隱居假期。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "涼爽的過渡氣候（4至15°C，降雨適中）迎來山谷晚櫻綻放，但高山健行步道仍覆蓋積雪。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "五月初至中旬俱知安與真狩一帶的北海道晚櫻在雪頂羊蹄山映襯下盛開，鮮嫩綠蘆筍亦正式登上坐忘林春季菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "羊蹄山麓賞櫻與田園景觀自駕",
+            "scope": "concierge-access",
+            "detail": "巡遊俱知安與真狩的櫻花林，欣賞粉嫩櫻花與山頭殘雪交織的春景。"
+          },
+          {
+            "title": "春季蘆筍與山菜北懷石",
+            "scope": "on-property",
+            "detail": "以甘甜在地蘆筍與細膩春季高湯，品味北海道大地甦醒的滋味。"
+          }
+        ],
+        "insiderTip": "淡季接駁車班次較精簡，若計畫於五月順遊小樽海岸或洞爺湖，建議租車自駕。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和乾爽的森林氣候（9至20°C，降雨偏低）避開本州梅雨季，迎來翠綠白樺林、涼爽泡湯氣溫與泛舟體驗。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "low"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "北海道乾爽的六月將坐忘林的白樺林染成一片翠綠，清冽的 10°C 清晨最適合露天泡湯，搭配融雪泛舟與盛產綠蘆筍更顯愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "尻別川春季融雪泛舟",
+            "scope": "concierge-access",
+            "detail": "由私人嚮導帶領，在清澈融雪溪流中穿梭靜謐的白樺林谷。"
+          },
+          {
+            "title": "晨間林鳥鳴唱與露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "在清新的六月晨風中泡湯，聆聽蓬勃林間與山鳥的晨間交響。"
+          },
+          {
+            "title": "初夏北懷石晚宴",
+            "scope": "on-property",
+            "detail": "細品新採二世古時蔬、北海道干貝與在地職人乳製品。"
+          }
+        ],
+        "insiderTip": "六月是避開東京梅雨季的私房時節，不僅能以遠低於冬季的房價入住，清晨氣溫亦極為適合露天泡湯。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的山間日子（14至24°C，降雨適中）化為靜謐高山避暑勝地，兼具積丹海膽巔峰與涼爽夏夜。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "七月迎來積丹半島傳奇的夏季海膽解禁與高山野花盛開，距離僅數分鐘車程的花園雪場更於入夜點亮布魯斯・曼羅的 Mountain Lights 光影裝置。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "盛夏海膽北懷石饗宴",
+            "scope": "on-property",
+            "detail": "品嚐瀨野主廚以甘甜綿密的北海道夏海膽與當令農產匠心打造的極致料理。"
+          },
+          {
+            "title": "積丹半島海岸與海膽一日遊",
+            "scope": "concierge-access",
+            "detail": "向西北驅車 70 分鐘，飽覽鈷藍色絕美海崖並享用漁村海膽午餐。"
+          },
+          {
+            "title": "花園 Mountain Lights 夜間纜車巡禮",
+            "scope": "nearby-cultural",
+            "detail": "入夜後驅車 10 分鐘前往花園，搭纜車靜靜滑過 18 萬盞光纖交織的璀璨山坡。"
+          }
+        ],
+        "insiderTip": "夏季黃昏後請務必隨手關閉紗門，避免山林飛蛾與昆蟲被明亮的別墅燈光吸引入內。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "舒爽的山間暖意（15至25°C，降雨適中）使坐忘林成為高爾夫、健行與品嚐北海道哈密瓜的理想夏日聖殿。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "盛夏甜玉米、夕張哈密瓜與二世古番茄在瀨野主廚的廚房中大放異彩，涼爽的 16°C 山林夏夜更讓私人露天火山溫泉即使在八月中旬依然迷人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "神仙沼亞高山濕原健行導覽",
+            "scope": "concierge-access",
+            "detail": "漫步木棧道穿越薄霧繚繞的高山濕原，遠眺二世古火山群峰。"
+          },
+          {
+            "title": "花園高爾夫球場晨間揮桿",
+            "scope": "nearby-cultural",
+            "detail": "於 10 分鐘車程外的白樺球道開球，感受北海道涼爽乾爽的山間空氣。"
+          },
+          {
+            "title": "星空下的暮色露天風呂",
+            "scope": "on-property",
+            "detail": "當夜溫降至舒爽的 16°C，沉浸於富含礦物質的火山溫泉中仰望繁星。"
+          }
+        ],
+        "insiderTip": "建議安排於下午 2 點至 5 點間辦理入住，預留充裕時間在晚間北懷石開席前先享受一場靜謐的森林泡湯。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "秋高氣爽的舒適天氣（10至20°C，降雨適中）迎來北海道豐饒秋收、余市酒莊巡禮與靜謐別墅隱私。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "隨著涼爽泡湯氣溫回歸，北海道秋收季節以鮮甜鮭魚卵、南瓜、野生菇蕈與余市葡萄採收華麗揭幕。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "余市酒鄉與 Nikka 威士忌專車之旅",
+            "scope": "concierge-access",
+            "detail": "預約私人司機向北驅車 60 分鐘，探訪精品黑皮諾酒莊與歷史悠久的 Nikka 蒸餾所。"
+          },
+          {
+            "title": "秋收北懷石與余市葡萄酒佐餐",
+            "scope": "on-property",
+            "detail": "以坐忘林酒窖珍藏的稀少余市在地葡萄酒，佐配瀨野主廚的初秋北海道佳餚。"
+          },
+          {
+            "title": "靜謐晨茶與圖書室冥想",
+            "scope": "on-property",
+            "detail": "在九月寧靜白樺林間，細細體悟旅館「坐忘（靜坐忘憂）」的禪意哲學。"
+          }
+        ],
+        "insiderTip": "九月是葡萄酒愛好者的夢幻季節——不妨請坐忘林侍酒師為您的懷石料理搭配坊間難尋的余市自然酒。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽爽朗的秋日（3至14°C，降雨適中）將坐忘林周圍的白樺林染成耀眼的金黃與火紅紅葉。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十月中旬紅葉步入巔峰，將坐忘林私人白樺林染成一片璀璨金黃，搭配 5°C 清冽夜晚的露天溫泉與秋季菇蕈海鮮菜單，堪稱絕配。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "金黃白樺紅葉露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "浸泡於蒸氣裊裊的火山溫泉中，任由金黃白樺葉緩緩飄落於私人石造湯池畔。"
+          },
+          {
+            "title": "二世古全景線賞楓兜風",
+            "scope": "concierge-access",
+            "detail": "馳騁山嶺公路，飽覽火紅花楸、金黃白樺與白煙裊裊的火山噴氣孔。"
+          },
+          {
+            "title": "秋蕈與鮭魚卵北懷石饗宴",
+            "scope": "on-property",
+            "detail": "以香氣濃郁的北海道秋蕈、鮮甜鮭魚卵與溫熱純米酒，頌讚深秋極致美味。"
+          }
+        ],
+        "insiderTip": "金黃白樺最盛期請提早預訂 10 月 5 日至 20 日；二世古全景線將於十月下旬冬季封路。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "濕冷雨雪交加的初冬氣候（-3至6°C，雨雪偏多），紅葉已落而滑雪纜車尚未開放，僅適合純粹館內靜養。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "落葉後的白樺枝幹與飄落的初雪勾勒出寂寥詩意的禪境，旅館正為冬季滑雪季暖身，初冬海鮮亦陸續上桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雙湯私人溫泉深度靜養",
+            "scope": "on-property",
+            "detail": "避開十一月濕冷雨雪，沉浸於溫熱地暖與室內外雙座火山溫泉的極致療癒中。"
+          },
+          {
+            "title": "初冬北懷石品鑑晚宴",
+            "scope": "on-property",
+            "detail": "於靜謐私密包廂內享用暖胃高湯、冬季根莖時蔬與北海道冷水鮮魚。"
+          }
+        ],
+        "insiderTip": "若以滑雪或賞楓為目的建議避開十一月；十一月初起北海道自駕已強制配備冬季雪胎。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "白雪紛飛的節慶日子（-8至0°C，降雪豐沛）為白樺林披上新雪，並迎來花園滑雪場開季。",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 0,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十二月新雪將 15 棟別墅化為水墨冬景，花園滑雪纜車於月初開放，北海道鮮蟹與和牛亦成為節慶餐桌的主角。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "搭乘坐忘林接駁車搶滑早季粉雪",
+            "scope": "concierge-access",
+            "detail": "搭乘 10 分鐘專屬接駁車前往剛開季的花園雪場，暢享早冬粉雪。"
+          },
+          {
+            "title": "節慶冬日北懷石晚宴",
+            "scope": "on-property",
+            "detail": "以北海道螃蟹、頂級和牛與精選清酒佐餐，歡度聖誕與歲末佳節。"
+          },
+          {
+            "title": "雪夜私人露天溫泉靜泡",
+            "scope": "on-property",
+            "detail": "置身溫暖露天浴池，靜看十二月無聲落雪層層堆積於深色火山岩上。"
+          }
+        ],
+        "insiderTip": "十二月上旬（12月1日至15日）訂房較為從容且房價親民，聖誕節至跨年期間則適用旺季高價與最低連住規範。"
+      }
+    }
+  },
+  {
+    "hotelId": 64,
+    "hotelName": "西村屋本館 (Nishimuraya Honkan)",
+    "city": "城崎",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 4, 11, 12],
+    "shoulderMonths": [3, 5, 9, 10],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "創立逾 165 年、坐落於楊柳垂岸的城崎溫泉鄉（兵庫縣豐岡市），這座榮獲米其林二星鑰的羅萊夏朵（Relais & Châteaux）名門溫泉旅館，以 29 間靜謐榻榻米數寄屋造客房環抱古典日本庭園，並擁有三座天然溫泉大浴場與料理長高橋悅信操刀的房內懷石料理。冬季松葉蟹季（十一月至三月）與春季河畔賞櫻為其無可取代的巔峰季節。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清冽且常伴飄雪的冬日（0至7°C，雨雪豐沛）完美體現城崎熱氣氤氳的溫泉風情與松葉蟹料理巔峰。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "白雪輕灑於垂柳依依的大谿川石橋，日本海頂級松葉蟹（11月7日至3月31日）甜度正達巔峰，於房內以刺身、炭烤、水煮與鮮美螃蟹鍋多吃呈現。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "頂級松葉蟹全席房內懷石料理",
+            "scope": "on-property",
+            "detail": "品嚐附有產地標籤的津居山港活松葉蟹多吃饗宴，並以吸飽蟹膏精華的雜炊劃下完美句點。"
+          },
+          {
+            "title": "吉之湯竹林庭園露天風呂",
+            "scope": "on-property",
+            "detail": "於檜木室內浴池與夜間點燈的竹林庭園露天風呂舒展身心（開放至凌晨 12:30）。"
+          },
+          {
+            "title": "浴衣外湯巡禮漫步",
+            "scope": "nearby-cultural",
+            "detail": "換上西村屋量身挑選的浴衣與羽織，憑免費外湯通行證漫步雪中溫泉街巡遊各座古湯。"
+          }
+        ],
+        "insiderTip": "請留意西村屋本館僅接待 10 歲以上貴賓；頂級松葉蟹與但馬牛全席方案請務必提前數月預訂，且房內浴缸為加熱自來水，三座館內公共浴場方為純正天然溫泉。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "寒峭多雪的日本海冬季氣候（0至8°C，雨雪豐沛）帶來極致松葉蟹饗宴與雪燈交織的外湯巡禮。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "隆冬降雪將西村屋中央庭園化為水墨名畫，步出雪夜熱氣蒸騰的運河散步歸來，正適合以松葉蟹與但馬牛懷石料理暖胃。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "招月庭森林私人湯屋水療體驗",
+            "scope": "concierge-access",
+            "detail": "搭乘免費接駁車前往姊妹館招月庭，獨享 70 分鐘森林露天貸切風呂與岩盤桑拿。"
+          },
+          {
+            "title": "清酒室兵庫職人地酒品鑑",
+            "scope": "on-property",
+            "detail": "品飲精選兵庫在地純米清酒，完美襯托細緻冬蟹與但馬和牛的油脂香氣。"
+          },
+          {
+            "title": "鴻之湯晨間森林露天外湯",
+            "scope": "nearby-cultural",
+            "detail": "清晨七點步行前往城崎最古老、背倚山林的公共外湯（2026年底全新翻修）享受頭湯。"
+          }
+        ],
+        "insiderTip": "規劃外湯巡禮前請先確認各浴場每週公休日（里之湯目前持續重建休館，其餘六座外湯採每週輪休制）。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "微涼漸暖的早春日子（3至12°C，降雨適中）為松葉蟹季最後數週，積雪消退且冬季人潮漸稀。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "松葉蟹季於三月三十一日畫下句點，三月是品嚐冬蟹的最後良機，同時河畔柳樹抽出新芽，日本海初春螢烏賊亦陸續登場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "季末松葉蟹與但馬牛懷石料理",
+            "scope": "on-property",
+            "detail": "於房內一道道細品當季最後一波鮮甜松葉蟹與入口即化的頂級但馬牛。"
+          },
+          {
+            "title": "城崎纜車與溫泉寺登高參拜",
+            "scope": "nearby-cultural",
+            "detail": "搭乘纜車登上大師山頂遠眺日本海全景，並參拜守護城崎千年的古剎溫泉寺。"
+          },
+          {
+            "title": "別館平田館數寄屋建築鑑賞",
+            "scope": "on-property",
+            "detail": "細賞 1960 年由數寄屋建築大師平田雅哉打造的平田館美學，並於靜謐的尚之湯泡湯。"
+          }
+        ],
+        "insiderTip": "三月中旬至下旬既能享受頂級松葉蟹饗宴，又可避開隆冬鐵路大雪延誤與二月高峰房價。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和宜人的春日（8至18°C，降雨適中）為木屋町通披上浪漫櫻花，並迎來歷史悠久的城崎溫泉祭。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "四月初數百株櫻花沿木屋町通與柳蔭運河盛放，隨後城崎溫泉祭（4月23日至24日）隆重登場，感念八世紀開湯祖師道智上人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "木屋町通夜櫻浴衣散步",
+            "scope": "nearby-cultural",
+            "detail": "腳踩傳統木屐漫步於運河上空點燈綻放的櫻花隧道，感受極致和風春夜。"
+          },
+          {
+            "title": "春季螢烏賊與竹筍懷石饗宴",
+            "scope": "on-property",
+            "detail": "品嚐高橋料理長以鮮嫩但馬竹筍、日本海比目魚與但馬牛演繹的春日懷石。"
+          },
+          {
+            "title": "城崎溫泉祭古裝遊行（4月23日至24日）",
+            "scope": "nearby-cultural",
+            "detail": "觀賞僧侶與地方居民身著古裝，共同慶賀城崎靈泉開湯千餘年的傳統盛典。"
+          }
+        ],
+        "insiderTip": "四月初賞櫻季請提早數月預訂庭園景觀套房，或已翻新附設露天泡浴的「蓬萊」、「觀月」、「本陣」等頂級客室。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖清新的氣候（13至23°C，降雨適中）展現搖曳翠綠柳絲、黃金週後的清幽外湯與靜謐庭園景致。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "嫩綠垂柳輕拂城崎石橋，鄰近玄武洞公園的壯觀柱狀玄武岩洞與豐岡東方白鸛保護區在五月暖陽下生氣盎然。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "玄武洞公園玄武岩洞與白鸛之鄉之旅",
+            "scope": "concierge-access",
+            "detail": "短程專車造訪鬼斧神工的六角形火山岩洞，並近距離觀察日本珍稀東方白鸛。"
+          },
+          {
+            "title": "福之湯露天岩石風呂",
+            "scope": "on-property",
+            "detail": "在蔥鬱庭園樹蔭下，浸泡於西村屋靜謐雅致的岩石露天風呂。"
+          },
+          {
+            "title": "城崎麥稈細工傳統工藝體驗",
+            "scope": "nearby-cultural",
+            "detail": "沿著運河拜訪在地職人，親手學習傳承 300 年的彩色大麥稈鑲嵌藝術。"
+          }
+        ],
+        "insiderTip": "避開五月初黃金週高峰，五月中下旬不僅外湯巡禮格外清幽，房價也遠比螃蟹季親民。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季帶來頻繁陣雨與攀升濕度（17至26°C，降雨偏高），較不利於穿著浴衣在各外湯間漫步。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "雨潤石橋與盛開繡球花賦予城崎一抹幽靜的文學氣息，西村屋本館的私密庭園與館內清幽浴場成為絕佳避雨聖殿。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨中賞庭與迎賓抹茶時光",
+            "scope": "on-property",
+            "detail": "坐於榻榻米廊台靜聽梅雨輕打青苔與石燈籠，細賞 165 年歷史的中央庭園。"
+          },
+          {
+            "title": "城崎文藝館室內文化巡禮",
+            "scope": "nearby-cultural",
+            "detail": "躲進室內探索城崎深厚的文學底蘊，包含志賀直哉名作《在城崎》的創作背景。"
+          },
+          {
+            "title": "初夏鮑魚與但馬牛懷石晚宴",
+            "scope": "on-property",
+            "detail": "於房內細品日本海活鮑、溪流香魚與備長炭炙烤但馬牛。"
+          }
+        ],
+        "insiderTip": "微雨時不妨向館方借用傳統和傘，步行僅 2 分鐘即可抵達鄰近的曼陀羅湯。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "炎熱潮濕的盛夏氣候（22至30°C，降雨偏高）使泡湯略感溫熱，但七月下旬起的夏夜煙火為小鎮注入熱鬧活力。",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "extreme-heat", "monsoon-risk"],
+        "seasonalHighlights": "城崎溫泉夏日物語「夢花火」自七月下旬至八月每逢平日夜晚於柳岸運河上空綻放，並伴隨懷舊夜市與頂級但馬牛饗宴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "身著浴衣欣賞運河「夢花火」煙火",
+            "scope": "nearby-cultural",
+            "detail": "七月下旬平日晚間九點漫步街頭，仰望絢爛煙火直接在古老木橋上空綻放。"
+          },
+          {
+            "title": "盛夏鮑魚、香魚與但馬牛懷石",
+            "scope": "on-property",
+            "detail": "於清涼榻榻米客室內品嚐冰鎮日本海刺身、鹽烤香魚與豐腴但馬和牛。"
+          },
+          {
+            "title": "竹野濱海岸晨間戲水之旅",
+            "scope": "concierge-access",
+            "detail": "向北搭車 15 分鐘，投入山陰海岸聯合國教科文組織世界地質公園的湛藍清澈海水。"
+          }
+        ],
+        "insiderTip": "七月建議將外湯巡禮安排在清晨七點或晚間九點半過後，避開日間高溫與濕氣。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "酷熱盛夏氣溫（23至32°C，降雨適中）使泡湯較為燥熱，但熱鬧的夏日煙火與盂蘭盆節水燈儀式別具風情。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "平日晚間「夢花火」持續照亮小鎮至八月下旬，並伴隨八月初的故鄉祭以及大谿川畔浪漫的放水燈儀式。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夜間「夢花火」與懷舊緣日夜市",
+            "scope": "nearby-cultural",
+            "detail": "沿著垂柳運河感受懷舊日本祭典攤位、清涼刨冰與夜空煙火。"
+          },
+          {
+            "title": "吉之湯深夜靜謐泡湯",
+            "scope": "on-property",
+            "detail": "待晚間十一點夜風為竹林庭園帶來涼意後，獨享不受打擾的舒心泡湯。"
+          },
+          {
+            "title": "三寶西村屋（Sanpou）職人炭火午餐",
+            "scope": "nearby-cultural",
+            "detail": "走訪西村屋位於主街的摩登姊妹餐廳，品嚐爐火直烤但馬珍饈與在地精釀啤酒。"
+          }
+        ],
+        "insiderTip": "請留意西村屋本館不接待 10 歲以下兒童；攜帶幼童的家庭旅客建議改訂姊妹館「西村屋招月庭」。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "微暖且偶有颱風陣雨的天氣（19至27°C，降雨偏高）漸轉為舒爽秋夜，迎來初秋紅楚蟹開捕。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "香住紅楚蟹於九月率先解禁，伴隨新收成的但馬白鸛米、日本栗子與暑期過後清幽許多的外湯浴場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋紅楚蟹與松茸懷石料理",
+            "scope": "on-property",
+            "detail": "搶先品嚐甘甜的秋季紅楚蟹、香氣馥郁的秋蕈與新收但馬米。"
+          },
+          {
+            "title": "平日清幽外湯巡禮",
+            "scope": "nearby-cultural",
+            "detail": "避開人潮從容走訪城崎六座開放外湯，包含坐擁瀑布庭園露天風呂的御所之湯。"
+          },
+          {
+            "title": "出石城下町皿蕎麥麵一日遊",
+            "scope": "concierge-access",
+            "detail": "向南驅車 35 分鐘探訪「但馬小京都」，漫步武家老街並挑戰傳統出石皿蕎麥麵。"
+          }
+        ],
+        "insiderTip": "九月下旬氣候轉涼、泡湯愜意，且能在冬季松葉蟹旺季加價前以靜謐步調品味秋收料理。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的宜人氣候（12至21°C，降雨適中）最適合穿浴衣散步、欣賞城崎地車祭與品嚐松茸懷石。",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "震撼人心的城崎秋祭地車祭（10月14日至15日）以木造神轎衝撞與太鼓聲響徹古街，松茸與秋栗亦正值味覺巔峰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "城崎秋祭地車祭（10月14日至15日）",
+            "scope": "nearby-cultural",
+            "detail": "親眼見證傳承數百年的熱血儀式，看木造山車在城崎古老街道上激烈交鋒。"
+          },
+          {
+            "title": "秋季松茸與但馬牛懷石晚宴",
+            "scope": "on-property",
+            "detail": "於房內細品香氣四溢的松茸土瓶蒸、秋栗與油花細密的但馬和牛。"
+          },
+          {
+            "title": "城崎纜車與初秋山稜全景",
+            "scope": "nearby-cultural",
+            "detail": "登上大師山頂露台，在清朗十月秋空下遠眺圓山川出海口壯闊景致。"
+          }
+        ],
+        "insiderTip": "若欲參與 10 月 14 至 15 日的地車祭請務必提早預訂，各地祭典愛好者會迅速訂滿城崎頂級溫泉旅館。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "涼爽清朗的秋日（7至16°C，降雨適中）完美交會溫泉寺火紅楓葉與十一月七日盛大解禁的松葉蟹季。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "松葉蟹季於十一月七日正式解禁，並於月底舉辦城崎螃蟹感謝祭，同時火紅楓葉映照西村屋青苔庭園與溫泉寺山坡。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開季首波松葉蟹懷石饗宴",
+            "scope": "on-property",
+            "detail": "於套房內歡慶日本海活松葉蟹解禁，盡享刺身、炭烤與高湯涮煮的極致鮮甜。"
+          },
+          {
+            "title": "溫泉寺與西村屋庭園紅葉鑑賞",
+            "scope": "nearby-cultural",
+            "detail": "欣賞火紅楓樹點亮溫泉寺後方山林與本館古典青苔庭園的絕美秋色。"
+          },
+          {
+            "title": "晚宴後曼陀羅湯與福之湯泡湯",
+            "scope": "on-property",
+            "detail": "在 8°C 的清冽秋夜星光下，步入熱氣騰騰的露天溫泉徹底舒展。"
+          }
+        ],
+        "insiderTip": "十一月七日以後的住宿請至少提前 4 至 6 個月預訂——紅葉與松葉蟹開季重疊的數週是城崎最搶手的黃金檔期。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "寒峭洋溢節慶氣息的初冬（2至10°C，雨雪豐沛）結合熱氣蒸騰的溫泉、巔峰松葉蟹與初雪景致。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "festivals"],
+        "seasonalHighlights": "十二月中下旬常迎來初雪輕覆城崎瓦簷，勾勒出最經典的冬日溫泉畫卷，並伴隨極品松葉蟹宴與傳統跨年除夕準備。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬日松葉蟹與但馬牛懷石饗宴",
+            "scope": "on-property",
+            "detail": "在溫暖障子門燈影相伴下，品嚐高橋料理長最具代表性的冬季房內晚宴。"
+          },
+          {
+            "title": "吉之湯冬夜露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "隨著十二月寒夜降臨小鎮，沉浸於點燈竹林庭園的溫熱泉水中。"
+          },
+          {
+            "title": "特急城崎號冬日山林景觀列車",
+            "scope": "concierge-access",
+            "detail": "自京都搭乘 2.5 小時直達列車穿越雲霧杉林抵達城崎溫泉站，再轉乘免費旅館接駁車輕鬆抵達。"
+          }
+        ],
+        "insiderTip": "十二月下旬與跨年住宿須提前 6 個月以上預訂；建議於下午 4 點前辦理入住，以便在傍晚 6 點螃蟹晚宴前先巡禮兩座外湯。"
+      }
+    }
+  }
+]

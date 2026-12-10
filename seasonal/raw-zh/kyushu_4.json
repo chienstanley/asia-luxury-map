@@ -1,0 +1,1285 @@
+[
+  {
+    "hotelId": 87,
+    "hotelName": "別府全日空洲際度假酒店 (ANA InterContinental Beppu Resort & Spa)",
+    "city": "別府",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "雄踞蒸氣裊裊的明礬山坡並俯瞰壯麗別府灣，這座 89 室山頂度假酒店將經典無邊際泳池、明礬源泉露天風呂，與 Atelier 精緻大分美饌及僅設 8 席的「豐後前 無水（Bungomae Musui）」壽司吧檯完美融合。居高臨下的山海全景於春櫻、秋楓與清冽冬日晨曦時節最為耀眼，唯前往別府市區需仰賴酒店接駁車或計程車。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽乾爽的冬日（2–10°C）帶來別府灣澄澈日出，以及「豐後前 無水」最肥美的冬季海味。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "明礬溫泉區的硫磺地熱白煙在清朗冬日藍天下戲劇性翻騰。「豐後前 無水」端出豐後水道極品冬河豚、關鯖魚與寒鰤；Elements 餐廳則持續供應冬季半自助饗宴至 2 月 28 日。",
+        "oneTimeEvents": [
+          {
+            "title": "住友典藏精選展",
+            "startDate": "2026-11-23",
+            "endDate": "2027-01-17",
+            "note": "大分縣立美術館名作特展，往南車程約 25 分鐘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「豐後前 無水」8 席私密無菜單壽司",
+            "scope": "on-property",
+            "detail": "於俯瞰海灣的極致私密板前，品嚐當令豐後水道冬季頂級漁獲。"
+          },
+          {
+            "title": "明礬溫泉露天風呂日出暖浴",
+            "scope": "on-property",
+            "detail": "浸潤於熱氣氤氳的天然礦泉，靜賞金色冬日晨光緩緩灑滿別府灣。"
+          },
+          {
+            "title": "鐵輪溫泉「地獄蒸」地熱料理體驗",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車下山 10 分鐘，親手以天然火山地熱蒸氣烹調冬季鮮蔬與海味。"
+          }
+        ],
+        "insiderTip": "「豐後前 無水」僅設 8 席，與 Atelier 吧檯皆需提前數週預訂；山頂風勢較強，務必備妥保暖外套。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷氣候（3–11°C）結合別府全年最靜謐的月份，最適合從容體驗 HARNN 傳統水療並飽覽澄澈海景。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "靜謐的二月最適合在明礬天然礦泉、私人家族湯屋與 HARNN Heritage Spa 之間慢節奏交替。山下的明礬溫泉鄉內，傳統茅草「湯之花小屋」正靜靜結晶出天然溫泉礦物粉。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "HARNN Heritage Spa 草本芳療儀式",
+            "scope": "on-property",
+            "detail": "於微寒冬日午後享受泰式靈感芳療與溫熱火山石身心療程。"
+          },
+          {
+            "title": "明礬「湯之花」茅草小屋聚落散策",
+            "scope": "nearby-cultural",
+            "detail": "上坡 5 分鐘探訪傳承百年的硫磺結晶採集小屋，並品嚐招牌地獄蒸溫泉布丁。"
+          },
+          {
+            "title": "Atelier 大分和牛精緻套餐",
+            "scope": "on-property",
+            "detail": "於開放式廚房吧檯旁細品頂級和牛，佐以珍稀九州葡萄酒。"
+          }
+        ],
+        "insiderTip": "二月山頂寒風下，戶外溫水無邊際泳池體感仍偏涼；若偏好無風遮蔽泡湯，建議預約館內私人湯屋。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和的 6–15°C 春日搭配適中降雨，為無邊際泳池畔帶來初春暖意與三月下旬櫻花。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "三月下旬喚醒別府公園與通往鐵輪山坡的櫻花。Atelier 端出春季別府灣軟絲與大分春筍，Aqua 池畔露台亦重新迎接陽光午後微醺時光。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Atelier 春季品嚐菜單",
+            "scope": "on-property",
+            "detail": "品嚐別府灣春軟絲、大分和牛澄清湯與季節炭烤佳餚。"
+          },
+          {
+            "title": "別府地獄溫泉巡禮（地獄めぐり）晨間散策",
+            "scope": "nearby-cultural",
+            "detail": "下山 10 分鐘於清朗春氣中探訪鈷藍色的海地獄與蒸氣翻騰的鐵輪名泉。"
+          },
+          {
+            "title": "The Lounge 春季草莓下午茶",
+            "scope": "on-property",
+            "detail": "俯瞰甦醒中的山坡綠意，細品大分當令草莓法式甜點。"
+          }
+        ],
+        "insiderTip": "善用酒店免費接駁巴士往返別府車站，輕鬆探訪市區名物「雞天婦羅（Toriten）」老店，省去山坡停車煩惱。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 10–19°C 氣候匯聚滿開櫻花、別府八湯溫泉祭與震撼人心的扇山火祭。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "四月上旬別府盛大慶祝「別府八湯溫泉祭」，並以壯觀的「扇山火祭」掀起最高潮——鄰近扇山整片草坡燃起壯闊山火，直接自度假酒店山坡露台即可一覽無遺。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "酒店露台直擊「扇山火祭」奇觀",
+            "scope": "on-property",
+            "detail": "四月上旬於酒店高地露台，親睹熊熊火焰橫掃扇山整片山坡的震撼畫面。"
+          },
+          {
+            "title": "別府八湯溫泉祭與百年竹瓦溫泉砂湯",
+            "scope": "nearby-cultural",
+            "detail": "於春季祭典期間探訪建於 1879 年的經典木造竹瓦溫泉，體驗傳統熱砂浴。"
+          },
+          {
+            "title": "The Bar 日落九州工藝琴酒",
+            "scope": "on-property",
+            "detail": "俯瞰別府灣暮色，細品九州草本琴酒與日本威士忌。"
+          }
+        ],
+        "insiderTip": "若想一次收穫滿開櫻花與扇山火祭，四月上旬海景客房請務必提前 4 至 6 個月預訂。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "5 月 5 日黃金週過後，15–23°C 的晴暖日子造就無邊際泳池最佳日光浴氣候與清朗鶴見岳纜車視野。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "黃金週過後的五月帶來 22°C 理想池畔氣候，鶴見岳山頂亦盛放粉紅野生深山霧島杜鵑。Aqua 池畔酒廊最適合享受陽光灑落的午後餐前酒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "無邊際泳池與 Aqua 露台日光浴",
+            "scope": "on-property",
+            "detail": "於 22°C 清朗陽光下在蒸氣明礬谷之上暢游，坐擁無遮蔽海灣全景。"
+          },
+          {
+            "title": "別府空中纜車登鶴見岳賞杜鵑",
+            "scope": "nearby-cultural",
+            "detail": "五月下旬搭乘 10 分鐘纜車登上 1,375 公尺山頂，欣賞鋪滿火山頂的粉紅野生杜鵑。"
+          },
+          {
+            "title": "「豐後前 無水」初夏無菜單壽司",
+            "scope": "on-property",
+            "detail": "品嚐鮮甜的豐後水道名產關竹筴魚（Seki-aji）與季節貝類。"
+          }
+        ],
+        "insiderTip": "避開 4 月 29 日至 5 月 5 日的黃金週，屆時地獄溫泉與無邊際泳池畔將湧入年度高峰家庭客。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 19–26°C 梅雨季豪雨常令別府灣籠罩濃霧，惟館內水療與多元美饌依然從容。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "onsen-season"],
+        "seasonalHighlights": "六月梅雨雲霧直接飄過明礬山丘，將戶外露天風呂化作詩意迷霧秘境。館內坐擁五大餐飲空間與 HARNN Heritage Spa，即使雨天亦能享受極致舒適的度假體驗。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "明礬溫泉與桑拿聽雨循環",
+            "scope": "on-property",
+            "detail": "浸潤於絲滑天然礦泉，靜聽梅雨輕敲雪松屋簷。"
+          },
+          {
+            "title": "HARNN Heritage Spa 半日芳療靜修",
+            "scope": "on-property",
+            "detail": "於驟雨午後享受深層芳香精油按摩與草本敷體療程。"
+          },
+          {
+            "title": "Elements 週五限定半自助午宴與溫泉",
+            "scope": "on-property",
+            "detail": "悠閒享用大分旬味午餐並搭配午後泡湯與草本桑格利亞酒。"
+          }
+        ],
+        "insiderTip": "六月提供全年最親民的房價，亦是最容易獲得洲際行政俱樂部（Club InterContinental）升等的月份。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "濕熱的 23–30°C 氣候伴隨月初梅雨令正午觀光略顯吃力，惟傍晚池畔微風與海灣煙火格外迷人。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "festivals"],
+        "seasonalHighlights": "七月下旬迎來「別府夏之宵祭」與別府灣海上煙火大會，自度假酒店山頂陽台即可居高臨下欣賞。正午時段最適合於無邊際泳池與冷氣酒廊間交替消暑。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "暮色無邊際泳池與別府灣夜景",
+            "scope": "on-property",
+            "detail": "黃昏時分凌駕於悶熱市區之上，手執 Aqua 冰涼調酒消暑。"
+          },
+          {
+            "title": "別府夏季海上煙火高空觀禮",
+            "scope": "on-property",
+            "detail": "七月下旬直接於山頂海景陽台欣賞煙火在別府灣綻放，免去海濱人擠人。"
+          },
+          {
+            "title": "「豐後前 無水」沁涼夏季壽司",
+            "scope": "on-property",
+            "detail": "於涼爽板前品嚐鮮甜豐後水道夏魚與冰鎮大分清酒。"
+          }
+        ],
+        "insiderTip": "夏季建議預訂「洲際行政俱樂部海景客房」，無須下山即可於冷氣房內優雅享用下午茶與暮色調酒。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "炎熱的 24–32°C 白晝伴隨海風，使山頂無邊際泳池成為盛夏度假首選，惟仍需留意颱風風險。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "有別於內陸盆地城市，酒店居高臨下的海岸位置常有徐徐海風吹拂。白天沉醉於無邊際泳池，入夜則於 Atelier 享用精緻大分美饌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "全日無邊際泳池與池畔涼亭靜修",
+            "scope": "on-property",
+            "detail": "將山頂泳池作為盛夏主角，俯瞰波光粼粼的別府灣。"
+          },
+          {
+            "title": "The Bar 夏夜大分麥燒酎與琴酒品飲",
+            "scope": "on-property",
+            "detail": "日落後細品大分珍貴麥燒酎與清爽臭橙（Kabosu）柑橘調酒。"
+          },
+          {
+            "title": "別府市竹細工傳統產業會館賞藝",
+            "scope": "nearby-cultural",
+            "detail": "正午酷暑時段留守室內，鑑賞別府享譽國際的編織竹藝工藝。"
+          }
+        ],
+        "insiderTip": "八月請密切關注九州颱風預報，並為大分機場航班或音速號（Sonic）特快列車保留彈性。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（20–27°C），月初雖有颱風風險，但九月下旬迎來清朗微風與清幽池畔時光。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "隨著月底暑濕消散，大分新鮮青臭橙（Kabosu）收成季為 Atelier、Elements 與 The Bar 注入清新果香。較稀少的人潮讓無邊際泳池與明礬露天風呂格外從容。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Atelier 初秋臭橙與豐後海味晚宴",
+            "scope": "on-property",
+            "detail": "品嚐香氣馥郁的大分青臭橙搭配秋季豐後水道鮮魚與和牛。"
+          },
+          {
+            "title": "九月下旬泳池與溫泉冷熱交替體驗",
+            "scope": "on-property",
+            "detail": "於 24°C 舒爽午後交替享受戶外泳池與溫熱礦泉。"
+          },
+          {
+            "title": "鐵輪溫泉古街平季漫步",
+            "scope": "nearby-cultural",
+            "detail": "趁觀光團稀少，悠閒穿梭蒸氣瀰漫的石板巷弄與歷史蒸浴屋。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、度假村清幽且房價相對親民。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 14–22°C 晴日降雨稀少，帶來跨越別府灣的銳利視野與豐盛秋季美饌。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "澄澈的十月晴空讓視野一路越過別府灣遠眺四國海平線。十月下旬鶴見岳高處楓葉率先轉紅，Atelier 亦端出大分秋茸與丹波栗佳餚。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鶴見岳空中纜車初紅秋葉巡禮",
+            "scope": "nearby-cultural",
+            "detail": "前往 15 分鐘車程外的纜車站，搶先於 1,375 公尺山頂欣賞初紅山楓。"
+          },
+          {
+            "title": "「豐後前 無水」秋季無菜單壽司",
+            "scope": "on-property",
+            "detail": "品嚐肥美豐後水道關鯖魚、秋鯛與秋季限定九州清酒。"
+          },
+          {
+            "title": "Aqua 露台黃金時刻微醺",
+            "scope": "on-property",
+            "detail": "靜賞清朗十月暮色緩緩覆蓋下方蒸氣山谷。"
+          }
+        ],
+        "insiderTip": "十月建議指定高樓層「海景大床房」或套房，獨享毫無遮蔽的海上日出全景。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清冽的 9–17°C 日子將明礬山坡染上燦爛秋色，與熱氣騰騰的山頂礦泉相得益彰。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月中旬將明礬山坡與通往由布院的山嶺染成緋紅與金黃，清冷秋氣中翻騰的白色地熱煙霧更顯壯觀。結束秋日兜風後回到山頂露天風呂泡湯，堪稱極致享受。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋夜繁星下的明礬露天風呂",
+            "scope": "on-property",
+            "detail": "浸潤於熱騰騰的天然礦泉，俯瞰別府璀璨燈火與海灣倒影。"
+          },
+          {
+            "title": "翻越山並公路紅葉大道前往由布院",
+            "scope": "nearby-cultural",
+            "detail": "往西駕車 30 分鐘穿越緋紅山嶺，直抵金鱗湖賞楓。"
+          },
+          {
+            "title": "Atelier 盛秋豐後和牛晚宴",
+            "scope": "on-property",
+            "detail": "以炭烤大分豐後牛與醇厚紅酒歡慶秋收。"
+          }
+        ],
+        "insiderTip": "十一月別府秋季溫泉旺季需求極高，週末住房請務必提前 4 至 6 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冽的 4–12°C 氣候，結合別府灣著名的冬日聖誕煙火與 Elements 歲末節慶饗宴。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十二月下旬迎來「別府聖誕幻想曲（Beppu Christmas Fantasia）」，連兩晚於別府灣上空施放搭配樂曲的冬日煙火。館內 Elements 亦於 12 月 19 日至 1 月 3 日推出節慶半自助饗宴。",
+        "oneTimeEvents": [
+          {
+            "title": "住友典藏精選展",
+            "startDate": "2026-11-23",
+            "endDate": "2027-01-17",
+            "note": "大分縣立美術館名作特展，往南車程約 25 分鐘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "別府聖誕幻想曲冬日煙火高空觀賞",
+            "scope": "on-property",
+            "detail": "十二月下旬直接自山頂海景陽台，欣賞璀璨冬夜煙火在別府灣綻放。"
+          },
+          {
+            "title": "Elements 歲末節慶晚宴",
+            "scope": "on-property",
+            "detail": "12 月 19 日至 1 月 3 日品嚐大分節慶限定佳餚與精選美酒。"
+          },
+          {
+            "title": "冬日明礬溫泉與 HARNN 水療",
+            "scope": "on-property",
+            "detail": "感受清冷十二月海風與熱騰騰明礬礦泉的極致療癒。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 5–18 日）尚未進入 12 月 19 日起的節慶加價期，是清幽超值的冬日泡湯空檔。"
+      }
+    }
+  },
+  {
+    "hotelId": 228,
+    "hotelName": "別府 神仙 (Beppu Shinsen)",
+    "city": "別府",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "由高千穗名宿「旅館 神仙」名門家族於 2026 年七月在靜謐南立石區揭幕，這座隸屬日本旅館協會（Ryokan Collection）、僅設四間套房的成人限定傑作，重新定義了別府的極致私密奢華。每間 122 至 183 平方公尺的宮殿級套房皆坐擁私人日本庭園、天然露天風呂、岩盤浴與書齋，並呈獻以宮崎夢幻「尾崎牛」與豐後水道海味為主角的京懷石。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽乾爽的冬日（2–10°C）人潮稀少，凸顯套房內私人岩盤浴、露天風呂與極品冬日河豚懷石。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "全館僅設四間成人專屬套房（清涼殿、瑞光殿、紫宸殿、鳳凰殿），冬日靜謐感無可比擬。賓客可於私人露天風呂與溫熱岩盤浴間從容切換，再細品豐後水道河豚與宮崎尾崎牛京懷石。",
+        "oneTimeEvents": [
+          {
+            "title": "住友典藏精選展",
+            "startDate": "2026-11-23",
+            "endDate": "2027-01-17",
+            "note": "大分縣立美術館名作特展，往南車程約 25 分鐘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "私人露天風呂與岩盤浴（Ganbanyoku）循環",
+            "scope": "on-property",
+            "detail": "交替體驗深層溫熱的石板岩盤浴與面向私人庭園的天然溫泉，自體內徹底回暖。"
+          },
+          {
+            "title": "冬季京懷石與尾崎牛涮涮鍋",
+            "scope": "on-property",
+            "detail": "於完全私密的空間中，大啖傳奇宮崎尾崎牛與當令豐後水道冬季海味。"
+          },
+          {
+            "title": "別府公園與百年竹瓦溫泉晨間靜遊",
+            "scope": "nearby-cultural",
+            "detail": "下山 10 分鐘探訪蒼松掩映的公園與 1879 年歷史浴場，獨享淡季寧靜。"
+          }
+        ],
+        "insiderTip": "別府 神仙嚴格限定成人入住；若追求極致空間感，首選 183 平方公尺的「鳳凰殿」或 162 平方公尺的「清涼殿」。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷氣候（3–11°C）結合別府全年最靜謐的月份，最適合套房內慢活養生並輕鬆預訂四室之一。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "每間套房皆是一座自給自足的療癒聖地：私人書齋、頂級按摩椅、岩盤浴與日本庭園，在微寒二月裡讓足不出戶的慢活時光成為最高享受。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "套房私人書齋與枯山水庭園靜思",
+            "scope": "on-property",
+            "detail": "於靜謐冬日午後品飲職人茗茶、靜讀並凝望專屬青苔蒼松庭園。"
+          },
+          {
+            "title": "冬季豐後水道關鯖魚京懷石",
+            "scope": "on-property",
+            "detail": "細品油脂豐腴的冬季關鯖魚與京都風格高湯美饌。"
+          },
+          {
+            "title": "明礬湯之花聚落探訪",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車上山 15 分鐘，欣賞冬日白煙中傳統茅草小屋採集溫泉結晶。"
+          }
+        ],
+        "insiderTip": "二月最有機會精準訂到心儀的專屬房型——建議準時於下午 2:00 辦理入住，盡享完整 21 小時奢華靜修。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和的 6–15°C 春日搭配適中降雨，為私人日本庭園與鄰近別府公園帶來初綻春櫻。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "三月下旬喚醒鄰近別府公園的櫻花，也為私人庭園露天風呂拂來柔和春風。廚房亦換上春筍、山野菜與豐後水道櫻鯛。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春季京懷石晚宴",
+            "scope": "on-property",
+            "detail": "以博物館級古董器皿盛裝鮮嫩春筍、山野菜與宮崎尾崎牛。"
+          },
+          {
+            "title": "別府公園晚三月賞櫻散策",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車下山 10 分鐘，漫步於盛開櫻樹與百年巨松之間。"
+          },
+          {
+            "title": "清朗春晨私人庭園露天風呂",
+            "scope": "on-property",
+            "detail": "伴隨清脆鳥鳴與初綻春綠，於專屬庭園湯池開啟一日。"
+          }
+        ],
+        "insiderTip": "全館僅四間套房，三月下旬至四月賞櫻季請務必提前 6 個月以上預訂。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 10–19°C 氣候將滿開櫻花、扇山火祭與四室限定的極致靜謐完美結合。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "四月上旬別府迎來滿開櫻花與震撼的扇山火祭。遠離鐵輪區觀光巴士的南立石幽靜山坡，讓您的私人庭園始終保有絕對寧靜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "別府八湯溫泉祭與扇山火祭",
+            "scope": "nearby-cultural",
+            "detail": "親睹四月上旬壯觀的山坡燒山盛事，隨後退回靜謐無聲的私人庭園。"
+          },
+          {
+            "title": "私人庭園茗茶與春季和菓子",
+            "scope": "on-property",
+            "detail": "俯瞰滿園春意，細品京都風格季節和菓子與大分煎茶。"
+          },
+          {
+            "title": "別府傳統竹藝工坊賞藝",
+            "scope": "nearby-cultural",
+            "detail": "前往 10 分鐘車程外的藝廊，鑑賞國寶級別府編織竹籃藝術。"
+          }
+        ],
+        "insiderTip": "若計畫造訪別府地獄溫泉，建議避開 4 月 29 日至 5 月 5 日的黃金週一日遊車潮。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "5 月 5 日黃金週過後，15–23°C 的晴暖日子將每間套房的私人日本庭園化作透亮翡翠。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "黃金週過後的五月將私人庭園染成鮮嫩新綠青楓，鄰近鶴見岳亦盛開野生粉紅杜鵑。溫和的 20°C 夜晚最適合長時享受露天泡湯。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "新綠庭園露天風呂與岩盤浴療癒",
+            "scope": "on-property",
+            "detail": "於鮮活翡翠新綠環繞中，交替享受私人溫泉與溫熱岩盤浴。"
+          },
+          {
+            "title": "鶴見岳空中纜車賞杜鵑",
+            "scope": "nearby-cultural",
+            "detail": "五月下旬搭計程車 10 分鐘至纜車站，登高飽覽野生粉紅杜鵑花海。"
+          },
+          {
+            "title": "初夏關竹筴魚與尾崎牛京懷石",
+            "scope": "on-property",
+            "detail": "品嚐當令豐後水道關竹筴魚與柔嫩宮崎尾崎和牛。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有最理想的庭園氣候與從容的在地觀光節奏。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 19–26°C 梅雨季豪雨限制戶外行程，惟私人青苔庭園與套房岩盤浴更顯療癒。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "onsen-season"],
+        "seasonalHighlights": "六月豪雨將每間套房專屬的日本庭園洗滌得翠綠欲滴。由於露天風呂、岩盤浴與頂級按摩椅皆設於套房之內，雨季反而成為最深層的養生假期。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "聽雨私人露天風呂與岩盤浴",
+            "scope": "on-property",
+            "detail": "無須踏出房門一步，於專屬聖地內靜聽梅雨敲打庭園綠葉。"
+          },
+          {
+            "title": "初夏鱧魚與大分旬味京懷石",
+            "scope": "on-property",
+            "detail": "細品刀工精細的京都風格夏季鱧魚與冰鎮高湯佳餚。"
+          },
+          {
+            "title": "鐵輪有頂蒸浴屋避雨體驗",
+            "scope": "nearby-cultural",
+            "detail": "遇陣雨時往北 10 分鐘探訪傳統屋頂遮蔽的地熱蒸氣浴。"
+          }
+        ],
+        "insiderTip": "若想專程安排純粹的套房養生宅度假，六月是較容易預訂這四間夢幻套房的靜謐空檔。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "濕熱的 23–30°C 氣候伴隨月初梅雨令正午觀光吃力，惟 122–183 平方公尺冷氣套房依然無比涼爽。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "在 122 至 183 平方公尺的手工原木涼爽空間中徹底避開七月濕熱。夏季懷石主打冰鎮豐後水道刺身、香魚與清爽柑橘點綴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "沁涼夏季京懷石與九州清酒",
+            "scope": "on-property",
+            "detail": "於涼爽私密空間細品極致鮮甜的大分海味與冰鎮清酒搭餐。"
+          },
+          {
+            "title": "暮色海風私人庭園露天風呂",
+            "scope": "on-property",
+            "detail": "待日落海風吹散暑氣後，再悠然入池享受露天泡湯。"
+          },
+          {
+            "title": "別府夏季海濱煙火大會",
+            "scope": "nearby-cultural",
+            "detail": "七月下旬傍晚前往海濱欣賞絢麗夏夜煙火。"
+          }
+        ],
+        "insiderTip": "七、八月黃昏務必緊閉庭園拉門，以防夏季昆蟲飛入套房。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "炎熱的 24–32°C 氣候伴隨颱風風險需妥善規劃室內行程，惟超私密套房提供最優雅的避暑空間。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "宮殿級寬敞套房專為流連室內而生：上午 10:00 前輕鬆觀光、正午退回私人書齋與岩盤浴充電，入夜再於繁星下享受露天溫泉。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "正午套房靜修與頂級按摩椅修復",
+            "scope": "on-property",
+            "detail": "於涼爽靜謐的私密空間中優雅度過 32°C 正午酷暑。"
+          },
+          {
+            "title": "宮崎尾崎牛與夏季旬蔬京懷石",
+            "scope": "on-property",
+            "detail": "大啖宮崎最珍稀的尾崎和牛搭配陽光熟成的九州夏蔬。"
+          },
+          {
+            "title": "由布院清涼高原一日遊",
+            "scope": "nearby-cultural",
+            "detail": "搭乘計程車翻越山嶺 30 分鐘，前往海拔 450 公尺較涼爽的由布院盆地。"
+          }
+        ],
+        "insiderTip": "八月請留意九州颱風預報，並與女將團隊事先確認機場或車站的私人專車接駁。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（20–27°C），月初雖有颱風風險，但九月下旬迎來清朗秋風與臭橙秋收菜單。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "九月下旬大分清香的青臭橙與初秋蕈菇進入京懷石廚房。轉涼的秋夜重新喚醒長時浸泡於私人庭園溫泉的極致樂趣。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋臭橙與海味京懷石",
+            "scope": "on-property",
+            "detail": "品嚐新鮮青臭橙提香高湯、豐後水道鮮魚與尾崎牛。"
+          },
+          {
+            "title": "秋夜私人露天風呂與岩盤浴",
+            "scope": "on-property",
+            "detail": "隨著九月下旬暑濕消退，於清朗秋夜徹底放鬆身心。"
+          },
+          {
+            "title": "別府竹藝與陶藝職人工作室探訪",
+            "scope": "nearby-cultural",
+            "detail": "趁平季人潮稀少，從容拜訪在地竹編與陶藝名家。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低且四間套房的預訂彈性大增。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 14–22°C 晴日降雨稀少，帶來最理想的庭園泡湯氣溫與極品秋季京懷石。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "乾爽晴朗的十月讓私人日本庭園與露天溫泉自清晨至午夜皆迷人無比。香氣馥郁的松茸、秋栗與醇美九州地酒成為晚宴主角。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋季松茸與尾崎牛京懷石",
+            "scope": "on-property",
+            "detail": "品嚐香氣四溢的秋茸與傳奇宮崎尾崎牛涮涮鍋。"
+          },
+          {
+            "title": "鶴見岳空中纜車初紅秋楓",
+            "scope": "nearby-cultural",
+            "detail": "於 18°C 清朗秋陽下登頂火山，搶先欣賞高處初轉紅的楓林。"
+          },
+          {
+            "title": "暮色點燈私人庭園露天風呂",
+            "scope": "on-property",
+            "detail": "於微涼十月暮色中，凝望夜間點燈的專屬日本庭園。"
+          }
+        ],
+        "insiderTip": "全館僅設四間套房，十月週末極速客滿，務必提前 4 至 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清冽的 9–17°C 日子將私人庭園染上璀璨秋色，與熱騰騰天然礦泉相得益彰。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月中旬將別府周邊群山與每間套房的私人庭園點綴成緋紅與金黃。清冷空氣讓交替體驗溫熱石板岩盤浴與露天風呂格外療癒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "私人秋楓庭園露天風呂",
+            "scope": "on-property",
+            "detail": "於完全私密的空間裡，在璀璨紅葉下浸潤源泉掛流天然溫泉。"
+          },
+          {
+            "title": "盛秋京懷石晚宴",
+            "scope": "on-property",
+            "detail": "以巧奪天工的秋日擺盤珍饈與精選九州清酒歡慶紅葉季。"
+          },
+          {
+            "title": "由布院與金鱗湖紅葉兜風",
+            "scope": "nearby-cultural",
+            "detail": "清晨往西駕車 30 分鐘穿越緋紅山道賞楓。"
+          }
+        ],
+        "insiderTip": "十一月中旬請提前 6 至 9 個月預訂；這座四室秘境堪稱九州最尊榮稀有的賞楓名宿之一。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冷的 4–12°C 氣候，結合冬季河豚與尾崎牛懷石、岩盤浴及熱騰騰露天風呂。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "清冷的十二月空氣放大了私人岩盤浴與庭園露天風呂的極致暖意，豐後水道冬河豚與暖心涮涮鍋則成就最奢華的歲末晚宴。",
+        "oneTimeEvents": [
+          {
+            "title": "住友典藏精選展",
+            "startDate": "2026-11-23",
+            "endDate": "2027-01-17",
+            "note": "大分縣立美術館名作特展，往南車程約 25 分鐘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "冬至柚子與岩盤浴暖身儀式",
+            "scope": "on-property",
+            "detail": "感受清冷十二月空氣與深層石板暖意、熱騰騰礦泉的極致療癒。"
+          },
+          {
+            "title": "歲末尾崎牛與冬河豚京懷石",
+            "scope": "on-property",
+            "detail": "於絕對私密的空間中盡享九州最頂級的冬季美饌。"
+          },
+          {
+            "title": "別府聖誕幻想曲冬日煙火",
+            "scope": "nearby-cultural",
+            "detail": "十二月下旬傍晚前往別府灣畔欣賞璀璨冬夜煙火。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 5–22 日）人潮稀少且尚未進入跨年週加價期，是極致靜謐的奢華空檔。"
+      }
+    }
+  },
+  {
+    "hotelId": 223,
+    "hotelName": "竹楓庵 (Takefue)",
+    "city": "黑川溫泉",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 3, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "隱身於距黑川溫泉 10 分鐘車程、白川溫泉 5,000 坪蒼翠竹林秘境之中，竹楓庵將 12 棟獨棟離館、21 座天然源泉露天風呂、圍爐裏餐室與招牌「漂浮清酒竹盤」完美融合。座落於海拔 700 公尺的阿蘇高原，於秋楓、冬雪竹燈祭與清涼盛夏皆散發魔幻魅力，唯冬季自駕山道務必配備雪胎。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "寒冷高原冬日（-3–6°C）頻繁降雪，造就夢幻的雪見竹林溫泉與黑川溫泉每晚登場的「湯明竹燈祭」。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 6,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "白雪經常覆蓋竹楓庵的蒼翠竹林與巨岩露天風呂，成就日本最經典的「雪見風呂」。10 分鐘車程外的黑川溫泉更舉辦第 15 屆「湯明（Yuakari）」竹燈祭，每晚 17:00–21:30 點亮 300 盞手工竹燈球。",
+        "oneTimeEvents": [
+          {
+            "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+            "startDate": "2026-12-19",
+            "endDate": "2027-03-31",
+            "note": "黑川川畔每晚 17:00–21:30 點亮 300 盞手工竹燈，距離 10 分鐘車程。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "雪見露天風呂與漂浮竹盤溫清酒",
+            "scope": "on-property",
+            "detail": "浸潤於離館巨岩風呂（或預約「竹城之間」），一邊賞雪一邊啜飲漂浮水面上的溫熱熊本清酒。"
+          },
+          {
+            "title": "黑川溫泉「湯明」夜色竹燈散策",
+            "scope": "nearby-cultural",
+            "detail": "晚宴後驅車 10 分鐘，漫步於 300 盞微光竹燈倒映雪溪的夢幻夜色。"
+          },
+          {
+            "title": "圍爐裏（Irori）冬季懷石晚宴",
+            "scope": "on-property",
+            "detail": "圍坐離館地爐旁，品嚐熊本赤牛、馬肉刺身與熱騰騰的冬日鍋物。"
+          }
+        ],
+        "insiderTip": "一、二月自駕阿蘇高原山道嚴格規定配備雪胎或雪鍊——建議亦可搭乘直達巴士至黑川溫泉，再由竹楓庵免費專車接駁。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冷高原氣候（-2–8°C）提供最高機率的雪中竹燈絕景，並可從容預約館內私人竹林湯屋。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "二月極致低溫放大了 21 座源泉掛流礦泉與黑川「湯明」竹燈的夢幻反差。每週六晚間黑川溫泉的「湯明橫丁」更免費奉上以炙烤竹筒溫熱的竹酒（Kappo-zake）。",
+        "oneTimeEvents": [
+          {
+            "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+            "startDate": "2026-12-19",
+            "endDate": "2027-03-31",
+            "note": "黑川溫泉每晚登場的河畔竹燈點燈盛典，距離 10 分鐘車程。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "預約制巨型竹林貸切風呂（竹城之間／笹舟之湯）",
+            "scope": "on-property",
+            "detail": "預訂竹楓庵經典的竹林巨岩私人湯屋，獨享 45 分鐘熱氣氤氳的冬日靜謐。"
+          },
+          {
+            "title": "黑川溫泉週六「湯明橫丁」與竹筒溫酒",
+            "scope": "nearby-cultural",
+            "detail": "於發光河畔竹燈旁，品飲自炙烤竹筒倒出的清香溫清酒。"
+          },
+          {
+            "title": "離館圍爐裏足湯與品茗儀式",
+            "scope": "on-property",
+            "detail": "於「小町庵（Omachi-an）」等套房內，一邊享受桌下流動溫泉足湯一邊品茗。"
+          }
+        ],
+        "insiderTip": "追求極致巨型私人岩風呂首選「小夜（Sayo）」（大到足以暢游）或「古久庵（Kokyu-an）」，偏愛高挑竹林視野則選「天空（Tenku）」。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "微寒漸暖的高原春日（1–13°C）兼具湯明竹燈祭最終月份，以及阿蘇震撼人心的千年草原野燒（野焼き）。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 13,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "三月迎來阿蘇傳承千年的「野燒（Noyaki）」——透過控制性春燒讓火山破口草原重獲新生——同時黑川溫泉的湯明竹燈祭亦持續點亮至 3 月 31 日。",
+        "oneTimeEvents": [
+          {
+            "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+            "startDate": "2026-12-19",
+            "endDate": "2027-03-31",
+            "note": "黑川溫泉每晚河畔竹燈點燈最終月份。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "湯明竹燈祭最終月夜遊",
+            "scope": "nearby-cultural",
+            "detail": "趁初春夜晚轉暖，把握最後幾週欣賞 300 盞發光河畔竹燈。"
+          },
+          {
+            "title": "春季山野菜與熊本赤牛圍爐裏懷石",
+            "scope": "on-property",
+            "detail": "於地爐旁品嚐熊本初春山菜與炭烤阿蘇赤牛。"
+          },
+          {
+            "title": "阿蘇破火山口野燒後景觀自駕",
+            "scope": "nearby-cultural",
+            "detail": "親睹野燒過後焦黑火山丘陵逐漸冒出鮮綠春芽的壯闊奇景。"
+          }
+        ],
+        "insiderTip": "三月自駕阿蘇牛奶之路（Milk Road）前請先確認野燒日期，施作期間部分山路將實施臨時管制。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 6–18°C 高原氣候帶來晚開山櫻，以及阿蘇破火山口重新萌發的翠綠草原。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "海拔 700 公尺的黑川與南小國一帶櫻花較晚盛放至四月上中旬，映襯著阿蘇新萌發的翡翠火山草原。竹楓庵的蒼翠竹海亦在清朗春陽中沙沙閃耀。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "黑川溫泉「入湯手形」三湯巡禮",
+            "scope": "nearby-cultural",
+            "detail": "持木製溫泉通行證漫步櫻花盛開的黑川河畔，一次體驗三座歷史露天風呂。"
+          },
+          {
+            "title": "竹林私人露天風呂暖浴",
+            "scope": "on-property",
+            "detail": "於 15°C 清朗春日午後，在搖曳翠竹與初綻楓芽下悠然泡湯。"
+          },
+          {
+            "title": "圍爐裏春季熊本懷石",
+            "scope": "on-property",
+            "detail": "品嚐鮮嫩竹筍、山溪虹鱒與頂級阿蘇赤牛。"
+          }
+        ],
+        "insiderTip": "全館僅 12 棟獨棟離館，四月賞櫻週極速售罄，務必提前 6 個月預訂。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "5 月 5 日黃金週過後，11–22°C 的晴暖高原日子展現透亮新綠竹海與阿蘇最翠綠的火山牧場。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "黃金週過後的五月將竹楓庵 5,000 坪竹林與青楓染成電光般的翡翠新綠。鄰近的大觀峰與草千里亦於澄澈春空中展現阿蘇山冒煙火山口的震撼全景。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "新綠竹林與私人湯屋深度沉浸",
+            "scope": "on-property",
+            "detail": "於透亮翠竹與新綠楓枝之下，度過無拘無束的泡湯時光。"
+          },
+          {
+            "title": "大觀峰與阿蘇破火山口景觀自駕",
+            "scope": "nearby-cultural",
+            "detail": "往南駕車 30 分鐘，於清朗五月晴空下飽覽世界最大級破火山口全景。"
+          },
+          {
+            "title": "初夏熊本高原懷石",
+            "scope": "on-property",
+            "detail": "品嚐鮮嫩高原時蔬、山溪鮮魚與熊本米燒酎。"
+          }
+        ],
+        "insiderTip": "避開 4 月 29 日至 5 月 5 日的黃金週，屆時黑川溫泉狹窄山道極易塞車。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 15–24°C 高原梅雨季豪雨常遮蔽火山口視野，惟煙雨竹林湯池與螢火蟲格外動人。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "onsen-season"],
+        "seasonalHighlights": "六月豪雨將竹楓庵的蒼翠竹海與覆苔巨岩洗滌得發亮，黃昏時分白川清溪旁更可見野生螢火蟲飛舞。遮雨木造室內湯池與迷霧露天風呂相得益彰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "聽雨竹林露天風呂",
+            "scope": "on-property",
+            "detail": "聆聽梅雨輕敲竹葉的療癒天籟，浸潤於熱氣騰騰的天然礦泉。"
+          },
+          {
+            "title": "白川溪畔黃昏賞螢",
+            "scope": "on-property",
+            "detail": "溫熱陣雨過後步出離館，於林間水岸尋覓閃爍飛舞的野生螢火蟲。"
+          },
+          {
+            "title": "離館慢活水療與客房餐飲",
+            "scope": "on-property",
+            "detail": "足不出戶盡享私人客房送餐、免費冰品與飲品服務。"
+          }
+        ],
+        "insiderTip": "六月豪雨偶爾可能引發阿蘇山區土石流警戒，自駕出發前務必先查詢最新路況。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "濕熱的 19–27°C 氣候伴隨月初梅雨與林間昆蟲，略顯悶熱，惟入夜仍較熊本市區涼爽許多。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "onsen-season"],
+        "seasonalHighlights": "海拔 700 公尺的白川竹林明顯比酷熱的熊本或福岡市區涼爽。夏季懷石主打清甜高原玉米、冰鎮山蔬與新鮮香魚。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "暮色露天風呂與漂浮冰鎮清酒盤",
+            "scope": "on-property",
+            "detail": "日落後於涼爽高原夜氣中泡湯，佐以漂浮水面上的冰鎮熊本清酒。"
+          },
+          {
+            "title": "夏季高原懷石晚宴",
+            "scope": "on-property",
+            "detail": "於冷氣舒爽的圍爐裏餐室細品時令溪魚與清爽夏蔬。"
+          },
+          {
+            "title": "鍋瀑布（Nabegataki）清晨水簾秘境探訪",
+            "scope": "nearby-cultural",
+            "detail": "往西駕車 20 分鐘，走入清涼水霧瀰漫的瀑布水簾後方。"
+          }
+        ],
+        "insiderTip": "七、八月蒼翠竹林自然吸引甲蟲與蚊蟲，黃昏時分務必隨手關妥離館門窗。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "舒爽的 20–28°C 高原白晝讓竹楓庵成為遠離 35°C 九州平地酷暑的避暑秘境，惟仍需留意颱風。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "於海拔 700 公尺、5,000 坪沙沙作響的竹海庇護下，竹楓庵帶來真正的盛夏清涼。晴朗高原夏夜更讓深夜泡湯旅人仰望璀璨繁星。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "星夜竹林露天風呂",
+            "scope": "on-property",
+            "detail": "於 20°C 清爽山夜中，在參天竹海與繁星之下徹底放鬆。"
+          },
+          {
+            "title": "黑川溫泉咖啡館與烘焙坊晨間散策",
+            "scope": "nearby-cultural",
+            "detail": "漫步林蔭河畔小徑，品嚐澤西牛乳泡芙與冰咖啡。"
+          },
+          {
+            "title": "炭烤阿蘇赤牛與夏收晚宴",
+            "scope": "on-property",
+            "detail": "品嚐肉質精瘦甘甜的熊本炭烤紅毛和牛。"
+          }
+        ],
+        "insiderTip": "八月中旬盂蘭盆節週請提前數月訂房；若搭乘自福岡或熊本出發的高速巴士，請密切留意颱風警報。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫漸降（15–25°C），月初雖有颱風風險，但九月下旬迎來清朗秋氣與阿蘇銀白芒草原。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "隨著九月下旬暑濕消退，阿蘇破火山口開始隨風翻湧銀白芒草海，初秋蕈菇與秋栗亦陸續登上竹楓庵的圍爐裏餐桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋圍爐裏懷石晚宴",
+            "scope": "on-property",
+            "detail": "伴隨微涼高原秋夜回歸，品嚐熊本栗子、野生蕈菇與阿蘇赤牛。"
+          },
+          {
+            "title": "莊園貸切竹林湯屋巡禮",
+            "scope": "on-property",
+            "detail": "趁九月平季住房率較緩，輕鬆預約館內各座招牌森林湯屋。"
+          },
+          {
+            "title": "黑川溫泉平季午後漫步",
+            "scope": "nearby-cultural",
+            "detail": "避開賞楓人潮，從容探索黑川溫泉的木造露天浴場。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、離館房型選擇充裕且秋夜泡湯格外宜人。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的 9–19°C 高原晴日降雨稀少，帶來金黃阿蘇草原、初紅楓葉與絕佳露天泡湯氣候。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "autumn-foliage", "culinary-peak"],
+        "seasonalHighlights": "海拔 700 公尺讓垂掛於巨岩露天風呂之上的楓枝於十月下旬率先染紅。澄澈晴空更展現阿蘇金黃芒草原與冒煙火山口的銳利景致。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初紅楓葉下的露天風呂與漂浮清酒盤",
+            "scope": "on-property",
+            "detail": "於 12°C 清朗秋夜中，在初紅楓枝與翠竹環抱下小酌泡湯。"
+          },
+          {
+            "title": "秋季松茸與阿蘇赤牛圍爐裏懷石",
+            "scope": "on-property",
+            "detail": "於地爐暖火旁細品豐盛的熊本秋季山珍。"
+          },
+          {
+            "title": "阿蘇牛奶之路金黃芒草原自駕",
+            "scope": "nearby-cultural",
+            "detail": "往南駕車 25 分鐘，欣賞覆蓋破火山口邊緣的耀眼金黃芒草海。"
+          }
+        ],
+        "insiderTip": "竹楓庵 12 棟離館是九州最快滿房的奢華旅館之一，十月住宿務必提前 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "乾爽清冽的 3–14°C 高原日子將垂掛湯池的楓枝與黑川溪谷點燃成極盛緋紅。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月上中旬是竹楓庵的視覺巔峰：熾熱緋紅楓葉直接垂拱於「古久庵」與「小町庵」蒸氣裊裊的巨岩湯池之上，與周邊蒼翠竹林形成絕美對比。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "緋紅楓葉巨岩露天風呂沉浸",
+            "scope": "on-property",
+            "detail": "於完全私密的竹林秘境中，靜看火紅楓葉輕飄過熱氣騰騰的岩湯水面。"
+          },
+          {
+            "title": "黑川溫泉紅葉溪谷清晨散策",
+            "scope": "nearby-cultural",
+            "detail": "清晨漫步黑川木橋，欣賞秋霧自緋紅峽谷林間緩緩升起。"
+          },
+          {
+            "title": "盛秋圍爐裏懷石與熊本燒酎",
+            "scope": "on-property",
+            "detail": "結束 8°C 微寒暮色散步後，以地爐炭烤珍饈徹底暖身。"
+          }
+        ],
+        "insiderTip": "高原楓紅較平地城市更早見頃，十一月上中旬離館請務必提前 9 至 12 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冷高原冬日（-1–8°C）帶來初雪輕覆，並於 12 月 19 日迎來黑川溫泉「湯明」竹燈祭盛大開幕。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 8,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "festivals", "ski-snow"],
+        "seasonalHighlights": "12 月 19 日起，10 分鐘車程外的黑川溫泉正式點亮第 15 屆「湯明」竹燈祭。回到竹楓庵，霜冷空氣與偶降初雪讓私人巨岩風呂與圍爐裏暖鍋令人永生難忘。",
+        "oneTimeEvents": [
+          {
+            "title": "黑川溫泉「湯明」竹燈祭（第 15 屆）",
+            "startDate": "2026-12-19",
+            "endDate": "2027-03-31",
+            "note": "黑川川畔每晚 17:00–21:30 點亮 300 盞手工竹燈開幕首週。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "黑川溫泉「湯明」竹燈祭開幕夜遊",
+            "scope": "nearby-cultural",
+            "detail": "12 月 19 日後造訪，搶先欣賞 300 盞手工竹燈點亮冬日溪谷。"
+          },
+          {
+            "title": "霜冷空氣中的露天風呂與漂浮溫清酒",
+            "scope": "on-property",
+            "detail": "感受零下十二月山氣與滾燙天然礦泉的極致療癒。"
+          },
+          {
+            "title": "冬季圍爐裏暖鍋與阿蘇赤牛晚宴",
+            "scope": "on-property",
+            "detail": "圍坐地爐暖火旁，大啖豐盛暖心的熊本冬日佳餚。"
+          }
+        ],
+        "insiderTip": "建議安排於 12 月 19 日之後入住以兼賞湯明竹燈祭，自駕租車務必確認配備雪胎以應對結冰山道。"
+      }
+    }
+  }
+]

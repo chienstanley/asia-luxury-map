@@ -1,0 +1,1831 @@
+[
+  {
+    "hotelId": 243,
+    "hotelName": "Auberge Tokito",
+    "city": "Tachikawa",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [
+      3,
+      4,
+      10,
+      11
+    ],
+    "shoulderMonths": [
+      1,
+      2,
+      5,
+      12
+    ],
+    "avoidMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "annualOverview": "A two-time MICHELIN Key luxury auberge set on a serene wooded estate in Tachikawa just one minute from Nishi-Kunitachi Station, Auberge Tokito pairs just four private-onsen suites (Shukubo) with Artisan Japanese Cuisine at Shokubo and curated tea culture at Sabo. Its tranquil garden rhythm peaks during spring blossoms and golden autumn ginkgos at nearby Showa Kinen Park, while crisp winter air elevates private hot spring soaking (note: closed every Tuesday and Wednesday).",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny winter days (0 to 9°C, low rain) deliver serene private-onsen soaking and Special New Year Dinner and Afternoon Tea offerings with calm post-holiday occupancy.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "onsen-season",
+          "culinary-peak",
+          "wellness-retreat"
+        ],
+        "seasonalHighlights": "Auberge Tokito celebrates the New Year with its Special Year-End & New Year Dinner Course, New Year Lunch, and New Year Afternoon Tea (January 1–4, 2027), followed by winter Artisan Cuisine showcasing peak seasonal seafood and root vegetables alongside flowing natural hot spring baths.",
+        "oneTimeEvents": [
+          {
+            "title": "Year-End & New Year Special Offerings",
+            "startDate": "2026-12-24",
+            "endDate": "2027-01-04",
+            "note": "On-property celebratory dinner, lunch, and New Year Afternoon Tea at Shokubo and Sabo."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "12-Course Counter Dinner at Shokubo",
+            "scope": "on-property",
+            "detail": "Watch chefs craft seasonal Artisan Japanese Cuisine live at the intimate counter with curated pairings."
+          },
+          {
+            "title": "Private Shukubo Natural Onsen Soak",
+            "scope": "on-property",
+            "detail": "Unwind in your suite's continuously flowing natural hot spring bath framed by crisp winter garden air."
+          },
+          {
+            "title": "Sabo Tea Room Seasonal Tea Flight",
+            "scope": "on-property",
+            "detail": "Immerse in modern Japanese tea aesthetics with rare single-origin leaves and seasonal wagashi."
+          }
+        ],
+        "insiderTip": "Remember that Auberge Tokito is regularly closed every Tuesday and Wednesday, and with only 4 guest suites, book weekend stays at least 2 to 3 months ahead."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry skies (1 to 10°C, low rain) offer uncrowded four-suite exclusivity, fragrant early plum blossoms at Showa Kinen Park, and restorative private-onsen warmth.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "onsen-season",
+          "culinary-peak",
+          "wellness-retreat"
+        ],
+        "seasonalHighlights": "Nearby Showa Kinen Park (10 minutes away) blooms with early plum trees and late-February yellow nanohana rapeseed fields, while Shokubo's kitchen spotlights late-winter shellfish, citrus, and game.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Showa Kinen Park Plum & Nanohana Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll Tachikawa's vast national park in crisp winter sun as early spring blooms emerge."
+          },
+          {
+            "title": "In-Suite Spa & Natural Hot Spring Ritual",
+            "scope": "on-property",
+            "detail": "Pair a bespoke botanical spa treatment with unhurried soaking in your private suite bath."
+          }
+        ],
+        "insiderTip": "Take the JR Chuo Line rapid train from Shinjuku to Tachikawa (25 minutes) and a 5-minute taxi to the auberge."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild spring temperatures (4 to 14°C, moderate rain) launch Showa Kinen Park's famous Flower Festival and illuminate Tachikawa's cherry trees without central Tokyo's crowds.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "cherry-blossom",
+          "culinary-peak",
+          "onsen-season"
+        ],
+        "seasonalHighlights": "Showa Kinen Park's annual Flower Festival opens in late March with 250,000 yellow nanohana and 1,500 cherry trees, while Shokubo introduces spring bamboo shoots, wild mountain vegetables, and sea bream.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Showa Kinen Park Spring Flower Festival",
+            "scope": "nearby-cultural",
+            "detail": "Wander among blooming cherry groves and golden rapeseed fields just 10 minutes from the auberge."
+          },
+          {
+            "title": "Spring Afternoon Tea at Sabo",
+            "scope": "on-property",
+            "detail": "Savor seasonal sweets and curated Japanese teas overlooking the tranquil courtyard garden."
+          }
+        ],
+        "insiderTip": "Book the counter seating at Shokubo (starting 6:00 PM or 7:00 PM) for the full 12-dish seasonal progression."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant spring days (9 to 19°C, moderate rain) deliver peak sakura, 260 varieties of tulips, and blue nemophila at Showa Kinen Park alongside serene four-suite calm.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "cherry-blossom",
+          "wildlife-nature",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Early-to-mid April is the visual climax of western Tokyo's spring: 1,500 cherry trees, 250,000 tulips, and sweeping blue nemophila hills bloom at Showa Kinen Park while Kunitachi's Daigaku-dori forms a cherry-blossom tunnel minutes away.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kunitachi Daigaku-dori Sakura Promenade",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes to stroll one of Tokyo's most scenic, uncrowded cherry-blossom boulevards."
+          },
+          {
+            "title": "Showa Kinen Park Tulip & Nemophila Walk",
+            "scope": "nearby-cultural",
+            "detail": "Explore 260 vibrant tulip varieties along the park's winding spring stream."
+          }
+        ],
+        "insiderTip": "Reserve April stays 3 to 4 months ahead, as western Tokyo's flower season makes the four suites highly coveted."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy weather (14 to 23°C, moderate rain) highlights bright red poppy fields at Showa Kinen Park and lush courtyard greenery once Golden Week clears.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "shoulder-sweet-spot",
+          "wildlife-nature",
+          "onsen-season"
+        ],
+        "seasonalHighlights": "Showa Kinen Park's Flower Hill glows with bright red Shirley poppies through late May, while fresh greenery envelops Auberge Tokito's peaceful wooden architecture.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Poppy Hill Cycling at Showa Kinen Park",
+            "scope": "nearby-cultural",
+            "detail": "Rent a bicycle inside the park to cruise past crimson poppy hills in mild May sunshine."
+          },
+          {
+            "title": "Shincha First-Harvest Tea Tasting at Sabo",
+            "scope": "on-property",
+            "detail": "Sample Japan's freshest spring green teas paired with artisanal wagashi."
+          }
+        ],
+        "insiderTip": "Avoid Golden Week (May 1–6); mid-to-late May weekdays offer tranquil garden pacing."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Rainy-season downpours and rising humidity (18 to 25°C, high rain) dampen park walks, though the self-contained onsen and gastronomy estate shines as a misty cocoon.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "monsoon-risk",
+          "onsen-season",
+          "wellness-retreat"
+        ],
+        "seasonalHighlights": "Raindrops glisten across the courtyard garden's moss and stone pathways, while hydrangeas bloom across Showa Kinen Park and nearby Takahata Fudoson Temple.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Private Onsen & Tea Sanctuary",
+            "scope": "on-property",
+            "detail": "Embrace slow rainy afternoons alternating between your private hot spring and in-room tea box."
+          },
+          {
+            "title": "PLAY! MUSEUM Tachikawa Indoor Visit",
+            "scope": "nearby-cultural",
+            "detail": "Spend a wet afternoon at Tachikawa's playful contemporary picture-book and art museum 10 minutes away."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy makes securing last-minute weekend suites much easier than spring or autumn."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Intense inland summer heat and humidity (22 to 30°C, high rain) make midday park walks grueling, favoring cool indoor gastronomy and late-July Tachikawa fireworks.",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "extreme-heat",
+          "monsoon-risk",
+          "festivals"
+        ],
+        "seasonalHighlights": "Late July brings the Tachikawa Festival Showa Kinen Park Fireworks—one of western Tokyo's largest summer displays—while Shokubo serves chilled summer Artisan Cuisine featuring sweetfish and summer vegetables.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Artisan Kaiseki at Shokubo",
+            "scope": "on-property",
+            "detail": "Cool down with chilled seasonal broths, river sweetfish, and Horiguchi Kiriko glassware presentations."
+          },
+          {
+            "title": "Evening Private Onsen Soak",
+            "scope": "on-property",
+            "detail": "Relax in your private suite bath after sunset cools the wooded Tachikawa grounds."
+          }
+        ],
+        "insiderTip": "Book early for the late-July Tachikawa Fireworks Saturday, as local roads and trains get very busy."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Sweltering inland temperatures (23 to 32°C, high rain) and typhoon risk limit daytime sightseeing, turning the shaded auberge into a quiet indoor-outdoor sanctuary.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "extreme-heat",
+          "monsoon-risk",
+          "wellness-retreat"
+        ],
+        "seasonalHighlights": "Showa Kinen Park's summer sunflower fields bloom in early-to-mid August, best visited right at 9:30 AM opening before retreating to Auberge Tokito's cool timber suites.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Morning Sunflower Field Walk",
+            "scope": "nearby-cultural",
+            "detail": "Visit Showa Kinen Park at opening to see 50,000 bright summer sunflowers before midday heat peaks."
+          },
+          {
+            "title": "Chilled Cold-Brew Tea & Wagashi at Sabo",
+            "scope": "on-property",
+            "detail": "Escape peak afternoon heat with slow-steeped Japanese cold-brew teas in the serene tea room."
+          }
+        ],
+        "insiderTip": "Take advantage of the 2:00 PM check-in to unwind in air-conditioned comfort well before evening dinner."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Lingering warmth and peak typhoon rainfall (19 to 27°C, high rain) create unpredictable weather, though early-autumn cosmos fields and harvest menus begin emerging.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "monsoon-risk",
+          "culinary-peak",
+          "onsen-season"
+        ],
+        "seasonalHighlights": "Showa Kinen Park's Autumn Cosmos Festival begins in mid-September, while Shokubo transitions to early-autumn mushrooms, chestnuts, and rich dashi broths.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Tasting at Shokubo",
+            "scope": "on-property",
+            "detail": "Taste the seasonal shift toward wild mushrooms, autumn fish, and aged sake pairings."
+          },
+          {
+            "title": "Quiet Weekday Onsen & Reading Stay",
+            "scope": "on-property",
+            "detail": "Enjoy hushed four-suite tranquility during calm September weekdays."
+          }
+        ],
+        "insiderTip": "Monitor typhoon forecasts before traveling, as JR Chuo Line services can briefly pause during severe storms."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, comfortable autumn air (13 to 21°C, moderate rain) pairs millions of blooming cosmos flowers at Showa Kinen Park with peak autumn gastronomy and onsen soaking.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "shoulder-sweet-spot",
+          "culinary-peak",
+          "onsen-season"
+        ],
+        "seasonalHighlights": "Four million pink, yellow, and white cosmos flowers blanket Showa Kinen Park's hills throughout October, while Shokubo celebrates peak matsutake mushrooms and autumn harvest delicacies.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Showa Kinen Park Autumn Cosmos Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll sweeping hills of blooming cosmos flowers in comfortable 20°C autumn sunshine."
+          },
+          {
+            "title": "Peak Autumn Matsutake Counter Dinner",
+            "scope": "on-property",
+            "detail": "Indulge in 12 seasonal Artisan Cuisine courses paired with rare Japanese wines and sake."
+          }
+        ],
+        "insiderTip": "October offers the ideal balance of crisp private-onsen evenings, vibrant flowers, and calmer crowds than November."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny autumn days (8 to 16°C, low rain) ignite Showa Kinen Park's famous twin golden ginkgo avenues and illuminated Japanese maple garden right near the auberge.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 16,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "autumn-foliage",
+          "onsen-season",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Showa Kinen Park's 200-meter Canal Ginkgo Avenue and Japanese Garden transform into one of Tokyo's most breathtaking autumn spectacles—complete with evening 'Autumn Night Walk' illuminations.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Showa Kinen Park Golden Ginkgo & Night Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk beneath glowing golden ginkgo canopies and illuminated crimson maples just 10 minutes away."
+          },
+          {
+            "title": "Autumn Onsen & Kaiseki Immersion",
+            "scope": "on-property",
+            "detail": "Return from crisp foliage walks to a steaming private hot spring and 12-course dinner."
+          }
+        ],
+        "insiderTip": "Reserve mid-to-late November stays 3 to 4 months ahead, and visit Showa Kinen Park's ginkgo avenue at 9:30 AM opening to beat crowds."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Dry, sunny winter days (2 to 11°C, low rain) bring MICHELIN Key celebration perks (through Dec 21) and Year-End Special Offerings alongside crisp private-onsen luxury.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "onsen-season",
+          "culinary-peak",
+          "wellness-retreat"
+        ],
+        "seasonalHighlights": "Through December 21, 2026, Auberge Tokito celebrates its second consecutive MICHELIN Key with a complimentary first drink at dinner and in-room fruit and cookie platters, followed by Year-End Special Offerings starting December 24.",
+        "oneTimeEvents": [
+          {
+            "title": "Celebrating Our Michelin Key Recognition",
+            "startDate": "2026-10-01",
+            "endDate": "2026-12-21",
+            "note": "On-property complimentary dinner drink and in-room fruit and cookie platter for staying guests."
+          },
+          {
+            "title": "Year-End & New Year Special Offerings",
+            "startDate": "2026-12-24",
+            "endDate": "2027-01-04",
+            "note": "On-property celebratory 9- or 12-course winter dinner at Shokubo."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "MICHELIN Key Celebration Dinner & Stay",
+            "scope": "on-property",
+            "detail": "Enjoy complimentary celebratory perks and winter Artisan Cuisine before December 21."
+          },
+          {
+            "title": "Crisp Winter Onsen & Sabo Tea Ritual",
+            "scope": "on-property",
+            "detail": "Warm up in your private natural hot spring after strolling Tachikawa's quiet winter streets."
+          }
+        ],
+        "insiderTip": "Target December 10–21 to enjoy the MICHELIN Key celebration perks at calmer rates before December 24–31 holiday pricing."
+      }
+    }
+  },
+  {
+    "hotelId": 244,
+    "hotelName": "K5",
+    "city": "Tokyo",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [
+      3,
+      4,
+      10,
+      11
+    ],
+    "shoulderMonths": [
+      1,
+      2,
+      5,
+      12
+    ],
+    "avoidMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "annualOverview": "Housed inside a landmark 1923 financial-district bank building in Nihonbashi Kabutocho redesigned by Swedish studio Claesson Koivisto Rune, this 20-room micro-complex pairs indigo-dyed fabric canopies and vinyl record players with its refreshed dining and nightlife lineup: CAFE DANCE, MARUYAMA, AKAI BAR, and basement Brooklyn Brewery taproom B. Its creative neighborhood peaks in cherry-blossom spring and crisp autumn, while winter offers cozy vinyl-and-cocktail nights.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver uncrowded Kabutocho café-hopping, cozy evenings at AKAI BAR and B, and calm post-holiday rates.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "art-design",
+          "culinary-peak",
+          "shoulder-sweet-spot"
+        ],
+        "seasonalHighlights": "Kabutocho's historic Tokyo Stock Exchange district stays remarkably calm in January, making it effortless to pair K5's cedar-and-concrete rooms with neighboring artisanal bakeries (Bank, Ease) and New Year visits to Koami Shrine.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Evening Cocktails at AKAI BAR",
+            "scope": "on-property",
+            "detail": "Settle into K5's moody, crimson-accented bar for seasonal botanical cocktails and curated music."
+          },
+          {
+            "title": "Craft Beer & Tacos at Basement Taproom B",
+            "scope": "on-property",
+            "detail": "Head downstairs to Brooklyn Brewery's flagship Tokyo taproom for fresh pours in a vaulted 1923 cellar."
+          },
+          {
+            "title": "Koami Shrine New Year Fortune Visit",
+            "scope": "nearby-cultural",
+            "detail": "Walk 5 minutes to wash coins for prosperity at Nihonbashi's beloved Edo-era money-blessing shrine."
+          }
+        ],
+        "insiderTip": "Note that K5's dining lineup refreshed in 2025 (replacing Caveman, Ao, and Switch Coffee with CAFE DANCE, MARUYAMA, AKAI BAR, and B); book MARUYAMA ahead for dinner."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer tranquil boutique stays, vinyl-listening evenings in the K5 Loft, and easy access to Nihonbashi's historic department stores.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "art-design",
+          "culinary-peak",
+          "shoulder-sweet-spot"
+        ],
+        "seasonalHighlights": "Kabutocho's craft chocolatiers (including teal and Ease) shine for February Valentine's season right around the corner from K5, while CAFE DANCE pours warm specialty coffee amid lush indoor plants.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Morning Coffee & Pastries at CAFE DANCE",
+            "scope": "on-property",
+            "detail": "Start crisp winter mornings in the plant-filled 1923 banking hall with specialty coffee."
+          },
+          {
+            "title": "Kabutocho Bakery & Chocolate Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll 2 minutes to Patisserie Ease, Bank bakery, and teal chocolate shop in revitalized historic vaults."
+          }
+        ],
+        "insiderTip": "Book the K5 Loft (80 sqm) on the top floor for soaring ceilings, a freestanding sculptural tub, and a curated vinyl record collection."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) ignite the Nihonbashi Sakura Festival and Edo Sakura-dori just 8 minutes away on foot.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "cherry-blossom",
+          "festivals",
+          "art-design"
+        ],
+        "seasonalHighlights": "Mid-to-late March brings pink-lit historic stone columns along Nihonbashi's Edo Sakura-dori and blooming cherry trees along the nearby Nihonbashi River and Sumida River banks.",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 20 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Nihonbashi Sakura Festival Evening Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 8 minutes west to see glowing cherry blossoms framing historic merchant landmarks."
+          },
+          {
+            "title": "Seasonal Dinner at MARUYAMA",
+            "scope": "on-property",
+            "detail": "Dine in K5's atmospheric ground-floor restaurant on inventive spring Japanese-accented plates."
+          }
+        ],
+        "insiderTip": "With only 20 rooms, book late-March and early-April stays at least 4 months in advance."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) deliver peak cherry blossoms along the Sumida River and Kiyosumi-Shirakawa's canal cafés just across the bridge.",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "cherry-blossom",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Early April brings peak blossoms along the Sumida River and inside Kiyosumi Garden (10 minutes east), making K5 an ideal spring base for Tokyo's east-side design and coffee culture.",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Kiyosumi-Shirakawa Coffee & Museum Walk",
+            "scope": "nearby-cultural",
+            "detail": "Cross the Sumida River to visit the Museum of Contemporary Art Tokyo and indie roasteries."
+          },
+          {
+            "title": "In-Room Vinyl & Indigo Canopy Lounging",
+            "scope": "on-property",
+            "detail": "Unwind between spring walks spinning records inside Claesson Koivisto Rune's serene timber rooms."
+          }
+        ],
+        "insiderTip": "Use Kayabacho Station (3 minutes away) or Nihonbashi Station (5 minutes) for direct subway access to Ginza, Roppongi, and Asakusa."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes strolling Kabutocho's revitalized financial lanes and Nihonbashi's artisan craft shops effortless once Golden Week clears.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "shoulder-sweet-spot",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Mild May evenings bring lively outdoor energy to Kabutocho's natural wine bars, craft beer taprooms, and canal-side walkways.",
+        "oneTimeEvents": [
+          {
+            "title": "New Rules of Play: Art, Children, and Society",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 20 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Nihonbashi 300-Year-Old Craft Shop Trail",
+            "scope": "nearby-cultural",
+            "detail": "Walk 8 minutes to visit Ozu Washi paper, Kiya knives, and traditional dashi purveyors."
+          },
+          {
+            "title": "Evening Vinyl & Cocktails at AKAI BAR",
+            "scope": "on-property",
+            "detail": "End mild May days with inventive drinks in K5's intimate 1923-bank lounge."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week); mid-to-late May weekdays offer calm café mornings and easy MARUYAMA reservations."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) dampen neighborhood walks, though K5's self-contained café, restaurant, bar, and taproom keep stays cozy.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "monsoon-risk",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "With CAFE DANCE, MARUYAMA, AKAI BAR, and B all under one historic roof, K5 turns rainy June days into an effortless architectural and culinary cocoon.",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "Rainy-day cultural highlight at The National Art Center, Tokyo."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Artizon Museum Visit",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes west to Kyobashi's acclaimed modern art museum for Impressionist and Japanese works."
+          },
+          {
+            "title": "All-In-One K5 Culinary Crawl",
+            "scope": "on-property",
+            "detail": "Move from morning coffee at CAFE DANCE to cellar craft beer at B and nightcaps at AKAI BAR without an umbrella."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy is the best time to snag the sought-after K5 Loft or Junior Suite."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday walking taxing, though nearby ECO EDO Nihonbashi wind-bells and B's cool basement taproom offer relief.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "extreme-heat",
+          "monsoon-risk",
+          "festivals"
+        ],
+        "seasonalHighlights": "Neighboring Nihonbashi celebrates ECO EDO with chiming glass wind-bells and goldfish lanterns, while K5's vaulted basement taproom B stays refreshingly cool.",
+        "oneTimeEvents": [
+          {
+            "title": "New Rules of Play: Art, Children, and Society",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Chilled Craft Beer Flight at B",
+            "scope": "on-property",
+            "detail": "Escape July humidity in the cool basement taproom with crisp Brooklyn Brewery lagers and tacos."
+          },
+          {
+            "title": "ECO EDO Nihonbashi Wind-Bell Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Walk 8 minutes west at dusk to hear hundreds of glass Edo wind-bells chiming at Fukutoku Shrine."
+          }
+        ],
+        "insiderTip": "Schedule any neighborhood bakery runs before 9:30 AM in July to beat midday heat."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though Kabutocho's financial district turns blissfully quiet during Obon.",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 33,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "extreme-heat",
+          "monsoon-risk",
+          "art-design"
+        ],
+        "seasonalHighlights": "With surrounding brokerages quiet during mid-August Obon, K5's 20 serene rooms and indoor cafés feel like a private design sanctuary.",
+        "oneTimeEvents": [
+          {
+            "title": "New Rules of Play: Art, Children, and Society",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "Major contemporary art exhibition at Mori Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Iced Coffee & Reading at CAFE DANCE",
+            "scope": "on-property",
+            "detail": "Cool down amid indoor greenery and Swedish-Japanese minimalist design during peak afternoon heat."
+          },
+          {
+            "title": "Late-Evening Cocktails at AKAI BAR",
+            "scope": "on-property",
+            "detail": "Unwind after dark with inventive summer cocktails and atmospheric vinyl."
+          }
+        ],
+        "insiderTip": "Take taxis directly from Kabutocho to Ginza or Tokyo Station (5 minutes) during midday August heat."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) create unpredictable weather, though autumn museum exhibitions and harvest menus open.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "monsoon-risk",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "As summer heat fades in late September, MARUYAMA introduces early-autumn seasonal plates and Kabutocho's natural wine bars unveil autumn pours.",
+        "oneTimeEvents": [
+          {
+            "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "European old masters showcase at The National Art Center, Tokyo, 20 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Dinner at MARUYAMA",
+            "scope": "on-property",
+            "detail": "Enjoy seasonal Japanese-inspired cuisine and natural wines in K5's architectural dining room."
+          },
+          {
+            "title": "Mitsui Memorial Museum Rainy-Day Visit",
+            "scope": "nearby-cultural",
+            "detail": "Walk 8 minutes to explore historic Japanese tea-ceremony art inside the 1929 Mitsui Main Building."
+          }
+        ],
+        "insiderTip": "Keep Tokyo Station Shinkansen schedules (a 10-minute walk west) in mind during September typhoon advisories."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes strolling Kabutocho, Nihonbashi, and Kiyosumi-Shirakawa effortless alongside vibrant evening bar scenes.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "shoulder-sweet-spot",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Crisp 20°C sunshine illuminates Kabutocho's 1920s stone facades, making walking between K5, Nihonbashi's historic bridges, and east-side galleries effortless.",
+        "oneTimeEvents": [
+          {
+            "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "Major European art exhibition at The National Art Center, Tokyo."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Kabutocho & Ningyocho Evening Food Walk",
+            "scope": "nearby-cultural",
+            "detail": "Explore historic Edo-era sukiyaki houses, artisanal bakeries, and modern natural wine bars on foot."
+          },
+          {
+            "title": "Nihonbashi Canal Boat Cruise",
+            "scope": "nearby-cultural",
+            "detail": "Walk 8 minutes to Nihonbashi Pier to cruise Tokyo's historic waterways in crisp October sun."
+          }
+        ],
+        "insiderTip": "Book October stays 3 to 4 months ahead—with just 20 rooms, K5 sells out quickly during peak autumn travel."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) combine golden autumn foliage at nearby Kiyosumi Garden and Marunouchi with cozy vinyl-and-cocktail evenings.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "autumn-foliage",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Kiyosumi Garden's stepping-stone pond glows with autumn maples 10 minutes east, while Nihonbashi and Marunouchi switch on their champagne-gold winter lights mid-month.",
+        "oneTimeEvents": [
+          {
+            "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "European masterpieces showcase at The National Art Center, Tokyo."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Kiyosumi Garden Autumn Maple Walk",
+            "scope": "nearby-cultural",
+            "detail": "Cross the Sumida River to stroll one of Tokyo's most serene Meiji-era landscape gardens."
+          },
+          {
+            "title": "Fireside-Vibe Cocktails at AKAI BAR",
+            "scope": "on-property",
+            "detail": "Warm up after crisp evening walks with seasonal autumn cocktails in K5's intimate lounge."
+          }
+        ],
+        "insiderTip": "Request a K5 Room or Junior Suite on the upper floors for the best natural light streaming through the 1923 industrial windows."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) deliver festive holiday ambiance across Nihonbashi and Marunouchi alongside cozy nights at MARUYAMA, AKAI BAR, and B.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "art-design",
+          "culinary-peak",
+          "festivals"
+        ],
+        "seasonalHighlights": "Kabutocho's bakeries and chocolatiers showcase festive stollen and holiday pastries, while Nihonbashi and Marunouchi (10 minutes west) glow with winter illuminations.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Festive Dinner at MARUYAMA & Nightcaps at AKAI BAR",
+            "scope": "on-property",
+            "detail": "Celebrate December with seasonal winter courses and inventive cocktails inside the 1923 bank."
+          },
+          {
+            "title": "Marunouchi & Nihonbashi Illumination Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes west to stroll Tokyo's most elegant champagne-gold holiday avenues."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers full holiday charm and calmer rates before December 23–31 peak holiday pricing."
+      }
+    }
+  },
+  {
+    "hotelId": 245,
+    "hotelName": "The Aoyama Grand Hotel",
+    "city": "Tokyo",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "shoulderMonths": [
+      1,
+      2,
+      3,
+      12
+    ],
+    "avoidMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "annualOverview": "A mid-century-modern 42-room boutique hotel in Kita-Aoyama steps from Gaienmae Station and Meiji Jingu Gaien's iconic Ginkgo Avenue, The Aoyama Grand Hotel pairs complimentary minibar rooms with six buzz-worthy venues: THE BELCOMO, SHIKAKU, Tonkatsu Jun-chan, Aoyama SUSHI KANESAKA, 20th-floor Rossi, and botanical rooftop bar The Top. Its stylish rhythm peaks in spring and autumn when The Top. operates (April–November), while winter closes the rooftop bar.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear views from 20th-floor Rossi and cozy Omotesando strolling, though rooftop bar The Top. is closed for winter (Dec–Mar).",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "culinary-peak",
+          "art-design",
+          "seasonal-closure"
+        ],
+        "seasonalHighlights": "Note that 20th-floor botanical rooftop bar The Top. is closed from December through March (reopening April 2027). Indoors, Rossi serves panoramic Italian winter dining, Aoyama SUSHI KANESAKA offers winter Edomae omakase, and Tonkatsu Jun-chan (supervised by Kurogi) serves coveted lunch-only tonkatsu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "20th-Floor Italian Dinner at Rossi",
+            "scope": "on-property",
+            "detail": "Dine on seasonal Italian cuisine from a lively open kitchen overlooking crystal-clear winter Tokyo."
+          },
+          {
+            "title": "Lunch-Only Tonkatsu at Tonkatsu Jun-chan",
+            "scope": "on-property",
+            "detail": "Experience elevated Japanese tonkatsu supervised by renowned kappo master Jun Kurogi."
+          },
+          {
+            "title": "Nezu Museum & Aoyama Architecture Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes to Kengo Kuma's bamboo-lined museum and flagship boutiques along Omotesando."
+          }
+        ],
+        "insiderTip": "Take advantage of the complimentary in-room minibar (restocked daily with craft beer, wine, and snacks), and note that rooftop bar The Top. is closed until April."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer uncrowded access to Aoyama SUSHI KANESAKA, SHIKAKU, and Omotesando's flagship boutiques while The Top. remains closed for winter.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "culinary-peak",
+          "art-design",
+          "seasonal-closure"
+        ],
+        "seasonalHighlights": "While The Top. remains closed through March, 4th-floor THE BELCOMO buzzes from breakfast through late-night cocktails, and SHIKAKU serves refined winter Japanese counter cuisine.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Omakase at Aoyama SUSHI KANESAKA",
+            "scope": "on-property",
+            "detail": "Savor peak winter Toyosu seafood crafted by master Edomae sushi chefs right inside the hotel."
+          },
+          {
+            "title": "Japanese Counter Dinner at SHIKAKU",
+            "scope": "on-property",
+            "detail": "Enjoy seasonal winter Japanese dishes and sake in an intimate mid-century-modern setting."
+          }
+        ],
+        "insiderTip": "February is the easiest month to secure last-minute counter seats at Aoyama SUSHI KANESAKA and sunny weekend brunch tables at THE BELCOMO."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Aoyama Cemetery's sakura tunnel, though rooftop bar The Top. remains closed until April.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "cherry-blossom",
+          "art-design",
+          "seasonal-closure"
+        ],
+        "seasonalHighlights": "Late March transforms Aoyama Cemetery (an 8-minute walk south) into one of Tokyo's most dramatic cherry-blossom tunnels, while THE BELCOMO's 4th-floor terrace warms up for spring brunches.",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "Major Victoria & Albert Museum exhibition at The National Art Center, Tokyo, 10 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Aoyama Cemetery Sakura Tunnel Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 8 minutes south at dawn to stroll beneath overhanging cherry boughs with Tokyo Tower in the distance."
+          },
+          {
+            "title": "Terrace Breakfast at THE BELCOMO",
+            "scope": "on-property",
+            "detail": "Start mild spring mornings with avocado toast, acai bowls, and coffee on the 4th-floor terrace."
+          }
+        ],
+        "insiderTip": "If experiencing the 20th-floor rooftop bar The Top. is a must, time your spring visit for April rather than March."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) celebrate the April reopening of 20th-floor botanical rooftop bar The Top. alongside peak Aoyama cherry blossoms.",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "cherry-blossom",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Botanical rooftop bar The Top. reopens for the season in April (happy hour 5:30–7:30 PM, ages 20+), pairing exotic global plants and skyline views with peak spring sakura across Aoyama and Meiji Jingu.",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "Celebrating iconic stage and screen divas at The National Art Center, Tokyo, 10 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Reopening Sunset Happy Hour at The Top.",
+            "scope": "on-property",
+            "detail": "Sip exotic botanical cocktails 20 floors above Aoyama from 5:30 PM to 7:30 PM (no reservations; walk-in)."
+          },
+          {
+            "title": "Omotesando & Harajuku Spring Architecture Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 8 minutes west past flagship buildings by Tadao Ando, SANAA, and Toyo Ito."
+          }
+        ],
+        "insiderTip": "Book April stays 4 to 6 months ahead—with only 42 rooms, Aoyama Grand sells out quickly once The Top. reopens."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes 20th-floor rooftop drinks at The Top. and walking Omotesando's shaded zelkova boulevard effortless once Golden Week clears.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "shoulder-sweet-spot",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Lush emerald leaves shade Omotesando and Meiji Jingu Gaien right outside the hotel, while warm evenings make The Top. one of Tokyo's most stylish open-air rooftop lounges.",
+        "oneTimeEvents": [
+          {
+            "title": "New Rules of Play: Art, Children, and Society",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "Mori Art Museum's major FY2027 contemporary exhibition in Roppongi, 12 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Open-Air Evening Cocktails at The Top.",
+            "scope": "on-property",
+            "detail": "Unwind in balmy May air surrounded by exotic rooftop greenery overlooking Aoyama's skyline."
+          },
+          {
+            "title": "Nezu Museum Iris Garden Walk",
+            "scope": "nearby-cultural",
+            "detail": "Visit nearby Nezu Museum in early-to-mid May when its woodland pond blooms with Japanese irises."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week); mid-to-late May weekdays offer effortless rooftop seating and calm Aoyama boutiques."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Rainy-season downpours and high humidity (19 to 26°C, high rain) frequently close open-air rooftop bar The Top., favoring indoor dining at Rossi and THE BELCOMO.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "monsoon-risk",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Rain pauses open-air seating at The Top., shifting evening energy indoors to Rossi's marble open kitchen and THE BELCOMO's lively 180-seat dining bar.",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "Rainy-day cultural highlight at The National Art Center, Tokyo, 10 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Italian Lunch at Rossi",
+            "scope": "on-property",
+            "detail": "Watch mist swirl over Aoyama from the 20th-floor dining room over handmade pasta."
+          },
+          {
+            "title": "Watari Museum of Contemporary Art Visit",
+            "scope": "nearby-cultural",
+            "detail": "Walk 8 minutes to Mario Botta's triangular contemporary art museum sheltered from June rain."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy is ideal for booking the spacious Aoyama Suite (61 sqm) at softer rates."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday boutique strolling taxing, though breezy evening sessions at 20th-floor The Top. shine after sunset.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "extreme-heat",
+          "monsoon-risk",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "After sunset, 20th-floor rooftop bar The Top. catches welcome summer breezes, while THE BELCOMO serves chilled parfaits, iced coffees, and late-night drinks.",
+        "oneTimeEvents": [
+          {
+            "title": "New Rules of Play: Art, Children, and Society",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "Air-conditioned contemporary art exhibition at Mori Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Summer Night Rooftop Drinks at The Top.",
+            "scope": "on-property",
+            "detail": "Cool down 20 floors above Aoyama with tropical cocktails after midday heat subsides."
+          },
+          {
+            "title": "Chilled Parfaits & Café Time at THE BELCOMO",
+            "scope": "on-property",
+            "detail": "Escape peak afternoon heat with pastry-chef parfaits and iced drinks in stylish 4th-floor comfort."
+          }
+        ],
+        "insiderTip": "Use Gaienmae Station (3 minutes on foot on the Ginza Line) to zip to Ginza or Shibuya in air-conditioned comfort."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Sweltering temperatures (25 to 33°C, high rain) and typhoon risk make daytime sightseeing exhausting, though late-August Jingu Gaien Fireworks erupt right next door.",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 33,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "extreme-heat",
+          "monsoon-risk",
+          "festivals"
+        ],
+        "seasonalHighlights": "In mid-to-late August, the annual Jingu Gaien Fireworks Festival launches 10,000 fireworks just steps from the hotel, creating electric summer energy across Kita-Aoyama.",
+        "oneTimeEvents": [
+          {
+            "title": "New Rules of Play: Art, Children, and Society",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "Major contemporary art exhibition at Mori Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Jingu Gaien Fireworks Evening",
+            "scope": "nearby-cultural",
+            "detail": "Experience Tokyo's premier mid-August fireworks festival launching right beside Meiji Jingu Gaien."
+          },
+          {
+            "title": "Summer Omakase at Aoyama SUSHI KANESAKA",
+            "scope": "on-property",
+            "detail": "Cool down at the serene hinoki counter with seasonal summer Edomae sushi and chilled sake."
+          }
+        ],
+        "insiderTip": "Book months ahead if targeting the August Jingu Gaien Fireworks weekend, as Aoyama rooms sell out immediately."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 28°C, high rain) limit rooftop reliability at The Top., though Aoyama's autumn fashion launches and museum shows open.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "monsoon-risk",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Omotesando and Minami-Aoyama's designer flagships launch autumn-winter collections while The National Art Center opens its major European masterpieces exhibition 10 minutes away.",
+        "oneTimeEvents": [
+          {
+            "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "European old masters showcase at The National Art Center, Tokyo, 10 minutes away."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Princely Collections Liechtenstein Exhibition",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes to explore European masterpieces on rainy September afternoons."
+          },
+          {
+            "title": "Early-Autumn Dinner at Rossi",
+            "scope": "on-property",
+            "detail": "Enjoy seasonal Italian courses indoors on the 20th floor when September rain closes The Top."
+          }
+        ],
+        "insiderTip": "Keep rooftop plans flexible in September; THE BELCOMO's 4th-floor bar offers over 150 drinks indoors."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes 20th-floor cocktails at The Top. and strolling Omotesando and Minami-Aoyama effortless.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "shoulder-sweet-spot",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Crisp 20°C evenings make The Top. and THE BELCOMO's terrace shine, while SHIKAKU and Rossi celebrate peak autumn Japanese mushrooms and truffles.",
+        "oneTimeEvents": [
+          {
+            "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "Major European art exhibition at The National Art Center, Tokyo."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Crisp Autumn Sunset at The Top.",
+            "scope": "on-property",
+            "detail": "Toast golden-hour twilight 20 floors above Aoyama in comfortable 18°C air."
+          },
+          {
+            "title": "Minami-Aoyama Design & Vintage Shopping",
+            "scope": "nearby-cultural",
+            "detail": "Explore independent Japanese fashion houses and concept stores steps from the hotel."
+          }
+        ],
+        "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for fashion and design travelers in Aoyama."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Dry, sunny autumn days (10 to 17°C, low rain) place you literally 3 minutes from Tokyo's iconic Meiji Jingu Gaien Golden Ginkgo Avenue alongside the final month of The Top.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "autumn-foliage",
+          "art-design",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Meiji Jingu Gaien's famous 300-meter Ginkgo Avenue turns blindingly luminous gold right down the street from the hotel, while November 30 marks the final evening of rooftop bar The Top. before its winter closure.",
+        "oneTimeEvents": [
+          {
+            "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "European masterpieces showcase at The National Art Center, Tokyo."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Dawn Walk Along Jingu Gaien Ginkgo Avenue",
+            "scope": "nearby-cultural",
+            "detail": "Walk 3 minutes east at 7:00 AM to photograph 146 towering golden ginkgos before crowds arrive."
+          },
+          {
+            "title": "Final-Month Rooftop Drinks at The Top.",
+            "scope": "on-property",
+            "detail": "Enjoy crisp autumn skyline views before the rooftop bar closes for winter on November 30."
+          }
+        ],
+        "insiderTip": "Book mid-to-late November stays 5 to 6 months ahead—this is The Aoyama Grand Hotel's single most coveted month."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring sparkling Omotesando Christmas illuminations and festive dining at Rossi and THE BELCOMO, though The Top. is closed for winter.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "culinary-peak",
+          "festivals",
+          "seasonal-closure"
+        ],
+        "seasonalHighlights": "Omotesando's zelkova trees glow with 900,000 champagne-gold Christmas lights just 8 minutes west, while Rossi and THE BELCOMO host festive holiday menus (note: The Top. is closed Dec–Mar).",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Omotesando Champagne-Gold Illumination Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll 8 minutes west to walk beneath Tokyo's most romantic winter boulevard lights."
+          },
+          {
+            "title": "Festive Italian Dinner at 20F Rossi",
+            "scope": "on-property",
+            "detail": "Celebrate December with seasonal Italian tasting courses overlooking glittering Aoyama."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers full Omotesando illuminations and calmer rates before December 23–31 peak holiday pricing."
+      }
+    }
+  },
+  {
+    "hotelId": 259,
+    "hotelName": "Wanosato",
+    "city": "Takayama",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [
+      1,
+      2,
+      4,
+      10,
+      11
+    ],
+    "shoulderMonths": [
+      3,
+      5,
+      7,
+      8,
+      9,
+      12
+    ],
+    "avoidMonths": [
+      6
+    ],
+    "annualOverview": "Set beside the clear Miyagawa River 20 minutes south of central Takayama, this intimate eight-room Relais & Châteaux ryokan centers on a 160-year-old thatched-roof gassho-zukuri farmhouse, sunken irori hearth dining, and communal cypress and riverside rotenburo onsen. Deep snowy winters, Takayama's iconic April and October float festivals, and blazing autumn gorge foliage define its finest seasons.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Sub-zero snowy days (-6 to 2C, high snowfall) blanket the 160-year-old thatched roof in deep white for magical riverside snow-viewing baths and Shirakawa-go light-ups.",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 2,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "onsen-season",
+          "ski-snow",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Heavy Hida snowstorms turn Wanosato's thatched gassho-zukuri farmhouse into a living folk-tale painting, while nearby UNESCO-listed Shirakawa-go hosts its coveted Sunday-evening Winter Light-Up events.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Irori Hearthside Hida Beef & River Char Dinner",
+            "scope": "on-property",
+            "detail": "Gather around the glowing sunken charcoal hearth for skewered iwana river fish, marbled A5 Hida beef, and Hida wild-boar hot pot."
+          },
+          {
+            "title": "Snow-Rimmed Riverside Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Soak in steaming communal open-air thermal waters listening to the Miyagawa River flow past snowbanks."
+          },
+          {
+            "title": "Shirakawa-go Winter Snow Village Excursion",
+            "scope": "concierge-access",
+            "detail": "Drive 55 minutes northwest to wander deep snow-covered gassho-zukuri farmhouses in crisp winter air."
+          }
+        ],
+        "insiderTip": "Note that Wanosato retains the heritage communal-only onsen model (no private in-room onsen); book the complimentary shuttle from JR Takayama Station rather than driving on icy mountain roads."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, snow-laden days (-6 to 3C, high snowfall) sustain deep winter snowscapes, Shirakawa-go's final light-ups, and Takayama's winter sake-brewery open houses.",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 3,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "onsen-season",
+          "ski-snow",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Takayama's seven historic Edo-era sake breweries open their doors for winter freshly pressed shinshu tastings (Jan-Feb), paired with steaming irori hearth suppers back at Wanosato.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Takayama Sanmachi Historic Sake Brewery Tour",
+            "scope": "nearby-cultural",
+            "detail": "Stroll snowy Edo merchant lanes tasting freshly brewed winter junmai sakes at centuries-old kura breweries."
+          },
+          {
+            "title": "Shinhotaka Ropeway Snow Corridor Panorama",
+            "scope": "concierge-access",
+            "detail": "Ascend Japan's only double-decker ropeway 60 minutes east to walk through towering snow walls facing the Northern Japan Alps."
+          },
+          {
+            "title": "Hearthside Sake & Folk Hospitality at Wanosato",
+            "scope": "on-property",
+            "detail": "Warm up beside the crackling irori fire with local Hida sake and unhurried conversation."
+          }
+        ],
+        "insiderTip": "With only 8 rooms (4 in the main thatched building and 4 riverside villas), book winter weekends 6+ months ahead."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cool, brightening days (-2 to 9C, moderate rain/snow) offer tranquil off-season riverside soaking as winter snow gradually recedes.",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 9,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "onsen-season",
+          "culinary-peak",
+          "shoulder-sweet-spot"
+        ],
+        "seasonalHighlights": "Winter crowds thin out while early spring mountain sprouts (fukinoto) begin appearing around the irori hearth and Takayama's morning markets feel deeply local.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Miyagawa Morning Market & Takayama Jinya Visit",
+            "scope": "nearby-cultural",
+            "detail": "Browse local Hida pickles, miso, and crafts along the river before touring Japan's only surviving Edo government outpost."
+          },
+          {
+            "title": "Quiet Communal Hinoki & Rotenburo Soaking",
+            "scope": "on-property",
+            "detail": "Enjoy near-private sessions in the aromatic cypress indoor bath and riverside outdoor pool."
+          }
+        ],
+        "insiderTip": "March still sees late mountain snowstorms; wear waterproof boots and confirm winter tires if renting a car."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Crisp, pleasant spring days (3 to 16C, moderate rain) host the world-famous Spring Takayama Festival (April 14-15) alongside peak cherry blossoms.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "festivals",
+          "cherry-blossom",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "The UNESCO-listed Spring Takayama Sanno Festival (April 14-15, 2027) parades 12 ornate wooden yatai floats and karakuri mechanical marionettes through old town right as cherry blossoms peak along the Miyagawa River.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spring Takayama Sanno Festival & Night Float Parade (Apr 14-15)",
+            "scope": "nearby-cultural",
+            "detail": "Witness intricately carved Edo floats and lantern-lit evening processions (standing-room only, no reserved seats)."
+          },
+          {
+            "title": "Garyu Sakura 1,100-Year-Old Weeping Cherry Tree",
+            "scope": "nearby-cultural",
+            "detail": "Visit the monumental ancient cherry tree blooming right in Ichinomiya, minutes from Wanosato, in mid-to-late April."
+          },
+          {
+            "title": "Spring Sansai & Hida Beef Irori Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste freshly foraged Hida mountain vegetables and charcoal-grilled beef beside the sunken hearth."
+          }
+        ],
+        "insiderTip": "Book April 14-15 stays at least 6-9 months ahead; note that Takayama Festival floats do not roll out in heavy rain, so keep the Float Exhibition Hall as a backup."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild, sunny mountain days (9 to 22C, moderate rain) showcase glowing emerald valley forests and Kamikochi alpine valley openings after Golden Week.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "wildlife-nature",
+          "onsen-season",
+          "shoulder-sweet-spot"
+        ],
+        "seasonalHighlights": "Fresh emerald foliage blankets the Miyagawa valley while Kamikochi—Japan's premier alpine valley, 60 minutes east—opens in full beneath snowcapped Hotaka peaks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kamikochi Alpine Valley Day Excursion",
+            "scope": "concierge-access",
+            "detail": "Walk beside crystal-clear glacial rivers framed by snowy Northern Japan Alps peaks."
+          },
+          {
+            "title": "Morning Riverside Rotenburo & Birdsong",
+            "scope": "on-property",
+            "detail": "Soak in Wanosato's open-air bath as fresh May greenery reflects in the rushing river."
+          }
+        ],
+        "insiderTip": "Avoid Golden Week (early May) for peak domestic crowds; mid-to-late May offers effortless tranquility and lush mountain scenery."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent mountain downpours and misty valley air (14 to 25C, high rain), limiting alpine visibility.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "monsoon-risk",
+          "onsen-season",
+          "wellness-retreat"
+        ],
+        "seasonalHighlights": "Rain deepens the emerald moss around Wanosato's thatched roof while river sweetfish (ayu) season opens in the Miyagawa River.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Irori Hearth & Sweetfish Kaiseki",
+            "scope": "on-property",
+            "detail": "Listen to rain on the 160-year-old thatched roof while savoring salt-grilled Miyagawa ayu and Hida beef."
+          },
+          {
+            "title": "Takayama Matsuri Yatai Kaikan (Float Exhibition Hall)",
+            "scope": "nearby-cultural",
+            "detail": "Admire rotating UNESCO-listed festival floats indoors without braving monsoon showers."
+          }
+        ],
+        "insiderTip": "June is ideal for quiet, self-contained ryokan stays at softer availability; pack waterproof footwear for old-town walks."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm valley days (19 to 29C, high rain) pair with cool alpine breezes in nearby Kamikochi and fresh summer river fish.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "wildlife-nature",
+          "culinary-peak",
+          "monsoon-risk"
+        ],
+        "seasonalHighlights": "Once monsoon rains clear mid-month, Hida's summer tomatoes, sweet corn, and grilled Miyagawa ayu peak, while evening valley breezes cool the riverside villas.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Summer Ayu Sweetfish & Hida Vegetable Dinner",
+            "scope": "on-property",
+            "detail": "Taste freshly caught river sweetfish grilled over glowing charcoal alongside crisp summer mountain produce."
+          },
+          {
+            "title": "Hida Folk Village (Hida no Sato) Morning Visit",
+            "scope": "nearby-cultural",
+            "detail": "Explore over 30 preserved traditional farmhouses in cool morning air."
+          }
+        ],
+        "insiderTip": "Keep sliding screen doors closed at dusk in summer to prevent riverside insects from entering your wooden villa."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Warm summer days (20 to 30C, moderate rain) are balanced by cool riverside nights, Hida peaches, and alpine day trips.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 30,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "wildlife-nature",
+          "culinary-peak",
+          "onsen-season"
+        ],
+        "seasonalHighlights": "Hida Takayama hosts summer lantern evenings along Nakabashi Bridge and Obon dances, while Wanosato's shaded riverside setting offers a peaceful retreat from midday sun.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Twilight Riverside Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Unwind in steaming mineral water as cool evening mountain air drifts down the Miyagawa valley."
+          },
+          {
+            "title": "Hida Furukawa White-Walled Canal Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Take a 30-minute ride north to walk beside carp-filled canals and traditional candle workshops."
+          }
+        ],
+        "insiderTip": "Avoid Obon week (mid-August) for quieter roads; book a detached riverside villa for maximum summer privacy."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Comfortable, crisp days (15 to 25C, high rain) welcome newly harvested Hida rice, autumn mushrooms, and quieter valley trails.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "culinary-peak",
+          "onsen-season",
+          "monsoon-risk"
+        ],
+        "seasonalHighlights": "Golden rice paddies surround Ichinomiya as Hida Koshihikari new-harvest rice, chestnuts, and early wild mushrooms debut around Wanosato's irori hearth.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Harvest Irori Kaiseki",
+            "scope": "on-property",
+            "detail": "Savor freshly harvested Hida rice, wild mountain mushrooms, and marbled Hida beef."
+          },
+          {
+            "title": "Shirakawa-go Golden Rice-Paddy Visit",
+            "scope": "concierge-access",
+            "detail": "Photograph traditional thatched farmhouses surrounded by golden autumn rice fields before foliage crowds arrive."
+          }
+        ],
+        "insiderTip": "Late September offers a tranquil window of mild soaking weather before October's festival and foliage peak."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Crisp, sunny autumn days (8 to 19C, moderate rain) host the iconic Autumn Takayama Festival (October 9-10) and blazing mountain foliage.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": [
+          "festivals",
+          "autumn-foliage",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "The UNESCO-listed Autumn Takayama Hachiman Festival (October 9-10) parades 11 ornate wooden floats through old town, followed by peak crimson foliage across Kamikochi, Shinhotaka, and the Miyagawa valley.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Takayama Hachiman Festival (Oct 9-10)",
+            "scope": "nearby-cultural",
+            "detail": "Experience intricate karakuri puppet performances and glowing evening yoi-matsuri float parades."
+          },
+          {
+            "title": "Autumn Matsutake & Hida Beef Hearth Dinner",
+            "scope": "on-property",
+            "detail": "Celebrate Hida's peak gastronomic month with fragrant wild mushrooms and local sake beside the fire."
+          },
+          {
+            "title": "Kamikochi & Shinhotaka Autumn Foliage Excursion",
+            "scope": "concierge-access",
+            "detail": "Witness golden larches and crimson maples beneath the first snow-dusted Northern Alps peaks."
+          }
+        ],
+        "insiderTip": "Book October 9-10 stays 6-9 months in advance; all festival viewing is standing-room only, so arrive early for karakuri performances."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cool, crisp days (2 to 12C, low rain) bathe Wanosato's riverside forest and Takayama's temples in peak crimson maple foliage.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": [
+          "autumn-foliage",
+          "onsen-season",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "Peak lower-valley koyo foliage frames Wanosato's thatched roof and the Miyagawa River in early-to-mid November, paired with crisp 3C mornings ideal for steaming rotenburo soaks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Foliage-Framed Riverside Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Soak in hot mineral waters while scarlet maple leaves drift onto the river boulders."
+          },
+          {
+            "title": "Higashiyama Walking Course Autumn Temple Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Walk Takayama's quiet hillside temple trail glowing with late-autumn maples and golden ginkgos."
+          }
+        ],
+        "insiderTip": "Target November 1-18 for peak valley foliage; note that Kamikochi closes for winter after November 15."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cold, peaceful early-winter days (-3 to 5C, high snowfall) dust the thatched roof in first snows with cozy irori hearth warmth.",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 5,
+          "rainLevel": "high"
+        },
+        "tags": [
+          "onsen-season",
+          "ski-snow",
+          "culinary-peak"
+        ],
+        "seasonalHighlights": "First heavy snowfalls transform Ichinomiya into a quiet winter wonderland by mid-December, pairing steaming riverside baths with warming Hida hot pots and year-end hospitality.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Snow-Dusted Irori Hearth Winter Supper",
+            "scope": "on-property",
+            "detail": "Gather around glowing charcoal for winter root vegetables, Hida beef, and warm local sake."
+          },
+          {
+            "title": "First-Snow Communal Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Watch silent December snow fall over the Miyagawa River from steaming thermal water."
+          }
+        ],
+        "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, and take the JR Hida Limited Express from Nagoya rather than driving in snowy mountain passes."
+      }
+    }
+  }
+]

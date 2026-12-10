@@ -1,0 +1,1069 @@
+[
+  {
+    "hotelId": 264,
+    "hotelName": "THE HIRAMATSU HOTELS & RESORTS Kashikojima",
+    "city": "Shima",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11, 12],
+    "shoulderMonths": [1, 2, 5, 9],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "A three-time One MICHELIN Key gastronomic sanctuary overlooking the pearl-raft-dotted inlets of Ago Bay in Ise-Shima, this intimate eight-room property pairs French haute cuisine celebrating Mie's imperial miketsu kuni larder with private reservable open-air onsen and Japan's first Clayd Thalasso Spa. Crisp autumn-through-spring Ise-ebi spiny lobster season and tranquil bay sunsets define its premier months.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, sunny coastal winter days (2 to 10C, low rain) deliver clear Ago Bay sunsets, peak Ise-ebi lobster, and sacred New Year visits to Ise Jingu.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Peak winter Ise-ebi spiny lobster (Oct 1-Apr 30), plump Matoya Bay oysters, and Matsusaka beef anchor Hiramatsu's French tasting menus while New Year pilgrims gather at nearby Ise Jingu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Ise-Shima French Tasting Dinner",
+            "scope": "on-property",
+            "detail": "Savor classic French sauces paired with locally landed Ise-ebi lobster, winter oysters, and cellar-aged Burgundies."
+          },
+          {
+            "title": "150-Minute Clayd Ritual at The Thalasso Spa",
+            "scope": "on-property",
+            "detail": "Reserve the entire spa privately for warm seawater thalassotherapy, a steam hammam desert-clay pack, and full-body oil therapy."
+          },
+          {
+            "title": "Private Open-Air Kashikiri Onsen Over Ago Bay",
+            "scope": "on-property",
+            "detail": "Soak in steaming geothermal water overlooking tranquil pearl rafts in crisp winter air."
+          }
+        ],
+        "insiderTip": "With only eight rooms (four in the Main Building and four Annex suites with in-room semi-open-air onsen), book Annex suites early if you want private 24-hour soaking."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, sunny coastal weather (2 to 11C, low rain) keeps crowds minimal while Matoya oysters and Ise-ebi lobster reach peak winter richness.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Matoya Bay oysters hit their creamiest winter peak alongside sweet Ise-ebi lobster, while calm, dry skies paint fiery sunsets over Ago Bay's ria coastline.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Ago Bay Sunset Cruiser Excursion",
+            "scope": "concierge-access",
+            "detail": "Glide past cultured pearl rafts and pine-clad islands aboard a chartered boat as winter dusk turns the bay gold."
+          },
+          {
+            "title": "Ise Jingu Sacred Morning Pilgrimage",
+            "scope": "concierge-access",
+            "detail": "Take a 40-minute private transfer inland to walk hushed cedar groves at Japan's most revered Shinto shrine."
+          }
+        ],
+        "insiderTip": "Take the Kintetsu Limited Express Shimakaze directly from Osaka, Kyoto, or Nagoya to Kashikojima Station, then use the hotel's complimentary 5-minute pickup."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild, sunny coastal days (5 to 14C, moderate rain) combine pleasant bay breezes with peak late-season Ise-ebi lobster and spring sea bream.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "Warming spring sunshine illuminates Yokoyama Observatory's panoramic bay views while sweet Ise-ebi lobster, spring sea bream, and Mie citrus enliven the French kitchen.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yokoyama Observatory & Ago Bay Panorama Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stand on wooden cliffside decks 15 minutes away looking out over 60 emerald islands scattered across Ago Bay."
+          },
+          {
+            "title": "Sommelier-Paired Spring French Dinner",
+            "scope": "on-property",
+            "detail": "Pair delicate Ise-Shima spring shellfish and Matsusaka beef with rare Champagne and Loire vintages."
+          }
+        ],
+        "insiderTip": "Book Clayd Spa treatments (open 10 AM-5 PM) at least two weeks in advance, as only one group uses the Thalasso facility at a time."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Balmy spring days (10 to 19C, moderate rain) deliver Ise-Shima cherry blossoms alongside the final month of Ise-ebi spiny lobster season.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Cherry blossoms bloom along Ise's Miyagawa River and Shima's coastal hills in early April, overlapping with the final weeks of Ise-ebi lobster season (closing April 30).",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Final-Month Ise-Ebi Lobster French Tasting",
+            "scope": "on-property",
+            "detail": "Catch the last weeks of sweet Ise spiny lobster before the five-month summer conservation closure begins May 1."
+          },
+          {
+            "title": "Ise Jingu & Okage Yokocho Sakura Stroll",
+            "scope": "concierge-access",
+            "detail": "Combine sacred shrine visits with Edo-era merchant lanes and blooming riverside cherry trees."
+          }
+        ],
+        "insiderTip": "Book before April 30 if Ise-ebi spiny lobster is a priority; request an Annex Double or Twin for direct garden-and-bay access."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy coastal days (15 to 23C, moderate rain) open Ise-Shima's celebrated wild abalone season once Golden Week clears.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "While Ise-ebi lobster rests for summer breeding, prized wild Ise-Shima abalone (awabi) takes center stage alongside lush emerald ria islands and calm bay kayaking.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Opening-Season Wild Abalone French Course",
+            "scope": "on-property",
+            "detail": "Taste tender Ise-Shima abalone prepared with classic French butter and herb reductions."
+          },
+          {
+            "title": "Ama Pearl-Diver Hut Cultural Lunch",
+            "scope": "concierge-access",
+            "detail": "Meet Shima's traditional female free-divers in nearby Goza or Osatsu to learn about centuries-old sustainable harvesting."
+          }
+        ],
+        "insiderTip": "Avoid early May's Golden Week surge; mid-to-late May offers tranquil bay views and effortless spa reservations."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent coastal downpours and misty Ago Bay skies (19 to 26C, high rain), limiting boat cruises.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "Rain softens the pine-covered islands of Ago Bay into an ink painting while wild summer abalone and indoor Thalasso Spa rituals shine.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Thalasso Pool & Clayd Spa Retreat",
+            "scope": "on-property",
+            "detail": "Spend a stormy afternoon cocooned in heated seawater jets, steam hammam clay packs, and botanical massages."
+          },
+          {
+            "title": "Private Kashikiri Onsen & Wine Pairing",
+            "scope": "on-property",
+            "detail": "Listen to monsoon rain over Ago Bay before a leisurely multi-course French dinner."
+          }
+        ],
+        "insiderTip": "June is ideal for quiet, self-contained gastronomy and spa stays at calmer weekday availability."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid summer weather (23 to 30C, high rain) makes daytime touring muggy, balanced by summer abalone and calm morning bay paddles.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Wild Ise-Shima abalone, summer rock oysters, and chilled Mie white wines highlight dinner while fiery summer sunsets glow over Ago Bay.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Morning Ago Bay Sea Kayaking",
+            "scope": "concierge-access",
+            "detail": "Paddle calm, emerald inlets past pearl rafts before midday heat peaks."
+          },
+          {
+            "title": "Summer Abalone & Chilled Champagne Dinner",
+            "scope": "on-property",
+            "detail": "Enjoy crisp summer French seafood courses in cool, hushed dining-room elegance."
+          }
+        ],
+        "insiderTip": "Schedule outdoor excursions strictly before 10 AM in July, retreating to the Thalasso Spa and your air-conditioned suite midday."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering heat (24 to 31C, moderate rain) and typhoon risk favor indoor spa sessions, sunset cocktails, and coastal breezes.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Peak summer abalone, Matsusaka beef, and breezy Ago Bay twilight dinners define August, alongside clear starry nights when skies are dry.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Twilight Ago Bay Private Onsen Soak",
+            "scope": "on-property",
+            "detail": "Unwind as evening sea breezes cool the coastline and pearl-raft lights twinkle across the bay."
+          },
+          {
+            "title": "Midday Thalassotherapy & Cooling Facial",
+            "scope": "on-property",
+            "detail": "Escape 31C heat inside the serene Clayd Spa sanctuary."
+          }
+        ],
+        "insiderTip": "Keep flexible plans in late August in case Pacific typhoons bring heavy rain or suspend bay boat charters."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm coastal days with typhoon potential (21 to 27C, high rain) transition into calm early-autumn evenings ahead of lobster season.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Final weeks of wild summer abalone overlap with early-autumn Mie harvests and peaceful post-summer bay views.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Final-Season Wild Abalone French Dinner",
+            "scope": "on-property",
+            "detail": "Enjoy the closing weeks of Ise-Shima's celebrated summer abalone harvest."
+          },
+          {
+            "title": "Kashikojima Pearl Boutique & Craft Walk",
+            "scope": "nearby-cultural",
+            "detail": "Explore historic Akoya pearl workshops around Kashikojima harbor."
+          }
+        ],
+        "insiderTip": "If Ise-ebi spiny lobster is your priority, book on or after October 1; late September is quieter and ideal for abalone."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, comfortable coastal days (15 to 22C, moderate rain) celebrate the grand opening of Ise-ebi spiny lobster season on October 1.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "Ise-Shima's iconic Ise-ebi spiny lobster season opens October 1 alongside Ise Jingu's sacred Kannamesai harvest festival (mid-October) and crystal-clear Ago Bay sunsets.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Opening-Season Ise-Ebi Lobster French Gastronomy",
+            "scope": "on-property",
+            "detail": "Celebrate Mie's premier culinary season with butter-poached and roasted Ise-ebi lobster paired with fine white Burgundy."
+          },
+          {
+            "title": "Ise Jingu Kannamesai Autumn Harvest Festival",
+            "scope": "concierge-access",
+            "detail": "Visit Ise Jingu in mid-October during its most sacred annual rice-harvest thanksgiving."
+          }
+        ],
+        "insiderTip": "Book October stays 4-5 months ahead—gourmands across Japan fill these eight rooms the moment Ise-ebi lobster returns."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cool, sunny coastal days (10 to 17C, low rain) deliver clear Ago Bay sunsets, autumn foliage at Ise Jingu, and peak Ise-ebi lobster.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Crimson maples frame Ise Jingu's Isuzu River in mid-to-late November while Ise-ebi spiny lobster, Matoya oysters, and Matsusaka beef peak.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Ise Jingu Isuzu River Autumn Foliage Visit",
+            "scope": "concierge-access",
+            "detail": "Admire scarlet maples reflecting in the sacred purification river before returning to Ago Bay."
+          },
+          {
+            "title": "Crisp Autumn Sunset Soak Over Ago Bay",
+            "scope": "on-property",
+            "detail": "Watch fiery November sunsets from the open-air onsen before a leisurely French tasting dinner."
+          }
+        ],
+        "insiderTip": "November offers the year's finest combination of dry coastal weather, autumn foliage, and peak Ise-Shima seafood."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, dry early-winter days (5 to 12C, low rain) pair dazzling bay sunsets with peak Ise-ebi lobster, oysters, and festive French menus.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Clear winter horizons paint Ago Bay in amber and indigo at dusk, paired with peak Matoya oysters, Ise-ebi lobster, black truffles, and festive holiday dinners.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Festive Winter Truffle & Ise-Ebi Dinner",
+            "scope": "on-property",
+            "detail": "Celebrate Christmas and year-end with Hiramatsu's signature French holiday menu and vintage champagne."
+          },
+          {
+            "title": "Year-End Clayd Thalasso Spa Reset",
+            "scope": "on-property",
+            "detail": "Unwind from holiday travel with private mineral seawater and desert-clay treatments."
+          }
+        ],
+        "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, as all eight rooms sell out early for Ise Jingu New Year pilgrimages."
+      }
+    }
+  },
+  {
+    "hotelId": 273,
+    "hotelName": "Fufu Nara",
+    "city": "Nara",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "Designed by Kengo Kuma amid a private bamboo grove on the quiet southern edge of Nara Park, Fufu Nara pairs 30 Yoshino-cedar suites—each with a private open-air natural hot-spring bath scented with medicinal Japanese herbs—with Tekisui's Nara kaiseki and teppanyaki and Spa by Sisley. Spring cherry blossoms, March's Omizutori fire rituals, and autumn foliage around Todai-ji and Kasuga Taisha define its finest seasons.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny winter days (0 to 9C, low rain) bring tranquil temple walks, steaming medicinal herb baths, and the dramatic Wakakusa Yamayaki mountain burning.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "The spectacular Wakakusa Yamayaki (fourth Saturday of January) sets the grassy slopes of Mount Wakakusa ablaze amid winter fireworks, while Fufu Nara's herbal onsen baths and Tekisui's warming Nara spices soothe winter chill.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Wakakusa Yamayaki Mountain Burning & Fireworks",
+            "scope": "nearby-cultural",
+            "detail": "Walk into Nara Park on the fourth Saturday of January to watch ancient ceremonial flames sweep up Mount Wakakusa."
+          },
+          {
+            "title": "Private Medicinal Herb Open-Air Onsen Soak",
+            "scope": "on-property",
+            "detail": "Sink into your suite's Yoshino-cedar-framed hot spring infused with Nara's traditional eastern medicinal herbs."
+          },
+          {
+            "title": "Winter Nara Kaiseki or Teppanyaki at Tekisui",
+            "scope": "on-property",
+            "detail": "Savor Yamato beef, heirloom Nara vegetables, and warming medicinal spices in a serene garden pavilion."
+          }
+        ],
+        "insiderTip": "Book a two-night stay so you can experience both Tekisui's Nara Kaiseki on night one and its intimate counter Teppanyaki on night two."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry winter weather (0 to 10C, low rain) keeps Nara Park peaceful while Setsubun lantern nights and early plum blossoms appear.",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Kasuga Taisha lights all 3,000 stone and bronze lanterns for Setsubun Mantoro (February 3), followed by the luminous Rurie winter illumination connecting Todai-ji, Kofuku-ji, and Kasuga Taisha in mid-February.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kasuga Taisha Setsubun Mantoro Lantern Night (Feb 3)",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes into the sacred primeval forest as 3,000 ancient lanterns glow in winter dusk."
+          },
+          {
+            "title": "Botanical Facial & Body Ritual at Spa by Sisley",
+            "scope": "on-property",
+            "detail": "Counteract dry winter air with Parisian phyto-aromatic treatments inside Kengo Kuma's tranquil timber sanctuary."
+          }
+        ],
+        "insiderTip": "Take advantage of Fufu Nara's private rickshaw tour booked through the concierge to glide effortlessly through chilly Naramachi alleys."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild, brightening spring days (3 to 14C, moderate rain) host Todai-ji's mesmerizing 1,270-year-old Omizutori fire ritual and early sakura.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "cherry-blossom", "onsen-season"],
+        "seasonalHighlights": "Todai-ji's Nigatsu-do Hall hosts Omizutori / Otaimatsu (March 1-14), where monks swing blazing pine torches over the wooden balcony each evening, followed by early cherry blossoms in late March.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Todai-ji Omizutori Fire Torch Ritual (March 1-14)",
+            "scope": "nearby-cultural",
+            "detail": "Witness glowing sparks cascade down from Nigatsu-do Hall's balcony during Japan's oldest unbroken Buddhist ceremony."
+          },
+          {
+            "title": "Private Herbal Medicinal Bath Session",
+            "scope": "on-property",
+            "detail": "Warm up after crisp evening temple rituals in the resort's dedicated private medicinal herb bath."
+          }
+        ],
+        "insiderTip": "March 12 features the largest torches of Omizutori; arrive at Nigatsu-do by 6:00 PM or visit March 1-11 for a far calmer viewing experience."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant spring temperatures (9 to 20C, moderate rain) blanket Nara Park's 1,700 cherry trees and nearby Mount Yoshino in iconic pink.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "Nara Park's deer graze beneath 1,700 blooming cherry trees in early April while Mount Yoshino's 30,000 mountain sakura bloom sequentially through mid-April an hour south.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Hanami Walk Through Nara Park & Todai-ji",
+            "scope": "nearby-cultural",
+            "detail": "Step straight out of Fufu Nara's bamboo grove at 6:30 AM to photograph deer amid falling sakura petals before day-trippers arrive."
+          },
+          {
+            "title": "Private Mount Yoshino Sakura Excursion",
+            "scope": "concierge-access",
+            "detail": "Arrange a chauffeured morning trip south to witness Japan's most legendary mountainside of 30,000 cherry trees."
+          },
+          {
+            "title": "Spring Afternoon Tea & Japanese Herbs at Tekisui",
+            "scope": "on-property",
+            "detail": "Pause amid sakura touring for seasonal Nara sweets and fragrant herbal infusions overlooking the garden."
+          }
+        ],
+        "insiderTip": "Book April stays 5-6 months ahead; staying inside Nara Park lets you enjoy Todai-ji and Kasuga Taisha in magical dawn silence."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, sunny days (14 to 24C, moderate rain) showcase Kasuga Taisha's cascading wisteria trellises and glowing emerald bamboo.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "Kasuga Taisha's Manyo Botanical Garden blooms with 20 varieties of hanging wisteria in early May, while newborn baby deer appear across Nara Park late in the month.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kasuga Taisha Wisteria & Primeval Forest Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll 10 minutes into the UNESCO-protected sacred woods to see fragrant purple wisteria cascades."
+          },
+          {
+            "title": "Spring Yamato Beef Teppanyaki at Tekisui",
+            "scope": "on-property",
+            "detail": "Watch master chefs sear tender Yamato beef and early-summer heirloom vegetables at the intimate counter."
+          }
+        ],
+        "insiderTip": "Avoid Golden Week (early May) for peak domestic crowds; mid-to-late May offers lush greenery and effortless suite availability."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent downpours and high humidity (19 to 27C, high rain), though rain-slicked bamboo and temple hydrangeas look poetic.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "onsen-season"],
+        "seasonalHighlights": "Yatadera Temple ('Hydrangea Temple') bursts with 10,000 rain-kissed hydrangeas while Fufu Nara's private bamboo forest deepens in emerald stillness.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Bamboo-View Onsen & Spa by Sisley",
+            "scope": "on-property",
+            "detail": "Listen to monsoon rain on bamboo leaves from your covered open-air herbal bath between spa treatments."
+          },
+          {
+            "title": "Nara National Museum Buddhist Sculpture Galleries",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes to admire Japan's finest collection of ancient Buddhist statues completely indoors."
+          }
+        ],
+        "insiderTip": "June delivers Nara's quietest temples and softest luxury rates—ideal for museum lovers and spa-focused stays."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Intense heat and humidity (23 to 31C, high rain) make midday temple walking tough, favoring dawn strolls and shaded bamboo-grove retreats.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "Summer lotus blossoms open at Toshodai-ji and Yakushi-ji temples at dawn, while chilled Nara somen noodles and heirloom summer vegetables refresh diners at Tekisui.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Lotus Viewing at Toshodai-ji Temple",
+            "scope": "concierge-access",
+            "detail": "Visit the serene 8th-century temple right at opening to see pink lotus blossoms before midday heat rises."
+          },
+          {
+            "title": "Chilled Summer Kaiseki & Sake at Tekisui",
+            "scope": "on-property",
+            "detail": "Cool down in Kengo Kuma's airy dining pavilion with Nara's finest chilled junmai sakes and summer produce."
+          }
+        ],
+        "insiderTip": "Explore Nara's temples strictly before 10 AM in July, retreating to your air-conditioned suite and Sisley spa during 1-4 PM heat."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering heat (24 to 33C, moderate rain) challenges daytime sightseeing, but the magical Nara Tokae candle festival transforms August nights.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 33,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "extreme-heat", "art-design"],
+        "seasonalHighlights": "Nara Tokae (August 5-14) illuminates Nara Park right outside Fufu Nara with 20,000 flickering hand-lit candles every evening, followed by Kasuga Taisha's Chugen Mantoro (Aug 14-15) and Daimonji fire (Aug 15).",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nara Tokae 20,000-Candle Night Stroll (Aug 5-14)",
+            "scope": "nearby-cultural",
+            "detail": "Step straight out of Fufu Nara after dusk into a sea of glowing paper-cup lanterns across Ukimi-do Pavilion and Nara Park."
+          },
+          {
+            "title": "Evening Craft Cocktails at Fufu Nara Bar",
+            "scope": "on-property",
+            "detail": "Cool down after candlelit walks with Japanese botanical spirits and chilled Yamato tea infusions."
+          }
+        ],
+        "insiderTip": "If visiting in August, time your stay for August 5-15 to experience Nara Tokae and Kasuga Taisha's summer lantern nights right outside your door."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm days with occasional typhoon showers (20 to 28C, high rain) ease into pleasant evenings and Uneme Matsuri harvest-moon rituals.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "culinary-peak", "monsoon-risk"],
+        "seasonalHighlights": "The Uneme Matsuri celebrates the mid-autumn harvest moon with illuminated dragon-head boats gliding across nearby Sarusawa Pond, while early autumn mushrooms and persimmons debut.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Sarusawa Pond Harvest-Moon Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes west to watch the autumn moon reflect beside Kofuku-ji's five-story pagoda."
+          },
+          {
+            "title": "Early-Autumn Nara Harvest Dinner at Tekisui",
+            "scope": "on-property",
+            "detail": "Taste freshly harvested Nara persimmons, chestnuts, and aromatic autumn herbs."
+          }
+        ],
+        "insiderTip": "Late September after Silver Week offers calmer rates and comfortable evening soaking temperatures before October's cultural rush."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, comfortable days (13 to 22C, moderate rain) bring Nara's prestigious annual Shosoin Imperial Treasures Exhibition and deer-antler cutting.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "The coveted annual Shosoin Exhibition opens at nearby Nara National Museum in late October, displaying priceless 8th-century Silk Road imperial treasures for just over two weeks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Annual Shosoin Imperial Treasures Exhibition",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes to Nara National Museum to view rare 8th-century Silk Road artifacts unveiled only once a year."
+          },
+          {
+            "title": "Autumn Matsutake & Yamato Beef Kaiseki at Tekisui",
+            "scope": "on-property",
+            "detail": "Celebrate peak autumn with fragrant local mushrooms, heirloom vegetables, and rare Nara sakes."
+          }
+        ],
+        "insiderTip": "Book timed-entry tickets for the Shosoin Exhibition through the concierge as soon as they release—they sell out quickly."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Cool, sunny weather (7 to 17C, low rain) delivers peak crimson maples and golden ginkgos across Nara Park and Fufu Nara's garden.",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Fiery red maples and towering golden ginkgos blanket Todai-ji, Kasuga Taisha, and Isuien Garden throughout November, overlapping with the final weeks of the Shosoin Exhibition.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Autumn Foliage Walk in Nara Park & Isuien Garden",
+            "scope": "nearby-cultural",
+            "detail": "Step outside at sunrise to see deer standing amid carpets of fallen golden ginkgo leaves and scarlet maples."
+          },
+          {
+            "title": "Post-Walk Herbal Open-Air Onsen Soak",
+            "scope": "on-property",
+            "detail": "Warm up in steaming medicinal-herb spring water overlooking glowing autumn foliage in your private garden."
+          }
+        ],
+        "insiderTip": "Reserve November stays 5-6 months ahead—Nara offers Kyoto-caliber autumn foliage at a noticeably calmer, more spacious pace."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Chilly, dry days (2 to 11C, low rain) showcase late maples in early December and the 880-year-old Kasuga Wakamiya On-Matsuri festival.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Kasuga Wakamiya On-Matsuri (December 15-18) features an unbroken 880-year-old midnight torchlit procession and ancient gagaku court music dances at Kasuga Taisha right beside the hotel.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kasuga Wakamiya On-Matsuri Ancient Procession (Dec 15-18)",
+            "scope": "nearby-cultural",
+            "detail": "Witness Heian-era costumed processions and sacred nocturnal shrine dances steps from Fufu Nara."
+          },
+          {
+            "title": "Year-End Kaiseki & Warm Herbal Bath",
+            "scope": "on-property",
+            "detail": "Celebrate winter solstice and the holidays with warming Nara spices, Yamato beef, and steaming herbal soaks."
+          }
+        ],
+        "insiderTip": "Early December (Dec 1-7) often catches lingering scarlet maples in Nara Park with far smaller crowds than November."
+      }
+    }
+  },
+  {
+    "hotelId": 274,
+    "hotelName": "Izumo Hotel The Cliff",
+    "city": "Izumo",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [3, 7, 8, 9, 12],
+    "avoidMonths": [1, 2, 6],
+    "annualOverview": "Carved directly into the coastal bluffs of Windy Farm 10 meters above the Sea of Japan, this three-time One MICHELIN Key retreat pairs eight oceanfront CAVE suites (with private terrace Jacuzzis and a reservable ocean-view sauna) and one detached villa with sunset dining at GARB CLIFF TERRACE. Clear spring and autumn sunsets, plus November's sacred Kamiarizuki ('Month of the Gods') at Izumo Taisha, define its finest seasons.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, blustery Sea of Japan winter weather (1 to 8C, high rain/snow) brings overcast skies and strong coastal winds that limit outdoor terrace Jacuzzi use.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Dramatic winter swells crash below the cliffside caves while Matsuba snow crab and Shimane wagyu anchor winter courses at GARB CLIFF TERRACE and New Year pilgrims visit Izumo Taisha.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Ocean-View Private Löyly Sauna Session",
+            "scope": "on-property",
+            "detail": "Watch dramatic winter Sea of Japan storms roll past panoramic glass from the warmth of the reservable guests-only sauna."
+          },
+          {
+            "title": "Izumo Taisha Grand Shrine Hatsumode Visit",
+            "scope": "nearby-cultural",
+            "detail": "Drive 20 minutes north to pay New Year respects beneath Japan's largest sacred shimenawa straw rope."
+          }
+        ],
+        "insiderTip": "Note that the eight CAVE rooms have indoor showers only (with outdoor Jacuzzis on the terrace), so book the detached Villa in winter if you want an indoor soaking tub and private wood-fired sauna."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Chilly, windy coastal winter (1 to 9C, high rain/snow) keeps skies frequently gray, though Shimane winter seafood and quiet shrines reward hardy travelers.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 9,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Peak winter Sea of Japan Matsuba crab, blackthroat seaperch (nodoguro), and Lake Shinji shijimi clams highlight Shimane's winter table.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Winter Shimane Dinner at GARB CLIFF TERRACE",
+            "scope": "on-property",
+            "detail": "Savor seasonal Shimane seafood, wagyu, and local wines overlooking crashing winter surf."
+          },
+          {
+            "title": "Adachi Museum of Art Winter Garden Excursion",
+            "scope": "concierge-access",
+            "detail": "Take a scenic day trip east to see Japan's top-ranked landscape garden framed by winter skies."
+          }
+        ],
+        "insiderTip": "Winter tires are recommended if renting a car in Shimane in February; pre-book your private sauna slot upon check-in."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cool, brightening coastal days (4 to 13C, moderate rain) bring calmer seas, emerging sunsets, and serene pre-spring shrine visits.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "Winter winds subside as clear sunsets begin returning to the Sea of Japan horizon and Matsuba crab concludes its season on March 20.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Sunset Terrace Jacuzzi & Sea Breeze",
+            "scope": "on-property",
+            "detail": "Soak in your private cliffside Jacuzzi as mild March evenings reveal golden horizon light."
+          },
+          {
+            "title": "Iwami Ginzan Silver Mine Heritage Excursion",
+            "scope": "concierge-access",
+            "detail": "Drive 35 minutes southwest to wander the UNESCO-listed Edo-era mining town and forested stone paths."
+          }
+        ],
+        "insiderTip": "Choose a 5:30 PM or 6:00 PM dinner seating at GARB CLIFF TERRACE to align your aperitif with March sunsets."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild, sunny coastal days (9 to 19C, moderate rain) deliver glowing Sea of Japan sunsets alongside cherry blossoms at Izumo Taisha and Matsue Castle.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "wellness-retreat"],
+        "seasonalHighlights": "Cherry blossoms bloom around Izumo Taisha's sacred grounds, Hii River's 800-tree sakura tunnel, and Matsue Castle in early April while mild evenings make terrace Jacuzzis irresistible.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Izumo Taisha & Inasa Beach Sunset Walk",
+            "scope": "nearby-cultural",
+            "detail": "Combine morning cherry blossoms at Japan's oldest shrine with sunset silhouettes at sacred Bentenjima rock."
+          },
+          {
+            "title": "Private Ocean-View Sauna & Terrace Soak",
+            "scope": "on-property",
+            "detail": "Alternate aromatic löyly sauna rounds with breezy cliffside Jacuzzi lounging overlooking calm April surf."
+          },
+          {
+            "title": "Spring Shimane Dinner at GARB CLIFF TERRACE",
+            "scope": "on-property",
+            "detail": "Dine on locally caught spring sea bream, Shimane beef, and fresh coastal produce as the sun dips into the sea."
+          }
+        ],
+        "insiderTip": "Book April stays 3-4 months ahead; each of the eight CAVE suites faces a slightly different angle of the coastline for unique sunset framing."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, sunny coastal days (14 to 23C, low rain) offer the year's most reliable clear horizons for terrace Jacuzzis and cliffside dining.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["beach-weather", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "Dry, radiant May skies turn the Sea of Japan turquoise right below the cliffs, paired with the Izumo Taisha Grand Spring Festival (May 14-16) and lush coastal breezes.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Izumo Taisha Grand Spring Festival (May 14-16)",
+            "scope": "nearby-cultural",
+            "detail": "Witness traditional imperial messengers, kagura sacred dances, and yabusame horseback archery at the grand shrine."
+          },
+          {
+            "title": "Morning Beach Walk & Basket Breakfast on the Terrace",
+            "scope": "on-property",
+            "detail": "Step down 10 meters to the sandy shore at dawn before enjoying breakfast in warm May sunshine."
+          }
+        ],
+        "insiderTip": "Mid-to-late May after Golden Week delivers idyllic 22C weather, calm seas, and effortless sunset terrace seating."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent coastal downpours and gray skies (18 to 25C, high rain) that obscure the hotel's signature sunsets.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "Rainy-season hydrangeas bloom around Matsue's temples while misty Sea of Japan swells turn the CAVE suites into a moody, private sauna retreat.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Cliffside Sauna & Cave Hideaway",
+            "scope": "on-property",
+            "detail": "Listen to rain and surf echo inside your carved-cliff sanctuary between panoramic sauna sessions."
+          },
+          {
+            "title": "Shimane Museum of Ancient Izumo Visit",
+            "scope": "nearby-cultural",
+            "detail": "Explore 358 bronze swords and monumental Izumo Taisha pillar relics completely indoors."
+          }
+        ],
+        "insiderTip": "Skip June if fiery Sea of Japan sunsets are your main reason for staying; rain showers frequently roll in off the coast."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, humid coastal days (23 to 29C, high rain) open the sandy beach 10 meters below the cliffs for swimming once monsoon rains clear mid-month.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["beach-weather", "wildlife-nature", "monsoon-risk"],
+        "seasonalHighlights": "Warm coastal waters invite morning swims right below Windy Farm while summer rock oysters and fiery late-July sunsets return over the Sea of Japan.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Morning Swim & Coastal Relaxation Below the Cliffs",
+            "scope": "on-property",
+            "detail": "Step straight down to the quiet sandy cove before midday heat peaks."
+          },
+          {
+            "title": "Sunset Terrace BBQ or Course Dinner at GARB CLIFF TERRACE",
+            "scope": "on-property",
+            "detail": "Watch vivid July sunsets melt into the ocean over chilled Shimane white wine and grilled seafood."
+          }
+        ],
+        "insiderTip": "Target the second half of July after the tsuyu rainy season officially clears for bright blue coastal skies."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Hot, sunny beach weather (24 to 31C, moderate rain) shines with glowing coastal sunsets, starry skies, and breezes off the Sea of Japan.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "Clear August horizons deliver dramatic crimson sunsets and brilliant stargazing from the terrace Jacuzzis, paired with Izumo summer grapes and coastal seafood.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Twilight Cliffside Jacuzzi & Stargazing",
+            "scope": "on-property",
+            "detail": "Cool off in breezy evening sea air while watching constellations emerge above the dark horizon."
+          },
+          {
+            "title": "Hinomisaki Lighthouse & Shrine Coastal Drive",
+            "scope": "nearby-cultural",
+            "detail": "Drive 35 minutes north to Japan's tallest stone lighthouse perched above dramatic sea cliffs."
+          }
+        ],
+        "insiderTip": "Book August stays early for Obon week, and keep flexible travel plans in case late-August typhoons stir up heavy surf."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm coastal days with occasional typhoon showers (20 to 27C, high rain) ease into serene early-autumn sunsets and Shimane grape harvests.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Shimane Winery's grape harvest and freshly harvested Izumo buckwheat (soba) begin as summer beach crowds depart.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Sunset Dinner at GARB CLIFF TERRACE",
+            "scope": "on-property",
+            "detail": "Pair Shimane's autumn harvest produce and local wines with glowing September sunsets."
+          },
+          {
+            "title": "Traditional Warigo Soba Tasting in Izumo",
+            "scope": "nearby-cultural",
+            "detail": "Sample Izumo's famous three-tiered dark buckwheat noodles near Izumo Taisha."
+          }
+        ],
+        "insiderTip": "Late September offers tranquil cliffside seclusion and warm enough water for comfortable terrace Jacuzzi evenings."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, clear autumn days (14 to 22C, moderate rain) deliver spectacular amber Sea of Japan sunsets, ideal sauna weather, and autumn gastronomy.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wellness-retreat", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "Crisp October air sharpens coastal sunsets over Windy Farm while Matsue's Suitouro Lantern Festival illuminates Matsue Castle's moats on autumn weekends.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Autumn Sunset Sauna & Terrace Jacuzzi Ritual",
+            "scope": "on-property",
+            "detail": "Enjoy the year's finest thermal contrast—hot aromatic sauna followed by crisp 16C sea air and warm Jacuzzi bubbles."
+          },
+          {
+            "title": "Matsue Castle & Suitouro Lantern Evening Excursion",
+            "scope": "concierge-access",
+            "detail": "Drive 50 minutes east on October weekends to see handmade paper lanterns glowing along samurai castle moats."
+          }
+        ],
+        "insiderTip": "October is arguably the best month for combining comfortable outdoor terrace living with Izumo's autumn culinary harvest."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Cool, crisp days (9 to 16C, moderate rain) host Izumo's most sacred annual event—Kamiarizuki ('Month of the Gods')—plus opening Matsuba crab season.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "culinary-peak", "autumn-foliage"],
+        "seasonalHighlights": "During the 10th lunar month (mid-November), Shinto lore holds that all eight million deities gather at Izumo Taisha, welcomed by the mystical Kami-mukae torchlit ceremony on Inasa Beach, coinciding with Matsuba crab opening (Nov 6).",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Kamiarizuki Sacred Deities Festival at Izumo Taisha",
+            "scope": "nearby-cultural",
+            "detail": "Experience Japan's most spiritually charged week as pilgrims gather for ancient welcoming and assembly rituals."
+          },
+          {
+            "title": "Opening-Season Shimane Crab & Autumn Dinner",
+            "scope": "on-property",
+            "detail": "Celebrate November's culinary peak with fresh Sea of Japan snow crab and Shimane wagyu at GARB CLIFF TERRACE."
+          }
+        ],
+        "insiderTip": "Book November's Kamiarizuki week 5-6 months in advance—pilgrims from across Japan fill Izumo's boutique properties."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Chilly, breezy early-winter days (4 to 11C, high rain) bring moody ocean storms, peak winter crab, and cozy wood-fired sauna warmth.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 11,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Peak winter Matsuba crab, nodoguro, and festive year-end courses highlight GARB CLIFF TERRACE as dramatic winter waves roll in below the caves.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Year-End Ocean-View Sauna & Winter Feast",
+            "scope": "on-property",
+            "detail": "Warm up in the panoramic löyly sauna before celebrating the holidays with Shimane winter delicacies."
+          },
+          {
+            "title": "Quiet Year-End Visit to Izumo Taisha",
+            "scope": "nearby-cultural",
+            "detail": "Walk the hushed pine approach to the grand shrine before New Year's Day crowds arrive."
+          }
+        ],
+        "insiderTip": "Book the detached Villa in December if you want a private indoor bathtub and wood-fired sauna shielded from wintry Sea of Japan gusts."
+      }
+    }
+  }
+]

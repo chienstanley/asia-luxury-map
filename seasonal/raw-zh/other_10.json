@@ -1,0 +1,1159 @@
+[
+  {
+    "hotelId": 251,
+    "hotelName": "一能登島 (Hitotsu Notojima)",
+    "city": "七尾",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 5, 10, 11],
+    "shoulderMonths": [3, 4, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "坐落於能登島靜謐東岸並俯瞰七尾灣與遠方立山連峰，北陸首間壽司旅宿「一能登島（Hitotsu Notojima）」將八間海景套房與能登出身主廚呈獻的板前割烹（Omakase）相結合；冬季傳奇的寒鰤、牡蠣與松葉蟹，搭配清爽春秋海島 days，構成其最具魅力的季節[span_0](start_span)[span_0](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "0～6°C覆雪清冽的海岸冬日伴隨較高降雪與降水，帶來極致冬季寒鰤、七尾灣牡蠣與清晰的立山景致[span_1](start_span)[span_1](end_span)。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "冬季是能登半島的美食天堂，油脂豐厚的寒鰤、香甜加能蟹（雄性松葉蟹）、白子與飽滿能登牡蠣皆於壽司板前迎來盛季[span_2](start_span)[span_2](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬季能登壽司割烹板前饗宴",
+            "scope": "on-property",
+            "detail": "由能登出身主廚於板前現製當令能登寒鰤、松葉蟹與冷水貝類[span_3](start_span)[span_3](end_span)。"
+          },
+          {
+            "title": "海景私人浴池與海灣觀景",
+            "scope": "on-property",
+            "detail": "於套房全景浴池中泡湯，隔著平靜七尾灣眺望白雪覆頂的立山群峰[span_4](start_span)[span_4](end_span)。"
+          },
+          {
+            "title": "能登手工清酒佐餐體驗",
+            "scope": "on-property",
+            "detail": "品嚐以在地湧泉與冬米釀造的少量能登純米大吟釀[span_5](start_span)[span_5](end_span)。"
+          }
+        ],
+        "insiderTip": "冬季自金澤搭乘 JR 七尾線前往請多預留交通緩衝，壽司板前建議至少提前三天預約（割烹晚宴多自18:00開始）[span_6](start_span)[span_6](end_span)。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "0～7°C寒冷振奮的冬日天候延續能登牡蠣與蟹季，海島氛圍清幽[span_7](start_span)[span_7](end_span)。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "七尾灣冬季牡蠣進入最為肥美濃郁的時刻，搭配加能蟹與甜蝦，雪景亦襯托島岸靜謐散步氛圍[span_8](start_span)[span_8](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "極致能登牡蠣與松葉蟹割烹",
+            "scope": "on-property",
+            "detail": "搭配溫熱石川清酒，盡享日本海冬季貝類與蟹味旬鮮[span_9](start_span)[span_9](end_span)。"
+          },
+          {
+            "title": "和倉溫泉名湯行程",
+            "scope": "concierge-access",
+            "detail": "跨越能登島大橋（車程約15分鐘），體驗和倉歷史悠久的鹽分海濱溫泉[span_10](start_span)[span_10](end_span)。"
+          },
+          {
+            "title": "能登島玻璃美術館參訪",
+            "scope": "nearby-cultural",
+            "detail": "於島上室內欣賞俯瞰冬夜七尾灣燈火的當代玻璃藝術作品[span_11](start_span)[span_11](end_span)。"
+          }
+        ],
+        "insiderTip": "二月跨越能登島大橋自駕務必換裝雪胎，或可提前安排自和倉溫泉站出發的專車接送[span_12](start_span)[span_12](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "3～11°C涼爽漸暖的海岸春日帶來松葉蟹與牡蠣季尾聲，海風亦漸轉和緩[span_13](start_span)[span_13](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "加能蟹漁季於三月二十日結束，七尾灣則迎來早春螢烏賊與真鯛登場[span_14](start_span)[span_14](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "季末蟹味與早春壽司套餐",
+            "scope": "on-property",
+            "detail": "把握晚冬松葉蟹與細緻春旬日本海螢烏賊交會的短暫時節[span_15](start_span)[span_15](end_span)。"
+          },
+          {
+            "title": "海灣露台晨間咖啡",
+            "scope": "on-property",
+            "detail": "於平靜三月海面上看漁船航行，遠眺覆雪立山阿爾卑斯山脈[span_16](start_span)[span_16](end_span)。"
+          },
+          {
+            "title": "七尾一本杉通歷史散步",
+            "scope": "nearby-cultural",
+            "detail": "走訪擁有600年歷史的商家老街，選購傳統和蠟燭、醬油與漆器[span_17](start_span)[span_17](end_span)。"
+          }
+        ],
+        "insiderTip": "若以加能蟹為重，建議安排三月二十日前入住；三月下旬則較清幽並轉向春季海味[span_18](start_span)[span_18](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "8～17°C溫和清爽的春日帶來島嶼賞櫻、平穩灣景與鮮嫩能登山菜[span_19](start_span)[span_19](end_span)。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "四月上旬至中旬，七尾小丸山公園與能登島鄉間小徑染上櫻花，櫻鯛與能登山菜亦為板前增添春意[span_20](start_span)[span_20](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春季櫻鯛與能登山菜割烹",
+            "scope": "on-property",
+            "detail": "品嚐甘甜春旬真鯛、螢烏賊與現採能登半島山菜芽[span_21](start_span)[span_21](end_span)。"
+          },
+          {
+            "title": "小丸山公園與七尾城跡賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "於盛開櫻花樹下俯瞰七尾灣與能登島大橋[span_22](start_span)[span_22](end_span)。"
+          },
+          {
+            "title": "七尾灣海豚觀賞包船",
+            "scope": "concierge-access",
+            "detail": "於能登島平穩近海尋找全年棲息的野生印太瓶鼻海豚[span_23](start_span)[span_23](end_span)。"
+          }
+        ],
+        "insiderTip": "四月海灣散步建議攜帶輕薄防風外套，富山灣吹來的海風至五月前仍帶些涼意[span_24](start_span)[span_24](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "13～22°C溫暖晴朗的海岸天氣結合七尾青柏祭巨型山車與翠綠島嶼風光[span_25](start_span)[span_25](end_span)。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "wildlife-nature", "shoulder-sweet-spot"],
+        "seasonalHighlights": "列入聯合國教科文組織非物質文化遺產的七尾「青柏祭（Seihaku-sai Dekayama）」於五月三日至五日登場，三座高12公尺、重約20公噸的巨型木造山車巡行市區；五月平穩海況亦適合賞豚與划獨木舟[span_26](start_span)[span_26](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "青柏祭巨型山車祭典（五月三日至五日）",
+            "scope": "nearby-cultural",
+            "detail": "於大地主神社與仙對橋見證日本最大級木造山車在狹窄街角迴轉的壯觀場面[span_27](start_span)[span_27](end_span)。"
+          },
+          {
+            "title": "七尾灣私人賞豚與海岸遊船",
+            "scope": "concierge-access",
+            "detail": "於五月明亮陽光與翡翠般平靜海面上，與野生瓶鼻海豚同行[span_28](start_span)[span_28](end_span)。"
+          },
+          {
+            "title": "初夏能登海鮮割烹",
+            "scope": "on-property",
+            "detail": "享用爽脆清甜的初夏白身魚、鮑魚與在地島蔬[span_29](start_span)[span_29](end_span)。"
+          }
+        ],
+        "insiderTip": "若為五月三日至五日青柏祭而來請提早預約；五月月中旬至下旬則兼具宜人天氣與海島寧靜[span_30](start_span)[span_30](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "17～25°C梅雨帶來陣雨與潮濕海氣，並遮蔽立山阿爾卑斯山脈視野[span_31](start_span)[span_31](end_span)。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "能登島靜謐小徑旁繡球花綻放，七尾灣肥美的夏季岩牡蠣（Iwagaki）亦開始進入產季[span_32](start_span)[span_32](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "當季能登岩牡蠣割烹饗宴",
+            "scope": "on-property",
+            "detail": "足不出館即可品嚐濃郁礦物風味的夏季岩牡蠣與當令握壽司[span_33](start_span)[span_33](end_span)。"
+          },
+          {
+            "title": "雨日套房與私人浴池靜休",
+            "scope": "on-property",
+            "detail": "於私人海景浴池與酒廊欣賞梅雨雲霧飄過七尾灣[span_34](start_span)[span_34](end_span)。"
+          }
+        ],
+        "insiderTip": "六月適合以純粹美食與慢步調靜休為主，若前往七尾市區請備妥防水鞋履[span_35](start_span)[span_35](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "22～29°C高溫潮濕讓正午島上騎行較吃力，但岩牡蠣與日落後海風具特色[span_36](start_span)[span_36](end_span)。",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "七月岩牡蠣、能登鮑魚與香甜海膽進入盛期，清晨海況平穩時亦適合戲水與賞豚[span_37](start_span)[span_37](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏季鮑魚與岩牡蠣壽司套餐",
+            "scope": "on-property",
+            "detail": "搭配冰涼石川清酒，享用清冽爽口的夏日能登貝類[span_38](start_span)[span_38](end_span)。"
+          },
+          {
+            "title": "清晨賞豚與划獨木舟",
+            "scope": "concierge-access",
+            "detail": "上午9:00前趁暑氣升起前出海，於七尾灣與野生海豚相遇[span_39](start_span)[span_39](end_span)。"
+          }
+        ],
+        "insiderTip": "戶外海岸行程建議安排於上午，下午1:00至4:00高溫時段回到空調海景套房休息[span_40](start_span)[span_40](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "23～31°C暑氣與夏日濕度讓日間較悶熱，但石崎奉燈祭增添壯觀夜色[span_41](start_span)[span_41](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "八月首個週六舉行的石崎奉燈祭，於鄰近七尾漁港街巷抬行六座高達15公尺的發光木造奉燈（Kiriko），並伴隨夏季煙火[span_42](start_span)[span_42](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "石崎奉燈祭巨型燈籠巡遊",
+            "scope": "nearby-cultural",
+            "detail": "八月首個週六於七尾沿海巷弄見證六座巨型發光奉燈前行[span_43](start_span)[span_43](end_span)。"
+          },
+          {
+            "title": "黃昏海景泡湯與壽司晚宴",
+            "scope": "on-property",
+            "detail": "日落後於清爽海風中泡湯，隨後享用主廚夏日能登割烹[span_44](start_span)[span_44](end_span)。"
+          }
+        ],
+        "insiderTip": "八月首個週末適逢石崎奉燈祭，奉燈巡遊期間沿海道路將實施交通管制，建議提早預約並安排專車[span_45](start_span)[span_45](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "19～26°C溫暖海日偶有颱風陣雨，隨氣溫轉涼與秋收登場而渐趨舒適[span_46](start_span)[span_46](end_span)。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "shoulder-sweet-spot"],
+        "seasonalHighlights": "隨著暑期人潮退去，秋旬香魚、新米能登越光米（壽司醋飯用米）與早秋紅楚蟹陸續登場[span_47](start_span)[span_47](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "新米能登越光米與秋季壽司割烹",
+            "scope": "on-property",
+            "detail": "品嚐當年新收穫的能登米搭配漸趨肥美的初秋日本海魚鮮[span_48](start_span)[span_48](end_span)。"
+          },
+          {
+            "title": "能登島電動單車與陶藝工坊騎行",
+            "scope": "concierge-access",
+            "detail": "九月下旬氣溫轉涼後，沿著稻田與海岸小徑輕鬆騎行[span_49](start_span)[span_49](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬兼具新米醋飯、海灣微風與較彈性的板前預約時段[span_50](start_span)[span_50](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "13～21°C清爽晴朗的秋日帶來鏡面般的七尾灣倒影、金黃山丘與秋旬魚鮮[span_51](start_span)[span_51](end_span)。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "autumn-foliage", "wildlife-nature"],
+        "seasonalHighlights": "清朗秋空讓隔著富山灣的立山阿爾卑斯山脈輪廓分明，油脂豐厚的秋鯖、喉黑魚（Nodoguro）與能登菇蕈亦於板前展現最佳風味[span_52](start_span)[span_52](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋季喉黑魚與能登秋收割烹",
+            "scope": "on-property",
+            "detail": "於私密板前品味炭烤喉黑魚與當令日本海秋旬魚鮮[span_53](start_span)[span_53](end_span)。"
+          },
+          {
+            "title": "晨間海岸散步與賞豚",
+            "scope": "nearby-cultural",
+            "detail": "於清爽十月海濱漫步，欣賞平靜灣景與海鳥生態[span_54](start_span)[span_54](end_span)。"
+          },
+          {
+            "title": "能登半島酒莊與製鹽行程",
+            "scope": "concierge-access",
+            "detail": "走訪穴水能登葡萄酒莊與傳統海鹽製作工坊[span_55](start_span)[span_55](end_span)。"
+          }
+        ],
+        "insiderTip": "十月兼具舒適的島嶼探索氣候與水準出色的秋季日本海壽司[span_56](start_span)[span_56](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "7～15°C涼爽振奮的天候迎來十一月六日石川加能蟹開季，並伴隨紅葉景致[span_57](start_span)[span_57](end_span)。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "autumn-foliage", "onsen-season"],
+        "seasonalHighlights": "石川縣加能蟹（雄蟹）與僅於十一月至十二月短暫捕撈的香箱蟹（雌蟹，富含蟹膏與內子）於十一月六日開季，讓此處成為美食朝聖地[span_58](start_span)[span_58](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開季加能蟹與香箱蟹割烹",
+            "scope": "on-property",
+            "detail": "品嚐短暫產季的香箱蟹膏與鮮甜加能蟹，並搭配冬旬能登魚鮮[span_59](start_span)[span_59](end_span)。"
+          },
+          {
+            "title": "黃昏海景浴池泡湯",
+            "scope": "on-property",
+            "detail": "於熱湯中眺望深秋雲層掠過七尾灣的戲劇光影[span_60](start_span)[span_60](end_span)。"
+          },
+          {
+            "title": "七尾與和倉紅葉自駕行程",
+            "scope": "concierge-access",
+            "detail": "於冬日風暴前走訪染上秋色的山坡與歷史寺院[span_61](start_span)[span_61](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月七日以後的住宿建議提前數月預訂，香箱蟹法定捕撈期僅至十二月下旬[span_62](start_span)[span_62](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "3～9°C微寒多風的初冬帶來冬季寒鰤、牡蠣與香箱蟹最後幾週旬味[span_63](start_span)[span_63](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 9,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "十二月可把握珍貴的香箱蟹尾聲，同時迎來油脂漸豐的寒鰤與能登牡蠣，海島亦逐漸披上初雪[span_64](start_span)[span_64](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "歲末冬鮮與蟹味割烹饗宴",
+            "scope": "on-property",
+            "detail": "搭配節慶清酒，以能登蟹味、寒鰤與冬鮮為年末畫下句點[span_65](start_span)[span_65](end_span)。"
+          },
+          {
+            "title": "套房熱湯與冬夜觀星",
+            "scope": "on-property",
+            "detail": "聆聽日本海冬風吹拂，於溫暖海景套房中享受泡湯與靜謐[span_66](start_span)[span_66](end_span)。"
+          }
+        ],
+        "insiderTip": "全館僅八間套房，十二月下旬假期檔期常受日本老饕青睞，建議提早確認營業日期[span_67](start_span)[span_67](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 252,
+    "hotelName": "紅屋無何有 (Beniya Mukayu)",
+    "city": "加賀",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 4, 11, 12],
+    "shoulderMonths": [3, 5, 9, 10],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "創立於1928年並坐落於加賀山代溫泉林木山坡，由第三代中道家族經營的16間客房羅萊夏朵（Relais & Châteaux）旅館，每間套房皆配引流1,300年歷史鹼性泉水的私人露天風呂；館主主持的茶道、盛裝於九谷燒的加賀懷石料理「方林（Kaiseki Horin）」與圓庭水療藥草護理，在冬季加能蟹季、春日賞櫻與深秋紅葉時節最為動人[span_68](start_span)[span_68](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "1～7°C覆雪清冽的冬日伴隨較高降雪與降水，讓林景私人露天風呂與加能蟹懷石料理相得益彰[span_69](start_span)[span_69](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "白雪覆蓋每間私人浴池外的赤松林，「方林」則呈獻橋立港當令加能蟹、寒鰤與加賀蔬菜，並以手工九谷燒器皿盛裝[span_70](start_span)[span_70](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「方林」加能蟹懷石料理",
+            "scope": "on-property",
+            "detail": "於九谷燒器皿中細品石川標籤松葉蟹的生食、炭烤與高湯鍋物等多種吃法[span_71](start_span)[span_71](end_span)。"
+          },
+          {
+            "title": "館主中道一成迎賓茶道",
+            "scope": "on-property",
+            "detail": "於俯瞰雪松的明亮圖書室中，體驗私人抹茶款待與四季美學分享[span_72](start_span)[span_72](end_span)。"
+          },
+          {
+            "title": "圓庭水療藥師山藥草球護理",
+            "scope": "on-property",
+            "detail": "以溫熱藥草球與山代泉水護理舒緩冬日寒意與關節僵硬[span_73](start_span)[span_73](end_span)。"
+          }
+        ],
+        "insiderTip": "本館主要接待7歲以上賓客；自加賀溫泉站提供的免費接駁車（約14:20～18:00）建議至少提前三天預約[span_74](start_span)[span_74](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "1～8°C寒冷多雪的北陸冬日延續加能蟹盛宴與富有詩意的林間泡湯體驗[span_75](start_span)[span_75](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "art-design"],
+        "seasonalHighlights": "深冬積雪讓山代溫泉歷史古總湯與館內苔庭更顯靜謐，加能蟹與冬日甜蝦亦處於美味高峰[span_76](start_span)[span_76](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "九谷燒與山中漆器私人工藝行程",
+            "scope": "concierge-access",
+            "detail": "連住兩晚以上且提前七天預約，即可安排與九谷彩繪大師或漆器職人交流的客製化行程[span_77](start_span)[span_77](end_span)。"
+          },
+          {
+            "title": "雪景私人露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於套房鈣鈉硫酸鹽泉湯池中，看著雪花飄落松林間[span_78](start_span)[span_78](end_span)。"
+          },
+          {
+            "title": "山代溫泉老街與古總湯散步",
+            "scope": "nearby-cultural",
+            "detail": "步行約10分鐘欣賞古總湯明治彩繪玻璃與魯山人舊居「伊呂波草庵」[span_79](start_span)[span_79](end_span)。"
+          }
+        ],
+        "insiderTip": "若希望參加專為住客安排的九谷燒或山中塗職人工作室行程，建議至少連住兩晚[span_80](start_span)[span_80](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "4～12°C涼爽漸暖的春日帶來三月二十日前的加能蟹季尾聲，林間氛圍較為清幽[span_81](start_span)[span_81](end_span)。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "加能蟹季於三月二十日結束，早春加賀竹筍、螢烏賊與含苞山茶花則預示北陸春意到來[span_82](start_span)[span_82](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "季末加能蟹與早春懷石料理",
+            "scope": "on-property",
+            "detail": "把握冬蟹尾聲，同時品嚐細緻的早春加賀山菜[span_83](start_span)[span_83](end_span)。"
+          },
+          {
+            "title": "晨間瑜伽與森林冥想",
+            "scope": "on-property",
+            "detail": "於清爽三月晨間在俯瞰甦醒林木的圖書室進行伸展[span_84](start_span)[span_84](end_span)。"
+          },
+          {
+            "title": "須田菁華窯與九谷藝廊參訪",
+            "scope": "nearby-cultural",
+            "detail": "走訪山代溫泉知名瓷器工坊，欣賞手繪器皿[span_85](start_span)[span_85](end_span)。"
+          }
+        ],
+        "insiderTip": "三月中旬可兼顧加能蟹尾聲，並減少隆冬北陸新幹線降雪延誤的顧慮[span_86](start_span)[span_86](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "9～18°C溫和宜人的春日讓加賀寺院、鶴仙溪與金澤兼六園染上櫻花[span_87](start_span)[span_87](end_span)。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "四月上旬至中旬，山代藥王院、大聖寺運河與搭乘北陸新幹線約20分鐘車程外的金澤皆見櫻花綻放[span_88](start_span)[span_88](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「方林」春季加賀懷石料理",
+            "scope": "on-property",
+            "detail": "以加賀春筍、真鯛與山野草呼應二十四節氣流轉[span_89](start_span)[span_89](end_span)。"
+          },
+          {
+            "title": "那谷寺苔庭與賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "驅車約15分鐘，走訪創建於717年的奇岩古剎與苔原櫻花[span_90](start_span)[span_90](end_span)。"
+          },
+          {
+            "title": "金澤兼六園賞櫻一日遊",
+            "scope": "concierge-access",
+            "detail": "自加賀溫泉站搭北陸新幹線約20分鐘，前往日本名園欣賞滿開櫻花[span_91](start_span)[span_91](end_span)。"
+          }
+        ],
+        "insiderTip": "建議挑選面向赤松林的和洋套房或特別套房，於私人浴池中享受春林與花景[span_92](start_span)[span_92](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～23°C溫暖清新的春日展現翠綠苔原與鶴仙溪川床茶席[span_93](start_span)[span_93](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "車程約15分鐘外山中溫泉的鶴仙溪染上新綠，溪畔川床茶席於奔流溪水上供應加賀棒茶與和菓子[span_94](start_span)[span_94](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鶴仙溪散步與川床茶席",
+            "scope": "nearby-cultural",
+            "detail": "走過造型優美的綾取橋，於溪畔朱紅川床品嚐加賀棒茶[span_95](start_span)[span_95](end_span)。"
+          },
+          {
+            "title": "圓庭水療季節藥草調理",
+            "scope": "on-property",
+            "detail": "結合溫熱泉水與東方養生理念進行身心平衡[span_96](start_span)[span_96](end_span)。"
+          },
+          {
+            "title": "私人花道與品茶午後",
+            "scope": "on-property",
+            "detail": "於建築圖書室體驗當令花藝與靜謐閱讀[span_97](start_span)[span_97](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月初黃金週假期高峰，改選五月中旬至下旬平日以享翠綠靜謐與較易預約的水療時段[span_98](start_span)[span_98](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "18～26°C梅雨帶來陣雨與潮濕空氣，但雨中苔庭與室內療癒別具靜謐感[span_99](start_span)[span_99](end_span)。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "六月四日至五日山代舉行菖蒲湯祭，於溫泉中放入菖蒲葉祈求健康；雨勢亦讓館內苔庭綠意更顯深邃[span_100](start_span)[span_100](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "山代菖蒲湯祭（六月四日至五日）",
+            "scope": "nearby-cultural",
+            "detail": "體驗傳統菖蒲葉入浴祈福習俗[span_101](start_span)[span_101](end_span)。"
+          },
+          {
+            "title": "雨日圓庭水療與圖書室靜休",
+            "scope": "on-property",
+            "detail": "在松針聽雨聲中安排藥草護理與私人泡湯[span_102](start_span)[span_102](end_span)。"
+          }
+        ],
+        "insiderTip": "六月適合以純粹水療與泡湯靜休為主，房價較為平穩，搭新幹線約20分鐘亦可前往金澤參與百萬石祭（六月初）[span_103](start_span)[span_103](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "23～30°C高溫潮濕讓日間走動較悶熱，適合林蔭泡湯與清涼夏旬懷石[span_104](start_span)[span_104](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "加賀太胡瓜、五郎島金時地瓜等加賀蔬菜，搭配香魚與冰涼鮑魚，成為「方林」夏季亮點[span_105](start_span)[span_105](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏季加賀蔬菜與香魚懷石料理",
+            "scope": "on-property",
+            "detail": "品味爽脆加賀傳統蔬菜、烤香魚與冰涼石川清酒[span_106](start_span)[span_106](end_span)。"
+          },
+          {
+            "title": "林蔭露天風呂晨浴",
+            "scope": "on-property",
+            "detail": "於上午6:30趁濕氣升起前享受樹蔭包圍的泡湯時光[span_107](start_span)[span_107](end_span)。"
+          }
+        ],
+        "insiderTip": "七月夜晚請隨手關緊紗門，避免山林昆蟲飛入燈光亮起的套房[span_108](start_span)[span_108](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "24～32°C暑氣讓泡湯略顯溫暖，但晚間浴衣散步與清涼護理具夏夜風情[span_109](start_span)[span_109](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "古總湯周邊有懷舊夏夜納涼活動，「方林」亦以玻璃與九谷器皿呈獻清涼夏日菜色[span_110](start_span)[span_110](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "圓庭水療清涼草本護理",
+            "scope": "on-property",
+            "detail": "於午後高溫時段安排植物臉部護理與足部舒緩[span_111](start_span)[span_111](end_span)。"
+          },
+          {
+            "title": "晚間浴衣散步前往古總湯",
+            "scope": "nearby-cultural",
+            "detail": "日落後步行至燈火點綴的山代廣場，品嚐冰涼飲品或霜淇淋[span_112](start_span)[span_112](end_span)。"
+          }
+        ],
+        "insiderTip": "若希望用餐與新幹線較為從容，建議避開八月中旬盂蘭盆節高峰，戶外行程則可安排上午9:00前[span_113](start_span)[span_113](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "20～27°C溫暖天候偶有颱風陣雨，隨晚間轉涼與加賀秋收登場而渐趨舒適[span_114](start_span)[span_114](end_span)。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "加賀紅梨、栗子、石川新米與初秋菇蕈陸續登上「方林」菜單，暑後泡湯亦更為宜人[span_115](start_span)[span_115](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「方林」初秋收穫懷石料理",
+            "scope": "on-property",
+            "detail": "品嚐石川新米、秋栗與日本海喉黑魚[span_116](start_span)[span_116](end_span)。"
+          },
+          {
+            "title": "山中漆器職人工作室參訪",
+            "scope": "concierge-access",
+            "detail": "前往鄰近山中溫泉，觀賞木地師打造薄胎漆碗的精湛工藝[span_117](start_span)[span_117](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬兼具溫和泡湯水溫與秋旬美饌，且較賞楓高峰從容[span_118](start_span)[span_118](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "13～21°C清爽舒適的秋日適合加賀工藝工作室、那谷寺散步與松茸懷石[span_119](start_span)[span_119](end_span)。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "art-design", "onsen-season"],
+        "seasonalHighlights": "香氣松茸、石川甜蝦與秋旬野味點亮「方林」，那谷寺周邊山坡亦開始染上初秋紅意[span_120](start_span)[span_120](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋季松茸與喉黑魚懷石料理",
+            "scope": "on-property",
+            "detail": "細品土瓶蒸松茸高湯與炭烤喉黑魚[span_121](start_span)[span_121](end_span)。"
+          },
+          {
+            "title": "加賀酒藏與九谷窯場私人導覽",
+            "scope": "concierge-access",
+            "detail": "於18°C清爽秋陽下走訪歷史酒窖與瓷器藝廊[span_122](start_span)[span_122](end_span)。"
+          },
+          {
+            "title": "黃昏私人露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "當十月暮色降臨松林，浸泡於溫潤山代泉水中[span_123](start_span)[span_123](end_span)。"
+          }
+        ],
+        "insiderTip": "十月適合結合紅屋無何有與金澤美術館行程，圓庭水療建議至少提前兩週預約[span_124](start_span)[span_124](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "8～16°C涼爽清爽的秋日結合那谷寺火紅楓葉，以及十一月六日加能蟹開季[span_125](start_span)[span_125](end_span)。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "石川加能蟹與短暫產季的香箱蟹於十一月六日開季，恰逢那谷寺與鶴仙溪紅葉盛期，構成加賀最受矚目的季節[span_126](start_span)[span_126](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開季加能蟹與香箱蟹懷石饗宴",
+            "scope": "on-property",
+            "detail": "以多道式晚餐迎接橋立港新鮮雪蟹登場[span_127](start_span)[span_127](end_span)。"
+          },
+          {
+            "title": "那谷寺與鶴仙溪極致紅葉巡禮",
+            "scope": "nearby-cultural",
+            "detail": "十一月中旬欣賞火紅楓葉映襯奇岩古剎與溪谷橋樑[span_128](start_span)[span_128](end_span)。"
+          },
+          {
+            "title": "館主圖書室秋季茶道",
+            "scope": "on-property",
+            "detail": "俯瞰染上秋色的庭園，享用溫熱抹茶與當令和菓子[span_129](start_span)[span_129](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月七日以後的住宿建議提前4至6個月預約，紅葉與冬蟹雙重亮點使此時訂房相當熱門[span_130](start_span)[span_130](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "3～10°C微寒具冬意的初冬帶來林間熱湯、加能蟹盛宴與香箱蟹尾聲旬味[span_131](start_span)[span_131](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "初雪輕覆赤松林，十二月同時迎來珍稀香箱蟹最後幾週旬味、寒鰤與歲末養生調理[span_132](start_span)[span_132](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬季加能蟹與香箱蟹盛宴",
+            "scope": "on-property",
+            "detail": "於雌蟹產季年末結束前，品味石川冬蟹美味[span_133](start_span)[span_133](end_span)。"
+          },
+          {
+            "title": "暖心藥師山藥草水療儀式",
+            "scope": "on-property",
+            "detail": "以溫熱藥草球與溫泉水療迎接新歲[span_134](start_span)[span_134](end_span)。"
+          },
+          {
+            "title": "雪景私人露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於十二月清冽夜空下，浸入1,300年歷史鹼性名湯[span_135](start_span)[span_135](end_span)。"
+          }
+        ],
+        "insiderTip": "十二月下旬與跨年檔期建議提前半年以上預訂，並及早確認前往加賀溫泉站的北陸新幹線車票[span_136](start_span)[span_136](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 253,
+    "hotelName": "紅屋 古楓湯殿 (Beniya Kofuyuden)",
+    "city": "蘆原",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 4, 11, 12],
+    "shoulderMonths": [3, 5, 9, 10],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "坐落於福井歷史悠久的蘆原溫泉田園間，紅屋 古楓湯殿（Beniya Kofuyuden）是一座靜謐的17間客房現代旅館，每間套房皆配半露天浴池，引流自四座自家庭園泉源、水溫約70°C的百分之百源泉掛流溫泉；冬季傳奇的越前蟹季（十一月至三月）、春日賞櫻與鄰近永平寺禪宗文化及東尋坊斷崖，構成其最具魅力的月份[span_137](start_span)[span_137](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "1～7°C覆雪清冽的冬日伴隨較高降雪與降水，是蘆原熱氣泉湯與越前蟹季的巔峰時段[span_138](start_span)[span_138](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "福井代表性黃標日本海松葉蟹「越前蟹（十一月六日至三月二十日）」進入鮮甜高峰，搭配若狹牛與四座自家泉源引流的熱氣浴池[span_139](start_span)[span_139](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "全席越前蟹懷石料理",
+            "scope": "on-property",
+            "detail": "以生食、炭烤、水煮與高湯鍋物等多重方式，品味黃標福井越前蟹[span_140](start_span)[span_140](end_span)。"
+          },
+          {
+            "title": "雙泉源天然溫泉泡湯體驗",
+            "scope": "on-property",
+            "detail": "比較套房半露天浴池與大型大浴場（開放時間15:00～翌日10:00）各自引流的不同泉源特色[span_141](start_span)[span_141](end_span)。"
+          },
+          {
+            "title": "雪景永平寺禪宗參訪",
+            "scope": "concierge-access",
+            "detail": "往東南車程約35分鐘，於白雪杉木迴廊間走訪曹洞宗大本山[span_142](start_span)[span_142](end_span)。"
+          }
+        ],
+        "insiderTip": "冬季建議搭乘北陸新幹線直達蘆原溫泉站（距旅館約10分鐘車程）而非雪地自駕，越前蟹方案亦請提前數月預約[span_143](start_span)[span_143](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "1～8°C寒冷多雪的日本海冬日帶來越前蟹盛宴與安靜的雪景泡湯體驗[span_144](start_span)[span_144](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "festivals"],
+        "seasonalHighlights": "越前蟹季持續進行，二月最後週末鄰近勝山另有熱鬧的左義長火與太鼓祭典，東尋坊斷崖亦可見冬浪拍岸[span_145](start_span)[span_145](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "越前蟹與福井清酒佐餐晚宴",
+            "scope": "on-property",
+            "detail": "以黑龍（Kokuryu）、梵（Born）等知名福井清酒搭配冬蟹與若狹牛[span_146](start_span)[span_146](end_span)。"
+          },
+          {
+            "title": "東尋坊斷崖冬浪觀景",
+            "scope": "nearby-cultural",
+            "detail": "往海岸車程約15分鐘，欣賞玄武岩柱狀節理峭壁迎擊日本海冬浪[span_147](start_span)[span_147](end_span)。"
+          },
+          {
+            "title": "勝山左義長祭行程",
+            "scope": "concierge-access",
+            "detail": "二月最後週末前往鄰近勝山，見證太鼓鼓聲與高聳篝火儀式[span_148](start_span)[span_148](end_span)。"
+          }
+        ],
+        "insiderTip": "若偏好西式床鋪而非傳統榻榻米舖床，預訂時可洽詢附設起居空間的床鋪房型[span_149](start_span)[span_149](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "4～12°C涼爽漸暖的春日帶來三月二十日前的越前蟹季尾聲，人潮較為從容[span_150](start_span)[span_150](end_span)。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "越前蟹季於三月二十日結束，早春甜蝦、竹筍與溫和海風則讓三國港一帶適合散步[span_151](start_span)[span_151](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "季末越前蟹懷石料理",
+            "scope": "on-property",
+            "detail": "於三月二十日季終前，把握品嚐福井冬蟹的最後機會[span_152](start_span)[span_152](end_span)。"
+          },
+          {
+            "title": "三國湊歷史港町散步",
+            "scope": "nearby-cultural",
+            "detail": "往西車程約15分鐘，探訪保存完好的北前船商人町家與咖啡館[span_153](start_span)[span_153](end_span)。"
+          },
+          {
+            "title": "深夜大浴場與庭園景致",
+            "scope": "on-property",
+            "detail": "利用大浴場15:00至翌日10:00的開放時段，享受靜謐深夜泡湯[span_154](start_span)[span_154](end_span)。"
+          }
+        ],
+        "insiderTip": "想吃越前蟹建議三月二十日前造訪；三月下旬房價較平穩，亦可順遊福井恐龍博物館[span_155](start_span)[span_155](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "9～18°C溫和宜人的春日讓鄰近丸岡城與足羽川染上櫻花[span_156](start_span)[span_156](end_span)。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "車程約20分鐘外的現存十二天守之一丸岡城於四月上旬為400株櫻花環繞，福井市足羽川櫻花隧道亦同步綻放[span_157](start_span)[span_157](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "丸岡城櫻花祭",
+            "scope": "nearby-cultural",
+            "detail": "欣賞日本現存最古老天守閣之一浮現於粉紅櫻花海之上的景致[span_158](start_span)[span_158](end_span)。"
+          },
+          {
+            "title": "春季福井懷石與若狹牛晚宴",
+            "scope": "on-property",
+            "detail": "細品春筍、甜蝦與油花細緻的若狹和牛[span_159](start_span)[span_159](end_span)。"
+          },
+          {
+            "title": "晨光半露天浴池泡湯",
+            "scope": "on-property",
+            "detail": "伴隨春晨鳥鳴，於套房天然泉湯中放鬆[span_160](start_span)[span_160](end_span)。"
+          }
+        ],
+        "insiderTip": "四月上旬賞櫻週末建議提前3至4個月預訂，亦可安排清晨造訪永平寺[span_161](start_span)[span_161](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～23°C溫暖晴日迎來歷史三國祭巨型武者山車與海岸崖景[span_162](start_span)[span_162](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "北陸三大祭之一的三國祭（五月十九日至二十一日）於鄰近三國港舉行，六座高約6公尺、飾有武者人偶的山車巡行街區[span_163](start_span)[span_163](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "三國祭武者山車巡遊（五月十九日至二十一日）",
+            "scope": "nearby-cultural",
+            "detail": "欣賞五月十九日晚間點燈山車與五月二十日自三國神社出發的日間盛大遊行[span_164](start_span)[span_164](end_span)。"
+          },
+          {
+            "title": "東尋坊斷崖與雄島海岸散步",
+            "scope": "nearby-cultural",
+            "detail": "於五月陽光下跨過朱紅橋樑走訪林木環抱的雄島[span_165](start_span)[span_165](end_span)。"
+          },
+          {
+            "title": "金津創作之森玻璃與藝術參訪",
+            "scope": "nearby-cultural",
+            "detail": "距蘆原約15分鐘車程，走訪林間當代藝術空間與吹製玻璃工坊[span_166](start_span)[span_166](end_span)。"
+          }
+        ],
+        "insiderTip": "若為三國祭而來可鎖定五月十九日至二十日，此時蘆原溫泉田園兼具節慶活力與從容步調[span_167](start_span)[span_167](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "18～26°C梅雨帶來陣雨與悶熱空氣，適合室內泡湯與越前傳統工藝[span_168](start_span)[span_168](end_span)。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "蘆原田園旁繡球花綻放，越前和紙之里與武生打刃物工坊則提供雨天室內工藝體驗[span_169](start_span)[span_169](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日自家泉源半露天浴池靜休",
+            "scope": "on-property",
+            "detail": "於有頂半露天浴池中聆聽雨落庭園，享受源泉掛流名湯[span_170](start_span)[span_170](end_span)。"
+          },
+          {
+            "title": "越前和紙與武生打刃物行程",
+            "scope": "concierge-access",
+            "detail": "雨天午後走訪福井知名造紙職人與刀具工坊[span_171](start_span)[span_171](end_span)。"
+          }
+        ],
+        "insiderTip": "六月平日房價較為平穩，適合安靜沉澱的溫泉假期[span_172](start_span)[span_172](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "23～30°C高溫潮濕讓泡湯較暖，但夏季若狹鮑魚與福井恐龍博物館具看頭[span_173](start_span)[span_173](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "夏季若狹鮑魚、香魚與冰涼越前蘿蔔泥蕎麥麵（Oroshi Soba）為夏日餐桌帶來清爽滋味[span_174](start_span)[span_174](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏季海產與若狹牛懷石料理",
+            "scope": "on-property",
+            "detail": "於涼爽空間享用日本海生魚片、烤香魚與若狹和牛[span_175](start_span)[span_175](end_span)。"
+          },
+          {
+            "title": "福井縣立恐龍博物館室內行程",
+            "scope": "concierge-access",
+            "detail": "往東車程約50分鐘，於空調展館中探索世界級古生物館藏[span_176](start_span)[span_176](end_span)。"
+          }
+        ],
+        "insiderTip": "七月建議將私人浴池泡湯安排於清晨或晚間，微風吹拂時更為舒適[span_177](start_span)[span_177](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "24～32°C暑氣讓日間走動較吃力，但三國花火大會增添壯觀夏夜[span_178](start_span)[span_178](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "八月十一日三國花火大會於鄰近三國日落海灘施放逾15,000發煙火，包含知名水中煙火，蘆原夏夜亦伴隨浴衣散步氛圍[span_179](start_span)[span_179](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "三國花火大會晚間行程（八月十一日）",
+            "scope": "concierge-access",
+            "detail": "見證北陸代表性海濱煙火於日本海上綻放[span_180](start_span)[span_180](end_span)。"
+          },
+          {
+            "title": "深夜泉湯與冰涼福井清酒",
+            "scope": "on-property",
+            "detail": "入夜後於套房半露天浴池中放鬆[span_181](start_span)[span_181](end_span)。"
+          }
+        ],
+        "insiderTip": "八月十一日三國花火大會與盂蘭盆節期間建議提早預約並安排專車接送[span_182](start_span)[span_182](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "20～27°C溫暖天候偶有颱風陣雨，隨晚間轉涼與福井新米、蕎麥登場而渐趨舒適[span_183](start_span)[span_183](end_span)。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "福井知名新品種新米「一譽（Ichihomare）」、秋梨與沿岸魚鮮陸續登場，四泉源浴池亦更顯宜人[span_184](start_span)[span_184](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋福井收穫懷石料理",
+            "scope": "on-property",
+            "detail": "品味新收穫一譽米、秋菇與日本海海鮮[span_185](start_span)[span_185](end_span)。"
+          },
+          {
+            "title": "永平寺晨間禪意散步",
+            "scope": "concierge-access",
+            "detail": "趁賞楓人潮前，於九月靜謐空氣中走訪青苔杉木庭院[span_186](start_span)[span_186](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬兼具溫和泡湯水溫與較彈性的訂房選擇[span_187](start_span)[span_187](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "13～21°C清爽舒適的秋日適合東尋坊夕陽遊船、永平寺散步與秋旬懷石[span_188](start_span)[span_188](end_span)。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "十月秋陽映照東尋坊柱狀節理峭壁，晚間懷石則以松茸、若狹牛與新釀秋酒為亮點[span_189](start_span)[span_189](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "東尋坊斷崖夕陽遊船與海岸散步",
+            "scope": "nearby-cultural",
+            "detail": "於十月金黃暮色中欣賞火山海崖景致[span_190](start_span)[span_190](end_span)。"
+          },
+          {
+            "title": "秋季松茸與若狹牛懷石料理",
+            "scope": "on-property",
+            "detail": "享用香氣秋菇、當令魚鮮與軟嫩福井和牛[span_191](start_span)[span_191](end_span)。"
+          },
+          {
+            "title": "蘆原溫泉屋台村（Yukemuri Yokocho）晚間散步",
+            "scope": "nearby-cultural",
+            "detail": "於燈籠點綴的小巷中品嚐串燒與福井清酒[span_192](start_span)[span_192](end_span)。"
+          }
+        ],
+        "insiderTip": "十月約18°C白天氣溫適合結合蘆原溫泉與福井禪寺及海岸風光[span_193](start_span)[span_193](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "8～16°C涼爽清爽的秋日結合永平寺火紅楓葉，以及十一月六日越前蟹開季[span_194](start_span)[span_194](end_span)。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "福井傳奇越前蟹與短暫產季的勢子蟹（Seiko-gani，雌蟹，十一月至十二月）於十一月六日開季，恰逢永平寺紅楓盛期[span_195](start_span)[span_195](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開季越前蟹與勢子蟹盛宴",
+            "scope": "on-property",
+            "detail": "迎來黃標越前蟹與珍貴勢子蟹內子膏黃登場[span_196](start_span)[span_196](end_span)。"
+          },
+          {
+            "title": "永平寺極致紅葉巡禮",
+            "scope": "concierge-access",
+            "detail": "十一月上旬至中旬於火紅楓葉相伴下漫步古意禪寺殿堂[span_197](start_span)[span_197](end_span)。"
+          },
+          {
+            "title": "清爽秋夜私人溫泉泡湯",
+            "scope": "on-property",
+            "detail": "當蘆原秋夜轉涼，浸入水溫約70°C泉源引流的溫潤泉湯[span_198](start_span)[span_198](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月七日以後的住宿建議提前4至6個月預約，永平寺紅葉與越前蟹開季是福井最具代表性的時節[span_199](start_span)[span_199](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "3～10°C微寒具冬意的初冬帶來四泉源熱湯、越前蟹盛宴與勢子蟹尾聲旬味[span_200](start_span)[span_200](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "初雪輕覆田園，十二月可把握勢子蟹產季尾聲並享用豐盛越前蟹懷石料理[span_201](start_span)[span_201](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬季越前蟹與勢子蟹懷石料理",
+            "scope": "on-property",
+            "detail": "於勢子蟹年末產季結束前，品味福井雌雄雪蟹美饌[span_202](start_span)[span_202](end_span)。"
+          },
+          {
+            "title": "初雪雙泉源泡湯體驗",
+            "scope": "on-property",
+            "detail": "於套房半露天浴池與靜謐大浴場間交替享受熱湯[span_203](start_span)[span_203](end_span)。"
+          }
+        ],
+        "insiderTip": "十二月下旬與跨年檔期建議提前半年以上預訂，並及早預約前往蘆原溫泉站的北陸新幹線車票[span_204](start_span)[span_204](end_span)。"
+      }
+    }
+  }
+]

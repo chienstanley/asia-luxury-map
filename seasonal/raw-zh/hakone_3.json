@@ -1,0 +1,1078 @@
+[
+  {
+    "hotelId": 71,
+    "hotelName": "淺羽樓 (Asaba)",
+    "city": "伊豆",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 11, 12],
+    "shoulderMonths": [1, 2, 5, 10],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "座落於修善寺溫泉並擁有約五百年歷史的羅萊夏朵（Relais & Châteaux）傳奇旅館，淺羽樓以高聳翠竹環繞、浮於湧泉池畔的十九世紀「月桂殿」能劇舞台為核心。其文化魅力在春日淺羽樓文化之旅演出與深秋修善寺紅葉時節最為璀璨，夏季梅雨則帶來更為幽靜煙雨的氛圍。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "1～10°C乾爽晴朗的冬日帶來靜謐的露天風呂泡湯與駿河灣冬旬懷石料理，一月三日假期過後人潮甚少。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "修善寺溫和的伊豆氣候少見厚雪，卻保有足以襯托「望之湯（Nozomi-no-Yu）」池畔露天檜木浴池熱氣的清冽空氣；冬季懷石料理獻上伊勢龍蝦、金目鯛與現磨天城山葵。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「望之湯」池畔露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於池畔露天檜木浴池中浸泡，隔著煙霧水池望向月桂殿能劇舞台。"
+          },
+          {
+            "title": "冬季駿河灣懷石料理晚宴",
+            "scope": "on-property",
+            "detail": "於榻榻米套房內私享當令伊勢龍蝦、甘甜冬蘿蔔與在地清酒。"
+          },
+          {
+            "title": "修善寺初詣參拜",
+            "scope": "nearby-cultural",
+            "detail": "步行約3分鐘前往擁有1,200年歷史的禪寺，沿桂川享受清幽冬日參拜。"
+          }
+        ],
+        "insiderTip": "一月中旬至下旬是爭取面向能劇舞台池景套房較為輕鬆的時段，無須提前半年預約。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "2～11°C涼爽乾燥的天候恰逢伊豆半島著名的早開河津櫻與修善寺梅林花期。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "日本多地仍處寒冬之際，修善寺梅林千株梅花綻放清香，南方的河津自二月中旬起更迎來八千株深粉紅河津櫻盛開；館內懷石料理則將晚冬海味與初春氣息相融。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "修善寺梅林晨間散步",
+            "scope": "nearby-cultural",
+            "detail": "漫步於山坡紅白梅花之間，晴朗早晨更可遠眺白雪覆頂的富士山。"
+          },
+          {
+            "title": "河津櫻專車賞花行程",
+            "scope": "concierge-access",
+            "detail": "安排專車南下，欣賞沿著河岸盛開的八千株早開河津櫻。"
+          }
+        ],
+        "insiderTip": "建議於黃昏時分預約可私人租用的貸切風呂，在房內懷石晚餐前享受私密泡湯。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "5～14°C溫和春日伴隨適度降雨，揭開淺羽樓備受尊崇的文化之旅演出季與初萌山林綠意。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "festivals", "culinary-peak"],
+        "seasonalHighlights": "每年春季文化之旅於點亮篝火的月桂殿舞台登場，邀集人間國寶呈獻能劇、狂言與舞踊；春季懷石料理則以春筍與山菜為主角。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "月桂殿篝火舞台演出",
+            "scope": "on-property",
+            "detail": "自客房或觀演席隔水欣賞日本古典表演藝術的幽玄之美。"
+          },
+          {
+            "title": "竹林小徑散步",
+            "scope": "nearby-cultural",
+            "detail": "趁一日遊人潮抵達前，於清爽春晨走訪修善寺靜謐的河畔竹林。"
+          }
+        ],
+        "insiderTip": "文化之旅演出夜需提前透過 OMAKASE 預約，建議二月初留意官方公告以鎖定演出日住宿。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "9～19°C宜人春日帶來桂川沿線滿開賞櫻，以及館內能劇與新內節等重頭戲演出。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "onsen-season"],
+        "seasonalHighlights": "四月上旬修善寺與朱紅桂橋周邊染上染井吉野櫻花，池面映照新綠楓影，月桂殿舞台亦迎來能劇與新內節名家演出。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "桂川櫻花與橋樑散步",
+            "scope": "nearby-cultural",
+            "detail": "自旅館大門出發，於落櫻紛飛間走過修善寺五座朱紅橋樑。"
+          },
+          {
+            "title": "春季懷石料理與沙龍午後",
+            "scope": "on-property",
+            "detail": "於俯瞰竹林山坡的極簡建築沙龍中，享用茶飲與當令和菓子。"
+          }
+        ],
+        "insiderTip": "四月住宿建議提前6個月預訂，若想從較高角度俯瞰能劇舞台可考慮二樓客房（如萩或淺蔥）。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～22°C鮮活新綠與舒適氣溫在黃金週後表現亮眼，並有晚春狂言與京舞演出。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "翠綠竹林與初萌楓葉環繞月桂殿舞台，特定日期仍有晚春藝文演出，在地天城香魚亦開始登上懷石菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "林間泡湯與沙龍閱讀",
+            "scope": "on-property",
+            "detail": "在露天浴池與靜謐現代酒廊之間，伴隨藝文書冊與綠茶放鬆。"
+          },
+          {
+            "title": "伊豆山葵梯田行程",
+            "scope": "concierge-access",
+            "detail": "走訪鄰近天城歷史悠久的湧泉山葵田，感受世界農業遺產風貌。"
+          }
+        ],
+        "insiderTip": "建議避開五月一日至六日黃金週，改選五月中旬至下旬平日以享從容節奏。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "17～25°C梅雨與漸升濕度限制戶外行程，但雨中竹影與晚間螢火蟲營造靜謐氛圍。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "wellness-retreat"],
+        "seasonalHighlights": "雨滴落入薄霧竹林下的池面，六月上旬至中旬修善寺清澈山澗亦可見源氏螢火蟲飛舞；晚餐則以冰涼高湯與河川香魚帶來清爽滋味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晚間螢火蟲觀賞散步",
+            "scope": "nearby-cultural",
+            "detail": "晚餐後沿著幽靜河畔步道散步，尋找六月發光的螢火蟲。"
+          },
+          {
+            "title": "雨日室內檜木浴池泡湯",
+            "scope": "on-property",
+            "detail": "在屋簷聽雨聲中，於散發木香的室內檜木浴池舒緩身心。"
+          }
+        ],
+        "insiderTip": "若追求純粹的旅館靜謐與較彈性的訂房機會，六月是不錯的時機。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "21～29°C高溫潮濕讓正午走動略顯悶熱，但林蔭竹谷提供一處清幽建築避暑空間。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "夏季懷石料理以炭烤在地香魚、冰鎮鮑魚與夏日鮮蔬為亮點，盛裝於古董玻璃與漆器之中。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏季香魚與鮑魚懷石料理",
+            "scope": "on-property",
+            "detail": "於空調套房內品味清涼器皿盛裝的夏日旬味美饌。"
+          },
+          {
+            "title": "修善寺晨間散步",
+            "scope": "nearby-cultural",
+            "detail": "於上午7:00趁午後濕氣升起前走訪林蔭竹林小徑。"
+          }
+        ],
+        "insiderTip": "若希望在溫暖夏夜擁有寬敞私人露台與室內外動線，可考慮「天鼓之間」等房型。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "22～30°C高溫、盂蘭盆節人潮與颱風風險影響舒適度，惟修善寺夏祭煙火增添節慶氣氛。",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "八月二十日至二十一日修善寺舉行弘法大師夏祭與煙火，燈籠與河面映影點亮寺谷。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "修善寺夏祭煙火觀賞",
+            "scope": "nearby-cultural",
+            "detail": "於晚間寺廟祭典中欣賞煙火在山谷間迴盪。"
+          },
+          {
+            "title": "深夜露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "待入夜山風吹涼山谷、蟬聲漸歇後自在泡湯。"
+          }
+        ],
+        "insiderTip": "建議自東京站搭乘「踊子號」特急直達修善寺站（約2小時10分鐘），以避開夏季海岸公路車潮。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "19～26°C處於颱風季且仍有餘溫，但九月下旬秋旬食材陸續登場。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "九月下旬暑氣漸退，池畔可迎來賞月秋夜，懷石料理亦開始加入首批松茸、栗子與駿河灣秋魚。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "池畔賞月時光",
+            "scope": "on-property",
+            "detail": "在月桂殿能劇舞台旁伴隨晚間清酒欣賞秋月倒影。"
+          },
+          {
+            "title": "初秋懷石料理晚宴",
+            "scope": "on-property",
+            "detail": "以細緻手法品嚐當季首批松茸與駿河灣秋季海味。"
+          }
+        ],
+        "insiderTip": "九月請留意颱風預報並保留行程彈性，豪雨可能使伊豆鐵路路線暫停。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "13～21°C氣溫轉涼舒適，適合散步與品嚐豐盛秋旬料理，且避開十一月賞楓高峰人潮。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十月山坡仍綠意盎然，懷石料理則迎來松茸土瓶蒸、秋季開啟的伊勢龍蝦與烤秋魚等濃郁旬味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "極致秋旬松茸與伊勢龍蝦懷石",
+            "scope": "on-property",
+            "detail": "以新鮮伊勢龍蝦與香氣四溢的松茸高湯禮讚伊豆秋收。"
+          },
+          {
+            "title": "修善寺溫泉街工藝散步",
+            "scope": "nearby-cultural",
+            "detail": "於溫和秋氣中走訪蕎麥麵店、竹工藝小店與歷史獨鈷之湯足湯。"
+          }
+        ],
+        "insiderTip": "十月是重視秋旬美饌且希望避開十一月賞楓人潮的旅人首選。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "8～16°C乾爽秋日讓修善寺紅葉绚爛盛開，火紅與金黃秋色映襯能劇舞台。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 16,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "art-design"],
+        "seasonalHighlights": "修善寺自然公園紅葉祭自十一月中旬延續至十二月上旬，約千株紅楓與河畔竹林每晚點燈至11:00。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "修善寺自然公園紅葉林漫步",
+            "scope": "nearby-cultural",
+            "detail": "自淺羽樓搭計程車約10分鐘，走進千株火紅楓樹之間。"
+          },
+          {
+            "title": "晚間竹林小徑點燈散步",
+            "scope": "nearby-cultural",
+            "detail": "於清爽秋夜沿著柔和燈光照明的桂川竹林散步。"
+          }
+        ],
+        "insiderTip": "修善寺紅葉較京都與東京晚開，十一月下旬檔期建議於開放預訂時（提前6個月）即行搶訂。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "3～12°C乾爽冬日讓修善寺晚秋紅葉延續至十二月上旬，隨後迎來清澈靜謐的泡湯時光。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十二月初（約至十二月七日）仍可見修善寺晚開紅葉壓軸；十二月中旬起則轉為安靜冬日，伴隨冬至柚子傳統與冬季懷石料理。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晚秋池畔泡湯體驗",
+            "scope": "on-property",
+            "detail": "十二月上旬於「望之湯」泡湯時，仍可見紅葉飄落池面。"
+          },
+          {
+            "title": "冬至懷石料理",
+            "scope": "on-property",
+            "detail": "細品暖胃冬日高湯、駿河灣海味與現炊釜飯。"
+          }
+        ],
+        "insiderTip": "十二月一日至十五日兼具殘留秋色、較少人潮與比十一月下旬更易預約的優勢。"
+      }
+    }
+  },
+  {
+    "hotelId": 72,
+    "hotelName": "馥府 河口湖 (Fufu Kawaguchiko)",
+    "city": "富士河口湖",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 11, 12],
+    "shoulderMonths": [3, 4, 5, 10],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "隱身於河口湖北岸清香松林之中，馥府 河口湖（Fufu Kawaguchiko）設有32間木石交織套房，房內皆能正面眺望富士山並配備鋪設富士山溶岩的私人露天溫泉；由於乾爽冬日與深秋最利於賞景，寒冷季節更勝易起雲霧的夏季。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "-6～5°C寒冷澄澈的天空帶來全年極佳的富士山能見度，並有私人溶岩露天風呂與週末湖畔煙火。",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 5,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "白雪覆頂的富士山幾乎晨晨清晰矗立於河口湖上方；餐廳「山之葉」以木薪炭火獻上甲州牛與暖胃冬日懷石，河口湖亦自一月下旬起於週末施放冬季煙火。",
+        "oneTimeEvents": [
+          {
+            "title": "2027 河口湖冬季煙火",
+            "startDate": "2027-01-23",
+            "endDate": "2027-02-23",
+            "note": "週末晚間8:00於河口湖施放煙火，北岸一帶皆可清晰觀賞。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "私人富士山景露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於黎明時分在套房溶岩浴池中浸泡，看著晨光染紅白雪富士山。"
+          },
+          {
+            "title": "河口湖冬晨獨木舟體驗",
+            "scope": "concierge-access",
+            "detail": "於上午7:00划行於鏡面湖水，欣賞逆富士倒影與湖畔茶點。"
+          },
+          {
+            "title": "馥府 河口湖芳香純露手作工作坊",
+            "scope": "on-property",
+            "detail": "蒸餾在地森林植物，調製專屬河口湖木質香氛噴霧。"
+          }
+        ],
+        "insiderTip": "建議挑選三樓或四樓套房，可越過松林樹冠獲得更開闊的富士山視野；冬季自駕請務必換裝雪胎。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "-5～6°C凜冽乾燥空氣確保極佳富士山能見度，並搭配週末冬季煙火與清幽度假氛圍。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 6,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "河口湖冬季煙火於每週六、日持續施放，並於二月二十三日「富士山之日」迎來壓軸；入夜後旅人可圍坐戶外生物乙醇暖爐旁，搭配免費供應的山梨葡萄酒暖身。",
+        "oneTimeEvents": [
+          {
+            "title": "2027 河口湖冬季煙火",
+            "startDate": "2027-01-23",
+            "endDate": "2027-02-23",
+            "note": "週末湖畔煙火，並於二月二十三日富士山之日舉行特別場。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「山之葉」木薪炭火懷石晚宴",
+            "scope": "on-property",
+            "detail": "於吧台或私密席位品嚐溶岩燒烤甲州牛與冬季旬味。"
+          },
+          {
+            "title": "富士山之日湖畔煙火觀賞",
+            "scope": "nearby-cultural",
+            "detail": "二月二十三日欣賞煙火映照北岸冬景的璀璨夜空。"
+          }
+        ],
+        "insiderTip": "冬季晚間當地計程車較少，建議提前預約飯店自河口湖站提供的免費接駁專車。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "-1～10°C晨寒午後漸暖，仍具良好富士山能見度，並逐步展開早春戶外體驗。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "三月一日起隨著日照拉長，晨間獨木舟提早至上午6:00出發；晴朗冬晨仍常見積雪深厚的富士山，午後則較易出現春霧。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "林海導覽散步與湖畔茶點",
+            "scope": "concierge-access",
+            "detail": "走訪青苔覆蓋的青木原熔岩森林，隨後享用湖畔茶點。"
+          },
+          {
+            "title": "晨浴與森林露台咖啡",
+            "scope": "on-property",
+            "detail": "在私人陽台湯池泡湯，看著晨光灑落山谷。"
+          }
+        ],
+        "insiderTip": "建議安排連住兩晚以上，更能提高早晨遇見無雲富士山的機率。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "4～15°C溫和氣溫帶來湖畔賞櫻與專屬櫻花獨木舟體驗，惟旺季人潮與春霧需提早出門。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "wildlife-nature"],
+        "seasonalHighlights": "四月上旬至中旬北岸舉行富士河口湖櫻花祭，鄰近飯店一帶皆見櫻色；禮賓部亦推出櫻花季獨木舟導覽，可划至無人鵜之島享用咖啡。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "櫻花與鵜之島獨木舟導覽",
+            "scope": "concierge-access",
+            "detail": "於四月上旬至中旬划行經過湖畔櫻花樹，並登島享用咖啡。"
+          },
+          {
+            "title": "新倉富士淺間神社（忠靈塔）晨間行程",
+            "scope": "nearby-cultural",
+            "detail": "建議上午6:30前抵達，捕捉五重塔、櫻花與富士山同框的經典畫面。"
+          }
+        ],
+        "insiderTip": "四月週末建議提前30天預約 JR 富士回遊列車，避開高速公路巴士嚴重塞車。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "9～20°C宜人氣溫與翠綠林木在黃金週後表現亮眼，五合目健行亦已開放，惟濕度上升會略減山景清晰度。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "富士芝櫻祭延續至五月下旬，飯店亦推出富士山五合目高山健行，呈現新綠林木與雲海景致。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "富士山五合目高山健行",
+            "scope": "concierge-access",
+            "detail": "隨私人嚮導走訪雲端之上，欣賞高山植物與南阿爾卑斯山景。"
+          },
+          {
+            "title": "「山之葉」早春山菜與溶岩燒懷石",
+            "scope": "on-property",
+            "detail": "品味現採山菜與木薪炭火料理。"
+          }
+        ],
+        "insiderTip": "建議避開四月二十九日至五月五日黃金週，改選五月中旬至下旬平日以享清幽氛圍。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "13～22°C梅雨雲霧與高濕度常遮蔽富士山，適合室內泡湯與六月下旬大石公園薰衣草。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "wildlife-nature"],
+        "seasonalHighlights": "六月下旬鄰近大石公園迎來河口湖香草祭，紫花薰衣草於湖畔绽放；雨霧則讓木香套房與水療更顯沉靜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "希思黎 (Sisley) 森林水療療程",
+            "scope": "on-property",
+            "detail": "雨天午後於室內享受植物系臉部與身體護理。"
+          },
+          {
+            "title": "大石公園薰衣草散步",
+            "scope": "nearby-cultural",
+            "detail": "六月下旬前往湖畔香草園，欣賞初綻的紫色薰衣草。"
+          }
+        ],
+        "insiderTip": "若六月雲霧遮住富士山，可搭配芳香純露工作坊或鄰近久保田一竹美術館作為室內備案。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "17～26°C夏季濕氣與雲層使富士山能見度偏低，但山梨水蜜桃與湖畔香草具季節亮點。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "七月上旬富士山開山，大石公園香草祭持續至七月中旬；「山之葉」早餐與甜點亦常融入山梨水蜜桃。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲層聚集前的日出獨木舟",
+            "scope": "concierge-access",
+            "detail": "上午6:00划行出湖，把握夏日較易看見富士山的清晨時段。"
+          },
+          {
+            "title": "山梨水蜜桃與夏季懷石料理",
+            "scope": "on-property",
+            "detail": "於「山之葉」享用清涼夏旬菜色與香甜在地水蜜桃。"
+          }
+        ],
+        "insiderTip": "七月一日至九月十日期間，富士山五合目健行需留意旺季加價規定。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "18～27°C伴隨暑假人潮、午後雷雨與厚重雲霧遮蔽富士山，但湖畔祭典與松林涼意具特色。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "河口湖於八月五日舉行湖上祭煙火、八月十五日舉行奧河口湖故鄉祭；松林環境仍較東京涼爽。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "河口湖上祭煙火觀賞",
+            "scope": "nearby-cultural",
+            "detail": "八月五日於北岸一帶欣賞約萬發湖畔煙火。"
+          },
+          {
+            "title": "晚間陽台泡湯與葡萄酒",
+            "scope": "on-property",
+            "detail": "入夜後於私人浴池中搭配冰涼山梨甲州白酒放鬆。"
+          }
+        ],
+        "insiderTip": "八月夜晚請隨手關緊陽台門窗，避免山林昆蟲飛入套房。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～23°C處於颱風季且雲霧多變，但山梨葡萄盛產帶來餐飲亮點。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "九月是山梨縣葡萄採收旺季，餐飲搭配融入在地葡萄與葡萄酒；九月十日夏季登山人潮過後亦恢復秋季五合目健行。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "山梨收穫葡萄酒與懷石佐餐",
+            "scope": "on-property",
+            "detail": "以木薪炭火料理搭配在地葡萄酒與香甜葡萄甜點。"
+          },
+          {
+            "title": "黃昏湖畔獨木舟",
+            "scope": "concierge-access",
+            "detail": "於暮色中划行，欣賞河口湖金黃餘暉。"
+          }
+        ],
+        "insiderTip": "九月中旬請密切關注颱風預報，並建議預訂可彈性調整的交通票券。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "8～17°C清爽秋氣顯著提升富士山能見度，大石公園掃帚草轉紅與初秋楓葉為湖畔添色。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "富士山常於十月迎來初雪，與大石公園火紅掃帚草相互映襯；「山之葉」秋季菜單則主打松茸、栗子與甲州牛。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋季紅葉富士山五合目健行",
+            "scope": "concierge-access",
+            "detail": "於紅黃交錯的高山落葉松林間健行，遠眺富士五湖景致。"
+          },
+          {
+            "title": "營火酒廊與秋季清酒",
+            "scope": "on-property",
+            "detail": "當秋夜涼意走進松林，於戶外火爐旁啜飲山梨清酒。"
+          }
+        ],
+        "insiderTip": "若想在十一月高峰前搶先感受楓葉迴廊（十月三十一日開幕），可考慮十月下旬造訪。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "2～12°C乾爽秋日結合北岸楓葉迴廊與白雪覆頂的清晰富士山。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "富士河口湖紅葉祭點亮北岸楓葉迴廊，低濕度冬晨亦常展現白雪覆頂的清晰富士山。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "楓葉迴廊晨間與夜間散步",
+            "scope": "nearby-cultural",
+            "detail": "前往距飯店約5分鐘車程處欣賞火紅楓葉，清晨清幽、夜晚則有燈光點綴。"
+          },
+          {
+            "title": "私人露天風呂與秋季懷石",
+            "scope": "on-property",
+            "detail": "在溶岩泉湯中眺望秋松後，於「山之葉」享用木薪炭火晚餐。"
+          }
+        ],
+        "insiderTip": "十一月週末建議提前6個月預訂，並可順遊距飯店約5分鐘車程的久保田一竹美術館欣賞苔庭與紅葉。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "-3～7°C寒冷乾燥冬空帶來絕佳富士山能見度與溫暖泡湯體驗，年底前人潮較為平穩。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 7,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "十二月上旬至中旬在跨年人潮前擁有清澈的雪頂富士山視野，松林戶外火爐每晚點亮，「山之葉」亦轉為豐盛冬旬懷石。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晴空日出露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於私人陽台浴池中看著朝陽灑落白雪覆頂的富士山。"
+          },
+          {
+            "title": "冬日林海森林散步",
+            "scope": "concierge-access",
+            "detail": "隨私人自然嚮導走訪清冽冬日的熔岩森林。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬兼具清晰的冬日富士山視野、較平穩房價與較順暢的湖畔交通。"
+      }
+    }
+  },
+  {
+    "hotelId": 74,
+    "hotelName": "Arcana Izu (Arcana Izu)",
+    "city": "伊豆",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "隱身於湯島狩野川畔林間的16間套房美食旅宿，Arcana Izu 將每間套房的私人露天風呂與以伊豆山海食材打造的法式料理相結合；山谷景致在春日花木與深秋紅葉時節最為動人，夏季梅雨則營造幽靜煙雨氛围。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "0～9°C清冽晴朗的山谷空氣適合溪畔露天風呂與冬季法式饗宴，且冬日人潮較少。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "開放式廚房吧台餐廳獻上駿河灣冬鮮、伊豆柑橘與天城野味（Gibier），並搭配酒窖陳年法國佳釀；狩野川溪水在熱氣蒸騰的私人檜木浴池下方奔流。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開放式廚房法式晚宴",
+            "scope": "on-property",
+            "detail": "於溪畔吧台前近賞主廚現作多道冬季伊豆法式料理。"
+          },
+          {
+            "title": "溪畔露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "在湯島天然泉湯中聆聽狩野川潺潺水聲。"
+          },
+          {
+            "title": "淨蓮瀑布冬日散步",
+            "scope": "nearby-cultural",
+            "detail": "前往約10分鐘車程外，造訪25公尺高的玄武岩瀑布與湧泉山葵梯田。"
+          }
+        ],
+        "insiderTip": "全館採成人取向且刻意不設電視與時鐘，建議攜帶愛書享受慢調冬日午後。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "1～10°C涼爽乾燥天氣結合溪畔泡湯與伊豆半島早開河津櫻行程。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "往南車程約35分鐘的河津自二月中旬起迎來八千株深粉紅河津櫻綻放；回到館內，冬季松露、甘甜根菜與在地鹿肉構成法式品嚐菜單亮點。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "河津櫻一日遊",
+            "scope": "nearby-cultural",
+            "detail": "翻越天城山隘南下，造訪日本最具代表性的早開櫻花祭典。"
+          },
+          {
+            "title": "套房水療與泡湯午後",
+            "scope": "on-property",
+            "detail": "將房內芳療按摩與俯瞰靜謐林景的長湯結合。"
+          }
+        ],
+        "insiderTip": "線上預約通常提前3個月開放，電話或電子郵件則可提前6個月洽詢，二月河津櫻週末建議及早聯繫。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "4～14°C溫和氣溫與初萌林木綠意，在四月高峰前營造安靜且重美食的理想時節。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "春筍、山菜與駿河灣櫻花蝦為法式品嚐菜單注入春意；溫和晨間亦適合在溪畔享用現烤麵包與在地食材早餐。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "早春伊豆法式品嚐與美酒佐餐",
+            "scope": "on-property",
+            "detail": "以法式烹調手法演繹細緻春草、現磨山葵與駿河灣海味。"
+          },
+          {
+            "title": "天城舊隧道與森林散步",
+            "scope": "nearby-cultural",
+            "detail": "走訪川端康成《伊豆的舞孃》背景所在的歷史石造隧道與青苔杉木步道。"
+          }
+        ],
+        "insiderTip": "若想在露天風呂中獲得更開闊的河景與潺潺水聲，可優先挑選河景套房。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "8～18°C舒適春日帶來狩野川沿岸山櫻綻放與鮮活當令法式料理。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "四月上旬至中旬，野生山櫻點綴湯島山谷與鄰近修善寺，溪畔餐廳敞開窗扉迎來清爽春風。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "溪畔法式早餐與烘焙點心",
+            "scope": "on-property",
+            "detail": "俯瞰初綻山林，以多道式法式早餐展開春晨。"
+          },
+          {
+            "title": "修善寺賞櫻與竹林行程",
+            "scope": "nearby-cultural",
+            "detail": "驅車約20分鐘北上，沿著櫻花夾道的桂川散步。"
+          }
+        ],
+        "insiderTip": "可搭乘新幹線至三島站，轉乘伊豆箱根鐵道至修善寺站後再搭約20分鐘計程車抵達。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "13～22°C明亮新綠與溫和氣溫，在五月黃金週車潮過後呈現蔥蘢森林秘境。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "wellness-retreat"],
+        "seasonalHighlights": "天城群山染上五月新綠，狩野川溪水清澈迎來香魚季，露台休憩與露天泡湯皆十分寫意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "翠綠林間露台泡湯",
+            "scope": "on-property",
+            "detail": "在五月新綠與鳥鳴環繞的溪畔享受泡湯時光。"
+          },
+          {
+            "title": "伊豆山葵梯田參訪",
+            "scope": "nearby-cultural",
+            "detail": "於春綠最盛之際走訪湯島湧泉石砌山葵田。"
+          }
+        ],
+        "insiderTip": "建議避開五月一日至六日黃金週，改選五月平日以享較高私密性與用餐彈性。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "16～24°C梅雨使戶外行程較受限，但湯島晚間螢火蟲祭典為夏夜添彩。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "festivals"],
+        "seasonalHighlights": "六月上旬至中旬，距飯店數分鐘的出合橋一帶舉行天城螢火蟲祭，成千上萬源氏螢火蟲於狩野川畔飛舞。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "出合橋螢火蟲觀賞散步",
+            "scope": "nearby-cultural",
+            "detail": "晚餐後步行至河川交會處，欣賞六月發光的螢火蟲。"
+          },
+          {
+            "title": "雨霧山林溫泉療癒時光",
+            "scope": "on-property",
+            "detail": "在有頂浴池露台欣賞雨中林木與升騰溪霧。"
+          }
+        ],
+        "insiderTip": "前往河畔賞螢步道時建議穿著防水鞋履。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "20～28°C高濕度與夏雨讓正午走動略顯悶熱，但林蔭河谷仍較東京涼爽。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "夏季法式菜單凸顯香甜狩野川香魚、冰涼時蔬清湯與伊豆海鮮，並搭配清冽白酒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏季香魚與駿河灣法式晚宴",
+            "scope": "on-property",
+            "detail": "以河川香魚與在地旬味食材細品夏日法式料理。"
+          },
+          {
+            "title": "瀑布水霧清涼散步",
+            "scope": "nearby-cultural",
+            "detail": "於溫暖七月晨間感受淨蓮瀑布帶來的清涼水氣。"
+          }
+        ],
+        "insiderTip": "夏季傍晚請將露台紗門關緊，避免溪谷昆蟲靠近燈光。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "21～29°C暑氣、盂蘭盆節車流與颱風風險限制戶外舒適度，適合以林間靜休為主。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "茂密山林與潺潺溪水為湯島帶來天然蔭涼，入夜後星空格外清朗，適合從容享用多道式法式晚餐。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "星光溪畔露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "待入夜山風吹涼山谷後，於私人浴池中放鬆。"
+          },
+          {
+            "title": "侍酒師香檳與夏旬品嚐",
+            "scope": "on-property",
+            "detail": "於開放式廚房吧台以冰涼香檳搭配夏日伊豆食材。"
+          }
+        ],
+        "insiderTip": "全館僅16間套房，八月盂蘭盆節檔期建議提前6個月以電子郵件洽詢。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "18～25°C處於颱風季且仍有餘溫，但人潮較少且九月下旬迎來初秋菇蕈。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "九月下旬氣溫轉涼，廚房逐步加入初秋菇蕈、無花果與較濃郁醬汁，並迎來秋季開啟的伊豆伊勢龍蝦。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋法式品嚐晚宴",
+            "scope": "on-property",
+            "detail": "品味秋林菇蕈與現撈伊豆伊勢龍蝦的季節轉換。"
+          },
+          {
+            "title": "慢步調水療與閱讀住宿",
+            "scope": "on-property",
+            "detail": "於九月清幽平日，在無電視干擾的溪畔套房中徹底放空。"
+          }
+        ],
+        "insiderTip": "出發前三日請留意伊豆天候預報，颱風豪雨可能使狩野川水位暫時升高。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "12～20°C清爽舒適的秋日帶來極致秋旬饗宴與理想泡湯天氣，並避開十一月高峰人潮。",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十月迎來伊豆伊勢龍蝦、野菇、栗子與天城野味等秋旬食材，涼爽夜晚讓溪畔熱湯格外迷人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋收吧台晚宴",
+            "scope": "on-property",
+            "detail": "近賞主廚烹調當令伊勢龍蝦與秋菇，並搭配勃根地佳釀。"
+          },
+          {
+            "title": "天城森林健行",
+            "scope": "nearby-cultural",
+            "detail": "於溫和秋氣中走訪天城山隘周邊清爽杉木步道。"
+          }
+        ],
+        "insiderTip": "十月兼顧極致秋旬料理、清爽泡湯與較順暢的伊豆路況。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "7～16°C乾爽秋日搭配火紅與金黃紅葉，讓狩野川山谷化為動人秋景。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "紅葉染紅狩野川沿岸與鄰近修善寺自然公園（十一月中旬至十二月上旬），玻璃帷幕餐廳與露天浴池皆框入鮮明秋色。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "紅葉溪畔泡湯體驗",
+            "scope": "on-property",
+            "detail": "在熱湯中看著紅黃楓葉隨狩野川水流飄過。"
+          },
+          {
+            "title": "修善寺紅葉林行程",
+            "scope": "nearby-cultural",
+            "detail": "驅車約20分鐘北上，漫步於千株火紅楓樹之間。"
+          }
+        ],
+        "insiderTip": "十一月中旬至下旬建議提前6個月以電子郵件預約，並盡量安排平日以避開國道414號週末車潮。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "2～11°C乾爽冬日讓十二月初仍留有谷底紅葉，並獻上安靜林間的節慶法式饗宴。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "autumn-foliage"],
+        "seasonalHighlights": "十二月上旬溪谷避風處常仍留有秋楓餘韻，隨後迎來清冽冬寂；節慶菜單聚焦冬鮮海味、松露與佳釀。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "節慶冬日法式品嚐晚宴",
+            "scope": "on-property",
+            "detail": "搭配精選法國酒款，享用駿河灣冬鮮與松露美饌迎佳節。"
+          },
+          {
+            "title": "清冽冬晨泡湯與早餐",
+            "scope": "on-property",
+            "detail": "於熱氣露天風呂暖身後，從容享用溪畔法式早餐。"
+          }
+        ],
+        "insiderTip": "十二月一日至十五日是房價較平穩且氛圍安靜的時段，可避開年底最後一週假期溢價。"
+      }
+    }
+  }
+]

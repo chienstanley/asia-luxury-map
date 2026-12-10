@@ -1,0 +1,1172 @@
+[
+  {
+    "hotelId": 101,
+    "hotelName": "Espacio Nagoya Castle",
+    "city": "Nagoya",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Opened in October 2025 directly opposite Nagoya Castle's historic moat and golden shachihoko rooftops, Espacio Nagoya Castle is an ultra-luxury art-museum hotel celebrating 260 years of Owari-Nagoya heritage through bespoke Japanese craftsmanship, grand suites, and the castle-facing TENSHU banquet and dining venues. Its landmark setting peaks during spring cherry blossoms framing the castle walls and crisp autumn foliage, while winter brings clear skyline views and serene cultural immersion.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny winter days (1 to 9°C, low rain) deliver clear views of Nagoya Castle directly across the moat alongside uncrowded museum-hotel luxury and calm post-holiday rates.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Dry winter air frames Nagoya Castle's stone ramparts and gilded Hommaru Palace directly outside the hotel's windows. Atsuta Shrine (20 minutes south) draws New Year Hatsumode pilgrims, while the hotel's dining venues showcase winter Ise Bay seafood and Aichi Wagyu.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Curated Art-Museum Hotel Architecture Tour",
+            "scope": "on-property",
+            "detail": "Explore bespoke Owari-Nagoya lacquerware, gilded screens, and contemporary Japanese artworks displayed throughout the property."
+          },
+          {
+            "title": "Nagoya Castle & Hommaru Palace Winter Visit",
+            "scope": "nearby-cultural",
+            "detail": "Walk directly across the moat to admire the restored gilded sliding doors of Hommaru Palace in quiet winter air."
+          },
+          {
+            "title": "Private Wellness & Spa Sanctuary",
+            "scope": "on-property",
+            "detail": "Warm up after crisp morning sightseeing with bespoke Japanese botanical spa therapies."
+          }
+        ],
+        "insiderTip": "Request a Castle View Suite on the upper floors to wake up directly facing Nagoya Castle's keep and stone walls."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cold, dry skies (2 to 11°C, low rain) offer tranquil access to Tokugawa Art Museum's historic Hinamatsuri doll exhibition and blooming plum groves inside Nagoya Castle Park.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Early plum blossoms bloom inside Nagoya Castle's Ninomaru Garden just across the moat, while the nearby Tokugawa Art Museum opens its renowned Owari Tokugawa Family Hinamatsuri Doll Exhibition.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Tokugawa Art Museum Hinamatsuri Exhibition",
+            "scope": "nearby-cultural",
+            "detail": "Take a 10-minute taxi to view centuries-old shogunate bridal dolls and samurai treasures."
+          },
+          {
+            "title": "Winter Gastronomy & Sommelier Pairing",
+            "scope": "on-property",
+            "detail": "Savor seasonal winter Aichi delicacies paired with rare Japanese sake and fine wines."
+          }
+        ],
+        "insiderTip": "February is the easiest month to secure last-minute Castle View Suites and private dining rooms."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild spring temperatures (5 to 15°C, moderate rain) ignite 1,000 cherry trees lining Nagoya Castle's moat right outside the hotel in late March.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "festivals"],
+        "seasonalHighlights": "The Nagoya Castle Spring Festival launches in late March directly across the street, illuminating 1,000 blooming cherry trees along the outer moat and castle ramparts nightly.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Nagoya Castle Moat Sakura Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Step outside at 7:00 AM to photograph weeping cherry boughs reflected in the castle moat before crowds arrive."
+          },
+          {
+            "title": "Evening Castle-View Aperitif",
+            "scope": "on-property",
+            "detail": "Toast spring dusk overlooking illuminated cherry blossoms and the historic castle silhouette."
+          }
+        ],
+        "insiderTip": "Book late-March and early-April Castle View Suites 6 months ahead—this is the hotel's single most photogenic season."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant spring days (10 to 20°C, moderate rain) deliver peak cherry blossoms across Nagoya Castle and Meijo Park directly adjacent to the hotel.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Early April brings peak sakura petals drifting across Nagoya Castle's stone walls and Meijo Park's Dutch-windmill flower gardens, paired with vibrant spring Japanese and Western tasting menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Meijo Park & Castle Grounds Spring Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll through blooming cherry trees and spring tulips right beside the hotel."
+          },
+          {
+            "title": "Spring Seasonal Tasting Dinner",
+            "scope": "on-property",
+            "detail": "Celebrate spring bamboo shoots, Ise Bay sea bream, and artisanal Owari tableware."
+          }
+        ],
+        "insiderTip": "Use the hotel's private chauffeur service or taxis to easily connect with Nagoya Station's Shinkansen platforms (10 minutes away)."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy weather (15 to 25°C, moderate rain) highlights lush emerald greenery around Nagoya Castle and nearby Meijo Park once Golden Week crowds clear.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "art-design", "wildlife-nature"],
+        "seasonalHighlights": "Vibrant May greenery (shinryoku) surrounds the castle moat, while blooming wisteria trellises at nearby Meijo Park and Tenno-gawa Park brighten mild spring afternoons.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Inuyama Castle & Urakuen Tea Garden Day Trip",
+            "scope": "concierge-access",
+            "detail": "Take a 30-minute private car north to Japan's oldest original wooden castle and National Treasure Jo-an tea house."
+          },
+          {
+            "title": "Castle-View Afternoon Tea",
+            "scope": "on-property",
+            "detail": "Enjoy seasonal pastries and first-harvest Nishio matcha overlooking the emerald moat."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week); mid-to-late May weekdays offer calm castle grounds and serene hotel lounges."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy tsuyu rainy-season downpours and high humidity (19 to 27°C, high rain) dampen outdoor castle walks, favoring indoor art-museum immersion and spa retreats.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "Raindrops glisten across Nagoya Castle's stone walls and hydrangeas bloom along the outer moat, while the hotel's museum-caliber interiors offer an inspiring rainy-day cocoon.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Spa & Indoor Wellness Retreat",
+            "scope": "on-property",
+            "detail": "Escape June downpours with restorative Japanese botanical therapies and tranquil lounging."
+          },
+          {
+            "title": "Toyota Commemorative Museum of Industry & Technology",
+            "scope": "nearby-cultural",
+            "detail": "Take a 10-minute taxi to explore Aichi's industrial heritage in expansive, rain-sheltered brick halls."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy offers the year's best availability for top-tier specialty suites."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Intense urban heat and humidity (23 to 32°C, high rain) make midday sightseeing grueling, though Nagoya's July Grand Sumo Tournament takes place literally steps away at IG Arena.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "The 15-day Grand Sumo Tournament (Nagoya Basho) is held every July right in neighboring Meijo Park at IG Arena, making Espacio Nagoya Castle the undisputed premier address for sumo patrons.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "July Grand Sumo Tournament (Nagoya Basho)",
+            "scope": "nearby-cultural",
+            "detail": "Walk or take a 3-minute car ride to IG Arena to witness Japan's thrilling summer sumo tournament."
+          },
+          {
+            "title": "Chilled Summer Kaiseki & Sake Dinner",
+            "scope": "on-property",
+            "detail": "Cool down after afternoon sumo bouts with refreshing summer seafood and chilled Aichi sake."
+          }
+        ],
+        "insiderTip": "Book July rooms and Grand Sumo Tournament tickets in May—Espacio's proximity to IG Arena makes it sell out rapidly during the basho."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Sweltering temperatures (25 to 34°C, high rain) and typhoon risk make daytime sightseeing exhausting, though Nagoya Castle's evening Summer Festival adds festive night energy.",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 34,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "In mid-August, Nagoya Castle hosts its evening Summer Festival (Natsu Matsuri) with traditional Bon Odori dancing around a giant central yagura tower right across the moat.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nagoya Castle Evening Bon Odori Festival",
+            "scope": "nearby-cultural",
+            "detail": "Cross the moat after sunset in mid-August for lively lantern-lit summer dancing."
+          },
+          {
+            "title": "Air-Conditioned Castle-View Suite Retreat",
+            "scope": "on-property",
+            "detail": "Stay cool indoors enjoying white-glove room service and curated art during peak midday heat."
+          }
+        ],
+        "insiderTip": "Schedule any outdoor castle walks before 9:00 AM in August to avoid Nagoya's notorious summer heat."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Lingering warmth and peak typhoon rainfall (21 to 29°C, high rain) create unpredictable weather, though early-autumn harvest menus and museum exhibitions begin opening.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "culinary-peak"],
+        "seasonalHighlights": "As summer heat fades in late September, harvest moon views reflect off Nagoya Castle's moat and early-autumn mushrooms enter the hotel's fine-dining menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Tasting Dinner",
+            "scope": "on-property",
+            "detail": "Taste the culinary shift toward wild mushrooms, chestnuts, and seasonal Ise Bay fish."
+          },
+          {
+            "title": "Noritake Garden Craft & Porcelain Museum",
+            "scope": "nearby-cultural",
+            "detail": "Take an 8-minute taxi to explore historic red-brick porcelain studios sheltered from September rain."
+          }
+        ],
+        "insiderTip": "Keep Tokaido Shinkansen departure times at Nagoya Station flexible during September typhoon advisories."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, comfortable autumn air (14 to 23°C, moderate rain) makes strolling Nagoya Castle, Tokugawa Garden, and the Nagoya Festival samurai parades effortless.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Nagoya Castle hosts its Autumn Festival with chrysanthemum displays and cultural performances, while mid-October's Nagoya Festival parades samurai through central avenues.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Nagoya Castle Autumn Chrysanthemum & Craft Fair",
+            "scope": "nearby-cultural",
+            "detail": "Walk across the moat in crisp 20°C sun to admire traditional floral artistry and Edo performances."
+          },
+          {
+            "title": "Peak Autumn Matsutake & Wagyu Dinner",
+            "scope": "on-property",
+            "detail": "Indulge in seasonal Japanese autumn delicacies overlooking the softly lit castle walls."
+          }
+        ],
+        "insiderTip": "Book October stays 3 to 4 months ahead, as autumn is peak season for luxury travelers in Nagoya."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny autumn days (8 to 18°C, low rain) frame golden ginkgo trees around Nagoya Castle and fiery crimson maples at nearby Tokugawa Garden.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Golden ginkgos and crimson maples illuminate Nagoya Castle's Ninomaru Garden right outside, while nearby Tokugawa Garden hosts evening autumn-foliage illuminations.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Tokugawa Garden Illuminated Maple Walk",
+            "scope": "nearby-cultural",
+            "detail": "Take a 10-minute taxi to see fiery red maples reflected in the historic daimyo pond."
+          },
+          {
+            "title": "Autumn Foliage Castle-View Suite Morning",
+            "scope": "on-property",
+            "detail": "Enjoy in-room breakfast gazing out over golden ginkgos framing the historic castle keep."
+          }
+        ],
+        "insiderTip": "Arrange a private midweek car through the concierge to visit Korankei Gorge's 4,000 crimson maples (1 hour east)."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny winter days (3 to 12°C, low rain) deliver crisp castle views, festive holiday gastronomy, and sparkling winter illuminations across Sakae and Nagoya Station.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "festivals", "art-design"],
+        "seasonalHighlights": "Clear winter skies frame Nagoya Castle's illuminated keep nightly, while the hotel celebrates the festive season with refined holiday tasting menus and vintage Champagne pairings.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Festive Holiday Tasting Dinner",
+            "scope": "on-property",
+            "detail": "Celebrate Christmas and year-end in art-filled luxury overlooking the softly lit castle."
+          },
+          {
+            "title": "Sakae & Hisaya-odori Winter Illuminations",
+            "scope": "nearby-cultural",
+            "detail": "Take a 5-minute taxi south to stroll Nagoya's Christmas Market and glittering winter lights."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers crisp castle visibility and calmer rates before December 23–31 peak holiday pricing."
+      }
+    }
+  },
+  {
+    "hotelId": 102,
+    "hotelName": "Atami Izusan Karaku",
+    "city": "Atami",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 10, 11],
+    "shoulderMonths": [3, 4, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Perched on a quiet coastal hillside in Izusan overlooking Sagami Bay—just 7 minutes by complimentary shuttle from Atami Station—Atami Izusan Karaku features private open-air onsen baths in all 57 rooms, an infinity-style communal onsen, complimentary terrace lounge drinks, and prix-fixe seasonal kaiseki at Dining Mutsuki. Its mild coastal climate peaks during Japan's earliest January–February plum and Atami-zakura blossoms and crisp autumn, punctuated by Atami's year-round sea fireworks.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild, sunny coastal winter days (4 to 12°C, low rain) combine Japan's earliest blooming plum trees and Atami-zakura cherry blossoms with steaming Sagami Bay-view onsen soaking.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Atami Plum Garden's 469 ancient plum trees and the Itokawa Promenade's early-blooming Atami-zakura cherry trees burst into pink bloom in mid-to-late January—two months before Tokyo. Dining Mutsuki serves winter Sagami Bay golden-eye snapper (kinmedai) and Izu citrus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Private Open-Air Sagami Bay Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak in natural Izusan thermal water on your balcony while listening to distant Sagami Bay waves."
+          },
+          {
+            "title": "Atami Plum Garden & Itokawa Early Sakura Walk",
+            "scope": "nearby-cultural",
+            "detail": "Experience Japan's earliest plum and cherry blossoms in mild coastal sunshine 15 minutes away."
+          },
+          {
+            "title": "Prix-Fixe Winter Kaiseki at Dining Mutsuki",
+            "scope": "on-property",
+            "detail": "Choose your main seafood dish and enjoy Arita-yaki plated courses paired with Shizuoka sake."
+          }
+        ],
+        "insiderTip": "Book a 6th-floor Karaku Room or Ocean View Room for completely unobstructed Sagami Bay horizons from your private open-air bath."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Sunny, mild coastal weather (4 to 13°C, low rain) delivers peak Atami Plum Festival blooms, clear winter sea fireworks on February 21, and restorative onsen luxury.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "Atami's plum and early cherry blossoms peak throughout February, culminating in the crisp winter Atami Sea Fireworks Festival on February 21, 2027 (8:20–8:40 PM).",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Winter Sea Fireworks Festival",
+            "startDate": "2027-02-21",
+            "endDate": "2027-02-21",
+            "note": "Crisp winter 20-minute fireworks over Atami Bay (8:20–8:40 PM), 10 minutes south."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Atami Winter Sea Fireworks Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Watch fireworks echo off Atami's natural amphitheater bay on February 21 under crystal-clear skies."
+          },
+          {
+            "title": "MOA Museum of Art & Golden Tea Room Visit",
+            "scope": "nearby-cultural",
+            "detail": "Drive 5 minutes uphill to view National Treasures and panoramic Sagami Bay vistas."
+          }
+        ],
+        "insiderTip": "Use the hotel's complimentary shuttle from Atami Station (just 40 minutes from Tokyo via Tokaido Shinkansen)."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild spring temperatures (7 to 16°C, moderate rain) bring emerging coastal greens, tranquil Izusan Shrine walks, and fresh spring Sagami Bay seafood.",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Historic Izusan Shrine—sacred to Minamoto no Yoritomo and Hojo Masako—sits just minutes uphill in fresh spring air, while Dining Mutsuki transitions to spring bamboo shoots and local sea bream.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Izusan Shrine Historic Forest Walk",
+            "scope": "nearby-cultural",
+            "detail": "Visit the ancient hilltop shrine famed for matchmaking and sweeping Sagami Bay panoramas."
+          },
+          {
+            "title": "Complimentary Terrace Lounge Drinks",
+            "scope": "on-property",
+            "detail": "Unwind overlooking the bay with complimentary wine, local beers, and seasonal snacks."
+          }
+        ],
+        "insiderTip": "Request an early 5:00 PM or 5:30 PM dinner seating at Dining Mutsuki to watch twilight fade over Sagami Bay during your first courses."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant spring days (11 to 20°C, moderate rain) pair blooming Somei Yoshino sakura at Atami Castle with two spring Atami Sea Fireworks nights.",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "Somei Yoshino cherry trees bloom around Atami Castle in early April, followed by two spring Atami Sea Fireworks displays on April 18 and April 29, 2027.",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Spring Sea Fireworks Festival",
+            "startDate": "2027-04-18",
+            "endDate": "2027-04-18",
+            "note": "20-minute spring fireworks over Atami Bay (8:20–8:40 PM), 10 minutes away."
+          },
+          {
+            "title": "Atami Spring Sea Fireworks Festival (Showa Day)",
+            "startDate": "2027-04-29",
+            "endDate": "2027-04-29",
+            "note": "Holiday-evening fireworks display over Atami Bay (8:20–8:40 PM)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Akao Forest Coastal Rose & Herb Walk",
+            "scope": "nearby-cultural",
+            "detail": "Visit the cliffside botanical gardens and Kengo Kuma's Coeda House café overlooking the sea."
+          },
+          {
+            "title": "Spring Kaiseki & Clay-Pot Rice Breakfast",
+            "scope": "on-property",
+            "detail": "Savor Izusan Karaku's signature original rice blend cooked in a traditional pot with coastal accompaniments."
+          }
+        ],
+        "insiderTip": "Book April fireworks dates (April 18 and 29) months in advance, as Atami ryokans sell out quickly on show nights."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, breezy coastal weather (16 to 24°C, moderate rain) brings peak spring roses at Akao Forest and May 23 sea fireworks once Golden Week clears.",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "wildlife-nature"],
+        "seasonalHighlights": "Akao Forest's 4,000 coastal roses reach peak bloom in mid-May, while Atami Bay launches its late-spring fireworks on May 23, 2027.",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Spring Sea Fireworks Festival",
+            "startDate": "2027-05-23",
+            "endDate": "2027-05-23",
+            "note": "20-minute fireworks over Atami Bay (8:20–8:40 PM), 10 minutes south."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Peak Rose Season at Akao Forest",
+            "scope": "nearby-cultural",
+            "detail": "Stroll 13 themed cliffside gardens bursting with fragrant spring roses above Sagami Bay."
+          },
+          {
+            "title": "Infinity-Style Communal Onsen Soak",
+            "scope": "on-property",
+            "detail": "Swim-gaze out over the Pacific horizon from the hotel's sleek open-air communal bath."
+          }
+        ],
+        "insiderTip": "Avoid May 1–6 (Golden Week) when Atami's coastal roads gridlock; mid-to-late May weekdays are serene."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Heavy tsuyu rainy-season downpours and humidity (19 to 26°C, high rain) obscure Sagami Bay views, though blooming purple jacarandas and June 6 fireworks brighten the coast.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "onsen-season"],
+        "seasonalHighlights": "Atami's seaside Jacaranda Promenade blooms vivid purple in June, and Atami Bay hosts an early-summer fireworks show on June 6, 2027.",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Early-Summer Sea Fireworks Festival",
+            "startDate": "2027-06-06",
+            "endDate": "2027-06-06",
+            "note": "20-minute fireworks over Atami Bay (8:20–8:40 PM), proceeding rain or shine."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Private Balcony Onsen Retreat",
+            "scope": "on-property",
+            "detail": "Listen to steady rain over Sagami Bay from your covered open-air hot spring bath."
+          },
+          {
+            "title": "MOA Museum of Art Indoor Visit",
+            "scope": "nearby-cultural",
+            "detail": "Spend a rainy afternoon indoors admiring Japanese art and the kaleidoscopic atrium 5 minutes away."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy is ideal for booking a high-floor Ocean View Suite at softer shoulder rates."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "High heat and humidity (23 to 30°C, high rain) make midday hillside walking muggy, though two summer fireworks nights (July 19 & 25) bring lively coastal energy.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "Atami Sun Beach opens for summer swimming and Atami Bay hosts 25-minute summer fireworks on July 19 and July 25, 2027 (starting at 8:15 PM).",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Summer Sea Fireworks Festival",
+            "startDate": "2027-07-19",
+            "endDate": "2027-07-19",
+            "note": "25-minute holiday-evening fireworks over Atami Bay (8:15–8:40 PM)."
+          },
+          {
+            "title": "Atami Summer Sea Fireworks Festival",
+            "startDate": "2027-07-25",
+            "endDate": "2027-07-25",
+            "note": "25-minute summer fireworks over Atami Bay (8:15–8:40 PM)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Chilled Summer Kaiseki at Dining Mutsuki",
+            "scope": "on-property",
+            "detail": "Cool down with seasonal Izu seafood, chilled broths, and crisp Shizuoka white wines."
+          },
+          {
+            "title": "Atami Summer Fireworks Evening",
+            "scope": "nearby-cultural",
+            "detail": "Head down to Atami Bay on July 19 or 25 to watch the booming Niagara Falls finale."
+          }
+        ],
+        "insiderTip": "Keep balcony screens closed at dusk in July to prevent coastal insects from entering your suite."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "Sweltering temperatures (24 to 31°C, high rain), peak domestic beach crowds, and typhoon risk reduce daytime comfort, despite four August fireworks nights.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "Atami Bay launches four summer fireworks shows in August 2027 (Aug 5, 15, 18, and 24), while Izusan's quiet hillside stays blissfully removed from downtown Sun Beach crowds.",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Summer Sea Fireworks (Aug 5 & 15)",
+            "startDate": "2027-08-05",
+            "endDate": "2027-08-15",
+            "note": "25-minute summer fireworks over Atami Bay on August 5 and August 15 (8:15–8:40 PM)."
+          },
+          {
+            "title": "Atami Summer Sea Fireworks (Aug 18 & 24)",
+            "startDate": "2027-08-18",
+            "endDate": "2027-08-24",
+            "note": "25-minute summer fireworks over Atami Bay on August 18 and August 24 (8:15–8:40 PM)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Midnight Private Balcony Onsen Soak",
+            "scope": "on-property",
+            "detail": "Soak after dark when ocean breezes cool the Izusan hillside."
+          },
+          {
+            "title": "Complimentary Lounge Chilled Drinks",
+            "scope": "on-property",
+            "detail": "Stay cool indoors enjoying chilled local craft beers and snacks overlooking the bay."
+          }
+        ],
+        "insiderTip": "Take the Shinkansen to Atami Station in August to avoid severe summer highway traffic along the Izu coast."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Peak typhoon season brings heavy rain risk and lingering coastal warmth (20 to 27°C, high rain), though September 20 fireworks and early-autumn menus add appeal.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Dining Mutsuki transitions to its limited-time autumn menu featuring yuzu miso, monkfish liver, and ginkgo nuts, while Atami Bay hosts autumn fireworks on September 20, 2027.",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Autumn Sea Fireworks Festival",
+            "startDate": "2027-09-20",
+            "endDate": "2027-09-20",
+            "note": "20-minute holiday-evening fireworks over Atami Bay (8:20–8:40 PM)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Kaiseki at Dining Mutsuki",
+            "scope": "on-property",
+            "detail": "Savor Head Chef Ishizuka's autumn Izusan menu pairing sea and mountain harvests."
+          },
+          {
+            "title": "Kiunkaku Historic Villa Rainy-Day Tour",
+            "scope": "nearby-cultural",
+            "detail": "Explore Atami's 1919 Taisho-era architectural gem 10 minutes away."
+          }
+        ],
+        "insiderTip": "Monitor typhoon advisories 48 hours ahead, as Tokaido Shinkansen services can adjust during severe storms."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny coastal autumn days (15 to 22°C, moderate rain) combine peak autumn gastronomy at Mutsuki with two October fireworks nights and ideal onsen weather.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "festivals"],
+        "seasonalHighlights": "Comfortable 20°C sunshine, peak autumn menus at Dining Mutsuki, and two Atami Sea Fireworks nights (October 3 and October 24, 2027) make October a standout coastal month.",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Autumn Sea Fireworks Festival (Oct 3)",
+            "startDate": "2027-10-03",
+            "endDate": "2027-10-03",
+            "note": "20-minute autumn fireworks over Atami Bay (8:20–8:40 PM)."
+          },
+          {
+            "title": "Atami Autumn Sea Fireworks Festival (Oct 24)",
+            "startDate": "2027-10-24",
+            "endDate": "2027-10-24",
+            "note": "20-minute autumn fireworks over Atami Bay (8:20–8:40 PM)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Peak Autumn Mutsuki Kaiseki & Sake",
+            "scope": "on-property",
+            "detail": "Indulge in autumn Sagami Bay seafood and mountain delicacies overlooking the dusk bay."
+          },
+          {
+            "title": "October Sea Fireworks & Evening Onsen",
+            "scope": "nearby-cultural",
+            "detail": "Watch October 3 or 24 fireworks before returning to a steaming private balcony soak."
+          }
+        ],
+        "insiderTip": "October offers the finest balance of warm open-air bathing, fireworks, and uncrowded hillside strolling."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Dry, sunny autumn days (10 to 18°C, low rain) deliver late-turning crimson maples at Atami Plum Garden, November 7 fireworks, and crisp Sagami Bay panoramas.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "festivals"],
+        "seasonalHighlights": "Atami Plum Garden's 380 maple trees turn blazing crimson in mid-to-late November (billed as Japan's latest autumn foliage), complemented by Atami Sea Fireworks on November 7, 2027.",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Autumn Sea Fireworks Festival",
+            "startDate": "2027-11-07",
+            "endDate": "2027-11-07",
+            "note": "20-minute crisp autumn fireworks over Atami Bay (8:20–8:40 PM)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Atami Plum Garden Illuminated Maple Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll beneath 380 glowing red maple trees during the annual Momiji Festival."
+          },
+          {
+            "title": "Crisp Morning Infinity Onsen Soak",
+            "scope": "on-property",
+            "detail": "Watch sunrise break over a crystal-clear Sagami Bay from the steaming open-air bath."
+          }
+        ],
+        "insiderTip": "Book mid-to-late November stays 3 months ahead to catch both the autumn foliage festival and Dining Mutsuki's seasonal menu transition."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Dry, sunny winter days (6 to 14°C, low rain) bring Atami's special Christmas Day Sea Fireworks (Dec 25, 2026) and the hotel's Christmas Moon Stay Package.",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Atami Bay launches its romantic Christmas Day Sea Fireworks on December 25, 2026 (8:20–8:40 PM), while Atami Izusan Karaku offers its 2026-only Christmas Moon Stay Package with festive kaiseki at Dining Mutsuki.",
+        "oneTimeEvents": [
+          {
+            "title": "Atami Christmas Sea Fireworks Festival",
+            "startDate": "2026-12-25",
+            "endDate": "2026-12-25",
+            "note": "Special Christmas-night 20-minute fireworks over Atami Bay (8:20–8:40 PM)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Christmas Moon Stay & Festive Kaiseki",
+            "scope": "on-property",
+            "detail": "Celebrate December with winter Sagami Bay delicacies and private open-air hot spring soaking."
+          },
+          {
+            "title": "Christmas Night Fireworks Over Atami Bay",
+            "scope": "nearby-cultural",
+            "detail": "Watch winter fireworks sparkle over the bay on December 25 under clear skies."
+          }
+        ],
+        "insiderTip": "Early-to-mid December offers crisp Sagami Bay clarity and calmer rates before December 25–January 3 holiday surcharges."
+      }
+    }
+  },
+  {
+    "hotelId": 103,
+    "hotelName": "THE KUKUNA",
+    "city": "Fujikawaguchiko",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 11, 12],
+    "shoulderMonths": [3, 4, 5, 10],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "Commanding one of Lake Kawaguchi's most coveted unobstructed north-shore vantage points, THE KUKUNA pairs 65 Mt. Fuji-facing balcony rooms across its Central, Plaza, and Tenbokan wings with a dramatic rooftop infinity onsen, Restaurant MOONBOW, and 5-group-per-day Teppanyaki GEKKO. Because dry winter and late-autumn skies maximize Mt. Fuji visibility, cold-weather onsen stays dramatically outperform cloud-prone summer months.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "Freezing, dry days (-6 to 5°C, low rain) deliver the year's highest Mt. Fuji visibility directly from the rooftop infinity onsen and every balcony, plus weekend winter fireworks.",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 5,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "Razor-sharp views of snow-capped Mt. Fuji reflect in Lake Kawaguchi directly across the street almost every morning. Weekend Kawaguchiko Winter Fireworks launch starting January 23, 2027 right in front of the hotel's lakefront balconies.",
+        "oneTimeEvents": [
+          {
+            "title": "2027 Kawaguchiko Winter Fireworks",
+            "startDate": "2027-01-23",
+            "endDate": "2027-02-23",
+            "note": "Weekend 8:00 PM fireworks over Lake Kawaguchi, directly visible from KUKUNA balconies."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Rooftop Infinity Onsen Dawn Soak",
+            "scope": "on-property",
+            "detail": "Soak in the open-air sky bath as sunrise paints snow-draped Mt. Fuji pink directly ahead."
+          },
+          {
+            "title": "Teppanyaki GEKKO Intimate Dinner",
+            "scope": "on-property",
+            "detail": "Reserve one of just 5 daily groups for live-grilled Wagyu and seasonal seafood overlooking the lake."
+          },
+          {
+            "title": "Balcony Winter Fireworks Viewing",
+            "scope": "on-property",
+            "detail": "Watch weekend 8:00 PM fireworks burst directly over Lake Kawaguchi from your private room terrace."
+          }
+        ],
+        "insiderTip": "Book a Tenbokan Wing room with a private open-air bath, and use the hotel's complimentary shuttle from Kawaguchiko Station to avoid icy winter driving."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, clear winter skies (-5 to 6°C, low rain) maintain peak Mt. Fuji clarity, weekend lakefront fireworks culminating on Mt. Fuji Day, and uncrowded infinity-onsen mornings.",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 6,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "festivals"],
+        "seasonalHighlights": "Kawaguchiko Winter Fireworks continue every Saturday and Sunday through February 23 (Mt. Fuji Day). After soaking, guests enjoy creative Western-Japanese half-buffet dinners at Restaurant MOONBOW.",
+        "oneTimeEvents": [
+          {
+            "title": "2027 Kawaguchiko Winter Fireworks",
+            "startDate": "2027-01-23",
+            "endDate": "2027-02-23",
+            "note": "Weekend lakeside fireworks culminating on Mt. Fuji Day (February 23)."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Mt. Fuji Day Balcony Fireworks & Wine",
+            "scope": "on-property",
+            "detail": "Celebrate February 23 with Yamanashi wine on your private terrace watching three simultaneous launches."
+          },
+          {
+            "title": "In-House Shiatsu Massage & Onsen Circuit",
+            "scope": "on-property",
+            "detail": "Pair a restorative shiatsu massage with alternating indoor and rooftop infinity baths."
+          }
+        ],
+        "insiderTip": "Check in before 7:00 PM if your plan includes dinner, as the kitchen cannot prepare meals for arrivals after 8:00 PM."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp mornings and warming afternoons (-1 to 10°C, moderate rain) maintain strong Mt. Fuji visibility and unveil refreshed spring menus at MOONBOW and GEKKO.",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "On March 1, Restaurant MOONBOW and Teppanyaki GEKKO refresh their seasonal menus, while clear March mornings still showcase heavy winter snow on Mt. Fuji.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Lakeside Promenade Morning Walk",
+            "scope": "nearby-cultural",
+            "detail": "Step directly across the road at 7:00 AM for mirror-like 'Sakasa-Fuji' inverted lake reflections."
+          },
+          {
+            "title": "Creative Cuisine & Half Buffet at MOONBOW",
+            "scope": "on-property",
+            "detail": "Enjoy plated seasonal mains alongside freshly made desserts and Yamanashi wines."
+          }
+        ],
+        "insiderTip": "Stay at least two nights in March to maximize your odds of waking up to a completely cloudless Mt. Fuji."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "Mild temperatures (4 to 15°C, moderate rain) bring iconic cherry blossoms along the north shore right outside the hotel, though peak crowds and spring haze require early mornings.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "onsen-season"],
+        "seasonalHighlights": "Mid-April ignites the Fuji-Kawaguchiko Cherry Blossom Festival along the north shore promenade just a short walk west of THE KUKUNA, framing Mt. Fuji in pink blossoms.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "North Shore Sakura Promenade Dawn Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk 10 minutes west at sunrise to photograph blooming sakura framing Lake Kawaguchi and Mt. Fuji."
+          },
+          {
+            "title": "Chureito Pagoda Early-Morning Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Take a 15-minute taxi at 6:30 AM to capture the iconic five-story pagoda amidst spring blossoms."
+          }
+        ],
+        "insiderTip": "Book April stays 6 months ahead and reserve JR Fuji Excursion train seats 30 days prior to avoid expressway bus delays."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Pleasant temperatures (9 to 20°C, moderate rain) and blooming pink moss phlox shine after Golden Week, though Mt. Fuji visibility dips as humidity rises.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "onsen-season"],
+        "seasonalHighlights": "The Fuji Shibazakura Festival carpets the Motosu foothills in pink moss phlox through late May, while mild lakeside breezes make balcony lounging effortless.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Fuji Shibazakura Pink Moss Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Drive 30 minutes west to see 500,000 blooming moss-phlox flowers framing snow-streaked Mt. Fuji."
+          },
+          {
+            "title": "Plaza Wing 'Kaze no Wing' Terrace Lounging",
+            "scope": "on-property",
+            "detail": "Relax in a spacious 55-sqm Japanese-Western sitting room with a private Jacuzzi overlooking the lake."
+          }
+        ],
+        "insiderTip": "Avoid Golden Week (May 1–6) when Kawaguchiko roads gridlock; mid-to-late May weekdays are calm."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Rainy-season clouds and high humidity (13 to 22°C, high rain) frequently obscure Mt. Fuji completely, though late-June lavender brightens nearby Oishi Park.",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "Purple lavender begins blooming at Oishi Park (10 minutes west) in late June for the Kawaguchiko Herb Festival, while misty lake views create quiet onsen ambiance.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Oishi Park Lavender Stroll",
+            "scope": "nearby-cultural",
+            "detail": "Visit the lakeside herb gardens in late June as fragrant purple lavender reaches early bloom."
+          },
+          {
+            "title": "Kubota Itchiku Art Museum Visit",
+            "scope": "nearby-cultural",
+            "detail": "Spend a rainy afternoon 10 minutes away admiring hand-dyed silk kimonos depicting Mt. Fuji."
+          }
+        ],
+        "insiderTip": "June's calmer occupancy makes securing coveted Tenbokan Wing private-onsen rooms much easier."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Summer humidity and cloud cover (17 to 26°C, high rain) yield the year's lowest Mt. Fuji visibility, though highland temperatures stay refreshingly cooler than Tokyo.",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "Mt. Fuji's official climbing season opens July 1, Oishi Park's lavender peaks in early-to-mid July, and sweet Yamanashi peaches arrive on breakfast and dessert menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Balcony Watch Before Clouds Form",
+            "scope": "on-property",
+            "detail": "Wake at 5:30 AM for your best summer chance of catching a clear, snowless Mt. Fuji."
+          },
+          {
+            "title": "Lake Kawaguchi Sightseeing Cruise",
+            "scope": "nearby-cultural",
+            "detail": "Board the excursion boat 5 minutes away to catch cool lakeside breezes."
+          }
+        ],
+        "insiderTip": "Keep expectations realistic for Mt. Fuji views in July—clouds hide the summit most afternoons."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "Peak summer crowds, afternoon thunderstorms, and heavy cloud cover (18 to 27°C, high rain) obscure Mt. Fuji, though the August 5 Lake Festival fireworks erupt right outside.",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "monsoon-risk", "onsen-season"],
+        "seasonalHighlights": "Lake Kawaguchi's flagship Kawaguchiko Lake Festival (Kojosai) launches 10,000 fireworks directly over the lake on August 5, offering front-row balcony viewing from THE KUKUNA.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "August 5 Kojosai Fireworks from Your Balcony",
+            "scope": "on-property",
+            "detail": "Enjoy unmatched front-row views of 10,000 lakeside fireworks without battling shoreline crowds."
+          },
+          {
+            "title": "Evening Rooftop Onsen Soak",
+            "scope": "on-property",
+            "detail": "Unwind after sunset when cool highland air settles over the lake."
+          }
+        ],
+        "insiderTip": "Book August 5 (Kojosai Fireworks) the moment reservations open, as rooms sell out months ahead."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Peak typhoon season and lingering clouds (14 to 23°C, high rain) make visibility unpredictable, though Yamanashi's celebrated grape harvest shines.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Yamanashi's prized Shine Muscat and Kyoho grapes peak in September, paired with local Koshu wines at Restaurant MOONBOW.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Yamanashi Wine & Creative Cuisine at MOONBOW",
+            "scope": "on-property",
+            "detail": "Pair local Koshu white wines and seasonal autumn dishes overlooking twilight on the lake."
+          },
+          {
+            "title": "Kawaguchiko Music Forest Museum Visit",
+            "scope": "nearby-cultural",
+            "detail": "Explore European antique music boxes and rose gardens 5 minutes west between showers."
+          }
+        ],
+        "insiderTip": "Monitor typhoon forecasts 3 days ahead and keep transit to Shinjuku flexible."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp autumn air (8 to 17°C, moderate rain) sharply improves Mt. Fuji visibility, while Oishi Park's crimson kochia bushes and early maples ignite the shoreline.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "Mt. Fuji typically receives its first dusting of snow in October, contrasting against Oishi Park's fiery red kochia bushes just 10 minutes west.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Crimson Kochia Dawn Walk at Oishi Park",
+            "scope": "nearby-cultural",
+            "detail": "Photograph glowing red kochia bushes against snow-dusted Mt. Fuji in crisp morning air."
+          },
+          {
+            "title": "Private Dining Room Dinner",
+            "scope": "on-property",
+            "detail": "Reserve one of 5 daily private dining rooms for an intimate autumn celebration."
+          }
+        ],
+        "insiderTip": "Target late October to catch the opening of the Fujikawaguchiko Autumn Leaves Festival before peak November crowds."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Dry, crisp autumn days (2 to 12°C, low rain) combine the illuminated Maple Corridor minutes away with razor-sharp, snow-capped Mt. Fuji views from every room.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "The Fujikawaguchiko Autumn Leaves Festival illuminates the iconic Momiji Corridor (5 minutes west) throughout November, while clear skies deliver breathtaking Mt. Fuji panoramas from the rooftop infinity bath.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Illuminated Momiji Corridor Evening Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll beneath glowing crimson maples lining the canal just 5 minutes from the hotel."
+          },
+          {
+            "title": "Rooftop Infinity Onsen & Snow-Capped Mt. Fuji",
+            "scope": "on-property",
+            "detail": "Soak in hot spring water gazing straight across Lake Kawaguchi at a crystal-clear Mt. Fuji."
+          }
+        ],
+        "insiderTip": "Book November stays 6 months ahead and travel midweek to avoid severe weekend lakeside traffic."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cold, dry winter skies (-3 to 7°C, low rain) deliver extraordinary Mt. Fuji clarity and steaming rooftop infinity-onsen luxury with calm crowds until year-end.",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 7,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "Early-to-mid December offers the same crystalline winter Mt. Fuji visibility as January without New Year's traffic, paired with festive winter menus at MOONBOW and GEKKO.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Clear-Sky Sunrise Balcony Coffee & Onsen",
+            "scope": "on-property",
+            "detail": "Watch sunrise illuminate snow-covered Mt. Fuji directly from your private terrace."
+          },
+          {
+            "title": "Teppanyaki GEKKO Winter Celebration",
+            "scope": "on-property",
+            "detail": "Savor prime Japanese beef and winter seafood grilled live overlooking the crisp evening lake."
+          }
+        ],
+        "insiderTip": "Early-to-mid December is the ultimate insider window for guaranteed winter Mt. Fuji clarity at calmer rates."
+      }
+    }
+  }
+]

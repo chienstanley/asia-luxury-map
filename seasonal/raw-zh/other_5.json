@@ -1,0 +1,1106 @@
+[
+  {
+    "hotelId": 107,
+    "hotelName": "THE HIRAMATSU 輕井澤 御代田 (THE HIRAMATSU Karuizawa Miyota)",
+    "city": "輕井澤",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [5, 7, 8, 10],
+    "shoulderMonths": [1, 2, 4, 9, 11, 12],
+    "avoidMonths": [3, 6],
+    "annualOverview": "榮獲米其林二星鑰肯定的「大型莊園旅宿（Grande Auberge）」，坐落於淺間山腳占地 60,000 平方公尺的靜謐高原森林之中，THE HIRAMATSU 輕井澤 御代田結合 37 間配備私人溫泉的套房與獨棟別墅、法式主餐廳 Le Grand Lys、義式餐廳 La Lumière Claire，以及露天焚火酒廊 TAKIBI Lounge。海拔 900 公尺的清涼氣候於五月新綠、七至八月遠離東京酷暑的微風避暑季及十月火紅紅葉季大放異彩，嚴寒隆冬則最適合沉浸於爐邊法義美饌。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "嚴寒晴朗的高原冬日（-8至2°C，降雨偏低）帶來清晰的淺間山景致、熱氣氤氳的半露天私人溫泉與冬季法義頂級美饌，惟結冰道路須配備雪胎。",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 2,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "白雪輕覆周遭落葉松林，澄澈冬空將雄偉的淺間山勾勒得分外清晰。館內「一宿一全席」的美食哲學於 Le Grand Lys 與 La Lumière Claire 展現無遺，主打信州冬季野味、黑松露與長野精選葡萄酒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Le Grand Lys 冬日法式品鑑晚宴",
+            "scope": "on-property",
+            "detail": "品嚐平松集團招牌法式高級料理，演繹長野冬季根莖時蔬、野味與酒窖珍藏年份佳釀。"
+          },
+          {
+            "title": "套房專屬半露天私人溫泉泡湯",
+            "scope": "on-property",
+            "detail": "推開寬闊浴池窗扉引入零下清冽高原空氣，同時沉浸於熱氣騰騰的礦物溫泉之中。"
+          },
+          {
+            "title": "TAKIBI Lounge 星空焚火餐後酒",
+            "scope": "on-property",
+            "detail": "披上毛毯圍坐於戶外柴火旁，在水晶般澄澈的冬夜星空下啜飲暖心飲品。"
+          }
+        ],
+        "insiderTip": "建議自東京搭乘北陸新幹線至輕井澤站（約 70 分鐘）並預約酒店接駁專車，避免在未配備雪胎的情況下自駕行駛結冰的御代田道路。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷清冽的高山氣候（-8至3°C，降雨偏低）展現 37 間客房的極致私密、La Lumière Claire 從容義式晚宴與鄰近輕井澤滑雪便利性。",
+        "weather": {
+          "tempMinC": -8,
+          "tempMaxC": 3,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "wellness-retreat"],
+        "seasonalHighlights": "寂靜冬日清晨最適合於圖書室聆聽黑膠唱片或享受私人水療，向東驅車 20 分鐘即可於輕井澤王子大飯店滑雪場暢滑晴空壓雪道。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "La Lumière Claire 冬日義式晚宴",
+            "scope": "on-property",
+            "detail": "於溫潤木造優雅空間，細品手工冬季義大利麵、信州和牛與義式及長野餐酒搭配。"
+          },
+          {
+            "title": "獨棟別墅套房壁爐與溫泉隱居",
+            "scope": "on-property",
+            "detail": "預訂獨立別墅套房，在白雪覆蓋的松林環抱中享有徹底私密的冬日假期。"
+          }
+        ],
+        "insiderTip": "二月是全年最容易於臨近日期訂到「露台別墅套房（Terrace Villa Suite）」或「愛犬友善別墅套房（Dog Villa Suite）」的清幽月份。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "寒峭的融雪換季期（-4至8°C，降雨適中）使高原森林略顯蕭瑟泥濘，最適合作為純粹的館內美食與溫泉靜養之旅。",
+        "weather": {
+          "tempMinC": -4,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "占地 60,000 平方公尺的林間積雪緩緩消融，廚房亦開始將初春香草與長野野生山菜融入季節菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "養生療癒計畫與森林水療",
+            "scope": "on-property",
+            "detail": "利用清幽淡季平日，專注於室內修復芳療與套房私人溫泉靜泡。"
+          },
+          {
+            "title": "藝術與黑膠圖書室慢活午後",
+            "scope": "on-property",
+            "detail": "手捧義式濃縮咖啡聆聽黑膠樂音，靜賞窗外沉靜的山林。"
+          }
+        ],
+        "insiderTip": "三月底前御代田夜間仍易結黑冰，請務必備妥冬季防滑鞋與保暖衣物。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽漸暖的春日（1至14°C，降雨適中）迎來鄰近小諸城址的晚櫻盛開，以及 TAKIBI Lounge 春季延長營業時間。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "四月中下旬，向西 15 分鐘車程的小諸城址懷古園與輕井澤迎來比東京晚數週的櫻花盛開；四月底 TAKIBI Lounge 亦轉為延長的春夏營運時段。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "小諸城址懷古園賞櫻巡禮",
+            "scope": "nearby-cultural",
+            "detail": "向西驅車 15 分鐘，欣賞垂枝櫻映襯古老青苔石垣的絕美春景。"
+          },
+          {
+            "title": "Le Grand Lys 春季山菜與信州白酒晚宴",
+            "scope": "on-property",
+            "detail": "以清爽長野夏多內白酒佐配鮮採野生山菜與法式春季佳餚。"
+          }
+        ],
+        "insiderTip": "四月日落後高原氣溫仍會驟降至逼近冰點，請務必攜帶保暖外套。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "清朗陽光明媚的高原天氣（7至20°C，降雨適中）在黃金週過後迎來耀眼新綠與「Table Nature」戶外森林餐飲。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "璀璨的五月新綠覆蓋 60,000 平方公尺御代田森林，揭開「Table Nature」戶外餐桌體驗與鳥鳴相伴的晨間散步。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Table Nature 戶外森林餐桌體驗",
+            "scope": "on-property",
+            "detail": "置身於御代田生氣勃勃的五月新綠之中，露天品嚐平松季節美饌。"
+          },
+          {
+            "title": "淺間山麓高原森林健行導覽",
+            "scope": "concierge-access",
+            "detail": "於 18°C 清朗春陽下，深入淺間山腳的林蔭步道享受森林浴。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週輕井澤交通壅塞；五月中下旬平日堪稱極致完美。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季薄霧與清涼陣雨（12至22°C，降雨偏高）影響戶外健行與 TAKIBI Lounge 焚火，最適合館內美食與溫泉假期。",
+        "weather": {
+          "tempMinC": 12,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "六月細雨如詩般飄過落葉松林，為多道式法式與義式晚宴營造出靜謐深邃的氛圍。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日私人溫泉與森林水療靜養",
+            "scope": "on-property",
+            "detail": "於套房天然溫泉中靜聽林間雨聲，徹底釋放身心壓力。"
+          },
+          {
+            "title": "御代田寫真美術館（MMoP）藝文參訪",
+            "scope": "nearby-cultural",
+            "detail": "驅車 5 分鐘即可於室內探索備受推崇的攝影藝廊與職人咖啡館。"
+          }
+        ],
+        "insiderTip": "六月較低的住房率，極適合以親民淡季房價入住寬敞的「御代田套房（Miyota Suite）」。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "沁涼舒爽的高原空氣（16至26°C，降雨適中）使御代田成為逃離東京酷暑的微風聖殿，並正值高原鮮蔬盛產期。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 26,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "當東京飆破 32°C 酷暑，海拔 900 公尺的御代田依然清涼宜人；信州夏季時蔬、高原甜玉米與核果於兩間主餐廳大放異彩。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "清涼晨間森林散步與高原朝食",
+            "scope": "on-property",
+            "detail": "於 20°C 清新晨風中漫步松林小徑，歸來享用現烤麵包與高原鮮採蔬果。"
+          },
+          {
+            "title": "TAKIBI Lounge 暮色焚火與冰鎮長野白酒",
+            "scope": "on-property",
+            "detail": "待高原夜風將氣溫降至 18°C 以下時，於露天焚火酒廊愜意微醺。"
+          }
+        ],
+        "insiderTip": "東京旅人紛紛湧入輕井澤與御代田避暑，七月住宿請務必提前 3 個月預訂。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "微風習習的舒適高山夏日（17至27°C，降雨適中）呈現全日本最頂級的避暑氣候，且免去輕井澤市中心的嚴重塞車。",
+        "weather": {
+          "tempMinC": 17,
+          "tempMaxC": 27,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "御代田位於熱鬧的舊輕井澤以西 20 分鐘車程處，讓賓客在絕對林間隱私中，盡享輕井澤著名的清涼盛夏與長野水蜜桃豐收。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Le Grand Lys 盛夏豐收品鑑晚宴",
+            "scope": "on-property",
+            "detail": "細品當令長野番茄、香甜白桃與冰鎮在地白酒。"
+          },
+          {
+            "title": "輕井澤石之教堂與榆樹街小鎮晨間巡禮",
+            "scope": "nearby-cultural",
+            "detail": "清晨向東驅車 15 分鐘，探索有機石材建築奇觀與溪畔精品小店。"
+          }
+        ],
+        "insiderTip": "八月住宿請提前 4 至 6 個月預訂，下榻御代田更能完美避開輕井澤市區的夏季塞車潮。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "轉涼清朗的氣溫（13至22°C，降雨偏高）迎來長野著名的葡萄與葡萄酒採收季，惟颱風外圍環流偶爾帶來豐沛雨勢。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "九月是長野千曲川葡萄酒谷的採收巔峰，麝香葡萄、早秋野菇與在地精品酒莊佳釀成為平松餐桌的焦點。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "千曲川葡萄酒谷精品酒莊巡禮",
+            "scope": "concierge-access",
+            "detail": "趁著充滿活力的秋季葡萄採收季，造訪鄰近小諸與東御的長野精品酒莊。"
+          },
+          {
+            "title": "La Lumière Claire 初秋野菇義式晚宴",
+            "scope": "on-property",
+            "detail": "以酒窖陳年義大利與長野紅酒，佐配鮮採信州森林野菇。"
+          }
+        ],
+        "insiderTip": "出發前請留意颱風預報，大雨期間戶外 TAKIBI Lounge 活動將移至室內舉行。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清冽晴朗的秋日（7至16°C，降雨適中）將御代田落葉松林與輕井澤雲場池點燃成金紅交織，並伴隨信州葡萄酒慶典。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十月中下旬為輕井澤與御代田的視覺巔峰：金黃落葉松與火紅楓葉環抱整座莊園，年度「信州葡萄酒週」亦同步展現長野頂級佳釀。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雲場池晨曦紅葉倒影散步",
+            "scope": "nearby-cultural",
+            "detail": "清晨七點向東驅車 20 分鐘，拍攝火紅楓葉倒映於鏡面般「天鵝湖」的絕景。"
+          },
+          {
+            "title": "紅葉私人溫泉與信州美酒佐餐",
+            "scope": "on-property",
+            "detail": "在琥珀色秋林環繞下泡湯後，享用深秋巔峰法式品鑑菜單。"
+          }
+        ],
+        "insiderTip": "十月住宿請務必提前 4 至 6 個月預訂，並選擇平日入住以避開週末賞楓車潮。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "微寒乾爽的日子（1至11°C，降雨偏低）於十一月初捕捉壓軸金黃落葉松，隨後步入星空閃耀的靜謐初冬溫泉季。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "十一月初 60,000 平方公尺莊園仍留有金黃落葉松秋色，清冽微寒的夜晚更讓 TAKIBI Lounge 劈啪作響的柴火格外迷人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "TAKIBI Lounge 觀星與威士忌之夜",
+            "scope": "on-property",
+            "detail": "在水晶般澄澈的十一月星空下，圍坐柴火旁品飲溫潤威士忌。"
+          },
+          {
+            "title": "Le Grand Lys 晚秋野味與松露饗宴",
+            "scope": "on-property",
+            "detail": "品嚐秋冬交替之際最濃郁醇厚的法式高級料理。"
+          }
+        ],
+        "insiderTip": "十一月中下旬住房清幽且房價具吸引力，是年末假期旺季前的絕佳靜養窗口。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾冷清冽的初冬（-5至5°C，降雨偏低）帶來節慶法義聖誕晚宴、雪綴森林空氣與蒸氣私人溫泉泡湯。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 5,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "ski-snow"],
+        "seasonalHighlights": "十二月新雪輕灑淺間山與森林別墅，Le Grand Lys 與 La Lumière Claire 則推出璀璨的聖誕與跨年品鑑菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Le Grand Lys 節慶聖誕法式晚宴",
+            "scope": "on-property",
+            "detail": "以精緻法式高級料理與年份香檳餐酒搭配，優雅歡度十二月佳節。"
+          },
+          {
+            "title": "輕井澤高原教會聖誕燭光夜散步",
+            "scope": "nearby-cultural",
+            "detail": "向東驅車 15 分鐘，欣賞數千盞溫暖冬日燈籠點亮森林教會。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬雪景靜謐且房價平緩，能避開跨年週的搶房高峰。"
+      }
+    }
+  },
+  {
+    "hotelId": 108,
+    "hotelName": "橫濱卡哈拉度假飯店 (The Kahala Hotel & Resort Yokohama)",
+    "city": "橫濱",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "將檀香山傳奇海島待客之道引入橫濱港未來 21 水岸，橫濱卡哈拉度假飯店以裝飾藝術（Art Deco）水晶吊燈華麗美學，結合 Ristorante OZIO 義式美饌、日本料理「濱（HANAGOYOMI）」、鐵板燒「濱（HAMA）」、THE KAHALA Lounge 招牌摩天輪下午茶與靜謐室內泳池水療。其港濱節奏於春日櫻花與清朗深秋步入巔峰，冬日則迎來中華街農曆新年與璀璨港灣燈海。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽晴朗的港濱冬日（3至10°C，降雨偏低）帶來澄澈橫濱港景致、「濱」冬季旬華午宴與平緩的年後房價。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "日本料理「濱（HANAGOYOMI）」於俯瞰水景庭園的私人包廂供應冬春限定「旬華」套餐，THE KAHALA Lounge 則於每週五晚間舉辦 Aloha Friday Night 與週六大廳呼拉舞演出。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "The Spa 20 公尺恆溫泳池與活力水療池",
+            "scope": "on-property",
+            "detail": "於水晶光影映照的室內泳池暢游，並於乾蒸桑拿俯瞰港未來徹底暖身。"
+          },
+          {
+            "title": "日本料理「濱（HANAGOYOMI）」私人包廂懷石",
+            "scope": "on-property",
+            "detail": "伴隨靜謐水盤景致，細品神奈川冬季鮮魚與細膩高湯料理。"
+          },
+          {
+            "title": "週六大廳呼拉舞與夏威夷特調雞尾酒",
+            "scope": "on-property",
+            "detail": "於 14 樓高空酒廊欣賞現場呼拉舞與熱帶調酒，瞬間驅散一月寒意。"
+          }
+        ],
+        "insiderTip": "建議預訂高樓層海港景客房（Harbor View），於澄澈冬空下欣賞郵輪、臨港公園與橫濱海灣大橋的璀璨燈火。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾冷晴空（3至11°C，降雨偏低）適逢橫濱中華街熱鬧的農曆春節慶典與三溪園芬芳早梅盛開。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "向南 10 分鐘車程的橫濱中華街於農曆新年上演舞龍舞獅、花燈遊行與雜技表演，三溪園 600 株梅樹亦於古塔旁芬芳綻放。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "橫濱中華街農曆春節大遊行",
+            "scope": "nearby-cultural",
+            "detail": "親身體驗全日本規模最盛大的中華街春節舞龍舞獅與紅燈籠慶典。"
+          },
+          {
+            "title": "Ristorante OZIO 義式冬日饗宴",
+            "scope": "on-property",
+            "detail": "落座雕塑感十足的貝殼造型包廂，品嚐創意冬季義式料理與醇厚佳釀。"
+          }
+        ],
+        "insiderTip": "飯店一樓 THE KAHALA Collection 精品店販售的招牌「夏威夷果仁巧克力」極易完售，建議一早前往選購。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和春氣（6至14°C，降雨適中）於三月下旬為港未來櫻花通與三溪園帶來浪漫粉櫻。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "三月下旬將步行 5 分鐘外的港未來櫻花通與古韻盎然的三溪園化為粉色賞櫻大道，THE KAHALA Lounge 亦同步推出春季下午茶。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "港未來櫻花通與臨港公園海濱漫步",
+            "scope": "nearby-cultural",
+            "detail": "步出大門即可沿著港灣步道漫步於盛開的春日櫻花樹下。"
+          },
+          {
+            "title": "THE KAHALA 招牌摩天輪下午茶",
+            "scope": "on-property",
+            "detail": "於飯店經典摩天輪造型三層茶架上，細品季節限定春季法式甜點。"
+          }
+        ],
+        "insiderTip": "THE KAHALA 下午茶是橫濱最難訂的午茶席次之一，請務必於開放預約當日立刻搶訂。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人春光（11至19°C，降雨適中）呈現大岡川與三溪園櫻花滿開盛景，並最適合微風港濱散步。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "四月初三溪園三重塔周邊櫻花步入滿開，山下公園亦展開繽紛的「橫濱花園項鍊（Garden Necklace）」春季花海。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "三溪園春日賞櫻古剎之旅",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 15 分鐘，漫步於垂枝櫻環繞的江戶歷史茶室與古塔之間。"
+          },
+          {
+            "title": "鐵板燒「濱（HAMA）」春季和牛饗宴",
+            "scope": "on-property",
+            "detail": "於摩登海景煎台前，欣賞主廚現場炙烤頂級日本和牛與春季海鮮。"
+          }
+        ],
+        "insiderTip": "春季花季吸引大批東京週末旅客前來橫濱，四月住宿請務必提前 3 至 4 個月預訂。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的港灣氣候（16至23°C，降雨適中）在黃金週過後迎來山下公園與港見丘公園的橫濱玫瑰週。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "festivals"],
+        "seasonalHighlights": "橫濱市花「玫瑰」於五月中旬在山下公園與港見丘公園（向南 10 分鐘）步入盛花巔峰，搭配晴朗港灣遊船格外愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "山下公園與港見丘公園玫瑰漫步",
+            "scope": "nearby-cultural",
+            "detail": "俯瞰橫濱港景致，穿梭數千株芬芳盛開的春日玫瑰花海。"
+          },
+          {
+            "title": "夏威夷招牌薄煎餅奢華早餐",
+            "scope": "on-property",
+            "detail": "透過客房餐飲或早餐時段，細品卡哈拉傳奇的捲筒薄煎餅佐楓糖奶油。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日水療泳池格外清幽，港濱散步微風宜人。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與高濕度（19至25°C，降雨偏高）影響港灣步行，但六月初橫濱開港祭煙火與館內水療依然迷人。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "wellness-retreat"],
+        "seasonalHighlights": "6 月 2 日橫濱開港祭就在鄰近臨港公園海面施放慶祝煙火，雨日午後則最適合於室內泳池與水療放鬆。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "6 月 2 日橫濱開港祭港灣煙火鑑賞",
+            "scope": "on-property",
+            "detail": "於海港景客房或毗鄰的臨港公園欣賞慶祝橫濱開港的璀璨煙火。"
+          },
+          {
+            "title": "雨日水療與夏威夷 Lomi-Lomi 按摩",
+            "scope": "on-property",
+            "detail": "於六月雨勢中退守館內，體驗海島靈感芳療與活力水療池。"
+          }
+        ],
+        "insiderTip": "六月較平緩的住房率，為預訂寬敞的「尊榮海港景套房（Grand Harbor View Suite）」提供全年最佳機會。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷熱高濕的都會夏季（23至30°C，降雨偏高）使日間步行吃力，最適合冷氣夏威夷自助饗宴、室內美術館與傍晚海風。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "精選夏日檔期於大宴會廳推出「THE KAHALA 夏威夷自助餐」呈現道地檀香山美味，步行 5 分鐘的橫濱美術館亦提供沁涼藝文庇護。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "THE KAHALA 夏威夷風情自助饗宴",
+            "scope": "on-property",
+            "detail": "於涼爽宴會廳盡享夏威夷生魚飯（Poke）、蒜香鮮蝦、爐烤肉品與海島甜點。"
+          },
+          {
+            "title": "THE KAHALA Lounge「Aloha Friday Night」調酒",
+            "scope": "on-property",
+            "detail": "於 14 樓高空伴隨現場音樂與冰鎮邁泰調酒，俯瞰閃耀的橫濱港夜景。"
+          }
+        ],
+        "insiderTip": "七月正午高溫時段建議搭乘計程車或港未來線移動，避免步行穿越無遮蔽的水岸廣場。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "酷暑高溫（25至32°C，降雨偏高）、暑期親子人潮與颱風風險降低日間舒適度，但港未來智慧節兩萬發煙火點亮海灣。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "八月初「港未來智慧節」於 25 分鐘內在臨港公園海面密集施放 20,000 發煙火，就在卡哈拉海港景客房窗外壯觀綻放。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "港未來智慧節兩萬發煙火房內鑑賞",
+            "scope": "on-property",
+            "detail": "於海港景客房獨享第一排無遮蔽視野，觀賞震撼的密集港灣煙火。"
+          },
+          {
+            "title": "室內泳池與冷氣套房午間避暑",
+            "scope": "on-property",
+            "detail": "於午後最酷熱時段在 20 公尺室內泳池暢游消暑。"
+          }
+        ],
+        "insiderTip": "八月初港未來智慧節當晚的海港景客房極度搶手，請務必提前數月預訂。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）使氣候較不穩定，但秋季下午茶與美術館特展陸續登場。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "art-design"],
+        "seasonalHighlights": "THE KAHALA Lounge 換上秋季風味下午茶與調酒，橫濱中華街亦以傳統月餅歡慶中秋佳節。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "THE KAHALA Lounge 秋季限定下午茶",
+            "scope": "on-property",
+            "detail": "於 14 樓俯瞰薄霧港灣，細品季節栗子與無花果法式甜點。"
+          },
+          {
+            "title": "合味道紀念館與紅磚倉庫室內巡禮",
+            "scope": "nearby-cultural",
+            "detail": "於九月陣雨期間，輕鬆探訪 8 分鐘路程外的橫濱人氣室內水岸景點。"
+          }
+        ],
+        "insiderTip": "九月若計畫搭乘港灣遊船或前往大棧橋散步，出發前請密切留意颱風預報。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的晴朗港灣秋日（15至22°C，降雨適中）最適合漫步港未來、欣賞山下公園秋玫瑰與橫濱爵士音樂節。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "culinary-peak"],
+        "seasonalHighlights": "十月中旬橫濱舉辦全日本規模最大的爵士音樂節「橫濱爵士漫步（Yokohama Jazz Promenade）」，山下公園秋玫瑰亦在 20°C 暖陽下二度盛開。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "橫濱爵士漫步與水岸音樂散步",
+            "scope": "nearby-cultural",
+            "detail": "在舒適的十月秋陽下，穿梭歷史港濱場館與廣場聆賞現場爵士樂。"
+          },
+          {
+            "title": "Ristorante OZIO 秋季松露義式品鑑",
+            "scope": "on-property",
+            "detail": "以義大利年份佳釀佐配秋蕈、松露與神奈川當季海味。"
+          }
+        ],
+        "insiderTip": "十月兼具澄澈港景、現場爵士氛圍與較東京旺季酒店更親民的房價，堪稱完美平衡。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的秋日（10至17°C，降雨偏低）映襯日本大通金黃銀杏大道與三溪園火紅楓葉，並揭開冬季港灣燈光秀序幕。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "金黃銀杏鋪滿日本大通與山下公園、三溪園染上火紅楓色，月底橫濱著名的「夜之光（Yorunoyo）」大型水岸光影藝術亦正式登場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "三溪園與日本大通秋日紅葉銀杏漫步",
+            "scope": "nearby-cultural",
+            "detail": "細賞火紅楓葉與金黃銀杏映襯橫濱歷史港都建築的迷人秋色。"
+          },
+          {
+            "title": "日本料理「濱（HANAGOYOMI）」深秋懷石",
+            "scope": "on-property",
+            "detail": "於俯瞰水景庭園的私密包廂內，細品深秋頂級日式旬味。"
+          }
+        ],
+        "insiderTip": "十一月建議指定高樓層海港景客房，將澄澈秋日夕陽與初冬港灣點燈盡收眼底。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的冬日（5至12°C，降雨偏低）帶來橫濱夜花煙火、紅磚倉庫聖誕市集與充滿夏威夷熱情的節慶晚宴。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "步行 8 分鐘的橫濱紅磚倉庫舉辦全日本最受喜愛的德式聖誕市集，飯店則以節慶聖誕套餐、夏威夷自助餐與橫濱夜花港灣煙火歡慶歲末。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "橫濱紅磚倉庫德式聖誕市集漫步",
+            "scope": "nearby-cultural",
+            "detail": "沿水岸步行 8 分鐘，品飲熱紅酒、選購聖誕飾品並仰望巨型聖誕樹。"
+          },
+          {
+            "title": "Ristorante OZIO 或鐵板燒「濱」節慶晚宴",
+            "scope": "on-property",
+            "detail": "以節慶限定套餐與 THE KAHALA Lounge 現場樂音歡度璀璨十二月。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬即可完整體驗聖誕市集與夜之光燈海，且能避開 12 月 23 日至 31 日的年末高峰房價。"
+      }
+    }
+  },
+  {
+    "hotelId": 109,
+    "hotelName": "富士賽道酒店 (Fuji Speedway Hotel)",
+    "city": "富士",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 11, 12],
+    "shoulderMonths": [3, 4, 5, 9, 10],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "隸屬凱悅臻選（The Unbound Collection by Hyatt）、緊鄰靜岡小山町富士賽車場最後一個彎道，這座將賽車魂與極致奢華融合的聖殿擁有 120 間面賽道或面富士山客房及私人車庫別墅，並集結館內富士汽車運動博物館、Omika 康養水療中心天然溫泉、TROFEO 義式餐廳、爐端燒 OYAMA 與 BAR 4563。乾爽隆冬與深秋呈現銳利澄澈的富士山景致，而 2027 年各大國際賽事則於春秋週末點燃全場熱血。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "清冽晴朗的冬日（-3至7°C，降雨偏低）於天然溫泉與陽台呈現全年最清晰的白雪富士山景致，並迎來「富士 F1 50 週年特展」最終展期。",
+        "weather": {
+          "tempMinC": -3,
+          "tempMaxC": 7,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "art-design", "ski-snow"],
+        "seasonalHighlights": "館內富士汽車運動博物館的「富士 F1 50 週年特展」展出至 2027 年 1 月 31 日。乾爽冬空讓富士山景陽台與 Omika 康養水療中心露天風呂正面迎向毫無遮蔽的銀白富士山。",
+        "oneTimeEvents": [
+          {
+            "title": "富士 F1 50 週年特展",
+            "startDate": "2026-10-01",
+            "endDate": "2027-01-31",
+            "note": "於館內富士汽車運動博物館盛大展出，歡慶一級方程式賽車登陸富士賽道 50 週年。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "富士汽車運動博物館與 F1 50 週年特展",
+            "scope": "on-property",
+            "detail": "憑住客免費入場禮遇，於一、二樓近距離鑑賞逾 40 輛傳奇歷史賽車。"
+          },
+          {
+            "title": "Omika 康養水療中心富士山景天然溫泉",
+            "scope": "on-property",
+            "detail": "浸泡於富士小山天然溫泉中，正面凝望澄澈無雲的白雪富士山。"
+          },
+          {
+            "title": "BAR 4563 深夜賽車主題職人調酒",
+            "scope": "on-property",
+            "detail": "在古董車模型與賽道紀念珍藏環繞下，細品賽車靈感創意雞尾酒。"
+          }
+        ],
+        "insiderTip": "冬季推薦選擇「富士山景客房」鎖定經典雪山絕景，若熱愛引擎聲浪則可選擇「賽道景觀客房」直擊冬季賽道日跑車奔馳。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷晴空（-2至8°C，降雨偏低）維持巔峰富士山清晰度、清幽溫泉泡湯，以及免於賽事人潮的館內專業賽車模擬器體驗。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "ski-snow", "culinary-peak"],
+        "seasonalHighlights": "澄澈的二月清晨展現積雪最豐厚的富士山，館內爐端燒 OYAMA 則以備長炭炙烤靜岡冬季海鮮與富士山麓和牛暖胃。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "全動態專業賽車模擬器體驗",
+            "scope": "on-property",
+            "detail": "於 Omika 康養水療中心內的專業模擬器上，挑戰虛擬富士賽道單圈極限。"
+          },
+          {
+            "title": "爐端燒 OYAMA 備長炭炭火晚宴",
+            "scope": "on-property",
+            "detail": "欣賞主廚於熾熱備長炭上直烤冬季駿河灣鮮魚與在地時蔬。"
+          }
+        ],
+        "insiderTip": "若駕駛愛車前來，強烈推薦預訂附設「私人展示車庫」的獨棟別墅，讓愛車透過落地玻璃直接停駐於起居室旁。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽清晨與溫和午後（1至12°C，降雨適中）維持極佳富士山能見度，並揭開春季賽道日與每月 Cars & Coffee 聚會序幕。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "art-design"],
+        "seasonalHighlights": "春日暖陽喚醒賽道週末練習與 Cars & Coffee Fuji 車聚，TROFEO Lounge 亦推出俯瞰山麓的春季限定下午茶。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "TROFEO 義式春季午餐與餐酒",
+            "scope": "on-property",
+            "detail": "於陽光灑落的三樓餐廳，細品嚴選靜岡食材打造的義式料理。"
+          },
+          {
+            "title": "御殿場 Premium Outlets 富士山景購物",
+            "scope": "nearby-cultural",
+            "detail": "向南驅車 15 分鐘，於白雪富士山映襯下暢逛全日本最大奢華暢貨中心。"
+          }
+        ],
+        "insiderTip": "不妨透過禮賓部預約 Toyota GR 性能車試駕體驗，駕馭熱血跑車奔馳於富士山麓山道。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "溫和春日（6至17°C，降雨適中）於 2027 年 4 月 3 日迎來震撼的「Mt Fuji Fireworks vs Speedway」甩尾與煙火盛典，並伴隨山麓櫻花盛開。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "cherry-blossom", "onsen-season"],
+        "seasonalHighlights": "2027 年 4 月 3 日（週六）富士賽車場就在酒店門外舉辦「Mt Fuji Fireworks vs Speedway」，結合日本 Formula Drift 甩尾大賽與日本四大煙火名匠同台競技。",
+        "oneTimeEvents": [
+          {
+            "title": "Mt Fuji Fireworks vs Speedway 2027",
+            "startDate": "2027-04-03",
+            "endDate": "2027-04-03",
+            "note": "於緊鄰酒店的富士賽車場主直線賽道盛大舉行日本甩尾大賽與巨型煙火秀。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Mt Fuji Fireworks vs Speedway 甩尾煙火夜",
+            "scope": "nearby-cultural",
+            "detail": "於 2027 年 4 月 3 日直擊職業甩尾與 60 公分巨型高空煙火點亮賽道夜空。"
+          },
+          {
+            "title": "小山町與御殿場山麓賞櫻兜風",
+            "scope": "nearby-cultural",
+            "detail": "馳騁於櫻花夾道的富士山麓公路，捕捉粉櫻與富士山同框美景。"
+          }
+        ],
+        "insiderTip": "若欲參與 2027 年 4 月 3 日煙火甩尾盛典請立即訂房，賽道景觀陽台房型將於數月前售罄。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "溫暖宜人的春日（11至21°C，降雨適中）於 2027 年 5 月 3 至 4 日迎來熱血沸騰的 SUPER GT 黃金週特別賽，隨後回歸靜謐綠季平日。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "wildlife-nature", "shoulder-sweet-spot"],
+        "seasonalHighlights": "2027 年 5 月 3 至 4 日富士賽車場為 SUPER GT 第二站（富士 GT 3 小時黃金週特別賽）全面沸騰，五月中下旬則重歸寧靜翠綠的山麓度假節奏。",
+        "oneTimeEvents": [
+          {
+            "title": "2027 SUPER GT 第二站：富士 GT 3 小時耐久賽",
+            "startDate": "2027-05-03",
+            "endDate": "2027-05-04",
+            "note": "黃金週期間就在酒店門外熱血開跑的日本頂級房車錦標賽。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "SUPER GT 陽台與看台尊榮觀賽",
+            "scope": "on-property",
+            "detail": "於 2027 年 5 月 3 至 4 日直擊 GT500 與 GT300 賽車在最後彎道激烈肉搏。"
+          },
+          {
+            "title": "Omika 康養水療室內泳池與天然溫泉",
+            "scope": "on-property",
+            "detail": "於 20 公尺室內泳池暢游，並在五月新綠環繞的天然溫泉中徹底放鬆。"
+          }
+        ],
+        "insiderTip": "除非專程觀看 SUPER GT（請預期賽車引擎聲浪與高峰房價），否則建議避開 5 月 3 至 4 日，鎖定五月中旬享受靜謐奢華。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季厚重雲層與高濕度（15至23°C，降雨偏高）經常完全遮蔽富士山，但六月初年度富士 24 小時耐久賽仍點燃賽道熱情。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "festivals"],
+        "seasonalHighlights": "六月初超級耐久賽「富士 24 小時耐久賽」帶來日夜不歇的引擎聲浪與露營區煙火，TROFEO Lounge 亦於中旬推出人氣夏季水蜜桃下午茶。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "TROFEO Lounge 盛夏水蜜桃下午茶",
+            "scope": "on-property",
+            "detail": "於六月雨勢中悠閒品嚐季節水蜜桃甜點與精選茗茶。"
+          },
+          {
+            "title": "雨日汽車運動博物館與水療靜養",
+            "scope": "on-property",
+            "detail": "於薄霧午後留守館內細賞經典賽車，隨後享受一場悠長的天然溫泉泡湯。"
+          }
+        ],
+        "insiderTip": "六月非賽事平日住房平緩，凱悅天地環球客升等至寬敞賽道或富士山景套房的機率極高。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "夏季濕氣與雲層（19至27°C，降雨偏高）使富士山能見度偏低，但日本超級方程式賽事與清涼山麓夜晚仍具小眾魅力。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "七月中旬超級方程式（Super Formula）方程式賽車造訪富士賽車場，BAR 4563 亦推出清爽夏季香草調酒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "BAR 4563 夏季香草特調雞尾酒",
+            "scope": "on-property",
+            "detail": "入夜後以 4,563 公尺賽道為靈感的清爽植物系調酒消暑解熱。"
+          },
+          {
+            "title": "雲層聚集前的陽台晨曦守候",
+            "scope": "on-property",
+            "detail": "清晨 5:30 早起，把握盛夏午後起霧前最有機會一睹清晰富士山頂的時刻。"
+          }
+        ],
+        "insiderTip": "可善用往返御殿場站的免費接駁車，或租車自駕順遊鄰近箱根與山中湖。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "暖濕午後（20至28°C，降雨偏高）、暑期家庭人潮與厚重雲層使富士山多數日子隱身雲端。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "家庭旅客可在比東京略為涼爽的環境下，輕鬆結合富士汽車運動博物館、賽車模擬器、室內泳池與晚間爐端燒 OYAMA。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "親子賽車模擬器與博物館室內巡禮",
+            "scope": "on-property",
+            "detail": "於正午八月酷暑時段，在涼爽館內盡情沉浸於賽車運動文化。"
+          },
+          {
+            "title": "夏夜溫泉與冰鎮靜岡清酒",
+            "scope": "on-property",
+            "detail": "待入夜山麓微風為露天浴池帶來涼意後徹底放鬆。"
+          }
+        ],
+        "insiderTip": "夏季黃昏後請隨手關閉陽台落地拉門，避免山麓昆蟲飛入客房。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "颱風降雨風險（16至24°C，降雨偏高）對賽車迷而言完全瑕不掩瑜——世界頂級的 FIA WEC 富士 6 小時耐久賽於 2027 年 9 月 20 至 26 日盛大登場。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "2027 年 9 月 20 至 26 日 FIA 世界耐力錦標賽（WEC）富士 6 小時耐久賽匯聚法拉利、保時捷、豐田等利曼頂級超跑於門外競速，館內 TROFEO 亦同步推出秋季下午茶。",
+        "oneTimeEvents": [
+          {
+            "title": "2027 FIA WEC 富士 6 小時耐久賽",
+            "startDate": "2027-09-20",
+            "endDate": "2027-09-26",
+            "note": "於酒店緊鄰賽道盛大舉行的世界耐力錦標賽頂級超跑大賽。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "FIA WEC 富士 6 小時耐久賽週末觀賽",
+            "scope": "on-property",
+            "detail": "於 9 月 20 至 26 日從賽道景觀陽台或維修區通行證近距離感受世界級耐久賽事。"
+          },
+          {
+            "title": "秋季下午茶與富士大西洋鮭魚晚宴",
+            "scope": "on-property",
+            "detail": "品嚐 TROFEO 義式餐廳與爐端燒 OYAMA 推出的秋季新菜單。"
+          }
+        ],
+        "insiderTip": "2027 年 9 月 20 至 26 日 WEC 賽事期間，車隊與貴賓將訂滿整間酒店，請務必於開賣第一時間搶訂。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清朗秋氣（10至19°C，降雨適中）大幅提升富士山能見度，並迎來車迷最愛的超級方程式與 GT-R R's Meeting 車聚盛典。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十月富士山迎來初雪覆冠，富士賽車場則舉辦超級方程式秋季賽與經典日系性能車聚 R's Meeting。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋日富士山麓景觀自駕兜風",
+            "scope": "nearby-cultural",
+            "detail": "於清朗秋陽下驅車 20 分鐘前往山中湖或箱根仙石原金黃芒草原。"
+          },
+          {
+            "title": "爐端燒 OYAMA 富士湧泉鮭與秋蕈晚宴",
+            "scope": "on-property",
+            "detail": "品嚐富士山湧泉養殖的在地鮭魚與香氣四溢的秋季野菇炭火料理。"
+          }
+        ],
+        "insiderTip": "十月是結合澄澈溫泉山景與熱血週末車聚文化的理想過渡月份。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清冽的秋日（4至14°C，降雨偏低）完美結合清晰銳利的白雪富士山景致，以及 2027 年 11 月 6 至 7 日登場的 SUPER GT 第七站秋季賽。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "festivals", "onsen-season"],
+        "seasonalHighlights": "2027 年 SUPER GT 第二場富士賽事移師清朗深秋（11月6日至7日），將震撼的 GT500 賽事與火紅山麓楓葉及雪冠富士山融為一體。",
+        "oneTimeEvents": [
+          {
+            "title": "2027 SUPER GT 第七站：富士 GT 300 公里賽事",
+            "startDate": "2027-11-06",
+            "endDate": "2027-11-07",
+            "note": "於富士賽道酒店緊鄰賽道盛大舉行的秋季 SUPER GT 錦標賽。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "SUPER GT 第七站秋季賽事週末",
+            "scope": "on-property",
+            "detail": "於 2027 年 11 月 6 至 7 日欣賞 GT500 賽車在白雪富士山背景前極速奔馳。"
+          },
+          {
+            "title": "雪冠富士山晨曦天然溫泉泡湯",
+            "scope": "on-property",
+            "detail": "於萬里無雲的十一月日出時分，浸泡在天然溫泉中凝望清晰富士山。"
+          }
+        ],
+        "insiderTip": "欲觀賞 2027 年 11 月 6 至 7 日 SUPER GT 請提早訂房，或鎖定十一月中下旬平日獨享靜謐紅葉與富士山全景。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾冷清澈的冬空（-1至9°C，降雨偏低）帶來極致富士山清晰度、富士 F1 50 週年特展與 TROFEO 節慶義式晚宴。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "art-design", "culinary-peak"],
+        "seasonalHighlights": "「富士 F1 50 週年特展」全月於館內博物館展出，乾爽冬空則幾乎每日呈現毫無遮蔽的白雪富士山。",
+        "oneTimeEvents": [
+          {
+            "title": "富士 F1 50 週年特展",
+            "startDate": "2026-10-01",
+            "endDate": "2027-01-31",
+            "note": "於館內富士汽車運動博物館展出的 F1 登陸富士賽道 50 週年特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "晴空日出陽台咖啡與晨間溫泉",
+            "scope": "on-property",
+            "detail": "於私人露台靜賞粉紅晨光（赤富士）點亮白雪覆頂的富士山。"
+          },
+          {
+            "title": "TROFEO 義式節慶冬日晚宴",
+            "scope": "on-property",
+            "detail": "以靜岡冬季海鮮、手工義大利麵與醇厚義大利紅酒歡度十二月。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬既保證極高冬日富士山清晰度，房價亦較跨年週親民許多。"
+      }
+    }
+  }
+]

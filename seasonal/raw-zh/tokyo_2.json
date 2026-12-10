@@ -1,0 +1,1299 @@
+[
+  {
+    "hotelId": 5,
+    "hotelName": "東京大手町四季酒店 (Four Seasons Hotel Tokyo at Otemachi)",
+    "city": "東京",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "雄踞於 Otemachi One 頂層六樓、俯瞰皇居御苑，榮獲富比士五星肯定的東京大手町四季酒店匯聚米其林星級法式餐廳 est、露天露台義式餐廳 PIGNETO、屢獲殊榮的高空酒吧 VIRTÙ 與 39 樓雲端水療泳池。其高空都會節奏於春日賞櫻與金黃秋日紅葉步入巔峰，而清冽冬空則呈現銳利澄澈的富士山景致。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽晴朗的冬日（2至10°C，降雨偏低）於 39 樓泳池與套房呈現水晶般清晰的富士山景致，年後住房亦格外寧靜。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "乾爽冬日空氣於面西套房與 THE SPA 的 20 公尺泳池直接展現皇居御苑彼端的雪冠富士山；主廚 Guillaume Bracaval 坐鎮的米其林星級餐廳 est 則主打日本冬季極品海鮮與根莖時蔬。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "est 米其林星級冬日法日品鑑",
+            "scope": "on-property",
+            "detail": "俯瞰皇居景致，體驗以法式技法演繹 95% 日本在地冬季食材的極致饗宴。"
+          },
+          {
+            "title": "39 樓高空恆溫泳池與活力蒸氣浴",
+            "scope": "on-property",
+            "detail": "於冬日天際線之上暢游，並在日式風呂靈感的活力水療池徹底放鬆。"
+          },
+          {
+            "title": "VIRTÙ 山梨苦艾酒與巴黎東京微醺調酒",
+            "scope": "on-property",
+            "detail": "於亞洲排名第 26 的高空酒吧，品飲獨家在地釀製苦艾酒與法日融合雞尾酒。"
+          }
+        ],
+        "insiderTip": "冬季推薦指定 37 或 38 樓的「皇居御苑景觀客房（Imperial Palace Garden View）」，從日出到日落皆享有毫無遮蔽的富士山視角。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷晴空（3至11°C，降雨偏低）維持巔峰富士山能見度，並能清幽造訪 est、VIRTÙ 與鄰近皇居早梅。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "護城河對岸的皇居東御苑迎來早梅飄香，館內 THE LOUNGE 則推出由甜點主廚 Michele Abbatemarco 匠心策劃的冬季草莓下午茶。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "THE LOUNGE 39 樓季節草莓下午茶",
+            "scope": "on-property",
+            "detail": "佐著 39 樓全景皇居視野，細品日本冬季草莓甜點與精選日本茗茶。"
+          },
+          {
+            "title": "皇居東御苑早春賞梅漫步",
+            "scope": "nearby-cultural",
+            "detail": "自大廈步行 5 分鐘，在靜謐冬陽下漫步於芬芳盛開的梅林之間。"
+          }
+        ],
+        "insiderTip": "二月是全年最容易於臨近日期訂到 est 晚餐席次，以及在 39 樓泳池享受清幽晨泳的月份。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和春氣（6至14°C，降雨適中）迎來 PIGNETO 40 席露天露台重啟，以及三月下旬千鳥淵護城河櫻花盛放。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "art-design"],
+        "seasonalHighlights": "三月下旬向西步行 12 分鐘的千鳥淵護城河點燃垂櫻花海，館內 VIRTÙ 端出招牌櫻花薩澤拉克調酒（Sakura Sazerac），THE LOUNGE 亦推出春季櫻花下午茶。",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "英國 V&A 博物館聯手策劃的大型特展，於車程 15 分鐘的國立新美術館展出。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "千鳥淵晨曦賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "清晨七點沿皇居護城河向西漫步，搶在人潮抵達前獨享滿開粉櫻。"
+          },
+          {
+            "title": "VIRTÙ 櫻花調酒與天際線暮色",
+            "scope": "on-property",
+            "detail": "於 39 樓裝飾藝術風格酒吧啜飲春季法日融合雞尾酒。"
+          }
+        ],
+        "insiderTip": "皇居御苑景觀套房於賞櫻季最快售罄，三月下旬至四月初住宿請務必提前 6 個月預訂。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人春光（11至19°C，降雨適中）呈現皇居周邊櫻花滿開，以及 PIGNETO 與 est 高空露台最迷人的露天餐飲氣候。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "art-design"],
+        "seasonalHighlights": "溫和四月天氣讓 PIGNETO 40 席戶外露台與 est 10 席空中露台迎來最佳露天用餐季，俯瞰花開滿園的皇居御苑。",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "於國立新美術館致敬傳奇舞台與銀幕天后。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "PIGNETO 空中露台露天義式午宴",
+            "scope": "on-property",
+            "detail": "於皇居御苑上方 39 樓露天享用手工窯烤披薩與托斯卡尼、西西里經典料理。"
+          },
+          {
+            "title": "長谷川榮雅清酒品鑑體驗",
+            "scope": "on-property",
+            "detail": "參與 70 分鐘專屬策展品飲，以珍稀日本清酒佐配春季精緻小點。"
+          }
+        ],
+        "insiderTip": "四月晴朗週末 PIGNETO 40 席露天露台極易客滿，預訂午餐時請務必主動指定戶外露台席位。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的天氣（16至24°C，降雨適中）在黃金週過後展現皇居御苑耀眼新綠與愜意露台開胃酒時光。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "璀璨的五月新綠鋪滿酒店腳下的皇居林苑，無論是 5 公里護城河晨跑或高空露台微醺皆格外舒心。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "森美術館 2027 年度重磅當代藝術特展，位於車程 15 分鐘的六本木之丘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "皇居護城河 5 公里晨間慢跑",
+            "scope": "nearby-cultural",
+            "detail": "步出 Otemachi One 即可在清新五月空氣中體驗東京最經典的護城河跑步路線。"
+          },
+          {
+            "title": "築地場外市場私人美食導覽",
+            "scope": "concierge-access",
+            "detail": "由酒店專家引領深入東京美食心臟，品嚐春季當令鮮美海味。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日水療空間清幽且戶外用餐氣溫最為舒適。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）影響露台用餐，但地下直通大手町站讓跨區移動全程乾爽。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "Otemachi One 地下連通道直通五條地鐵路線，免撐傘即可暢行東京；六月薄霧亦如詩般飄過 39 樓水療泳池窗外。",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "於國立新美術館舉辦的絕佳雨日藝文去處。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "THE SPA 屋久杉森林療癒儀式",
+            "scope": "on-property",
+            "detail": "於六月豪雨午後退守館內，體驗以日本珍貴植物為靈感的客製芳療。"
+          },
+          {
+            "title": "VIRTÙ 珍稀日本威士忌品鑑體驗",
+            "scope": "on-property",
+            "detail": "由 VIRTÙ 烈酒專家引領，於雨日午後深度探索珍稀日本單一麥芽威士忌。"
+          }
+        ],
+        "insiderTip": "善用大手町站 C4／C5 地下直通連通道，前往銀座、丸之內與東京站皆可全程免撐傘。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷熱高濕的都會夏季（23至31°C，降雨偏高）使日間步行吃力，最適合高空室內奢華、水療午後與 VIRTÙ 夜色調酒。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "VIRTÙ 的冰鎮季節調酒（如 Yuzu Nagi）與 est 的輕盈夏季海鮮套餐，為東京悶熱的七月午後提供優雅的避暑庇護。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "於森美術館享受冷氣開放的當代藝術特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "VIRTÙ 39 樓世界級調酒之夜",
+            "scope": "on-property",
+            "detail": "遠離街頭暑氣，免預約即可欣賞世界級調酒工藝與璀璨高空夜景。"
+          },
+          {
+            "title": "est 盛夏高空星級午宴",
+            "scope": "on-property",
+            "detail": "於陽光灑落卻沁涼舒適的 39 樓餐廳，細品主廚 Bracaval 明亮清爽的夏季法日菜單。"
+          }
+        ],
+        "insiderTip": "週末建議準時於下午 5:00 開門時抵達 VIRTÙ，無須候位即可搶佔最佳靠窗景觀席。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷暑高溫（25至33°C，降雨偏高）與颱風風險使日間觀光吃力，39 樓水療與星級美饌成為絕佳的清涼都會綠洲。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 33,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "八月中旬盂蘭盆節商務人潮暫歇，大手町寬闊大道與 THE SPA 的 20 公尺高空泳池皆顯得格外寧靜從容。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "於六本木森美術館展出的年度大型當代藝術展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "天際線泳池與活力水霧椅循環",
+            "scope": "on-property",
+            "detail": "於午後最酷熱時段，悠然交替體驗 39 樓高空泳池、水霧椅與靜謐休憩酒廊。"
+          },
+          {
+            "title": "房內朝食與皇居景觀慢活清晨",
+            "scope": "on-property",
+            "detail": "俯瞰陽光灑落的皇居御苑，於房內從容享用和式或西式早餐。"
+          }
+        ],
+        "insiderTip": "八月正午酷暑期間，善用大手町地下連通道或直接搭乘酒店計程車出入。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）影響戶外露台穩定度，但鄰近的東京秋季美術館特展已陸續開幕。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "culinary-peak"],
+        "seasonalHighlights": "隨著九月下旬暑氣漸褪，est 陸續推出初秋野菇與栗子料理，THE LOUNGE 亦換上秋收主題下午茶。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館盛大展出的歐洲古典藝術大師特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "PIGNETO 初秋義式開放廚房晚宴",
+            "scope": "on-property",
+            "detail": "於充滿活力的 39 樓開放式廚房空間，細品季節義式前菜與手工義大利麵。"
+          },
+          {
+            "title": "列支敦士登皇室珍藏藝術特展",
+            "scope": "nearby-cultural",
+            "detail": "於九月雨日午後驅車 15 分鐘，細賞歐洲古典繪畫大師鉅作。"
+          }
+        ],
+        "insiderTip": "九月戶外露台訂位請保持彈性，PIGNETO 室內餐廳同樣坐擁毫無遮蔽的高空全景。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的舒適秋氣（15至22°C，降雨適中）讓 39 樓露天露台用餐、皇居散步與 est 秋季星級美饌成為極致享受。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "art-design"],
+        "seasonalHighlights": "舒爽的 20°C 暖陽重現西方澄澈富士山視野，est 的秋季魚子醬套餐與日本高山葡萄酒餐酒搭配亦達味覺巔峰。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館盛大展出的歐洲古典大師特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "PIGNETO 空中露台日落開胃酒",
+            "scope": "on-property",
+            "detail": "以義大利佳釀與開胃小點，靜賞清冽秋日暮色緩緩籠罩皇居。"
+          },
+          {
+            "title": "est 秋季魚子醬與風土九道式星級套餐",
+            "scope": "on-property",
+            "detail": "透過米其林星級九道式品鑑菜單，極致禮讚日本深秋豐收食材。"
+          }
+        ],
+        "insiderTip": "十月是大手機與丸之內奢華旅遊最旺季，請務必提前 3 至 4 個月預訂住宿。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的秋日（10至17°C，降雨偏低）映襯金黃銀杏大道、皇居御苑火紅楓葉與水晶般澄澈的富士山景致。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "art-design"],
+        "seasonalHighlights": "從 39 樓俯瞰，整片皇居林海綻放金黃與赤紅交織的絕美秋色，向南步行 5 分鐘的丸之內亦於十一月中旬點亮香檳金彩燈。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館展出的歐洲古典大師珍藏。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "皇居與丸之內秋日銀杏彩燈漫步",
+            "scope": "nearby-cultural",
+            "detail": "步出大廈即可漫步於金黃銀杏樹下與初冬香檳金節慶燈海。"
+          },
+          {
+            "title": "THE LOUNGE 秋日栗子與鮮果下午茶",
+            "scope": "on-property",
+            "detail": "俯瞰繽紛的皇居秋色樹冠，細品栗子與秋季水果法式甜點。"
+          }
+        ],
+        "insiderTip": "十一月推薦指定面西套房，於暮色中欣賞初雪覆頂的富士山剪影矗立於秋色皇居林海之上。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的冬日（5至12°C，降雨偏低）帶來銳利富士山清晰度、璀璨節慶菜單與 VIRTÙ 華麗跨年倒數派對。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "festivals", "art-design"],
+        "seasonalHighlights": "澄澈冬空幾乎每日展現白雪富士山，VIRTÙ 更於 12 月 31 日盛大舉辦招牌跨年倒數派對，無限暢飲庫克香檳（Krug）並佐以魚子醬與黑鮪魚精緻小點。",
+        "oneTimeEvents": [
+          {
+            "title": "VIRTÙ 跨年倒數派對（New Year's Eve Countdown Party）",
+            "startDate": "2026-12-31",
+            "endDate": "2026-12-31",
+            "note": "於 39 樓裝飾藝術風格酒吧舉行的跨年盛會，提供庫克香檳無限暢飲與魚子醬佳餚。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "est 節慶聖誕與歲末星級晚宴",
+            "scope": "on-property",
+            "detail": "以米其林星級法日融合美饌優雅歡度聖誕與跨年佳節。"
+          },
+          {
+            "title": "39 樓晴空泳池雪冠富士山晨泳",
+            "scope": "on-property",
+            "detail": "於萬里無雲的冬日陽光下暢游，遠眺清晰的銀白富士山。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬即可享有完整節慶燈海與清晰富士山視野，且能避開 12 月 23 日至 31 日的年末高峰價位。"
+      }
+    }
+  },
+  {
+    "hotelId": 6,
+    "hotelName": "東急凱彼德大飯店 (The Capitol Hotel Tokyu)",
+    "city": "東京",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "由建築大師隈研吾以挑高檜木斗拱木格柵打造、緊鄰永田町神聖日枝神社，榮獲富比士五星肯定的東急凱彼德大飯店將靜謐日式建築美學，與水景庭園懷石「水簾（Suiren）」、中餐廳「星岡（Star Hill）」及 Carju Raja Tiado 水療完美結合。其林蔭靜謐聖殿於春日賞櫻與深秋紅葉步入巔峰，地下直通四條地鐵線更讓全年出行輕鬆無比。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽晴朗的冬日（2至10°C，降雨偏低）結合毗鄰日枝神社的靜謐初詣參拜、暖心礦物鹽浴與「水簾」冬季懷石。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "festivals"],
+        "seasonalHighlights": "緊鄰飯店的江戶城守護神「日枝神社」迎來絡繹不絕的新年初詣人潮，穿行朱紅千本鳥居祈福；館內日本料理「水簾」則俯瞰靜謐水景庭園供應冬季懷石。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "日枝神社冬日初詣朱紅鳥居散步",
+            "scope": "nearby-cultural",
+            "detail": "步出飯店即可沿著靜謐的朱紅鳥居參道登上歷史悠久的日枝神社。"
+          },
+          {
+            "title": "Carju Raja Tiado 礦物鹽浴與「彩食健美」午宴",
+            "scope": "on-property",
+            "detail": "先於富含礦物質的鹽浴徹底暖身，再享受日式精油按摩與飯店精緻午餐（週一公休）。"
+          },
+          {
+            "title": "「水簾（Suiren）」冬日懷石與鐵板燒",
+            "scope": "on-property",
+            "detail": "坐擁靜謐池畔庭園景致，細品冬季海鮮與頂級和牛。"
+          }
+        ],
+        "insiderTip": "推薦預訂 27 至 29 樓行政樓層客房，獨享「凱彼德行政酒廊（The Capitol Lounge）」的寧靜天際線與傍晚微醺調酒。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷晴空（3至11°C，降雨偏低）帶來清幽奢華氛圍、ORIGAMI 季節草莓精選甜點，以及高樓層清晰的富士山遠景。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "Lounge ORIGAMI 於隈研吾打造的木格柵大廳推出人氣「草莓精選（Strawberry Selection）」帕菲與下午茶，中餐廳「星岡」則以招牌魚翅湯麵與粵式冬味暖胃。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Lounge ORIGAMI 季節草莓精選甜點",
+            "scope": "on-property",
+            "detail": "俯瞰水景庭園，品嚐日本冬季草莓甜點與經典虹吸手沖咖啡。"
+          },
+          {
+            "title": "15 樓陽光室內泳池與健身俱樂部",
+            "scope": "on-property",
+            "detail": "於俯瞰永田町靜謐綠意的 20 公尺室內泳池暢快晨泳。"
+          }
+        ],
+        "insiderTip": "別忘了到甜點櫃檯外帶 ORIGAMI 享譽東京的招牌香蕉麵包——通常午後即會完售。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和春氣（6至14°C，降雨適中）為鄰近的赤坂、弁慶橋護城河與千鳥淵帶來三月下旬櫻花盛放。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "步行 10 分鐘的弁慶橋外護城河與赤坂 Sacas 櫻花於三月下旬陸續綻放，「水簾」春季懷石亦端出鮮嫩春筍與櫻鯛。",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "英國 V&A 博物館聯手策劃的大型特展，於車程 10 分鐘的國立新美術館展出。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "弁慶橋與赤坂賞櫻護城河散步",
+            "scope": "nearby-cultural",
+            "detail": "向西步行 10 分鐘，欣賞垂枝櫻倒映於歷史江戶城外護城河的詩意畫面。"
+          },
+          {
+            "title": "ORIGAMI 駿河竹千筋細工下午茶",
+            "scope": "on-property",
+            "detail": "於職人手工駿河竹編茶架上，細品春季和菓子與法式甜點。"
+          }
+        ],
+        "insiderTip": "善用地下室直通國會議事堂前站與溜池山王站（匯集四條地鐵線）的便利性，數分鐘即達銀座、澀谷與六本木。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人春光（11至19°C，降雨適中）呈現永田町與赤坂櫻花滿開，以及「水簾」靜謐優雅的水景庭園用餐體驗。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "四月初日枝神社山丘參道與千鳥淵護城河步入櫻花滿開，而永田町外交官邸區的沉靜氛圍讓飯店始終保有難得的寧靜。",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "於國立新美術館致敬傳奇舞台與銀幕天后。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「水簾（Suiren）」水景庭園私密包廂懷石",
+            "scope": "on-property",
+            "detail": "預約面向池畔庭園的私人包廂，在滿眼春意中細品春季懷石料理。"
+          },
+          {
+            "title": "三得利美術館與六本木中城賞櫻",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 5 分鐘，造訪東京中城備受推崇的日本美術館與櫻花大道。"
+          }
+        ],
+        "insiderTip": "四月住宿請提前 4 至 6 個月預訂，並推薦指定面向日枝神社蔥鬱林海的客房享有滿眼綠意。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖宜人的天氣（16至24°C，降雨適中）在黃金週過後，為日枝神社林木披上耀眼新綠。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "art-design", "wellness-retreat"],
+        "seasonalHighlights": "五月新綠環抱飯店的竹林水景庭園，清晨漫步日枝神社後於 ORIGAMI 池畔享用經典早餐格外愜意。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "森美術館 2027 年度重磅當代藝術特展，位於車程 10 分鐘的六本木之丘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "All-Day Dining ORIGAMI 招牌經典朝食",
+            "scope": "on-property",
+            "detail": "於陽光灑落的池畔座位，品嚐著名的蓬鬆德式蘋果鬆餅或道地和風朝食。"
+          },
+          {
+            "title": "The Capitol Bar 深夜珍稀威士忌品飲",
+            "scope": "on-property",
+            "detail": "於低調溫潤的木質酒吧細品珍稀日本威士忌與季節水果調酒。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日永田町街區清幽，水療亦極易預約。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）影響戶外散步，但緊鄰日枝神社盛大登場的「山王祭」帶來難得傳統文化熱力。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "wellness-retreat"],
+        "seasonalHighlights": "六月中旬毗鄰的日枝神社隆重舉辦江戶三大祭之一「山王祭」，在飯店旁上演傳統神樂舞、茶會與璀璨祭典燈籠。",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "於車程 10 分鐘的國立新美術館舉辦的絕佳雨日藝文亮點。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "日枝神社「山王祭」傳統祭典巡禮",
+            "scope": "nearby-cultural",
+            "detail": "六月中旬步出大門即可親身感受神聖神道儀式、傳統舞蹈與熱鬧祭典攤位。"
+          },
+          {
+            "title": "Carju Raja Tiado 雨日水療靜養",
+            "scope": "on-property",
+            "detail": "避開六月大雨，沉浸於礦物鹽浴與日式精油身體護理。"
+          }
+        ],
+        "insiderTip": "善用直通飯店地下的四線地鐵連通道，六月雨季暢遊東京全程免撐傘。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷熱高濕的都會夏季（23至31°C，降雨偏高）使日間探索吃力，最適合館內「星岡」、「水簾」與鄰近美術館。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "ORIGAMI 推出沁涼夏季冷麵特餐、「水簾」呈現清爽夏季懷石，向下步行 5 分鐘即可抵達美食林立的赤坂商圈。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "於森美術館享受冷氣開放的當代藝術特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「星岡（Star Hill）」粵式點心與盛夏冷麵",
+            "scope": "on-property",
+            "detail": "於涼爽靜謐的空間內品嚐精緻中華夏季限定佳餚。"
+          },
+          {
+            "title": "森美術館與六本木之丘室內藝文之旅",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 10 分鐘，於冷氣開放的高空展館探索當代藝術。"
+          }
+        ],
+        "insiderTip": "七月若欲漫步日枝神社，建議安排於上午 8:00 前避開正午悶熱濕氣。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷暑高溫（25至33°C，降雨偏高）與颱風風險使日間觀光吃力，但永田町盛夏靜謐的步調讓飯店格外幽靜。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 33,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "八月中旬盂蘭盆節期間，周邊政府機關與商辦區格外寂靜，使東急凱彼德大飯店成為極致寧靜的都會避世秘境。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "於森美術館展出的年度大型當代藝術展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "27 樓凱彼德行政酒廊全日避暑",
+            "scope": "on-property",
+            "detail": "於午後最酷熱時段留守高空酒廊，享受下午茶、香檳與遼闊天際線。"
+          },
+          {
+            "title": "「水簾」檜木壽司板前盛夏無菜單",
+            "scope": "on-property",
+            "detail": "於私密檜木板前品嚐夏季鮮魚與冰鎮清酒徹底消暑。"
+          }
+        ],
+        "insiderTip": "推薦預訂配備深浸泡浴缸與障子拉門的「豪華大床房」或「尊貴轉角客房」，享受極致靜謐的夏日室內假期。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）使氣候較不穩定，但秋季美術館特展與秋收懷石已陸續登場。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "culinary-peak"],
+        "seasonalHighlights": "初秋野菇、栗子與太平洋秋魚重返「水簾」懷石餐桌，車程 10 分鐘的國立新美術館亦盛大揭幕歐洲古典大師特展。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館盛大展出的歐洲古典藝術大師特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「水簾（Suiren）」初秋松茸懷石",
+            "scope": "on-property",
+            "detail": "於靜謐水景庭園旁，搶先品味初秋松茸與季節轉換的細膩滋味。"
+          },
+          {
+            "title": "列支敦士登皇室珍藏藝術特展",
+            "scope": "nearby-cultural",
+            "detail": "於九月雨日午後造訪國立新美術館，細賞歐洲古典繪畫鉅作。"
+          }
+        ],
+        "insiderTip": "九月建議預備可搭地鐵直達的室內備案，從容因應午後颱風陣雨。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的舒適秋氣（15至22°C，降雨適中）最適合漫步日枝神社、赤坂與皇居，並品嚐深秋頂級美饌。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "art-design"],
+        "seasonalHighlights": "舒爽的 20°C 秋陽照亮隈研吾溫潤的木質大廳與水景庭園，「水簾」亦迎來松茸懷石的味覺巔峰。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館盛大展出的歐洲古典大師特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "「水簾」深秋松茸懷石與鐵板燒",
+            "scope": "on-property",
+            "detail": "以日本最珍貴的秋季松茸與頂級和牛頌讚豐收季節。"
+          },
+          {
+            "title": "迎賓館赤坂離宮新巴洛克宮殿參訪",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 5 分鐘，於溫和十月陽光下參觀日本華麗的國賓館宮殿。"
+          }
+        ],
+        "insiderTip": "十月是外交與奢華旅遊雙重旺季，住宿請務必提前 3 至 4 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的秋日（10至17°C，降雨偏低）映襯國會議事堂金黃銀杏、日枝神社火紅楓葉與傳統七五三祈福盛景。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "festivals", "culinary-peak"],
+        "seasonalHighlights": "整個十一月，身著華麗和服的親子家庭齊聚毗鄰的日枝神社慶祝「七五三」祈福，在金黃銀杏與火紅楓葉下構成動人畫面，「水簾」亦供應溫馨慶祝懷石。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館展出的歐洲古典大師珍藏。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "日枝神社秋楓與七五三和服景致漫步",
+            "scope": "nearby-cultural",
+            "detail": "步出飯店至隔壁古社，欣賞火紅楓葉與身著傳統和服孩童的溫馨秋景。"
+          },
+          {
+            "title": "明治神宮外苑金黃銀杏並木之旅",
+            "scope": "nearby-cultural",
+            "detail": "搭乘銀座線向西兩站，漫步東京最具代表性的金黃銀杏大道。"
+          }
+        ],
+        "insiderTip": "十一月推薦指定高樓層面西客房，欣賞金色秋日夕陽與偶爾現身的白雪富士山。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的冬日（5至12°C，降雨偏低）帶來「凱彼德聖誕」節慶美饌、ORIGAMI 職人聖誕蛋糕與澄澈天際線。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "festivals", "art-design"],
+        "seasonalHighlights": "飯店盛大舉辦「The Capitol Christmas」，於 ORIGAMI、水簾與星岡推出節慶套餐，並有炙手可熱的限量聖誕蛋糕與日枝神社歲末儀式。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "ORIGAMI 或「星岡」凱彼德聖誕節慶晚宴",
+            "scope": "on-property",
+            "detail": "以精緻節慶季節套餐與年份佳釀歡度冬日佳節。"
+          },
+          {
+            "title": "六本木與東京中城冬日彩燈巡禮",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 5 分鐘，漫步東京最璀璨浪漫的十二月聖誕燈海。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬即可享受完整節慶氛圍且房價相對平緩，能避開跨年週的搶房潮。"
+      }
+    }
+  },
+  {
+    "hotelId": 7,
+    "hotelName": "虹夕諾雅 東京 (Hoshinoya Tokyo)",
+    "city": "東京",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "矗立於大手町的 17 層當代塔樓式溫泉旅館，賓客於檜木玄關脫鞋踏上全館榻榻米長廊，享有每樓層專屬的「茶之間（Ochanoma Lounge）」、創新日本料理（Nippon Cuisine），以及引自東京地下 1,500 公尺的 17 樓露天天然「大手町溫泉」。其江戶文化節奏於春秋步入巔峰，而清冽冬空則讓頂樓露天溫泉與限定冬季專案更顯非凡。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽乾爽的冬日（2至10°C，降雨偏低）讓 17 樓露天大手町溫泉的寒空泡湯令人難忘，並搭配專屬冬季開運住宿專案。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "引自地下 1,500 公尺、富含鹽分與礦物質的天然溫泉於 17 樓露天冬空下蒸氣氤氳；冬季限定體驗包含「溫泉開運之旅」（至 2 月 2 日）、「湯後甘味」微苦抹茶手工冰淇淋（至 2 月 28 日）以及主餐廳 2026 冬季限定菜單。",
+        "oneTimeEvents": [
+          {
+            "title": "溫泉開運之旅（Onsen Fortune Stay）",
+            "startDate": "2026-12-21",
+            "endDate": "2027-02-02",
+            "note": "館內以江戶文化淨化身心、迎接新年好運的冬季限定住宿體驗。"
+          },
+          {
+            "title": "湯後甘味（Post-Bath Delight）",
+            "startDate": "2026-12-02",
+            "endDate": "2027-02-28",
+            "note": "泡完天然溫泉後享用的微苦抹茶手工冰淇淋冬季限定禮遇。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "17 樓頂樓露天「大手町溫泉」泡湯",
+            "scope": "on-property",
+            "detail": "浸泡於地下 1,500 公尺湧出的天然溫泉，感受清冽冬風自挑高露天中庭輕拂而過。"
+          },
+          {
+            "title": "主餐廳冬日「失落的家庭風味」日本料理",
+            "scope": "on-property",
+            "detail": "品嚐以當代技法重新演繹日本傳統家庭料理與冬季海味的創新 Nippon Cuisine。"
+          },
+          {
+            "title": "屋頂「天空劍術」晨間體驗",
+            "scope": "on-property",
+            "detail": "於離地 160 公尺的冬日高空屋頂，練習江戶時代傳統劍術與深層呼吸法。"
+          }
+        ],
+        "insiderTip": "主餐廳晚宴與晨間天空劍術席次極為有限，訂房確認後請務必立即透過虹夕諾雅官方系統預約。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷晴空（3至11°C，降雨偏低）結合巔峰頂樓露天泡湯與「虹夕諾雅 東京 招牌春季之旅」浪漫登場。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "art-design", "culinary-peak"],
+        "seasonalHighlights": "2027 年 2 月 1 日盛大推出「招牌春季之旅（Signature Spring Stay）」，包含江戶傳統蔥鮪鍋（Negima-nabe）、武者小路千家私人茶會、桐木箱春花插花與頂樓溫泉專屬包場體驗。",
+        "oneTimeEvents": [
+          {
+            "title": "招牌春季之旅（Signature Spring Stay）",
+            "startDate": "2027-02-01",
+            "endDate": "2027-03-14",
+            "note": "館內早春文化沉浸專案，包含私人茶道與頂樓天然溫泉包場體驗。"
+          },
+          {
+            "title": "湯後甘味（Post-Bath Delight）",
+            "startDate": "2026-12-02",
+            "endDate": "2027-02-28",
+            "note": "泡湯後享用微苦抹茶手工冰淇淋之最終月份。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "招牌春季之旅私人茶席與包場溫泉",
+            "scope": "on-property",
+            "detail": "親手於桐木箱中佈置早春花藝，並獨享頂樓天然溫泉的靜謐冥想時光。"
+          },
+          {
+            "title": "暮色江戶風味（Taste of Edo at Dusk）",
+            "scope": "on-property",
+            "detail": "每晚於榻榻米酒廊免費品嚐季節清酒與江戶靈感精緻小點。"
+          }
+        ],
+        "insiderTip": "「招牌春季之旅」每日僅限一組（1至3人），請務必至少提前 21 天預訂。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和春氣（6至14°C，降雨適中）結合自鄰近日本橋碼頭啟航的江戶運河遊船與三月下旬皇居護城河櫻花。",
+        "weather": {
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "「招牌春季之旅」持續至 3 月 14 日，隨後三月下旬日本橋與步行僅 10 分鐘的皇居千鳥淵護城河迎來粉櫻綻放。",
+        "oneTimeEvents": [
+          {
+            "title": "招牌春季之旅（Signature Spring Stay）",
+            "startDate": "2027-02-01",
+            "endDate": "2027-03-14",
+            "note": "早春私人茶會與頂樓溫泉包場專案之最後兩週。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "人力車私人賞櫻巡禮",
+            "scope": "concierge-access",
+            "detail": "直接自旅館正門搭乘專屬人力車，優雅穿梭於歷史悠久的日本橋與皇居櫻花大道。"
+          },
+          {
+            "title": "江戶香道（Kodo）品香與溫泉體驗",
+            "scope": "on-property",
+            "detail": "體驗傳統日本香道藝術，隨後泡湯舒壓並獲贈專屬香囊伴手禮。"
+          }
+        ],
+        "insiderTip": "推薦預訂空間最寬敞的轉角「菊（Kiku）」客室，享有充裕榻榻米起居區與舒適沙發，極適合春季連住。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人春光（11至19°C，降雨適中）最適合搭乘露天東京運河遊船穿梭櫻花河岸，歸來則沉浸於榻榻米旅館的極致寧靜。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "art-design"],
+        "seasonalHighlights": "四月初神田川與隅田川迎來櫻花滿開，搭乘自鄰近日本橋碼頭出發的虹夕諾雅私人運河遊船正是最佳賞櫻方式。",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "英國 V&A 博物館聯手策劃的大型特展，於國立新美術館展出。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "日本橋碼頭江戶運河賞櫻遊船",
+            "scope": "concierge-access",
+            "detail": "乘船滑過歷史古橋與盛開河岸櫻花，同時品嚐神田與人形町的江戶老舖美味。"
+          },
+          {
+            "title": "雅樂與傳統樂器之夜",
+            "scope": "on-property",
+            "detail": "免費聆賞現場演奏的古老日本祭典與神道傳統樂器演出。"
+          }
+        ],
+        "insiderTip": "每層樓專屬的「茶之間（Ochanoma Lounge）」24 小時免費供應季節和菓子、抹茶與茶點，晨間賞櫻歸來小憩最為愜意。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的天氣（16至24°C，降雨適中）在黃金週過後，最適合屋頂晨間天空劍術與露天運河遊船。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "晴朗五月天讓 160 公尺高空的屋頂劍術體驗格外暢快，鄰近皇居東御苑亦被璀璨五月新綠全面覆蓋。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "森美術館 2027 年度重磅當代藝術特展，位於六本木。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "榻榻米靜心日本茶道工作坊",
+            "scope": "on-property",
+            "detail": "於寧靜榻榻米空間親手刷製抹茶，細細品味季節和菓子美學。"
+          },
+          {
+            "title": "季節盆景微縮庭園手作體驗",
+            "scope": "on-property",
+            "detail": "於旅館內親手打造專屬自己的江戶靈感日式微縮庭園。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日茶之間酒廊與頂樓溫泉格外清幽。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與高濕度（19至26°C，降雨偏高）影響戶外觀光，但自給自足的塔樓式溫泉旅館堪稱最詩意的雨日避世聖殿。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "雨滴輕柔飄落於 17 樓露天溫泉的天井之中，無須踏出大門一步即可享受深具禪意的雨日溫泉假期。",
+        "oneTimeEvents": [
+          {
+            "title": "DIVA",
+            "startDate": "2027-03-24",
+            "endDate": "2027-07-19",
+            "note": "於國立新美術館舉辦的絕佳雨日藝文亮點。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "江戶美人養生之旅與水療護理",
+            "scope": "on-property",
+            "detail": "於雨日午後體驗江戶時期傳統養生伸展與深層修復水療療程。"
+          },
+          {
+            "title": "雨日 17 樓深石露天風呂靜泡",
+            "scope": "on-property",
+            "detail": "於深色石材打造的 17 樓大浴場中，靜聽梅雨淅瀝迴盪。"
+          }
+        ],
+        "insiderTip": "辦理入住後不妨立即換上館內提供的和服風居家服——全館（包含主餐廳）皆可輕鬆穿著漫步。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷熱高濕的都會夏季（23至31°C，降雨偏高）使日間步行吃力，但清涼藺草榻榻米與傍晚運河微風帶來經典江戶消暑韻味。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "清涼的藺草榻榻米自然調節室內舒爽感，主餐廳亦推出沁涼夏季日本料理與清爽清酒佐餐。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "於森美術館享受冷氣開放的當代藝術特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "日本橋夏夜涼風運河遊船",
+            "scope": "concierge-access",
+            "detail": "日落後自日本橋碼頭登上露天遊船，迎著清涼河風欣賞東京夜景。"
+          },
+          {
+            "title": "深夜星光大手町溫泉泡湯",
+            "scope": "on-property",
+            "detail": "待深夜氣溫降涼後造訪 17 樓天然溫泉，感受靜謐夜空。"
+          }
+        ],
+        "insiderTip": "七月正午酷暑期間，善用緊鄰旅館的大手町站冷氣地下連通道輕鬆移動。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷暑高溫（25至33°C，降雨偏高）與颱風風險使日間觀光吃力，靜謐的榻榻米塔樓則是絕佳的沁涼室內隱居之所。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 33,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "八月中旬盂蘭盆節大手町金融區格外安靜，「數位排毒住宿（Digital Detox Stay）」與房內水療成為極致療癒的都會避暑選擇。",
+        "oneTimeEvents": [
+          {
+            "title": "遊戲新規則：藝術、兒童與社會（New Rules of Play）",
+            "startDate": "2027-04-29",
+            "endDate": "2027-09-23",
+            "note": "於森美術館展出的年度大型當代藝術展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "數位排毒住宿與北辰一刀流劍術",
+            "scope": "on-property",
+            "detail": "暫別電子裝置，沉浸於江戶劍術修習與純粹的榻榻米靜心時光。"
+          },
+          {
+            "title": "暮色冰鎮清酒與江戶小點",
+            "scope": "on-property",
+            "detail": "於涼爽館內免費品飲冰鎮日本各地清酒與季節茶點。"
+          }
+        ],
+        "insiderTip": "八月推薦預訂直送房內的和風朝食，於涼爽靜謐的清晨享受慢活早餐時光。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "餘暑與颱風降雨高峰（21至28°C，降雨偏高）影響運河遊船穩定度，但館內秋收美味與傳統文化之夜依然精彩。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "隨著九月下旬暑氣漸褪，中秋賞月傳統與初秋野菇陸續融入主餐廳的 Nippon Cuisine 品鑑菜單。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館盛大展出的歐洲古典藝術大師特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "主餐廳初秋日本料理晚宴",
+            "scope": "on-property",
+            "detail": "於私密地下餐廳細品秋季鮮魚、時蔬與職人高湯交織的當代日料。"
+          },
+          {
+            "title": "秋雨夜香道品香與溫泉靜泡",
+            "scope": "on-property",
+            "detail": "於九月雨夜結合江戶品香體驗與溫熱天然溫泉，徹底舒緩身心。"
+          }
+        ],
+        "insiderTip": "九月颱風大雨可能暫停日本橋碼頭遊船，預訂運河行程時請保持彈性。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的舒適秋氣（15至22°C，降雨適中）將屋頂劍術、露天運河遊船與 17 樓露天溫泉體驗推向巔峰。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "轉涼的十月夜晚讓 17 樓天然溫泉倍感療癒，主餐廳亦以日本深秋豐收食材演繹極致美味。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館盛大展出的歐洲古典大師特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "秋日江戶運河遊船巡禮",
+            "scope": "concierge-access",
+            "detail": "於 20°C 清朗陽光下自日本橋碼頭啟航，品嚐歷史老舖風味並暢遊運河。"
+          },
+          {
+            "title": "屋頂「天空劍術」秋日晨練",
+            "scope": "on-property",
+            "detail": "於 160 公尺高空迎接清冽秋晨，透過劍術與呼吸法喚醒身心。"
+          }
+        ],
+        "insiderTip": "虹夕諾雅 東京僅設 84 間客室且深秋需求極高，十月住宿請務必提前 4 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清冽的秋日（10至17°C，降雨偏低）完美結合皇居御苑火紅楓葉與最宜人的頂樓露天溫泉氣候。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "art-design"],
+        "seasonalHighlights": "低濕澄澈的晴空映襯鄰近丸之內金黃銀杏與皇居東御苑火紅楓葉，散步歸來泡入頂樓熱湯格外舒暢。",
+        "oneTimeEvents": [
+          {
+            "title": "古典的迴響：列支敦士登皇室收藏歐洲大師傑作展",
+            "startDate": "2027-09-08",
+            "endDate": "2027-12-06",
+            "note": "於國立新美術館展出的歐洲古典大師珍藏。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "皇居與日本橋秋楓人力車巡禮",
+            "scope": "concierge-access",
+            "detail": "蓋上溫暖毛毯搭乘人力車，悠然穿行金黃銀杏與歷史商街之間。"
+          },
+          {
+            "title": "秋夜露天溫泉與在地清酒微醺",
+            "scope": "on-property",
+            "detail": "賞完丸之內初冬彩燈歸來，於富含鹽分的天然溫泉徹底暖身。"
+          }
+        ],
+        "insiderTip": "強烈建議於清晨 6:00 開放第一時間造訪 17 樓溫泉，獨享毫無他人的靜謐秋日晨空。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "乾冷清冽的冬日（5至12°C，降雨偏低）正式啟動冬季「湯後甘味」與「溫泉開運之旅」，頂樓泡湯氛圍達到巔峰。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "十二月推出主餐廳 2026 冬季限定菜單、「湯後甘味」（12月2日至2月28日），以及 12 月 21 日登場的「溫泉開運之旅」，為新年淨化身心。",
+        "oneTimeEvents": [
+          {
+            "title": "溫泉開運之旅（Onsen Fortune Stay）",
+            "startDate": "2026-12-21",
+            "endDate": "2027-02-02",
+            "note": "館內以江戶文化淨化身心、迎接新年好運的冬季限定住宿體驗。"
+          },
+          {
+            "title": "湯後甘味（Post-Bath Delight）",
+            "startDate": "2026-12-02",
+            "endDate": "2027-02-28",
+            "note": "泡完天然溫泉後享用的微苦抹茶手工冰淇淋冬季限定禮遇。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "冬日頂樓溫泉與抹茶冰淇淋儀式",
+            "scope": "on-property",
+            "detail": "步出蒸氣氤氳的 17 樓天然溫泉，立即品嚐「湯後甘味」微苦抹茶手工冰淇淋。"
+          },
+          {
+            "title": "歲末「失落的家庭風味」日本料理晚宴",
+            "scope": "on-property",
+            "detail": "以主餐廳冬季限定菜單細細品味溫潤動人的歲末旬味。"
+          }
+        ],
+        "insiderTip": "鎖定十二月上旬至中旬入住，既能享有靜謐冬日泡湯體驗，又能避開 12 月 28 日至 1 月 3 日的跨年高價。"
+      }
+    }
+  }
+]

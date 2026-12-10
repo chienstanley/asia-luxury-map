@@ -1,0 +1,1064 @@
+[
+  {
+    "hotelId": 242,
+    "hotelName": "別邸 仙壽庵 (Bettei Senjuan)",
+    "city": "水上",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 10, 11],
+    "shoulderMonths": [3, 4, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "隱身於群馬縣水上町蔥鬱山谷之中、正面迎向谷川岳的羅萊夏朵（Relais & Châteaux）18 間客房頂級溫泉旅館，別邸 仙壽庵每間客室皆配備源泉掛流私人露天風呂，並結合備長炭桑拿、森林閱覽室與料理長富岡光弘操刀的精緻懷石料理。其山岳節奏於隆冬雪見泡湯與深秋火紅楓海步入巔峰，而濕熱多雨的盛夏則易見山林薄霧與螞蟥。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "清冽豐沛的高山大雪（-5至3°C，降雪豐沛）帶來極致雪見露天風呂泡湯、谷川岳粉雪滑雪與濃郁冬日懷石。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 3,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "深厚白雪覆蓋庭園與谷川岳陡峭群峰，熱氣氤氳的天然溫泉注滿每間客室的私人露天風呂。富岡料理長端出以山林野味、清流溪魚與暖心高湯為主的冬季懷石，餐後更可於酒廊品飲清酒與威士忌，並備有貼心的房內宵夜點心。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雪見私人露天風呂靜泡",
+            "scope": "on-property",
+            "detail": "於套房內浸泡溫熱天然源泉，靜賞新雪紛飛飄落於谷川岳壯麗山景之間。"
+          },
+          {
+            "title": "備長炭桑拿與冷水池三溫暖循環",
+            "scope": "on-property",
+            "detail": "體驗全新翻修、鋪設保溫備長炭的乾蒸桑拿，隨後以清冽冷水池喚醒身心。"
+          },
+          {
+            "title": "谷川岳冬日纜車與粉雪滑雪",
+            "scope": "nearby-cultural",
+            "detail": "向山谷上方驅車數分鐘，飽覽銀白高山全景並暢享冬季滑雪與單板樂趣。"
+          }
+        ],
+        "insiderTip": "冬季建議自東京搭乘上越新幹線至上毛高原站，並提前預約旅館免費專車接駁，免去雪中行駛山道的風險。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "深厚隆冬積雪（-5至4°C，降雪豐沛）營造寂靜壯麗的雪國秘境，最適合私密包廂懷石、備長炭桑拿與靜謐泡湯。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 4,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "二月迎來水上町全年最厚降雪，將標誌性的弧形玻璃長廊與庭園化為純白畫卷；賓客可於私人包廂品嚐懷石、細賞季節織品裝飾，並享受深夜雪見溫泉。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "私人包廂冬日懷石晚宴",
+            "scope": "on-property",
+            "detail": "於俯瞰雪白庭園的靜謐包廂內，細品富岡料理長匠心打造的多道式冬季懷石。"
+          },
+          {
+            "title": "森林閱覽室現煮咖啡與賞雪時光",
+            "scope": "on-property",
+            "detail": "落座林木環抱的閱覽室，手捧香濃現煮咖啡凝望白雪覆蓋的群峰。"
+          }
+        ],
+        "insiderTip": "推薦預訂俯瞰谷川溪流與山稜線的「特別室（SP）」或「附露台和室（B型）」。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "殘雪與早春融雪交織（-1至9°C，降雨適中）呈現清晰的谷川岳山景與清幽人潮，惟融雪略微限制庭園步道。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 9,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "三月山坡與庭園邊緣仍留有殘雪，初春野生山菜亦開始為懷石菜單注入清新氣息。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "大廳澄澈晴空仰望谷川岳",
+            "scope": "on-property",
+            "detail": "於靜謐大廳與弧形玻璃藝廊間，細賞白雪點綴的壯闊山岳稜線。"
+          },
+          {
+            "title": "私人溫泉與迎賓葛湯和菓子時光",
+            "scope": "on-property",
+            "detail": "品嚐暖心季節葛湯與在地和菓子，隨後於私人溫泉中徹底放鬆。"
+          }
+        ],
+        "insiderTip": "館內大浴場於晚餐前後採男女湯輪替制，辦理入住時請先確認時段表以完整體驗兩座浴場。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽春氣（4至15°C，降雨適中）迎來山谷晚櫻綻放與庭園新芽初露，高海拔群峰仍點綴著白雪。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "shoulder-sweet-spot", "onsen-season"],
+        "seasonalHighlights": "四月中下旬水上町低海拔地區與溪谷兩岸迎來櫻花盛開，庭園亦隨春季懷石一同甦醒。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春季野生山菜懷石晚宴",
+            "scope": "on-property",
+            "detail": "品嚐鮮採春季山菜與清流溪魚，感受細膩優雅的季節調味。"
+          },
+          {
+            "title": "庭園露台午後茶點與鮮果時光",
+            "scope": "on-property",
+            "detail": "隨著春陽溫暖山谷，於下午 1:00 至 4:00 在庭園露台享用飲品與季節鮮果。"
+          }
+        ],
+        "insiderTip": "四月谷川山谷日落後氣溫仍迅速下降，建議備妥輕便保暖的洋蔥式穿搭。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "蔥鬱新綠與宜人氣溫（9至21°C，降雨適中）在黃金週過後，全面開放溪畔冥想露台與林間吊床。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "wellness-retreat"],
+        "seasonalHighlights": "積雪完全消融的五月，讓賓客能在翠綠楓林與清新山氣中，盡情享受溪畔瑜珈冥想區、庭園吊床與森林步道。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "溪畔冥想露台與新綠庭園漫步",
+            "scope": "on-property",
+            "detail": "在溫和的五月午後於清澈山溪旁伸展身心，並於綠意盎然的庭園悠閒散步。"
+          },
+          {
+            "title": "谷川岳纜車春日群峰全景",
+            "scope": "nearby-cultural",
+            "detail": "向山谷上方短程搭乘纜車，於清朗春空下遠眺群馬壯麗山稜。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日旅館步調格外從容寧靜。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與濕氣（14至24°C，降雨偏高）常遮蔽山景並使步道泥濘，最適合館內私人泡湯與靜謐閱讀。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "雨滴在弧形玻璃長廊與深綠中庭楓葉上閃耀，營造出極致靜謐的館內泡湯與閱讀節奏。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日套房私人湯屋與閱覽室靜享",
+            "scope": "on-property",
+            "detail": "於六月雨聲相伴的午後，在私人露天溫泉與林間書房徹底沉澱心靈。"
+          },
+          {
+            "title": "初夏過渡懷石與群馬地酒佐餐",
+            "scope": "on-property",
+            "detail": "於私密包廂細品細緻的初夏旬味與精選群馬清酒。"
+          }
+        ],
+        "insiderTip": "六月較平緩的住房率，讓臨近日期預訂週末套房變得容易許多。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "悶熱潮濕的山谷午後與夏雨（18至28°C，降雨偏高）易見林間蚊蟲，潮濕草地亦須留意山林螞蟥，惟利根川泛舟正夯。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "夏季懷石主打在地清流香魚與夏蔬，水上町著名的利根川亦吸引大批戶外玩家前來體驗泛舟與溯溪。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "利根川盛夏激流泛舟探險",
+            "scope": "nearby-cultural",
+            "detail": "投入水上町聞名的清涼急流盡情消暑，歸來後立刻享受私人溫泉。"
+          },
+          {
+            "title": "盛夏沁涼懷石晚宴",
+            "scope": "on-property",
+            "detail": "於涼爽包廂內細品冰鎮季節佳餚與清爽在地美酒。"
+          }
+        ],
+        "insiderTip": "七月潮濕草地易有山林螞蟥出沒，散步請務必行走於鋪設完善的步道，黃昏後則建議留守室內。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "暖濕天氣（19至29°C，降雨偏高）、夏季昆蟲與假期車潮降低日間舒適度，惟林蔭套房與夜風泡湯依然舒心。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "日落後涼爽山風為山谷降溫，使深夜露天溫泉與酒廊小酌成為結束悶熱白天的最佳儀式。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏夜露天風呂與酒廊微醺時光",
+            "scope": "on-property",
+            "detail": "待入夜蟬鳴漸歇、山風轉涼後，於露天湯池與酒廊徹底放鬆。"
+          },
+          {
+            "title": "私密包廂盛夏和風朝食",
+            "scope": "on-property",
+            "detail": "趁正午烈日來臨前，於涼爽室內從容享用精緻朝食。"
+          }
+        ],
+        "insiderTip": "八月盂蘭盆節請提前數月預訂，黃昏後請務必隨手關閉露台門窗以免林間昆蟲飛入。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "颱風旺季帶來較高降雨風險（15至24°C，降雨偏高），惟九月下旬起山夜轉涼，初秋野菇亦陸續登場。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "九月下旬山谷夜晚漸感秋意，第一批野生秋蕈與栗子亦陸續躍上富岡料理長的懷石餐桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋旬味懷石晚宴",
+            "scope": "on-property",
+            "detail": "搶先品味野生菇蕈與秋收山珍交織的季節轉換。"
+          },
+          {
+            "title": "清幽平日溫泉與水療靜養",
+            "scope": "on-property",
+            "detail": "趁陣雨空檔享受無人打擾的泡湯時光與靜謐山谷景致。"
+          }
+        ],
+        "insiderTip": "出發前 48 小時請留意颱風預報，並為上越新幹線班次銜接預留彈性。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的晴朗秋日（9至18°C，降雨適中）將谷川岳、一之倉澤與整座山谷染成耀眼火紅與金黃。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十月是水上町最璀璨的賞楓黃金期：火紅與金黃秋葉自谷川岳陡峭山坡一路蔓延而下，懷石料理亦迎來秋蕈與野味的美味巔峰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "谷川岳秋日紅葉纜車全景",
+            "scope": "nearby-cultural",
+            "detail": "於清冽十月秋空中搭乘纜車，俯瞰漫山遍野的紅金楓海。"
+          },
+          {
+            "title": "紅葉季懷石與群馬地酒佐餐",
+            "scope": "on-property",
+            "detail": "於俯瞰繽紛秋谷的私密包廂內，細品深秋頂級山海珍饈。"
+          }
+        ],
+        "insiderTip": "十月住宿請務必提前 4 至 6 個月預訂，並建議選擇平日造訪以避開週末山區塞車。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清冽的秋日（3至13°C，降雨偏低）將旅館自家楓葉中庭與周遭山谷點燃成火紅金黃，搭配蒸氣溫泉美不勝收。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "庭園楓樹轉為耀眼赤紅之際，谷川岳高處常已飄落初雪——呈現經典的「紅葉與雪山同框」秋冬交會奇景。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "中庭火紅楓葉與雪冠谷川岳鑑賞",
+            "scope": "on-property",
+            "detail": "細賞庭園燃燒般的秋楓與遠方初雪點綴的谷川岳交相輝映。"
+          },
+          {
+            "title": "備長炭桑拿與秋夜露天風呂",
+            "scope": "on-property",
+            "detail": "隨著十一月寒夜降臨，於備長炭桑拿與露天溫泉中徹底暖身。"
+          }
+        ],
+        "insiderTip": "十一月中下旬正值庭園楓葉最盛期，請務必提前 4 至 6 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "寒峭飄雪的初冬（-2至6°C，降雨偏低）帶來節慶冬日懷石、蒸氣私人露天風呂與早季雪況，跨年週前亦較清幽。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 6,
+          "rainLevel": "low"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十二月新雪輕灑山谷與鄰近滑雪場，富岡料理長則以冬季懷石、溫熱清酒與暖心宵夜點亮歲末。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初冬雪見溫泉與冬季懷石",
+            "scope": "on-property",
+            "detail": "於初冬細雪紛飛的山谷中，沉浸於熱氣騰騰的私人源泉。"
+          },
+          {
+            "title": "歲末節慶美饌與酒廊日本威士忌",
+            "scope": "on-property",
+            "detail": "以冬季限定懷石與珍稀日本威士忌優雅歡度十二月。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬冬韻靜謐且房價較平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季價位。"
+      }
+    }
+  },
+  {
+    "hotelId": 249,
+    "hotelName": "里山十帖 (Satoyama Jujo)",
+    "city": "南魚沼",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 10, 11],
+    "shoulderMonths": [4, 5, 9, 12],
+    "avoidMonths": [3, 6, 7, 8],
+    "annualOverview": "隱身於新潟豪雪地帶、正面迎向卷機山（Mount Makihata）的 13 間客房設計與美食聖殿，里山十帖由 150 年歷史古民家修復新生，將漢斯・韋格納（Hans J. Wegner）等北歐設計名作家具、滑順如絲的天然溫泉與發酵系「里山料理」完美融合。其山岳節奏於深厚雪國隆冬及十至十一月新米收成與紅葉季步入巔峰（請留意僅接待 12 歲以上貴賓）。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "深厚雪國隆冬（-5至2°C，降雪豐沛）呈現正對卷機山的壯觀雪牆露天風呂、鄰近頂級粉雪滑雪與發酵系冬日美饌。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "南魚沼著名的豪雪將梯田園區化為寂靜銀白聖殿，高聳雪牆就矗立在面卷機山的露天風呂旁；餐桌則以冬季保存發酵里山食材與頂級魚沼越光米驚豔味蕾。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "卷機山全景雪牆露天風呂",
+            "scope": "on-property",
+            "detail": "浸泡於滑順如絲的天然溫泉，被高聳雪牆與清冽雪山絕景環抱。"
+          },
+          {
+            "title": "冬日發酵與里山風土晚宴",
+            "scope": "on-property",
+            "detail": "細品以極簡創意演繹的雪國冬季保存食材、山林野味與晶瑩魚沼越光米。"
+          },
+          {
+            "title": "南魚沼與越後湯澤粉雪滑雪之旅",
+            "scope": "nearby-cultural",
+            "detail": "暢滑鄰近新潟深厚粉雪雪場，歸來後立刻回到北歐名椅與溫泉的懷抱。"
+          }
+        ],
+        "insiderTip": "冬季建議搭乘上越新幹線至越後湯澤站或浦佐站再轉乘館方接駁車；請留意本館僅接待 12 歲以上貴賓。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "low",
+        "ratingReason": "深厚隆冬積雪（-5至3°C，降雪豐沛）維持純粹的雪國氛圍、溫馨經典設計酒廊與極致療癒的雪見露天溫泉。",
+        "weather": {
+          "tempMinC": -5,
+          "tempMaxC": 3,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "art-design"],
+        "seasonalHighlights": "二月是南魚沼雪國風情最極致的月份，厚實雪堆映襯 150 年古民家大樑與北歐日本混搭室內空間。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "經典設計名椅與圖書酒廊靜養",
+            "scope": "on-property",
+            "detail": "雪地散步歸來後，落座世紀中葉經典名椅與溫潤古木空間悠閒閱讀。"
+          },
+          {
+            "title": "雪國雪鞋健行或新潟清酒藏參訪",
+            "scope": "concierge-access",
+            "detail": "由在地嚮導引領，深入探索新潟白雪覆蓋的稻米與清酒之鄉。"
+          }
+        ],
+        "insiderTip": "推薦指定面向卷機山的客房，於房內與浴池皆能獨享壯麗雪峰全景。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "大量融雪與泥濘（-2至8°C，降雨偏高）構成南魚沼春季新綠前的過渡期，惟溫泉泡湯依然溫潤療癒。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "融雪令里山溪流豐沛奔騰，廚房亦開始將早春山菜嫩芽與冬季保存食材巧妙結合。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "滑順美肌溫泉與慢活閱讀假期",
+            "scope": "on-property",
+            "detail": "在這座僅 13 間客房的避世旅宿，專注於泡湯、靜思與徹底休息。"
+          },
+          {
+            "title": "早春里山創意品鑑晚宴",
+            "scope": "on-property",
+            "detail": "品嚐展現新潟早春季節更迭的細膩料理。"
+          }
+        ],
+        "insiderTip": "三月融雪期間，出發前請先向館方確認接駁車班次與周邊道路狀況。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽早春日子（4至15°C，降雨適中）隨山谷積雪消退迎來雪國晚櫻綻放與清新山氣。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "shoulder-sweet-spot", "onsen-season"],
+        "seasonalHighlights": "四月中下旬南魚沼迎來比東京晚開的雪國櫻花，與卷機山頭猶存的白雪構成迷人對比。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晚春櫻花與雪冠卷機山鑑賞",
+            "scope": "on-property",
+            "detail": "欣賞山谷綻放的粉嫩櫻花映襯遠方殘雪覆頂的壯麗群峰。"
+          },
+          {
+            "title": "戶外露台與露天溫泉循環",
+            "scope": "on-property",
+            "detail": "於清朗春風中浸泡露天溫泉，隨後享用從容的季節晚宴。"
+          }
+        ],
+        "insiderTip": "四月雖午後暖陽宜人，但山區清晨依然寒涼，請備妥層次穿搭。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和陽光明媚的日子（10至22°C，降雨適中）在黃金週過後，讓注滿春水的稻田如鏡面般倒映卷機山。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "五月里山梯田注滿春水，清晰倒映卷機山與周遭翠綠群山，正式揭開新一季魚沼越光米的生長週期。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "里山水鏡稻田與山林散步",
+            "scope": "on-property",
+            "detail": "漫步莊園田園小徑，呼吸清新山氣並感受春日新綠。"
+          },
+          {
+            "title": "春季新潟里山晚宴與清酒佐餐",
+            "scope": "on-property",
+            "detail": "細品春季野生山菜與新潟名酒的清爽協奏。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日鄉間氛圍極為寧靜療癒。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與攀升濕度（15至25°C，降雨偏高）影響戶外散步，但翠綠稻田與館內經典設計空間依然靜謐宜人。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "art-design"],
+        "seasonalHighlights": "雨水滋潤茁壯的稻田與里山森林，賓客可於館內從容享用美食與天然溫泉。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日露天風呂與設計名椅酒廊",
+            "scope": "on-property",
+            "detail": "靜聽梅雨灑落稻田的韻律，隨後於藝術與設計家具酒廊徹底放鬆。"
+          },
+          {
+            "title": "發酵工藝與在地農產晚宴",
+            "scope": "on-property",
+            "detail": "於清幽的六月平日，細細品味南魚沼獨特的飲食文化。"
+          }
+        ],
+        "insiderTip": "六月低住房率讓預訂本館客房或獨棟「The House Collection」比秋冬旺季容易許多。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "暖濕的內陸山谷午後與夏季陣雨（19至29°C，降雨偏高）使日間戶外活動略顯悶熱，但傍晚山風仍帶來涼意。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "七月翠綠稻海一路延伸至卷機山腳，夏季鮮蔬與冰鎮新潟清酒則為夏夜餐桌帶來沁涼。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晨曦里山莊園靜謐散步",
+            "scope": "on-property",
+            "detail": "趁正午暑氣攀升前，於清晨漫步靜謐的田園小徑。"
+          },
+          {
+            "title": "暮色溫泉與新潟冰鎮地酒",
+            "scope": "on-property",
+            "detail": "待日落山谷氣溫降涼後，享受泡湯與沁涼地酒。"
+          }
+        ],
+        "insiderTip": "夏季黃昏後請關閉窗戶與紗門，避免鄉間昆蟲飛入室內。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "炎熱潮濕的山谷午後（20至31°C，降雨偏高）與盂蘭盆節車潮降低日間舒適度，惟翠綠田園與璀璨星空仍具魅力。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "盛夏濃綠覆蓋南魚沼，賓客可於冷氣空間欣賞設計美學，待入夜後再於星空下泡湯。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "星光下的夏夜露天風呂",
+            "scope": "on-property",
+            "detail": "日落後沉浸於滑順溫泉，仰望零光害的鄉間夏夜繁星。"
+          },
+          {
+            "title": "盛夏里山風土晚宴",
+            "scope": "on-property",
+            "detail": "細品新潟夏季農產與冰鎮餐酒搭配。"
+          }
+        ],
+        "insiderTip": "八月盂蘭盆節建議搭乘上越新幹線，完美避開關越自動車道的嚴重塞車。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "轉涼舒適的氣溫（15至25°C，降雨適中）將南魚沼稻田染成一片金黃稻浪，惟偶有初秋陣雨。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "九月飽滿的稻穗將整片南魚沼化作金黃海洋，預告頂級新米魚沼越光米與秋收季節即將登場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "金黃稻浪與卷機山秋日散步",
+            "scope": "on-property",
+            "detail": "隨著九月空氣轉涼，欣賞金黃稻海與遼闊山景的動人畫面。"
+          },
+          {
+            "title": "初秋發酵與野菇晚宴",
+            "scope": "on-property",
+            "detail": "品嚐季節菇蕈與熟成發酵交織的里山秋味。"
+          }
+        ],
+        "insiderTip": "九月偶有夏末鋒面雨帶通過，出發前請留意天氣預報。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的晴朗秋日（9至19°C，降雨偏低）歡慶頂級「魚沼越光新米」收成，同時卷機山染上火紅與金黃紅葉。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十月是里山十帖最具代表性的美食與視覺巔峰：甘甜晶瑩的新收魚沼越光米（新米）正式上桌，卷機山亦被火紅金黃秋葉全面點燃。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "魚沼越光「新米」頂級品鑑饗宴",
+            "scope": "on-property",
+            "detail": "細品剛收成炊煮、香氣四溢且粒粒晶瑩的南魚沼頂級新米。"
+          },
+          {
+            "title": "卷機山紅葉景觀露天風呂",
+            "scope": "on-property",
+            "detail": "浸泡於滑順天然溫泉中，飽覽十月如畫的群山秋色。"
+          }
+        ],
+        "insiderTip": "新米收成與賞楓重疊的十月是夢幻檔期，請務必提前 4 至 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽乾爽的晚秋（3至13°C，降雨偏低）將山谷壓軸紅葉與初雪山頭完美結合，搭配濃郁里山晚宴格外迷人。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月初山谷仍留有濃郁秋色而卷機山頂常迎來初雪覆冠，下旬則步入極致靜謐的入冬氛圍。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋冬交會溫泉與古木酒廊之夜",
+            "scope": "on-property",
+            "detail": "先於露天溫泉徹底暖身，再於古樑酒廊細品新潟在地清酒。"
+          },
+          {
+            "title": "里山豐收秋冬轉換晚宴",
+            "scope": "on-property",
+            "detail": "品嚐匯聚南魚沼農園與山林精華的季節美饌。"
+          }
+        ],
+        "insiderTip": "十一月中旬空氣清冽、住房從容，是大雪降臨前品嚐暖心料理的絕佳時節。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "寒峭多雪的初冬（-2至6°C，降雪豐沛）帶來濃郁雪國風情、蒸氣露天溫泉與冬日里山美饌，跨年週前亦較清幽。",
+        "weather": {
+          "tempMinC": -2,
+          "tempMaxC": 6,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十二月大雪覆蓋里山梯田與百年古民家，為冬日雪見泡湯與魚沼越光米饗宴鋪陳出寂靜純白舞台。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雪國初冬露天風呂靜泡",
+            "scope": "on-property",
+            "detail": "隨著白雪層層堆積於湯池四周，親身體驗道地的雪國泡湯美學。"
+          },
+          {
+            "title": "歲末里山料理與新潟地酒晚宴",
+            "scope": "on-property",
+            "detail": "以雪國保存發酵佳餚與新潟清酒溫暖歡慶歲末。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬雪景靜謐且房價平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季價位。"
+      }
+    }
+  },
+  {
+    "hotelId": 250,
+    "hotelName": "荒屋滔滔庵 (Araya Totoan)",
+    "city": "加賀",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "傳承 18 代、擁有 800 年歷史的山代溫泉名門旅館，荒屋滔滔庵坐擁全鎮名列前茅的豐沛湧泉量（每日 10 萬公升源泉掛流），將美食與藝術大師北大路魯山人的陶藝書畫珍藏、以九谷燒與山中漆器盛裝的私密包廂加賀懷石，以及「瑠璃光」、「源泉閣」、「鳥湯」三座輪替名湯與獨棟「有栖川山莊」完美融合。其文化節奏於春秋步入巔峰，隆冬則以北陸極品松葉蟹聞名。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽飄雪的北陸冬日（1至7°C，降雪豐沛）帶來魯山人風格器皿盛裝的冬季松葉蟹懷石與熱氣蒸騰的山代名湯。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 7,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "ski-snow"],
+        "seasonalHighlights": "一月正值北陸松葉蟹（加能蟹）與冬季加賀蔬菜巔峰，於私人包廂以九谷燒、山中漆器與魯山人復刻陶皿精緻呈獻；賓客更可暢泡由每日 10 萬公升源泉注入的三座名湯。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬日松葉蟹加賀懷石饗宴",
+            "scope": "on-property",
+            "detail": "於精緻九谷燒與漆器間，細品以刺身、清蒸與鍋物多吃呈現的鮮甜冬蟹。"
+          },
+          {
+            "title": "三座源泉名湯巡禮（瑠璃光、源泉閣、鳥湯）",
+            "scope": "on-property",
+            "detail": "依序體驗 1950 年代檜木打造的瑠璃光、蒸氣繚繞的源泉閣與幽暗靜謐的鳥湯。"
+          },
+          {
+            "title": "北大路魯山人茶室藝廊鑑賞",
+            "scope": "on-property",
+            "detail": "近距離細賞曾旅居山代溫泉的藝術巨匠魯山人親手創作的書法、陶藝與篆刻真跡。"
+          }
+        ],
+        "insiderTip": "冬季建議搭乘北陸新幹線至加賀溫泉站，並提前至少 1 天預約旅館免費專車接駁，免去雪中自駕。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "寒峭多雪的加賀冬日（1至8°C，降雪豐沛）迎來松葉蟹季尾聲、靜謐魯山人藝術鑑賞與極致療癒的源泉泡湯。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "art-design"],
+        "seasonalHighlights": "白雪覆蓋山代溫泉歷史湯屋街區，荒屋滔滔庵私人包廂則持續呈現晚冬松葉蟹、甜蝦與加賀根莖時蔬。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "獨棟「有栖川山莊」明治古邸下榻體驗",
+            "scope": "on-property",
+            "detail": "入住百年古木環抱、未用一根釘子移築的明治別莊，獨享專屬石造溫泉浴池。"
+          },
+          {
+            "title": "古總湯與山代溫泉老街雪中散步",
+            "scope": "nearby-cultural",
+            "detail": "步出大門於寂靜雪景中漫步歷史湯之曲輪廣場與在地九谷燒工藝小店。"
+          }
+        ],
+        "insiderTip": "晚間多道式懷石料理於舒適桌椅私密包廂內從容呈獻，建議預留 2 至 3 小時細細品味。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和早春氣溫（4至12°C，降雨適中）為加賀懷石帶來櫻鱒、春筍與山菜嫩芽，並迎接三月下旬初綻早櫻。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "櫻鱒、春櫻鯛、鮮筍與蕨菜等春季山海旬味在華麗九谷燒瓷盤上大放異彩，三月下旬加賀周邊亦迎來早櫻初綻。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春季櫻鱒與山菜加賀懷石",
+            "scope": "on-property",
+            "detail": "於傳家名器與九谷燒瓷器間，細品加賀春季山海豐收。"
+          },
+          {
+            "title": "九谷燒窯元與美術館工藝巡禮",
+            "scope": "nearby-cultural",
+            "detail": "就近走訪山代溫泉著名的彩繪瓷器工坊與九谷燒美術館。"
+          }
+        ],
+        "insiderTip": "若對晚間送餐動線聲音較敏感，預訂時可請旅館安排遠離餐廳與廚房走廊的靜謐客房。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人春光（9至18°C，降雨適中）結合鶴仙溪與山代溫泉盛開的櫻花，以及繽紛細膩的加賀春季料理。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "四月上中旬櫻花映襯加賀各條清流與古寺參道，與荒屋滔滔庵鮮嫩的春季海鮮及山菜相得益彰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鶴仙溪與那谷寺春日新綠巡禮",
+            "scope": "nearby-cultural",
+            "detail": "造訪奇岩溪谷與榮獲米其林綠色指南星級肯定的千年名剎那谷寺。"
+          },
+          {
+            "title": "庭園景觀私人露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於客房專屬露台溫泉俯瞰靜謐庭園，徹底沉澱身心。"
+          }
+        ],
+        "insiderTip": "四月住宿請提前 3 至 4 個月預訂，並記得至少提前 1 天預約加賀溫泉站免費接駁。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖晴朗的春日（14至23°C，降雨適中）在黃金週過後，展現鶴仙溪與那谷寺滿山耀眼新綠。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "onsen-season"],
+        "seasonalHighlights": "五月新綠環抱山代溫泉與加賀山谷，最適合溪畔漫步與清風相伴的露天泡湯。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鶴仙溪林蔭溪谷步道散步",
+            "scope": "nearby-cultural",
+            "detail": "於溫和五月陽光下沿清澈溪流漫步，感受滿谷翠綠新綠。"
+          },
+          {
+            "title": "館內九谷燒與山中漆器職人選物",
+            "scope": "on-property",
+            "detail": "於旅館精品選物店細賞精選在地加賀陶藝與山中漆器名作。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日旅館步調格外優雅從容。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與濕氣（18至26°C，降雨偏高）影響戶外散步，但每日 10 萬公升源泉名湯與魯山人藝術仍令假期靜謐充實。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "art-design"],
+        "seasonalHighlights": "細雨更添「鳥湯」與「源泉閣」蒸氣繚繞的禪意氛圍，賓客可於私密包廂從容享受初夏美饌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日三湯巡禮與魯山人藝術沉浸",
+            "scope": "on-property",
+            "detail": "悠然輪流浸泡三座歷史名湯，並細賞館藏魯山人書畫陶藝真跡。"
+          },
+          {
+            "title": "私密包廂初夏加賀懷石",
+            "scope": "on-property",
+            "detail": "於絕對隱密的空間中品嚐清雅細緻的初夏旬味。"
+          }
+        ],
+        "insiderTip": "六月較平緩的住房率，讓附設私人露天風呂的客房擁有極佳訂房機會。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "炎熱潮濕的北陸盛夏（22至30°C，降雨偏高）使日間步行略顯悶熱，但日本海夏季海味與涼爽包廂仍能消暑解熱。",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "夏季懷石主打日本海當令鮮魚、清流香魚與沁涼前菜，並盛裝於清涼雅致的瓷器之上。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晨間溪谷與古剎清涼散步",
+            "scope": "nearby-cultural",
+            "detail": "趁正午暑氣攀升前，於清晨走訪鄰近加賀名勝。"
+          },
+          {
+            "title": "夏夜溫泉與盛夏加賀懷石",
+            "scope": "on-property",
+            "detail": "日落後泡湯舒壓，再於涼爽私密包廂細品夏季海味。"
+          }
+        ],
+        "insiderTip": "夏季黃昏後請關閉房內窗戶，避免鄉間昆蟲飛入室內。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "酷暑高溫（23至31°C，降雨偏高）、盂蘭盆節人潮與颱風風險降低日間舒適度，但山代八月燈會與田樂舞洋溢傳統風情。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "八月山代溫泉舉行盂蘭盆節「山代萬燈會」與古裝田樂舞演出，為夏夜注入濃郁傳統文化韻味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "山代夏夜萬燈會與傳統文化散步",
+            "scope": "nearby-cultural",
+            "detail": "待日落降溫後步出旅館，感受山代溫泉獨特的夏夜祭典氛圍。"
+          },
+          {
+            "title": "午間冷氣套房與溫泉靜養",
+            "scope": "on-property",
+            "detail": "於正午最酷熱時段留守涼爽客室休憩，靜待晚間懷石開席。"
+          }
+        ],
+        "insiderTip": "八月盂蘭盆節請提早訂房，抵達時別忘了向館方確認當週祭典演出時間表。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "餘暑未消且適逢颱風降雨高峰（19至27°C，降雨偏高），氣候較不穩定，但初秋豐收風味已悄然登場。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "九月下旬夜晚轉涼，初秋野菇與栗子亦陸續為加賀懷石揭開秋日序幕。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋旬味加賀懷石",
+            "scope": "on-property",
+            "detail": "品嚐秋季野菇與日本海時令鮮魚交織的細膩轉換。"
+          },
+          {
+            "title": "清幽平日名湯與藝廊靜享",
+            "scope": "on-property",
+            "detail": "於寧靜的九月平日從容泡湯並細賞魯山人真跡。"
+          }
+        ],
+        "insiderTip": "九月颱風預報期間，請為北陸新幹線班次銜接預留彈性。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的晴朗秋日（13至21°C，降雨適中）結合十月初山代湯之川浪漫祭、秋季頂級懷石與理想散步氣候。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "culinary-peak"],
+        "seasonalHighlights": "十月初溫泉街舉辦懷舊的「山代湯之川浪漫祭」，荒屋滔滔庵亦以深秋松茸、加賀蔬菜與日本海秋魚展現極致美味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "山代湯之川浪漫祭懷舊散步",
+            "scope": "nearby-cultural",
+            "detail": "於十月初清朗秋風中，感受充滿復古情懷的溫泉小鎮慶典。"
+          },
+          {
+            "title": "深秋松茸與九谷燒加賀懷石",
+            "scope": "on-property",
+            "detail": "於華美九谷燒與山中漆器間，細品深秋頂級山海珍饈。"
+          }
+        ],
+        "insiderTip": "十月氣候宜人且溪谷清幽，住宿請務必提前 3 至 4 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清冽的秋日（7至16°C，降雨偏低）將鶴仙溪、那谷寺與旅館庭園點燃成一片火紅楓海。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月是加賀賞楓視覺巔峰：火紅楓葉映照鶴仙溪與那谷寺山林，北陸冬季松葉蟹（加能蟹）亦於此時盛大解禁。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "鶴仙溪與那谷寺秋日紅葉巡禮",
+            "scope": "nearby-cultural",
+            "detail": "漫步於加賀最負盛名的火紅楓葉溪谷與古剎林蔭之間。"
+          },
+          {
+            "title": "紅葉私人露天風呂與懷石晚宴",
+            "scope": "on-property",
+            "detail": "先於秋色環抱的源泉中泡湯，再享用豐盛的多道式加賀懷石。"
+          }
+        ],
+        "insiderTip": "賞楓季是荒屋滔滔庵全年最搶手的檔期之一，十一月住宿請務必提前 4 至 6 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "寒峭多雪的初冬（2至10°C，降雪豐沛）全面進入北陸松葉蟹巔峰季與溫潤源泉泡湯，跨年週前人潮亦較平緩。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "ski-snow"],
+        "seasonalHighlights": "十二月餐桌由鮮甜松葉蟹與加賀源助蘿蔔領銜，搭配冬至柚子暖意與每日 10 萬公升源泉注入的三座名湯格外迷人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬日松葉蟹與加賀蘿蔔懷石晚宴",
+            "scope": "on-property",
+            "detail": "於溫暖私密包廂內，細品當季鮮甜松葉蟹與加賀傳統冬蔬。"
+          },
+          {
+            "title": "雪綴庭園與三座名湯暖身巡禮",
+            "scope": "on-property",
+            "detail": "隨著冬雪輕灑庭園，依序於瑠璃光、源泉閣與鳥湯徹底暖身。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬正值松葉蟹美味巔峰且房價較平緩，能避開 12 月 28 日至 1 月 3 日的跨年旺季價位。"
+      }
+    }
+  }
+]

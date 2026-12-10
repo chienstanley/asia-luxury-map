@@ -1,0 +1,123 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private traveler profile and map preferences for an authenticated user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the document ID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name from Google profile.",
+          "maxLength": 120
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "User avatar URL from Google profile.",
+          "maxLength": 500
+        },
+        "pinStyle": {
+          "type": "string",
+          "description": "Preferred visited pin style on the map.",
+          "enum": ["pushpin", "seal"],
+          "maxLength": 16
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was last updated."
+        }
+      },
+      "required": ["uid", "displayName", "photoURL", "pinStyle", "createdAt", "updatedAt"]
+    },
+    "StayRecord": {
+      "title": "StayRecord",
+      "description": "A visited hotel record ('Been There') with optional user rating and stay month.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID matching the parent userId.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "propertyId": {
+          "type": "number",
+          "description": "Numeric hotel ID from the Asia Luxury Map catalog."
+        },
+        "rating": {
+          "type": "number",
+          "description": "Optional star rating from 0 (unrated) to 5."
+        },
+        "stayDate": {
+          "type": "string",
+          "description": "Year-month of the recorded stay (YYYY-MM).",
+          "minLength": 7,
+          "maxLength": 7,
+          "pattern": "^[0-9]{4}-[0-9]{2}$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the stay was recorded."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the stay was last updated."
+        }
+      },
+      "required": ["uid", "propertyId", "rating", "stayDate", "createdAt", "updatedAt"]
+    },
+    "ShortlistItem": {
+      "title": "ShortlistItem",
+      "description": "A hotel saved to the traveler's trip shortlist.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID matching the parent userId.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "propertyId": {
+          "type": "number",
+          "description": "Numeric hotel ID from the Asia Luxury Map catalog."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the hotel was shortlisted."
+        }
+      },
+      "required": ["uid", "propertyId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Owner-only traveler profile and map preferences."
+    },
+    "/users/{userId}/stays/{propertyId}": {
+      "schema": { "$ref": "#/entities/StayRecord" },
+      "description": "Owner-only subcollection of visited hotels ('Been There') and optional ratings."
+    },
+    "/users/{userId}/shortlist/{propertyId}": {
+      "schema": { "$ref": "#/entities/ShortlistItem" },
+      "description": "Owner-only subcollection of hotels saved to the user's trip shortlist."
+    }
+  }
+}

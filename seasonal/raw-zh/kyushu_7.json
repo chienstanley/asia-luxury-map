@@ -1,0 +1,1229 @@
+[
+  {
+    "hotelId": 284,
+    "hotelName": "屋久島 sankara 酒店及水療中心 (sankara hotel & spa Yakushima)",
+    "city": "屋久島",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 3, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "雄踞世界自然遺產屋久島蒼翠海岸懸崖並俯瞰東海，這座隸屬羅萊夏朵（Relais & Châteaux）、僅接待 13 歲以上賓客的 29 室生態秘境，將 okas 與 ayana 的法式島嶼美饌與 sankara sana 的泰式水療完美融合。其「海上阿爾卑斯」微氣候於春櫻、五至七月海龜產卵與秋高氣爽的健行季最為耀眼，唯六月梅雨與夏末颱風常影響離島航班與高速船。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和海濱冬日（8–14°C）與白雪皚皚的內陸高峰形成迷人對比，帶來靜謐淡季奢華，惟冬季強風偶爾可能延誤渡輪。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wellness-retreat", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "當屋久島海拔 1,900 公尺的內陸群山覆滿深雪時，sankara 所在的海濱高地依然溫和常綠。okas 冬季法式美饌主打鹿兒島冬魚、屋久島野鹿肉與鮮甜桶柑（Tankan），24 小時開放的圖書酒廊更常框住海面壯麗的冬日彩虹。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "okas 島嶼全套法式晚宴",
+            "scope": "on-property",
+            "detail": "於燈火輝煌的開放式廚房前，欣賞主廚以屋久島鹿肉、近海鮮魚與冬季柑橘演繹東京水準法餐。"
+          },
+          {
+            "title": "sankara sana 水療與戶外桑拿循環",
+            "scope": "on-property",
+            "detail": "於微風冬日午後享受順應自然節律的排毒芳療，並於森景桑拿徹底回暖。"
+          },
+          {
+            "title": "低海拔「屋久杉自然館（Yakusugi Land）」古杉漫步",
+            "scope": "nearby-cultural",
+            "detail": "無須攀登高海拔繩文杉所需的專業雪地裝備，即可漫步於古老覆苔屋久杉木棧道。"
+          }
+        ],
+        "insiderTip": "冬季海象較易導致高速船停航，強烈建議直接自鹿兒島搭機飛往屋久島機場（航程僅 35 分鐘）。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和海岸氣候（9–15°C）結合屋久島全年最靜謐的月份、桶柑（Tankan）採收巔峰與初綻野生山櫻。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "二月是屋久島名產「桶柑（Tankan）」的採收巔峰——多汁馥郁，現身於 ayana 的晨間現榨果汁與 okas 的精緻甜點。野生山櫻亦開始點綴霧氣繚繞的低海拔山坡。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "環島海岸自駕與桶柑（Tankan）果園品嚐",
+            "scope": "nearby-cultural",
+            "detail": "沿靜謐的環島公路緩行，邂逅野生屋久猿、屋久鹿與路旁香氣四溢的桶柑果園。"
+          },
+          {
+            "title": "24 小時圖書酒廊海景午後",
+            "scope": "on-property",
+            "detail": "啜飲季節桶柑特調，翻閱精選屋久島自然史藏書，靜候海上彩虹現身。"
+          },
+          {
+            "title": "千尋瀑布與 Toroki 瀑布專人導覽",
+            "scope": "nearby-cultural",
+            "detail": "趁淡季無觀光巴士，探訪距酒店僅 10 分鐘車程的壯麗花崗岩斷崖瀑布。"
+          }
+        ],
+        "insiderTip": "sankara 僅接待 13 歲以上賓客；二月是最容易預訂獨棟 Sandra Villa 的月份。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "漸暖的 11–18°C 海岸春日帶來盛開野生山櫻，隨著山雪消融，高海拔健行步道亦陸續重啟。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 18,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "三月野生山櫻將屋久島低海拔溪谷染成一片粉紅，融雪則重新開啟著名的白谷雲水峽苔蘚森林與繩文杉健行路線。屋久島名物「飛魚」亦重返在地餐桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "白谷雲水峽苔蘚森林私人嚮導健行",
+            "scope": "concierge-access",
+            "detail": "於清朗春氣中深入啟發吉卜力《魔法公主》的夢幻屋久杉與青苔秘境。"
+          },
+          {
+            "title": "健行後的 sankara sana 水療修復",
+            "scope": "on-property",
+            "detail": "結束山林健行後，以客製化泰式舒壓芳療徹底釋放雙腿疲勞。"
+          },
+          {
+            "title": "ayana 池畔露台春季套餐晚宴",
+            "scope": "on-property",
+            "detail": "於海景泳池畔享用融合在地飛魚與春日香草的法義料理。"
+          }
+        ],
+        "insiderTip": "請務必提前至少 4 週透過 sankara 管家團隊預約私人執照健行嚮導與酒店特製豪華便當。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 15–21°C 氣溫與屋久島春季最穩定的晴朗天氣，成就繩文杉健行與蒼翠森林的最佳時刻。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "四月完美平衡了晴朗天空、鮮翠春葉與舒適氣溫，最適合挑戰往返 10 小時的千年「繩文杉」朝聖健行。徐徐海風更讓 ayana 池畔休憩格外愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "千年神木「繩文杉」私人嚮導朝聖健行",
+            "scope": "concierge-access",
+            "detail": "破曉前攜帶酒店特製精緻便當出發，於穩定春晴中佇立於日本最古老的屋久杉神木前。"
+          },
+          {
+            "title": "海景無邊際泳池與露台日光浴",
+            "scope": "on-property",
+            "detail": "於兩場健行之間俯瞰波光粼粼的東海，從容放鬆身心。"
+          },
+          {
+            "title": "okas 慶功法式品嚐晚宴",
+            "scope": "on-property",
+            "detail": "以頂級葡萄酒與極致在地屋久島法式美饌犒賞完成長途健行的自己。"
+          }
+        ],
+        "insiderTip": "四月請提前 5 至 6 個月訂房，並避開 4 月 29 日至 5 月 5 日的黃金週，屆時繩文杉接駁巴士與離島航班將全面售罄。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "5 月 5 日黃金週過後，18–24°C 的晴暖日子迎來屋久島石楠花極盛花期與赤蠵龜上岸產卵季。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "beach-weather", "shoulder-sweet-spot"],
+        "seasonalHighlights": "五月是屋久島野生生態的華麗舞台：瀕危的北太平洋赤蠵龜於五至七月夜間陸續爬上永田田舍濱沙灘產卵，高山稜線則盛開粉白交織的野生屋久島石楠花（Shakunage）。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "永田田舍濱夜間海龜產卵生態觀察",
+            "scope": "concierge-access",
+            "detail": "參加保育認證的夜間導覽，靜靜見證野生赤蠵龜上岸產卵的動人時刻。"
+          },
+          {
+            "title": "高山野生屋久島石楠花（Shakunage）健行",
+            "scope": "concierge-access",
+            "detail": "五月下旬深入高海拔步道，欣賞粉白石楠花在千年屋久杉間綻放。"
+          },
+          {
+            "title": "泳池露台日落微醺調酒",
+            "scope": "on-property",
+            "detail": "於 22°C 溫柔海風中免費享用黃昏特調飲品。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，一次兼具絕佳健行氣候、初季海龜產卵與較充裕的航班席次。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 21–26°C 氣候伴隨全日本最豐沛的梅雨雨量，山徑濕滑且易因溪水上漲而封閉。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wildlife-nature", "wellness-retreat"],
+        "seasonalHighlights": "屋久島素有「一個月下 35 天雨」之稱，六月更是全年最濕潤的月份——青苔森林綠意發亮、瀑布氣勢磅礡，永田沙灘的海龜產卵亦不畏豪雨達到最高峰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日 sankara sana 水療深度沉浸",
+            "scope": "on-property",
+            "detail": "呼應島嶼「雨與水」的療癒哲學，當梅雨橫掃懸崖時於室內享受深層身心芳療。"
+          },
+          {
+            "title": "巔峰季海龜產卵夜間觀察",
+            "scope": "concierge-access",
+            "detail": "把握六月放晴夜晚出發，享有全年最高的赤蠵龜產卵目擊機率。"
+          },
+          {
+            "title": "屋久杉自然館煙雨木棧道漫步",
+            "scope": "nearby-cultural",
+            "detail": "沿較短且安全的木造步道，近距離感受雨水浸潤的千年古杉與發亮青苔。"
+          }
+        ],
+        "insiderTip": "務必備妥全套 Gore-Tex 防水雨具與防水登山靴，並於鹿兒島預留一天緩衝以因應豪雨造成的航班延誤。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "濕熱的 25–30°C 氣候伴隨月初梅雨與漸增的颱風風險，長途登山較耗體力，惟海洋浮潛格外迷人。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["beach-weather", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "待七月初雨勢放晴，溫暖澄澈的海灣最適合與綠蠵龜共游浮潛，或於翡翠色的安房川划行獨木舟。永田沙灘亦迎來最後一批上岸產卵的母海龜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "翡翠安房川叢林獨木舟探險",
+            "scope": "concierge-access",
+            "detail": "遠離悶熱山徑，於原始叢林環抱的平靜松石綠河面悠然划槳。"
+          },
+          {
+            "title": "一湊海灣海龜浮潛體驗",
+            "scope": "concierge-access",
+            "detail": "於溫暖澄澈的盛夏海域中，與棲息於此的野生綠蠵龜自在共游。"
+          },
+          {
+            "title": "ayana 海景露台冰鎮開胃酒與夏宴",
+            "scope": "on-property",
+            "detail": "結束陽光水上活動後，於海風露台徹底消暑小酌。"
+          }
+        ],
+        "insiderTip": "七至九月出發前 5 天務必密切關注颱風預報；一旦風暴逼近，屋久島航班與 Toppy／Rocket 高速船皆會迅速停航。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "濕熱的 25–31°C 日子迎來小海龜破殼奔海奇觀與絕佳浮潛，惟八月為颱風中斷行程風險最高的月份。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "八月黃昏的永田沙灘上演令人動容的小赤蠵龜孵化奔向大海奇景，海水亦溫暖清澈，唯東海頻繁的颱風警報可能干擾離島交通。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "永田沙灘小海龜孵化奔海觀察",
+            "scope": "concierge-access",
+            "detail": "隨保育導覽員於黃昏時分，親睹剛破殼的小海龜奮力爬向大海。"
+          },
+          {
+            "title": "全日海景無邊際泳池與戶外桑拿靜修",
+            "scope": "on-property",
+            "detail": "於海浪聲之上以冰涼熱帶特調與林蔭別墅露台悠閒度日。"
+          },
+          {
+            "title": "okas 盛夏島嶼法式美饌",
+            "scope": "on-property",
+            "detail": "品嚐融入屋久島百香果、芒果與近海鮮魚的輕盈法式饗宴。"
+          }
+        ],
+        "insiderTip": "八月務必預訂可彈性改期的機票並投保旅遊不便險——颱風可能導致滯留屋久島 24 至 48 小時。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（22–28°C），月初雖有颱風風險，但九月下旬迎來靜謐無人的初秋健行期。",
+        "weather": {
+          "tempMinC": 22,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "wildlife-nature"],
+        "seasonalHighlights": "隨著九月下旬暑假人潮散去且颱風機率遞減，屋久杉森林與環島公路重歸深邃寧靜。溫暖海水仍適合季末獨木舟體驗。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "白谷雲水峽平季靜謐健行",
+            "scope": "concierge-access",
+            "detail": "趁九月下旬人潮稀少，從容漫步於古老的苔蘚杉林秘境。"
+          },
+          {
+            "title": "安房川獨木舟與海岸單車漫遊",
+            "scope": "concierge-access",
+            "detail": "於無八月酷熱烈日的柔和陽光下，享受溫暖的季末水上活動。"
+          },
+          {
+            "title": "okas 初秋島嶼法餐與佳釀之夜",
+            "scope": "on-property",
+            "detail": "俯瞰夜色中的杉木樹冠，搶先品嚐初秋新菜單。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、別墅較易預訂且登山步道格外清幽。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽且天氣穩定的 18–24°C 日子降雨減少，造就屋久島全年最完美的秋季健行與澄澈海景。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "十月公認為屋久島首屈一指的健行黃金月：穩定晴空、舒適氣溫與清澈空氣讓繩文杉與宮之浦岳登頂皆無比迷人，okas 亦端出濃郁的秋季野味與蕈菇菜單。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "繩文杉或宮之浦岳私人嚮導深度健行",
+            "scope": "concierge-access",
+            "detail": "於全年最穩定的乾爽秋日，挑戰世界自然遺產屋久杉傳奇步道。"
+          },
+          {
+            "title": "健行後 sankara sana 泰式草本修復療程",
+            "scope": "on-property",
+            "detail": "以島嶼植物精油與草本芳療深層修復疲憊肌群。"
+          },
+          {
+            "title": "okas 秋季品嚐晚宴",
+            "scope": "on-property",
+            "detail": "以屋久島野鹿肉、近海秋魚與法國名釀歡慶清朗秋夜。"
+          }
+        ],
+        "insiderTip": "秋季是屋久島健行最高峰，十月住房與私人執照嚮導請務必提前 4 至 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和穩定的 14–20°C 海岸日子帶來清冽山氣、高海拔微紅秋色與澄澈太平洋海平線。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "當常綠屋久杉維持蒼翠之際，高海拔山脊的落葉楓與山樹於十一月染上溫潤琥珀與金黃。18°C 清朗白晝讓健行與環島自駕毫不費力。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "白谷雲水峽與太鼓岩全景健行",
+            "scope": "concierge-access",
+            "detail": "登上巨型花崗岩展望點，飽覽十一月極致澄澈的內陸森林全景。"
+          },
+          {
+            "title": "日落桑拿與圖書酒廊開胃酒",
+            "scope": "on-property",
+            "detail": "結束微涼山林健行後，凝望東海銳利的秋日落日。"
+          },
+          {
+            "title": "三岳酒造屋久島燒酎品鑑",
+            "scope": "nearby-cultural",
+            "detail": "探訪知名酒造，品飲以屋久島極軟山泉水釀製的溫潤地瓜燒酎。"
+          }
+        ],
+        "insiderTip": "十一月健行務必備妥保暖中層——海岸雖維持 18°C，但海拔 1,300 公尺的繩文杉步道氣溫將降至近 5°C。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和的 10–16°C 海岸冬日，結合靜謐淡季奢華、歲末法式美饌與內陸高峰初雪。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "十二月為 sankara 海岸懸崖帶來靜謐的淡季氛圍，高處宮之浦岳則迎來初雪。okas 的節慶品嚐菜單與熱氣氤氳的戶外桑拿，成就最療癒的歲末假期。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "okas 歲末節慶法式品嚐晚宴",
+            "scope": "on-property",
+            "detail": "以松露點綴的島嶼法餐與年份香檳歡慶十二月。"
+          },
+          {
+            "title": "平內海中溫泉（Hirauchi Kaichu Onsen）退潮秘湯體驗",
+            "scope": "nearby-cultural",
+            "detail": "趁退潮時分造訪屋久島著名、直接湧現於海岸礁岩潮池中的天然野溪溫泉。"
+          },
+          {
+            "title": "全日 sankara sana 水療與圖書酒廊靜修",
+            "scope": "on-property",
+            "detail": "俯瞰壯闊冬日海面，享受完全不受打擾的淡季寧靜。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 5–22 日）人潮稀少且尚未進入跨年週加價期，是極致靜謐的奢華空檔。"
+      }
+    }
+  },
+  {
+    "hotelId": 285,
+    "hotelName": "妙見石原莊 (Myoken Ishiharaso)",
+    "city": "霧島",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "隱身於奔流的天降川畔、距鹿兒島機場僅 15 分鐘車程，這座隸屬羅萊夏朵（Relais & Châteaux）的 18 室名門旅館，自館內七處源泉引流 100% 源泉掛流碳酸礦泉至河畔石藏套房與傳統本館。招牌溪畔露天風呂（椋之木與七實之湯）與鹿兒島懷石，於春櫻、秋日峽谷紅葉與清冽冬日泡湯季最為動人。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽冬日（2–12°C）降雨稀少，帶來熱氣騰騰的溪畔露天風呂與國寶「霧島神宮」清幽初詣。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "館內七處天然源泉為緊鄰奔流天降川的露天風呂注入滾燙熱湯。冬季鹿兒島懷石主打油花豐美的鹿兒島黑牛、黑豬肉、冬季海味與珍稀薩摩地瓜燒酎。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "溪畔露天風呂「椋之木」與「七實之湯」",
+            "scope": "on-property",
+            "detail": "緊貼奔流的天降川水面僅數吋處，浸潤於 100% 源泉掛流的碳酸礦泉。"
+          },
+          {
+            "title": "預約制私人露天風呂「睦實之湯」",
+            "scope": "on-property",
+            "detail": "預訂這座隱密石造露天湯池，獨享 30 分鐘蒸氣裊裊的冬日靜謐。"
+          },
+          {
+            "title": "國寶「霧島神宮」冬日參拜",
+            "scope": "nearby-cultural",
+            "detail": "上山駕車 25 分鐘，仰望古杉環抱的江戶時代朱紅國寶社殿。"
+          }
+        ],
+        "insiderTip": "強烈建議預訂附私人河景露天風呂的「石藏（Ishikura）」套房（きらら、うらら、ゆらら、さらら）或本館「瑠璃紫」套房，並預約自鹿兒島機場出發僅 15 分鐘的接駁計程車。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和微寒且乾爽的氣候（3–13°C）結合霧島全年最靜謐的月份、初綻梅花與從容的溪畔泡湯。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "鹿兒島偏南的緯度讓天降川溪谷於二月中旬便率先迎來春意與綻放梅林。靜謐午後最適合前往 10 分鐘車程外建於 1903 年的懷舊木造「嘉例川車站」。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "百年木造「嘉例川車站（1903 年）」與限定鐵路便當",
+            "scope": "nearby-cultural",
+            "detail": "前往 10 分鐘車程外的鹿兒島最古老木造車站，感受懷舊鄉間風情。"
+          },
+          {
+            "title": "莊園七源泉五湯巡禮",
+            "scope": "on-property",
+            "detail": "細細體會包含「天降殿」大浴場在內，石原莊五座各異浴池的微妙泉溫與礦物膚觸。"
+          },
+          {
+            "title": "薩摩燒酎與冬季鹿兒島黑豬懷石",
+            "scope": "on-property",
+            "detail": "品嚐鮮嫩甘甜的鹿兒島黑豬肉與冬季薩摩珍饈，佐以職人燒酎。"
+          }
+        ],
+        "insiderTip": "公共浴場於每週一或週二上午 10:00–12:00 進行清潔維護，客房私人溫泉則 24 小時全天候開放。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和的 7–17°C 春日搭配適中降雨，喚醒天降川畔與霧島神宮古杉參道的初綻早櫻。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "三月下旬為石原莊石牆外的天降川河岸與霧島神宮染上粉紅春櫻。鹿兒島春筍與野生山菜亦隨之登上餐廳餐桌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "櫻花映水溪畔露天風呂",
+            "scope": "on-property",
+            "detail": "聆聽春汛急流，任粉嫩櫻瓣隨風輕拂戶外天然礦泉。"
+          },
+          {
+            "title": "春季鹿兒島懷石晚宴",
+            "scope": "on-property",
+            "detail": "品嚐剛採收的鹿兒島竹筍、春鯛與頂級鹿兒島黑牛。"
+          },
+          {
+            "title": "霧島藝術之森雕塑公園賞櫻自駕",
+            "scope": "nearby-cultural",
+            "detail": "往北駕車 30 分鐘，於春日花坡間細賞草間彌生與 Jonathan Borofsky 的戶外雕塑。"
+          }
+        ],
+        "insiderTip": "鹿兒島早櫻向來吸引大批春季旅人，三月下旬的「石藏」河景套房務必提前 4 至 6 個月預訂。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 11–21°C 氣候帶來四月初滿開櫻花、翠綠河谷與理想的火山國立公園巡禮條件。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "四月上旬滿開櫻花籠罩天降川溪谷與霧島神社，月底則由鮮嫩新綠青楓接棒。20°C 晴朗白晝讓露天泡湯與河畔小憩無比愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "石藏套房河景私人溫泉與露台朝食",
+            "scope": "on-property",
+            "detail": "於陽光灑落的春晨，在奔流溪水上方享受私人溫泉並享用精緻朝食。"
+          },
+          {
+            "title": "霧島神宮古杉與春花散策",
+            "scope": "nearby-cultural",
+            "detail": "前往 25 分鐘車程外的國寶神宮，欣賞春花映襯朱紅社殿。"
+          },
+          {
+            "title": "福山黑醋壺田與櫻島海灣探訪",
+            "scope": "nearby-cultural",
+            "detail": "往南駕車 25 分鐘，欣賞數千只傳統黑醋陶壺整齊排列於櫻島海灣畔的壯觀奇景。"
+          }
+        ],
+        "insiderTip": "避開 4 月 29 日至 5 月 5 日的黃金週，屆時霧島國立公園山道與鹿兒島機場人車湧現。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "5 月 5 日黃金週過後，16–25°C 的晴暖日子展現翠綠河岸與韓國岳盛開的深山霧島杜鵑。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "黃金週過後的五月將天降川峽谷染成電光新綠，鄰近的蝦野高原與韓國岳火山稜線亦鋪滿粉紅野生深山霧島杜鵑。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "蝦野高原與韓國岳杜鵑花海健行",
+            "scope": "nearby-cultural",
+            "detail": "五月下旬上山駕車 35 分鐘，漫步於火山口湖與野生粉紅杜鵑之間。"
+          },
+          {
+            "title": "健行後溪畔含鐵碳酸泉暖浴",
+            "scope": "on-property",
+            "detail": "於奔流溪聲陪伴下，浸潤於石原莊富含鐵質與碳酸的天然名泉舒緩雙腿。"
+          },
+          {
+            "title": "初夏天降川香魚（Ayu）懷石",
+            "scope": "on-property",
+            "detail": "以現捕在地溪谷香魚與鹿兒島夏蔬歡慶初夏。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，兼享高山杜鵑花海與清幽的河畔套房。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 20–27°C 南九州梅雨季豪雨令天降川水位上漲並限制高原健行。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "六月豪雨令天降川氣勢磅礡，峽谷青苔與蕨類更顯翠綠。遮雨的室內湯屋、石藏私人露天風呂與多道式鹿兒島懷石，讓雨天成為最溫馨的靜修時光。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "天降殿大浴場與私人湯屋聽雨暖浴",
+            "scope": "on-property",
+            "detail": "於遮雨的石木湯屋中，靜聽梅雨與奔騰溪水的交響樂章。"
+          },
+          {
+            "title": "慢節奏鹿兒島懷石與薩摩燒酎品鑑",
+            "scope": "on-property",
+            "detail": "於陰雨午後留守館內，深度探索多款珍稀薩摩燒酎。"
+          },
+          {
+            "title": "煙雨霧島神宮靜心參拜",
+            "scope": "nearby-cultural",
+            "detail": "於幾乎無遊客的靜謐中，仰望薄霧繚繞的千年古杉與濕潤朱紅社殿。"
+          }
+        ],
+        "insiderTip": "六月豪雨若導致溪水暴漲，緊貼河面的最低處露天風呂可能暫停開放——預訂附高處私人風呂的「石藏」客房即可確保泡湯無虞。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "濕熱的 24–31°C 氣候伴隨月初梅雨令正午觀光吃力，惟入夜林蔭溪風帶來宜人涼意。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "奔流的天降川於日落後為林蔭峽谷帶來天然涼風。夏季懷石主打炭烤香魚、冰鎮鹿兒島夏蔬與加冰塊暢飲的爽口薩摩燒酎。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夏季香魚與鹿兒島黑牛晚宴",
+            "scope": "on-property",
+            "detail": "於涼爽室內品嚐時令溪魚、冰鎮高湯與頂級鹿兒島和牛。"
+          },
+          {
+            "title": "暮色溪畔露天風呂",
+            "scope": "on-property",
+            "detail": "待黃昏峽谷涼氣降臨，再於溪畔悠然享受露天泡湯。"
+          },
+          {
+            "title": "丸尾瀑布清晨納涼散策",
+            "scope": "nearby-cultural",
+            "detail": "趁正午高溫前上山 20 分鐘，欣賞由溫泉水匯聚而成的乳藍色瀑布。"
+          }
+        ],
+        "insiderTip": "七、八月黃昏務必隨手關妥套房拉門，以防河谷昆蟲飛入室內。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "炎熱的 25–32°C 白晝搭配陰涼河谷夜風與涼爽的蝦野高原自駕相當愜意，惟仍需留意颱風。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "onsen-season"],
+        "seasonalHighlights": "當鹿兒島平地酷熱難耐時，妙見溫泉濃蔭蔽日的溪谷與海拔 1,200 公尺的蝦野高原提供清爽避暑去處。冰鎮薩摩燒酎與星夜溪畔泡湯為八月定調從容節奏。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "蝦野高原清涼火山口湖避暑",
+            "scope": "nearby-cultural",
+            "detail": "上山駕車 35 分鐘步入 24°C 的火山湖步道，徹底逃離平地酷暑。"
+          },
+          {
+            "title": "夏夜繁星下的足湯與溪畔溫泉",
+            "scope": "on-property",
+            "detail": "日落山谷降溫後，於天降川潺潺水聲中徹底放鬆。"
+          },
+          {
+            "title": "盛夏鹿兒島黑豬與時蔬懷石",
+            "scope": "on-property",
+            "detail": "品嚐陽光熟成的薩摩夏蔬與鮮嫩黑豬肉。"
+          }
+        ],
+        "insiderTip": "八月請密切關注九州颱風預報；石原莊距鹿兒島機場僅 15 分鐘車程，即使航班異動也極易彈性調整。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫漸降（20–28°C），月初雖有颱風風險，但九月下旬迎來清幽溪岸與微涼秋夜。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "onsen-season"],
+        "seasonalHighlights": "隨著九月下旬暑濕消退，初秋蕈菇、薩摩番薯與秋日溪魚陸續登上餐桌。較稀少的人潮讓獨享溪畔露天風呂格外寧靜。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋鹿兒島懷石晚宴",
+            "scope": "on-property",
+            "detail": "品嚐剛採收的薩摩番薯、初秋蕈菇與鹿兒島黑牛。"
+          },
+          {
+            "title": "五座溫泉浴場從容巡禮",
+            "scope": "on-property",
+            "detail": "趁九月平季住房率較緩，靜靜獨享椋之木與睦實之湯。"
+          },
+          {
+            "title": "霧島藝術之森平季賞藝",
+            "scope": "nearby-cultural",
+            "detail": "於九月下旬涼爽秋風中漫步山坡戶外雕塑公園。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、石藏套房較易預訂且房價相對親民。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 15–23°C 晴日降雨稀少，帶來絕佳霧島健行、澄澈櫻島視野與極致溪畔泡湯。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "澄澈的十月晴空讓跨越錦江灣遠眺冒煙櫻島火山的視野無比銳利，蝦野高原亦翻湧金黃芒草。豐盛的秋季鹿兒島懷石與剛蒸餾出的「新燒酎（Shin-shochu）」同步登場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋季新燒酎（Shin-shochu）與鹿兒島懷石",
+            "scope": "on-property",
+            "detail": "品飲香氣馥郁的當季新燒酎，搭配頂級鹿兒島黑牛與秋茸。"
+          },
+          {
+            "title": "蝦野高原火山口湖秋日健行",
+            "scope": "nearby-cultural",
+            "detail": "於 18°C 和煦秋陽下輕鬆漫步火山步道，欣賞高處初紅秋葉。"
+          },
+          {
+            "title": "黃金時刻溪畔露天風呂",
+            "scope": "on-property",
+            "detail": "於秋日暮色中浸潤源泉掛流礦泉，聆聽天降川水聲。"
+          }
+        ],
+        "insiderTip": "十月清朗秋氣最能展現河畔露台魅力，石藏套房請務必提前 3 至 5 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清冽的 9–18°C 日子將天降川峽谷與霧島神宮古杉參道點燃成極盛緋紅。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月中下旬將石原莊露天風呂對岸的峽谷峭壁染成緋紅與金黃，霧島神宮的朱紅鳥居亦在熾熱秋楓映襯下熠熠生輝。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "緋紅峽谷溪畔露天風呂沉浸",
+            "scope": "on-property",
+            "detail": "浸潤於椋之木熱湯中，靜看秋葉隨天降川清流緩緩漂過。"
+          },
+          {
+            "title": "霧島神宮國寶紅楓參拜",
+            "scope": "nearby-cultural",
+            "detail": "上山 25 分鐘，欣賞燦爛紅楓映襯國寶社殿的經典秋景。"
+          },
+          {
+            "title": "盛秋鹿兒島懷石與熱水割燒酎（Oyuwari）",
+            "scope": "on-property",
+            "detail": "結束微寒暮色散步後，以薩摩秋珍與溫潤熱水割燒酎徹底暖身。"
+          }
+        ],
+        "insiderTip": "十一月中下旬請提前 5 至 6 個月預訂，尤以面河的石藏與本館特別套房最為搶手。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冽的 4–13°C 氣候，結合十二月初峽谷殘楓、七源泉暖湯與歲末前靜謐款待。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "十二月初溫暖的南九州峽谷仍留有晚楓，隨後迎來清冷冬氣。熱騰騰的溪畔溫泉、暖心鹿兒島黑豬鍋與距機場僅 15 分鐘的便捷交通，讓歲末假期無比從容。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "霜晨溪畔露天風呂",
+            "scope": "on-property",
+            "detail": "感受清冷十二月空氣與深層暖身碳酸礦泉的極致療癒。"
+          },
+          {
+            "title": "歲末鹿兒島黑牛與冬季海味懷石",
+            "scope": "on-property",
+            "detail": "以豐盛的薩摩冬季旬味歡慶十二月。"
+          },
+          {
+            "title": "霧島神宮歲末清幽參拜",
+            "scope": "nearby-cultural",
+            "detail": "趕在元旦初詣人潮湧現前，於靜謐冬陽下向國寶神宮祈福。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 5–22 日）住房清幽且機場接駁順暢，尚未進入新年假期加價期。"
+      }
+    }
+  },
+  {
+    "hotelId": 334,
+    "hotelName": "忘之里 雅敘苑 (GAJOEN (Myoken Onsen))",
+    "city": "霧島",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7],
+    "annualOverview": "名為「忘之里（被遺忘的村落）」，這座緊鄰天降川（距鹿兒島機場僅 15 分鐘）的傳奇 10 室茅草屋旅館，正是全日本首創客房專屬露天風呂（「風」房型）的先驅。其以自有農園當日現採蔬果與放牧地雞打造的鹿兒島鄉土美饌，以及巨岩鑿刻的天然溫泉，於春櫻、秋楓與冬日圍爐裏之夜最為動人。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽冬日（2–12°C）降雨稀少，於茅草屋簷下浸潤巨岩露天風呂並品嚐農場現採暖鍋，格外療癒。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "嫋嫋炊煙自天降川畔的茅草古民家屋頂升起。晚宴歌頌鹿兒島冬日田園豐收——莊園放牧地雞、當晨現採傳家冬根時蔬與鹿兒島黑豬——佐以熱氣騰騰的天然石鑿溫泉。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "入住日本首創露天風呂客房「風（Kaze）」",
+            "scope": "on-property",
+            "detail": "親身體驗開創日本旅館史先河的半露天木造露台與 100% 純天然巨岩溫泉。"
+          },
+          {
+            "title": "當日現採農園鹿兒島鄉土晚宴",
+            "scope": "on-property",
+            "detail": "品嚐當日清晨採摘的有機時蔬與現宰放牧地雞所烹製的質樸靈魂料理。"
+          },
+          {
+            "title": "樓中樓離館「椿（Tsubaki）」圍爐裏冬夜",
+            "scope": "on-property",
+            "detail": "於一樓炭火地爐旁圍爐取暖，再步入專屬溫泉起居室泡湯。"
+          }
+        ],
+        "insiderTip": "訂房於入住前 6 個月開放——追求歷史意義首選「風（Kaze）」、偏愛私人圍爐裏選「椿（Tsubaki）」，嚮往天降川全景則選「空（Sora）」或「光（Hikari）」。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "溫和微寒且乾爽的氣候（3–13°C）結合霧島全年最靜謐的月份、茅草古村寧靜與初綻梅花。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "南九州溫和冬日為田園莊園帶來初綻梅花，放牧母雞悠閒漫步於茅草屋旁。配備地暖的「溫泉起居室（Living Room with Onsen）」套房（欅、櫻、紅）讓您於沙發與礦泉間輕鬆切換。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「溫泉起居室」套房慢活靜修",
+            "scope": "on-property",
+            "detail": "於「欅（Keyaki）」或「櫻（Sakura）」等地暖套房中，在沙發旁直接滑入巨岩天然溫泉。"
+          },
+          {
+            "title": "雅敘苑茅草古村與農園晨間漫步",
+            "scope": "on-property",
+            "detail": "於清朗冬陽下漫步茅草屋簷、有機菜圃與奔流的天降川畔。"
+          },
+          {
+            "title": "百年木造「嘉例川車站（1903 年）」懷舊探訪",
+            "scope": "nearby-cultural",
+            "detail": "搭計程車 10 分鐘造訪鹿兒島最古老木造車站，感受純樸鄉間風情。"
+          }
+        ],
+        "insiderTip": "二月無須提前整整半年搶房，是最容易入手雅敘苑 10 間夢幻離館的月份。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫和的 7–17°C 春日搭配適中降雨，喚醒茅草屋旁的春櫻並將鮮嫩竹筍送上農園餐桌。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "三月下旬為天降川河岸與質樸木造離館點綴粉紅春櫻。自有農園亦開始採收鮮嫩春蔬、野生山菜與竹筍，譜寫充滿生命力的鹿兒島春宴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「空（Sora）」或「光（Hikari）」面河半露天溫泉",
+            "scope": "on-property",
+            "detail": "敞開大片景觀窗，任春日溪風與飄落櫻瓣輕拂私人湯池。"
+          },
+          {
+            "title": "春季農園現採鹿兒島晚宴",
+            "scope": "on-property",
+            "detail": "品嚐現挖春筍、山野菜與炭烤在地頂級肉品。"
+          },
+          {
+            "title": "霧島神宮賞櫻兜風",
+            "scope": "nearby-cultural",
+            "detail": "上山駕車 25 分鐘，欣賞春櫻映襯國寶社殿的絕美風光。"
+          }
+        ],
+        "insiderTip": "雅敘苑 10 棟茅草離館於三月下旬至四月極速售罄，建議於 6 個月前開放預訂當下立即鎖定。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 11–21°C 氣候結合天降川畔四月初滿開櫻花與如詩如畫的田園古村寧靜。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 21,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "四月上旬滿開櫻花簇擁雅敘苑的青苔石階與茅草屋頂，隨後由蒼翠春綠接棒。20°C 暖陽讓露天泡湯與面河木廊小憩無比愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春櫻下的清晨溪畔石鑿溫泉",
+            "scope": "on-property",
+            "detail": "伴隨清脆鳥鳴與天降川水聲，浸潤於 100% 純天然巨岩溫泉。"
+          },
+          {
+            "title": "莊園現撿鮮蛋與爐灶炊飯田園朝食",
+            "scope": "on-property",
+            "detail": "以剛拾取的放牧鮮蛋、柴火爐灶炊飯與季節漬物開啟明媚春晨。"
+          },
+          {
+            "title": "霧島藝術之森春日賞藝",
+            "scope": "nearby-cultural",
+            "detail": "往北駕車 30 分鐘，於春花山坡間漫步當代戶外雕塑展。"
+          }
+        ],
+        "insiderTip": "若計畫自駕暢遊霧島國立公園，請避開 4 月 29 日至 5 月 5 日的黃金週車潮。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "5 月 5 日黃金週過後，16–25°C 的晴暖日子將蒼翠河谷染成電光新綠，高原杜鵑亦燦爛盛放。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "黃金週過後的五月將雅敘苑茅草屋頂包裹於透亮新綠青楓之中，鄰近的蝦野高原與韓國岳亦鋪滿粉紅野生深山霧島杜鵑。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "蝦野高原野生杜鵑健行",
+            "scope": "nearby-cultural",
+            "detail": "五月下旬上山駕車 35 分鐘，漫步於火山口湖與盛開粉紅杜鵑之間。"
+          },
+          {
+            "title": "新綠露天溫泉與河畔木廊小憩",
+            "scope": "on-property",
+            "detail": "於翡翠樹冠下聆聽天降川奔流，徹底放鬆身心。"
+          },
+          {
+            "title": "初夏農園鮮蔬與薩摩燒酎晚宴",
+            "scope": "on-property",
+            "detail": "品嚐數小時前剛採摘的五月嫩蔬，佐以珍稀鹿兒島地瓜燒酎。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，享有極致清幽的十室氛圍與最透亮的新綠森景。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "潮濕的 20–27°C 九州梅雨季豪雨限制高原出遊，惟煙雨茅草屋與室內溫泉起居室更顯療癒。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "六月豪雨為雅敘苑的茅草屋簷、青苔巨石與蒼翠河谷添上深邃詩意。全封閉且配備地暖與大片景觀窗的「溫泉起居室」套房，讓梅雨季節化作溫馨避雨秘境。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "「溫泉起居室」聽雨暖浴",
+            "scope": "on-property",
+            "detail": "於室內巨岩溫泉中，靜聽綿綿梅雨敲打茅草屋頂的療癒天籟。"
+          },
+          {
+            "title": "慢節奏產地直送鹿兒島鄉土盛宴",
+            "scope": "on-property",
+            "detail": "無須踏出房門，從容細品充滿溫度的鹿兒島田園料理與燒酎。"
+          },
+          {
+            "title": "煙雨清晨探訪霧島神宮",
+            "scope": "nearby-cultural",
+            "detail": "於戲劇性梅雨薄霧與極少遊客中，感受國寶神宮的莊嚴靜謐。"
+          }
+        ],
+        "insiderTip": "六月是較容易於短時間內預訂雅敘苑人氣離館的清幽淡季空檔。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "濕熱的 24–31°C 氣候伴隨月初梅雨令正午觀光略悶，惟入夜林蔭溪風帶來涼爽慰藉。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "在天降川畔成熟森林的庇護下，質樸離館於黃昏後明顯轉涼。自有農園迎來陽光熟成的番茄、茄子與甜玉米等盛夏豐收。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "盛夏農園產地直送晚宴",
+            "scope": "on-property",
+            "detail": "品嚐當晨現採的盛夏時蔬、炭烤溪谷香魚與冰鎮薩摩燒酎。"
+          },
+          {
+            "title": "暮色溪畔巨岩溫泉",
+            "scope": "on-property",
+            "detail": "待日落峽谷涼風吹拂後，再於溪畔悠然泡湯。"
+          },
+          {
+            "title": "丸尾瀑布清晨納涼散策",
+            "scope": "nearby-cultural",
+            "detail": "趁正午烈日前上山 20 分鐘，欣賞乳藍色地熱瀑布。"
+          }
+        ],
+        "insiderTip": "七、八月林蔭河谷自然吸引夏季昆蟲，黃昏時分務必隨手關妥離館紗門。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "炎熱的 25–32°C 白晝搭配陰涼茅草古村與涼爽蝦野高原自駕相當舒心，惟仍需留意颱風。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "onsen-season"],
+        "seasonalHighlights": "逃離平地酷暑步入林蔭茅草古村與海拔 1,200 公尺的蝦野高原，搭配冰鎮鹿兒島燒酎與伴隨溪聲的深夜泡湯，成就從容的盛夏節奏。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "蝦野高原清涼火山口湖避暑",
+            "scope": "nearby-cultural",
+            "detail": "上山駕車 35 分鐘步入微風徐徐的火山湖步道，遠離平地酷暑。"
+          },
+          {
+            "title": "星夜天降川畔露天溫泉",
+            "scope": "on-property",
+            "detail": "待晚風為山谷降溫後，浸潤於天然礦泉仰望夏夜繁星。"
+          },
+          {
+            "title": "莊園自產夏蔬與放牧地雞盛宴",
+            "scope": "on-property",
+            "detail": "於涼爽原木私密空間細品最道地的鹿兒島鄉土美饌。"
+          }
+        ],
+        "insiderTip": "八月請密切關注九州颱風預報；雅敘苑距鹿兒島機場僅 15 分鐘車程，調整航班相當從容。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫漸降（20–28°C），月初雖有颱風風險，但九月下旬迎來微涼秋夜與初秋農園豐收。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "隨著九月下旬暑濕消退，剛採收的薩摩番薯、初秋蕈菇與清涼秋夜重返雅敘苑的田園水岸。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋農園豐收晚宴",
+            "scope": "on-property",
+            "detail": "品嚐現挖鹿兒島番薯、秋根時蔬與莊園放牧地雞。"
+          },
+          {
+            "title": "「空（Sora）」或「光（Hikari）」河景從容泡湯",
+            "scope": "on-property",
+            "detail": "趁平季人潮稀少，於九月下旬涼風中獨享天降川景致。"
+          },
+          {
+            "title": "霧島藝術之森平季賞藝",
+            "scope": "nearby-cultural",
+            "detail": "避開秋季人潮，悠閒漫步於戶外當代雕塑之間。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低且雅敘苑 10 間離館的訂房彈性大增。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 15–23°C 晴日降雨稀少，帶來豐盛的產地直送秋收與澄澈霧島山景。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "乾爽澄澈的十月晴空照亮南方冒煙的櫻島火山與蝦野高原的金黃芒草。剛蒸餾出的鹿兒島「新燒酎（Shin-shochu）」與雅敘苑秋收農園美饌堪稱絕配。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋收農園美饌與「新燒酎」搭餐",
+            "scope": "on-property",
+            "detail": "品飲當季新燒酎，搭配秋根時蔬、蕈菇與鹿兒島黑豬肉。"
+          },
+          {
+            "title": "蝦野高原火山口湖秋日健行",
+            "scope": "nearby-cultural",
+            "detail": "於 18°C 和煦秋陽下輕鬆漫步，欣賞高處初紅秋葉。"
+          },
+          {
+            "title": "「風（Kaze）」離館暮色巨岩露天風呂",
+            "scope": "on-property",
+            "detail": "於清朗十月繁星之下，浸潤於石鑿天然礦泉。"
+          }
+        ],
+        "insiderTip": "雅敘苑 10 棟茅草離館是鹿兒島最受鍾愛的秋日秘境，十月住房請務必提前 4 至 6 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清冽的 9–18°C 日子將天降川峽谷與霧島神宮點燃成極盛緋紅。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月中下旬將天降川對岸峭壁與雅敘苑青苔小徑染成熾熱緋紅與金黃，霧島神宮的朱紅社殿亦在極盛秋楓映襯下格外耀眼。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "緋紅峽谷露天溫泉沉浸",
+            "scope": "on-property",
+            "detail": "浸潤於 100% 純天然溫泉中，靜看火紅楓葉飄過茅草屋簷。"
+          },
+          {
+            "title": "霧島神宮國寶紅楓巡禮",
+            "scope": "nearby-cultural",
+            "detail": "上山駕車 25 分鐘，欣賞燦爛紅楓環抱國寶神宮。"
+          },
+          {
+            "title": "盛秋鄉土盛宴與熱水割燒酎（Oyuwari）",
+            "scope": "on-property",
+            "detail": "結束微寒暮色散步後，以充滿溫度的鹿兒島料理與熱水割燒酎徹底暖身。"
+          }
+        ],
+        "insiderTip": "十一月中下旬務必於 6 個月前開放訂房當下搶訂；另請留意雅敘苑取消手續費自入住前 7 天起算。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冽的 4–13°C 氣候，結合十二月初峽谷殘楓、熱騰騰巨岩溫泉與溫馨爐火款待。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "十二月初溫暖的南九州峽谷仍留有晚楓搖曳，隨後清冷冬氣降臨。熱氣氤氳的石鑿溫泉、地暖溫泉起居室與豐盛的農園冬宴，構築出雋永的歲末暖意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "霜晨溪畔巨岩溫泉暖浴",
+            "scope": "on-property",
+            "detail": "感受清冷十二月空氣與深層暖身天然礦泉的極致療癒。"
+          },
+          {
+            "title": "歲末農園鹿兒島冬日盛宴",
+            "scope": "on-property",
+            "detail": "以傳家冬季時蔬、莊園放牧地雞與鹿兒島黑豬歡慶十二月。"
+          },
+          {
+            "title": "霧島神宮歲末清幽參拜",
+            "scope": "nearby-cultural",
+            "detail": "趕在元旦初詣人潮前，於寧靜冬陽下造訪神聖古社。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 5–22 日）人潮稀少，並享有距鹿兒島機場僅 15 分鐘的絕佳便利，是靜謐奢華的歲末空檔。"
+      }
+    }
+  }
+]

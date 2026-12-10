@@ -1,0 +1,1123 @@
+[
+  {
+    "hotelId": 275,
+    "hotelName": "SIMOSE ART GARDEN VILLA",
+    "city": "Otake",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "Facing the calm Seto Inland Sea in Otake just across from Miyajima, this architectural art auberge pairs ten detached Shigeru Ban villas—reimagining iconic works like the Paper House and Double-Roof House—with the floating glass galleries of Simose Art Museum and SIMOSE French Restaurant. Mild spring blossoms, blooming Emile Gallé gardens, and crisp autumn seascapes define its prime seasons.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny Seto Inland Sea winter days (2 to 10C, low rain) deliver razor-sharp views of Miyajima, peak Hiroshima oysters, and major museum exhibition changeovers.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Dry winter skies turn the Seto Inland Sea mirror-calm while Hiroshima's prized winter oysters peak at SIMOSE French Restaurant and the adjacent museum transitions from Emile Gallé ceramics into its spring doll and contemporary art showcases.",
+        "oneTimeEvents": [
+          {
+            "title": "Emile Gallé ― The Allure of His Ceramics",
+            "startDate": "2026-09-12",
+            "endDate": "2027-01-11",
+            "note": "Final weeks of the Art Nouveau ceramics showcase on-site at Simose Art Museum."
+          },
+          {
+            "title": "Hina Dolls of the Shimose Family—To Celebrate, To Cherish",
+            "startDate": "2027-01-19",
+            "endDate": "2027-04-11",
+            "note": "Historic family doll exhibition opening on-site at Simose Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "After-Hours Architecture & Simose Art Museum Walk",
+            "scope": "on-property",
+            "detail": "Explore Shigeru Ban's floating movable glass galleries and waterfront mirror facade in crisp winter light."
+          },
+          {
+            "title": "Winter Hiroshima Oyster Degustation at SIMOSE French Restaurant",
+            "scope": "on-property",
+            "detail": "Savor peak-season Setouchi oysters and regional winter harvests paired with sommelier-selected French wines."
+          },
+          {
+            "title": "Private Open-Air Bathing in Paper House or Kielsteg Villas",
+            "scope": "on-property",
+            "detail": "Warm up in your villa's private outdoor bath or Jacuzzi overlooking the quiet winter sea."
+          }
+        ],
+        "insiderTip": "Note that the property welcomes guests aged 13 and over (10+ for House of Furniture only), and Simose Art Museum is closed on Mondays—plan Tuesday-through-Sunday stays."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Chilly, dry coastal weather (2 to 11C, low rain) keeps tourist crowds minimal while Miyajima's Oyster Festival and dual on-site exhibitions shine.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Nearby Miyajima celebrates its annual Oyster Festival in mid-February while Simose Art Museum showcases both the Shimose Family Hina Dolls and contemporary artist J YOUNG's light-filled installations.",
+        "oneTimeEvents": [
+          {
+            "title": "Hina Dolls of the Shimose Family—To Celebrate, To Cherish",
+            "startDate": "2027-01-19",
+            "endDate": "2027-04-11",
+            "note": "Heirloom Japanese doll showcase right on-site at Simose Art Museum."
+          },
+          {
+            "title": "J YOUNG: Memory and Glimmer",
+            "startDate": "2027-01-22",
+            "endDate": "2027-04-11",
+            "note": "Contemporary art exhibition running on-site at Simose Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Dual Exhibition Viewing at Simose Art Museum",
+            "scope": "on-property",
+            "detail": "Contrast Edo-to-Showa heirloom Hina dolls with J YOUNG's luminous contemporary works steps from your villa."
+          },
+          {
+            "title": "Miyajima Island & Itsukushima Shrine Day Trip",
+            "scope": "nearby-cultural",
+            "detail": "Take a 20-minute drive and short ferry to sample grilled winter oysters and visit the iconic floating torii gate."
+          }
+        ],
+        "insiderTip": "Book the All-Inclusive Plan to bundle dinner, breakfast, in-villa minibar, and complimentary shuttle transfers from JR Otake or Kuba Station."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild, brightening spring days (5 to 15C, moderate rain) pair awakening Emile Gallé gardens with early Setouchi cherry blossoms.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "cherry-blossom", "culinary-peak"],
+        "seasonalHighlights": "Spring blossoms begin opening across the Emile Gallé Garden and nearby Iwakuni's Kintaikyo Bridge in late March while spring sea bream (sakura-dai) arrives at SIMOSE French Restaurant.",
+        "oneTimeEvents": [
+          {
+            "title": "Hina Dolls of the Shimose Family—To Celebrate, To Cherish",
+            "startDate": "2027-01-19",
+            "endDate": "2027-04-11",
+            "note": "Spring doll exhibition on-site at Simose Art Museum."
+          },
+          {
+            "title": "J YOUNG: Memory and Glimmer",
+            "startDate": "2027-01-22",
+            "endDate": "2027-04-11",
+            "note": "Contemporary art exhibition on-site at Simose Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Spring Botanical Walk in Emile Gallé's Garden",
+            "scope": "on-property",
+            "detail": "Stroll the oceanfront garden inspired by the French glassmaker's botanical motifs as spring flowers awaken."
+          },
+          {
+            "title": "Kintaikyo Bridge & Iwakuni Castle Excursion",
+            "scope": "nearby-cultural",
+            "detail": "Drive 15 minutes west to cross Japan's iconic five-arched wooden bridge framed by budding riverside cherry trees."
+          }
+        ],
+        "insiderTip": "Request the Double-Roof House or Cross-Wall House for expansive glass terraces that frame mild March sea breezes."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Pleasant spring temperatures (10 to 20C, moderate rain) deliver peak cherry blossoms at Kintaikyo Bridge and Miyajima alongside calm Setouchi sunsets.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Full sakura bloom frames Iwakuni's Kintaikyo Bridge and Miyajima's five-story pagoda in early April, while SIMOSE's spring exhibitions conclude on April 11.",
+        "oneTimeEvents": [
+          {
+            "title": "Hina Dolls of the Shimose Family—To Celebrate, To Cherish",
+            "startDate": "2027-01-19",
+            "endDate": "2027-04-11",
+            "note": "Final weeks of the heirloom doll exhibition on-site at Simose Art Museum."
+          },
+          {
+            "title": "J YOUNG: Memory and Glimmer",
+            "startDate": "2027-01-22",
+            "endDate": "2027-04-11",
+            "note": "Final weeks of the contemporary art showcase on-site at Simose Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Dawn Sakura Photography at Kintaikyo Bridge",
+            "scope": "nearby-cultural",
+            "detail": "Arrive 15 minutes west at sunrise to photograph 3,000 blooming cherry trees framing the wooden arches."
+          },
+          {
+            "title": "Spring Culinary Collection Dinner at SIMOSE French Restaurant",
+            "scope": "on-property",
+            "detail": "Celebrate Setouchi spring with locally landed sea bream, bamboo shoots, and Hiroshima wines."
+          }
+        ],
+        "insiderTip": "Book April stays 4-5 months ahead; combining Simose with early-morning Miyajima avoids Hiroshima city's sakura congestion."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, sunny coastal days (15 to 24C, low rain) bring radiant Emile Gallé garden blooms, calm emerald seas, and relaxed villa living after Golden Week.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "Roses and seasonal perennials burst into full color across Emile Gallé's Garden while warm breezes make terrace breakfasts and ocean-view Jacuzzis effortless.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Morning Coffee on Your Waterfront Villa Terrace",
+            "scope": "on-property",
+            "detail": "Watch cargo ships and ferries glide past Miyajima under bright, low-humidity May skies."
+          },
+          {
+            "title": "Hiroshima Peace Memorial & Museum Cultural Visit",
+            "scope": "concierge-access",
+            "detail": "Take a 40-minute drive or train north to reflect at Kenzo Tange's modernist Peace Memorial Park."
+          }
+        ],
+        "insiderTip": "Avoid early May's Golden Week peak; mid-to-late May offers idyllic 22C weather and serene museum galleries."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent downpours and misty sea views (19 to 27C, high rain), limiting outdoor garden strolling.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "wellness-retreat"],
+        "seasonalHighlights": "Rain-kissed hydrangeas bloom in Emile Gallé's Garden while the floating mirror galleries reflect moody monsoon clouds over the water basin.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Architectural Sanctuary in Shigeru Ban's Villas",
+            "scope": "on-property",
+            "detail": "Unplug inside your detached designer villa listening to monsoon rain over the Seto Inland Sea."
+          },
+          {
+            "title": "Early-Summer Setouchi French Tasting",
+            "scope": "on-property",
+            "detail": "Savor fresh Seto Inland Sea conger eel (anago) and seasonal herbs at SIMOSE French Restaurant."
+          }
+        ],
+        "insiderTip": "June is ideal for architecture buffs seeking quiet, uncrowded museum viewing at softer weekday rates."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid summer weather (23 to 31C, high rain) makes midday outdoor walks tough, though Miyajima's Kangensai boat festival shines.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "Nearby Itsukushima Shrine hosts Kangensai (17th day of the 6th lunar month, mid-to-late July), featuring Heian-era gagaku court music played aboard lantern-lit boats gliding through the floating torii gate.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Miyajima Kangensai Musical Boat Festival Excursion",
+            "scope": "concierge-access",
+            "detail": "Witness centuries-old imperial court music performed on decorated wooden boats off Itsukushima Shrine."
+          },
+          {
+            "title": "Midday Air-Conditioned Art Immersion at Simose Museum",
+            "scope": "on-property",
+            "detail": "Beat peak afternoon heat exploring the cool, colorful movable galleries."
+          }
+        ],
+        "insiderTip": "Plan Miyajima or Iwakuni excursions strictly before 10 AM in July, returning to your villa's cool interiors midday."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering heat (24 to 33C, moderate rain) and typhoon risk favor indoor gallery visits, twilight terrace drinks, and chilled French seafood.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 33,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Fiery summer sunsets glow behind the floating museum cubes while chilled Setouchi citrus, Hiroshima peaches, and sea bass headline evening menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Sunset Champagne on Your Seafront Villa Terrace",
+            "scope": "on-property",
+            "detail": "Wait for evening sea breezes to cool the waterfront before enjoying aperitifs overlooking Miyajima."
+          },
+          {
+            "title": "Summer Setouchi French Dinner",
+            "scope": "on-property",
+            "detail": "Cool down with bright, citrus-accented Seto Inland Sea seafood courses."
+          }
+        ],
+        "insiderTip": "Keep flexible plans in late August in case Setouchi typhoons temporarily suspend Miyajima ferry crossings."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm coastal days with typhoon potential (21 to 28C, high rain) ease into pleasant evenings and Hiroshima's autumn grape harvest.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "art-design", "monsoon-risk"],
+        "seasonalHighlights": "Summer crowds thin out as Hiroshima's Pione grapes, figs, and early autumn mushrooms debut at SIMOSE French Restaurant.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Wine & Harvest Dinner",
+            "scope": "on-property",
+            "detail": "Pair Miyoshi Hiroshima wines with early-autumn coastal fish and orchard fruits."
+          },
+          {
+            "title": "Quiet Weekday Gallery & Mirror-Pool Stroll",
+            "scope": "on-property",
+            "detail": "Enjoy unhurried photography of Shigeru Ban's waterfront architecture in softer autumn light."
+          }
+        ],
+        "insiderTip": "Late September after Silver Week offers calm seas, milder evenings, and effortless selection among the ten distinct villas."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, sunny autumn days (14 to 23C, moderate rain) make October prime for waterfront architecture walks, Miyajima hikes, and autumn gastronomy.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "Clear autumn skies sharpen Seto Inland Sea island silhouettes while Emile Gallé's Garden blooms with autumn roses and Setouchi autumn seafood peaks.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Mount Misen Ropeway & Primeval Forest Hike on Miyajima",
+            "scope": "nearby-cultural",
+            "detail": "Ascend above Itsukushima Shrine in crisp 20C air for sweeping panoramas of the Seto Inland Sea."
+          },
+          {
+            "title": "Autumn Degustation Course at SIMOSE French Restaurant",
+            "scope": "on-property",
+            "detail": "Indulge in wild Hiroshima mushrooms, Setouchi red sea bream, and cellar-aged Burgundies."
+          }
+        ],
+        "insiderTip": "October is ideal for booking the open-air Paper House or House without Walls to enjoy crisp autumn sea breezes."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Cool, sunny weather (9 to 18C, low rain) delivers world-famous crimson maple foliage at nearby Miyajima's Momijidani Park and Kintaikyo.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "Miyajima's Momijidani ('Maple Valley') Park and Iwakuni's Kikko Park blaze scarlet in mid-to-late November, coinciding with the opening of Hiroshima's winter oyster harvest.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Maple Foliage Walk at Miyajima's Momijidani Park",
+            "scope": "nearby-cultural",
+            "detail": "Catch the earliest ferry to walk beneath fiery red maples before midday tour crowds arrive."
+          },
+          {
+            "title": "Opening-Season Hiroshima Oyster & Autumn Game Dinner",
+            "scope": "on-property",
+            "detail": "Celebrate November's culinary bounty with plump local oysters and fine French sauces."
+          }
+        ],
+        "insiderTip": "Reserve November stays 4-6 months ahead, as Miyajima's maple foliage drives peak regional demand."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Chilly, dry days (4 to 13C, low rain) pair crystal-clear Setouchi winter light with festive Christmas degustation menus.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "SIMOSE French Restaurant hosts its Special Christmas Dinner Plan with sommelier pairings, while crisp December air turns sunset reflections on the mirror pool razor-sharp.",
+        "oneTimeEvents": [
+          {
+            "title": "Emile Gallé ― The Allure of His Ceramics",
+            "startDate": "2026-09-12",
+            "endDate": "2027-01-11",
+            "note": "Art Nouveau ceramics exhibition on-site at Simose Art Museum."
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "SIMOSE Special Christmas Dinner & Wine Pairing",
+            "scope": "on-property",
+            "detail": "Celebrate the holidays with a festive French degustation course overlooking the quiet winter sea."
+          },
+          {
+            "title": "Emile Gallé Ceramics Exhibition Viewing",
+            "scope": "on-property",
+            "detail": "Explore rare Art Nouveau glass and ceramics steps from your villa."
+          }
+        ],
+        "insiderTip": "Book the All-Inclusive Christmas Dinner Plan early in November, as the ten villas fill rapidly for holiday weekends."
+      }
+    }
+  },
+  {
+    "hotelId": 276,
+    "hotelName": "Ryokan Onomichi Nishiyama",
+    "city": "Onomichi",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 5, 10, 11],
+    "shoulderMonths": [1, 2, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "Founded in 1943 and awarded One MICHELIN Key for three consecutive years (2024-2026), this 11-room waterfront ryokan revives Onomichi's historic 'Saen' tea-garden merchant culture across detached sukiya pavilions overlooking a lawn garden and the Onomichi Channel. Restaurant Yosoro's 'Onomichi Gastronomy' (reimagining port-town maritime heritage through European technique) shines brightest during spring cherry blossoms, May cycling weather on the Shimanami Kaido, and crisp autumn foliage.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Crisp, sunny Setouchi winter days (2 to 10C, low rain) bring clear channel views, peak Setouchi citrus and oysters, and serene hillside temple walks.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Sun-ripened Setouchi lemons and hassaku citrus peak across Onomichi's islands while Restaurant Yosoro serves winter Onomichi Gastronomy and shichirin charcoal-grilled fish breakfasts.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Live-Kitchen Winter Dinner at Restaurant Yosoro",
+            "scope": "on-property",
+            "detail": "Experience Onomichi Gastronomy—Setouchi winter oysters, sea bream, and island citrus elevated by European culinary technique."
+          },
+          {
+            "title": "Breakfast Gastronomy with Shichirin Charcoal Grill",
+            "scope": "on-property",
+            "detail": "Start crisp winter mornings grilling freshly landed local fish over glowing tabletop charcoal overlooking the channel."
+          },
+          {
+            "title": "Onomichi Temple Walk & Senkoji Peak Panorama",
+            "scope": "nearby-cultural",
+            "detail": "Stroll quiet stone staircases past 25 historic temples and sleepy cats under crystal-clear winter skies."
+          }
+        ],
+        "insiderTip": "Guests booked on half-board plans must check in by 7:00 PM to receive dinner; request a detached villa like Matsukaze or Ume for maximum garden-and-sea privacy."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Cool, dry coastal weather (2 to 11C, low rain) keeps Onomichi's narrow alleys peaceful while winter oysters and Setouchi citrus peak.",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "art-design"],
+        "seasonalHighlights": "Quiet merchant streets, blooming early camellias in Nishiyama's lawn garden, and peak Setouchi oysters and dekapon citrus define February.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Saen Tea-Garden Heritage & Sukiya Architecture Stroll",
+            "scope": "on-property",
+            "detail": "Appreciate the 1943 Nishiyama Bekkan legacy and historic merchant tea-gathering aesthetics in peaceful winter light."
+          },
+          {
+            "title": "Onomichi City Museum of Art (Tadao Ando) Visit",
+            "scope": "nearby-cultural",
+            "detail": "Ride the Senkoji Ropeway to explore Tadao Ando's hilltop museum overlooking the islands of the Inland Sea."
+          }
+        ],
+        "insiderTip": "February offers effortless availability for the 11 detached rooms—ideal for pairing Onomichi with a quiet rail trip to Kurashiki."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Mild, sunny spring days (5 to 15C, moderate rain) open prime Shimanami Kaido cycling weather and late-March cherry blossoms on Senkoji Hill.",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "Senkoji Park's 1,500 cherry trees begin blooming in late March, transforming Onomichi's hillside into a pink canopy overlooking the ferry-dotted channel.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Shimanami Kaido E-Bike Island-Hopping Ride",
+            "scope": "concierge-access",
+            "detail": "Ferry across the channel to Mukaishima and cycle across suspension bridges through citrus groves in crisp 14C sunshine."
+          },
+          {
+            "title": "Spring Onomichi Gastronomy at Yosoro",
+            "scope": "on-property",
+            "detail": "Savor spring Setouchi sea bream, baby sardines, and island herbs prepared live before you."
+          }
+        ],
+        "insiderTip": "Book e-bikes through the concierge in advance for March weekends, as spring cycling demand along the Shimanami Kaido builds quickly."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "Pleasant spring temperatures (10 to 20C, moderate rain) blanket Senkoji Park and the Onomichi Minato Festival in peak sakura.",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "festivals", "culinary-peak"],
+        "seasonalHighlights": "Early April brings peak cherry blossoms across Senkoji Park (one of Japan's Top 100 Sakura Spots), followed by the lively Onomichi Minato Port Festival in late April.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Sakura Walk Along Senkoji's Path of Literature",
+            "scope": "nearby-cultural",
+            "detail": "Stroll beneath 1,500 blooming cherry trees framing views of the Onomichi Channel before daytime crowds arrive."
+          },
+          {
+            "title": "Private Garden-View Open-Air Bathing",
+            "scope": "on-property",
+            "detail": "Unwind in detached villa Ume's open-air bath surrounded by mild spring sea breezes."
+          }
+        ],
+        "insiderTip": "Reserve April rooms 5-6 months ahead—with only 11 rooms, Onomichi Nishiyama sells out early for cherry blossom season."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, sunny, low-humidity days (15 to 24C, low rain) deliver Japan's single best month for cycling the Shimanami Kaido and island ferry hopping.",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "low"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "Fragrant white citrus blossoms perfume Ikuchijima and Innoshima islands along the Shimanami Kaido while calm turquoise seas shine outside Nishiyama's garden.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Ikuchijima Island & Kosanji Temple Marble-Hill Excursion",
+            "scope": "concierge-access",
+            "detail": "Ferry to 'Lemon Island' to explore Hirayama Ikuo Museum and the dazzling white marble Hill of Hope."
+          },
+          {
+            "title": "Early-Summer Dinner at Restaurant Yosoro",
+            "scope": "on-property",
+            "detail": "Celebrate Setouchi's vibrant maritime larder with fresh octopus, conger eel, and chilled white wines."
+          }
+        ],
+        "insiderTip": "Avoid early May's Golden Week congestion; mid-to-late May offers idyllic cycling weather and tranquil waterfront evenings."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent downpours and humid coastal air (19 to 27C, high rain), limiting Shimanami Kaido cycling.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "culinary-peak", "art-design"],
+        "seasonalHighlights": "Rain-washed hydrangeas bloom along Onomichi's stone temple stairs while Nishiyama's lawn garden and thatched Wara pavilion offer serene rainy-day shelter.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Rainy-Day Thatched Pavilion & Tea Garden Retreat",
+            "scope": "on-property",
+            "detail": "Listen to monsoon rain on traditional roofs while enjoying local Onomichi teas and quiet reading."
+          },
+          {
+            "title": "Onomichi U2 Warehouse & Craft Gallery Visit",
+            "scope": "nearby-cultural",
+            "detail": "Browse Setouchi design goods, bakeries, and cycling culture inside a converted seaside shipping warehouse."
+          }
+        ],
+        "insiderTip": "June offers calm availability for a purely gastronomic stay centered on Restaurant Yosoro."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid summer weather (23 to 31C, high rain) makes steep temple climbs and cycling strenuous, offset by the Onomichi Sumiyoshi Fireworks.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "extreme-heat", "monsoon-risk"],
+        "seasonalHighlights": "The spectacular Onomichi Sumiyoshi Fireworks Festival (late July) launches 13,000 fireworks directly over the Onomichi Channel, accompanied by glowing lantern-lit harbor nights.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Onomichi Sumiyoshi Fireworks Harbor Viewing",
+            "scope": "nearby-cultural",
+            "detail": "Watch one of Setouchi's grandest summer fireworks displays light up the channel in late July."
+          },
+          {
+            "title": "Summer Setouchi Gastronomy at Yosoro",
+            "scope": "on-property",
+            "detail": "Cool down in the live-kitchen dining room with chilled Setouchi seafood and bright citrus notes."
+          }
+        ],
+        "insiderTip": "Save Onomichi's hillside temple walks strictly for early morning (before 9 AM) in July."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering heat (24 to 33C, moderate rain) and typhoon risk favor shaded waterfront lounging, evening harbor strolls, and indoor museums.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 33,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Warm evening breezes drift off the Onomichi Channel while summer figs, Setouchi octopus, and chilled sake refresh diners at Yosoro.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Twilight Channel-View Relaxation in Your Villa",
+            "scope": "on-property",
+            "detail": "Escape peak daytime heat in your private detached pavilion before enjoying evening sea breezes."
+          },
+          {
+            "title": "Onomichi Motion Picture Museum Indoor Visit",
+            "scope": "nearby-cultural",
+            "detail": "Explore Yasujiro Ozu's 'Tokyo Story' filming heritage in cool comfort."
+          }
+        ],
+        "insiderTip": "Avoid Obon week (mid-August) for calmer Shinkansen and ferry travel."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm coastal days with typhoon potential (21 to 28C, high rain) ease into pleasant evenings and Hiroshima's autumn fig and grape harvests.",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "Onomichi's prized autumn figs (ichijiku), Hiroshima grapes, and early autumn Setouchi fish debut at Restaurant Yosoro as summer crowds depart.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Fig & Seafood Course at Yosoro",
+            "scope": "on-property",
+            "detail": "Taste freshly harvested Onomichi figs paired with coastal fish and European-inspired sauces."
+          },
+          {
+            "title": "Late-September Shimanami Kaido Return Ride",
+            "scope": "concierge-access",
+            "detail": "Take advantage of cooling late-month breezes to cycle across the Inland Sea bridges."
+          }
+        ],
+        "insiderTip": "Late September offers a tranquil sweet spot of mild evenings and effortless villa availability before October's cycling peak."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, sunny autumn days (14 to 23C, moderate rain) unite prime Shimanami Kaido cycling with the enchanting Onomichi Akari Lantern Festival.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "Onomichi Akari Matsuri (mid-October) illuminates the town's historic temple slopes with over 30,000 hand-painted bonbori paper lanterns, accompanied by crisp 20C cycling weather.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Onomichi Akari 30,000-Lantern Festival Walk",
+            "scope": "nearby-cultural",
+            "detail": "Wander glowing stone stairways and temple courtyards lit by tens of thousands of handmade lanterns."
+          },
+          {
+            "title": "Autumn Onomichi Gastronomy at Restaurant Yosoro",
+            "scope": "on-property",
+            "detail": "Celebrate peak autumn with Setouchi shellfish, wild mushrooms, and sommelier-paired wines."
+          }
+        ],
+        "insiderTip": "Book October weekends 4-5 months ahead, as autumn cycling and the Akari Lantern Festival fill Onomichi's best properties."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cool, sunny weather (9 to 18C, low rain) delivers crimson maple foliage across Onomichi's hillside temples and the iconic Betchar Festival.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "festivals", "culinary-peak"],
+        "seasonalHighlights": "The exuberant Betchar Festival (November 1-3) sends masked demons chasing revelers through town for good luck, followed by peak crimson maples at Kosanji Temple and Saikokuji.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Onomichi Betchar Festival (Nov 1-3)",
+            "scope": "nearby-cultural",
+            "detail": "Witness one of Japan's most spirited 200-year-old autumn folk festivals winding through historic lanes."
+          },
+          {
+            "title": "Autumn Foliage Temple Walk & Shichirin Breakfast",
+            "scope": "on-property",
+            "detail": "Pair charcoal-grilled local fish at dawn with crimson maple views from Senkoji Hill."
+          }
+        ],
+        "insiderTip": "November offers crystal-clear Inland Sea vistas and peak autumn gastronomy without Kyoto's overwhelming crowds."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Chilly, dry days (4 to 13C, low rain) bring peak Setouchi oysters, bright winter citrus, and tranquil year-end merchant-garden luxury.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "art-design", "wellness-retreat"],
+        "seasonalHighlights": "Golden citrus groves ripen across nearby islands while winter Hiroshima oysters and festive Onomichi Gastronomy courses warm December nights at Yosoro.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Year-End Onomichi Gastronomy & Wine Pairing",
+            "scope": "on-property",
+            "detail": "Celebrate the holidays in the intimate live-kitchen dining room with winter oysters and Setouchi fish."
+          },
+          {
+            "title": "Quiet Winter Channel Walk & Cafe Hop",
+            "scope": "nearby-cultural",
+            "detail": "Explore Onomichi's retro coffee roasters and seaside promenades in crisp, sunny winter air."
+          }
+        ],
+        "insiderTip": "Reserve late-December stays early and confirm New Year holiday front-desk and dinner hours upon booking."
+      }
+    }
+  },
+  {
+    "hotelId": 277,
+    "hotelName": "Bettei Otozure",
+    "city": "Nagato",
+    "country": "Japan",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 4, 10, 11],
+    "shoulderMonths": [3, 5, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "Set beside the serene Otozure River in Yamaguchi's 600-year-old Nagato Yumoto Onsen, this 18-suite luxury ryokan pairs spacious modern villas—each with a private open-air alkaline hot-spring bath—with water-basin corridors, a library bar, and Yamaguchi kaiseki starring winter Shimonoseki torafugu blowfish and Senzaki squid. Winter's glowing Utaakari lantern festival, spring riverside cherry blossoms, and autumn foliage define its finest seasons.",
+    "months": {
+      "1": {
+        "monthName": "January",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Crisp, occasionally snow-dusted winter days (1 to 8C, moderate precipitation) deliver peak Yamaguchi torafugu blowfish kaiseki and the magical Utaakari lantern festival.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "festivals"],
+        "seasonalHighlights": "Peak winter Shimonoseki torafugu (tiger blowfish) sashimi and hot pot headline Bettei Otozure's private dining rooms, while the enchanting Otozuregawa Utaakari bamboo-lantern illumination launches along the river in mid-January.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Otozuregawa Utaakari Bamboo Lantern Night Walk",
+            "scope": "nearby-cultural",
+            "detail": "Stroll beside the steaming Otozure River glowing with thousands of hand-carved bamboo lanterns honoring local poet Misuzu Kaneko."
+          },
+          {
+            "title": "Winter Shimonoseki Torafugu Kaiseki Feast",
+            "scope": "on-property",
+            "detail": "Savor translucent blowfish sashimi, crispy karaage, and rich fugu hot pot paired with Yamaguchi's famed Dassai or Toyo Bijin sakes."
+          },
+          {
+            "title": "Private Open-Air Alkaline Onsen Soak",
+            "scope": "on-property",
+            "detail": "Sink into Nagato Yumoto's silky, skin-softening 600-year-old thermal water right on your suite's terrace."
+          }
+        ],
+        "insiderTip": "Book a suite with a private hinoki or stone rotenburo well ahead for January-February fugu season, and enjoy complimentary access to sister property Otani Sanso's expansive baths."
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cold, atmospheric winter weather (1 to 9C, moderate precipitation) sustains peak torafugu season and nightly Utaakari riverside lantern displays.",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 9,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "festivals"],
+        "seasonalHighlights": "Otozuregawa Utaakari illuminates the riverbanks nightly through early March, paired with peak winter fugu, Senzaki coastal seafood, and quiet snow-dusted mountain stillness.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Motonosumi Shrine 123 Torii Gates Coastal Excursion",
+            "scope": "concierge-access",
+            "detail": "Drive 30 minutes north to see a crimson tunnel of 123 torii gates winding down dramatic cliffs toward the Sea of Japan."
+          },
+          {
+            "title": "Evening Yamaguchi Sake & Whisky at Bar Otozure",
+            "scope": "on-property",
+            "detail": "Unwind after lantern walks with rare Yamaguchi junmai daiginjo pours in the tranquil modern lounge."
+          }
+        ],
+        "insiderTip": "Take the Shinkansen to Shin-Yamaguchi Station and pre-book a private transfer (about 60 minutes) rather than driving in February mountain flurries."
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Cool, brightening spring days (4 to 13C, moderate rain) offer the closing nights of Utaakari and late-March riverside cherry blossoms.",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "cherry-blossom", "shoulder-sweet-spot"],
+        "seasonalHighlights": "Early cherry blossoms begin opening along the Otozure River's stepping stones in late March as winter fugu transitions into spring Sea of Japan sea bream and bamboo shoots.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Historic Onto Public Bathhouse & River Promenade Walk",
+            "scope": "nearby-cultural",
+            "detail": "Walk Nagato Yumoto's award-winning renovated riverside boardwalk and admire the timber Onto bathhouse."
+          },
+          {
+            "title": "Spring-Transition Yamaguchi Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste early-spring coastal fish, Choshu Kurokashiwa chicken, and local mountain vegetables."
+          }
+        ],
+        "insiderTip": "Mid-to-late March offers calmer availability and milder temperatures for strolling between the ryokan and Nagato Yumoto's craft cafes."
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Mild, pleasant spring days (9 to 19C, moderate rain) dress the Otozure River and nearby Hagi Castle Town in peak cherry blossoms.",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Weeping and Somei-Yoshino cherry trees arch over the Otozure River right outside in early April, mirrored by blooming samurai-garden sakura in nearby Hagi.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Dawn Sakura Stroll Along the Otozure River",
+            "scope": "nearby-cultural",
+            "detail": "Cross stone river stepping-stones beneath falling pink petals in serene morning light."
+          },
+          {
+            "title": "Hagi Samurai District & Hagi-yaki Pottery Day Trip",
+            "scope": "concierge-access",
+            "detail": "Drive 35 minutes east to explore white-walled Edo samurai lanes and master Hagi-ware ceramic kilns."
+          }
+        ],
+        "insiderTip": "Book early April 4-5 months ahead; request an upper-floor suite for sweeping views of blooming riverfront trees."
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "Warm, sunny days (14 to 24C, moderate rain) showcase emerald valley hills, Tsunoshima Bridge's turquoise waters, and fresh Senzaki squid.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "Crystal-clear turquoise waters shine beneath nearby Tsunoshima Bridge while translucent Senzaki live squid (kensaki-ika) begins its celebrated warm-season peak.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Tsunoshima Bridge & Cobalt Coast Scenic Drive",
+            "scope": "concierge-access",
+            "detail": "Drive 45 minutes west to cross one of Japan's most photographed ocean bridges spanning emerald waters."
+          },
+          {
+            "title": "Senzaki Live Squid & Early-Summer Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste sweet, translucent freshly landed Senzaki squid paired with crisp Yamaguchi sake."
+          }
+        ],
+        "insiderTip": "Avoid early May's Golden Week highway traffic toward Tsunoshima; mid-to-late May is effortlessly peaceful."
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "Tsuyu rainy season brings frequent downpours and high humidity (19 to 26C, high rain), though wild river fireflies glow on dry June evenings.",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "Genji fireflies dance above the clear Otozure River on calm, dry nights in early-to-mid June, while rain-washed water basins turn Bettei Otozure into a hushed indoor sanctuary.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Otozure River Firefly Evening Walk",
+            "scope": "nearby-cultural",
+            "detail": "Step outside after dinner on clear June nights to watch wild fireflies drift over the riverbanks."
+          },
+          {
+            "title": "Rainy-Day Private Onsen & Library Retreat",
+            "scope": "on-property",
+            "detail": "Listen to monsoon rain over the tranquil water courtyard between alkaline thermal soaks."
+          }
+        ],
+        "insiderTip": "June delivers the ryokan's calmest availability—ideal for slow, self-contained onsen stays."
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "Hot, humid summer weather (23 to 30C, high rain) makes thermal soaking warm, balanced by peak Senzaki squid and cool limestone caves.",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "Peak summer Senzaki live squid, sea urchin, and chilled Yamaguchi summer oranges (natsumikan) refresh diners while Akiyoshido—Japan's largest limestone cave, 35 minutes south—stays a cool 17C year-round.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Akiyoshido Underground Limestone Cave Excursion",
+            "scope": "concierge-access",
+            "detail": "Escape July heat inside a monumental 17C subterranean cavern 35 minutes south of Nagato."
+          },
+          {
+            "title": "Summer Senzaki Squid & Chilled Sake Kaiseki",
+            "scope": "on-property",
+            "detail": "Enjoy crisp summer Sea of Japan sashimi in cool, private dining elegance."
+          }
+        ],
+        "insiderTip": "Save your private open-air bath sessions for early morning or late evening when valley breezes cool down."
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "Sweltering heat (24 to 32C, moderate rain) and typhoon potential favor shaded riverside kawadoko decks after dusk and cool morning drives.",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 32,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Nagato Yumoto's riverside kawadoko wooden decks invite evening yukata lounging above the cool rushing water, paired with summer Senzaki seafood.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Twilight Yukata Walk Along Otozure River Kawadoko",
+            "scope": "nearby-cultural",
+            "detail": "Stroll the lantern-lit riverfront after sunset for local craft beer and cooling valley breezes."
+          },
+          {
+            "title": "Late-Night Alkaline Onsen Soak",
+            "scope": "on-property",
+            "detail": "Unwind beneath summer stars in your suite's silky, skin-softening thermal bath."
+          }
+        ],
+        "insiderTip": "Avoid Obon week (mid-August) for quieter roads; keep flexible plans in late August in case typhoons pass near western Honshu."
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "Warm days with occasional typhoon showers (20 to 27C, high rain) ease into crisp evenings and early-autumn Yamaguchi harvests.",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "onsen-season", "monsoon-risk"],
+        "seasonalHighlights": "Early-autumn mushrooms, chestnuts, and newly harvested Yamaguchi rice debut alongside tranquil post-summer soaking.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Early-Autumn Yamaguchi Harvest Kaiseki",
+            "scope": "on-property",
+            "detail": "Taste freshly harvested local rice, coastal fish, and Choshu Kurokashiwa chicken."
+          },
+          {
+            "title": "Hagi Pottery Kiln & Tea Culture Visit",
+            "scope": "concierge-access",
+            "detail": "Spend a quiet autumn afternoon visiting historic Hagi-yaki potters 35 minutes east."
+          }
+        ],
+        "insiderTip": "Late September offers a peaceful bridge between summer crowds and October's autumn foliage season."
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "Crisp, sunny autumn days (14 to 22C, moderate rain) make October ideal for Motonosumi coastal drives, Akiyoshidai karst walks, and autumn kaiseki.",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "Silver pampas grass shimmers across the Akiyoshidai karst plateau while early autumn torafugu blowfish and matsutake mushrooms return to Bettei Otozure's dining rooms.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Akiyoshidai Karst Plateau Autumn Grasses Drive",
+            "scope": "concierge-access",
+            "detail": "Explore Japan's largest limestone plateau glowing with golden autumn pampas grass under clear blue skies."
+          },
+          {
+            "title": "Autumn Matsutake & Early-Season Fugu Kaiseki",
+            "scope": "on-property",
+            "detail": "Celebrate Yamaguchi's rich autumn larder with aromatic mushrooms and prized local sakes."
+          }
+        ],
+        "insiderTip": "October delivers the year's finest combination of comfortable daytime sightseeing weather and crisp evening soaking."
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "Cool, sunny weather (8 to 17C, low rain) delivers blazing crimson maples at nearby Taineiji Temple alongside rising torafugu blowfish season.",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "Taineiji Temple (10 minutes up the valley) blazes with fiery red maples reflected in its pond in mid-to-late November, paired with crisp soaking air and rich torafugu menus.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Taineiji Temple Peak Autumn Foliage Walk",
+            "scope": "nearby-cultural",
+            "detail": "Visit the historic mountain temple minutes away as scarlet maples frame its wooden bridges and stone lanterns."
+          },
+          {
+            "title": "Post-Walk Private Alkaline Rotenburo Soak",
+            "scope": "on-property",
+            "detail": "Warm up in Nagato Yumoto's silky thermal waters as brisk 10C autumn dusk settles over the valley."
+          }
+        ],
+        "insiderTip": "Book mid-to-late November 4-5 months ahead to catch Taineiji's peak maples and full-swing Yamaguchi fugu courses."
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "Chilly, crisp early-winter days (3 to 11C, moderate rain) bring peak Shimonoseki torafugu banquets and steaming riverfront hot springs.",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 11,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "Winter torafugu blowfish hits full richness in December alongside festive year-end kaiseki and tranquil winter soaking before Utaakari launches in January.",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Year-End Torafugu & Yamaguchi Sake Banquet",
+            "scope": "on-property",
+            "detail": "Celebrate the holidays with Shimonoseki blowfish, local wagyu, and rare Yamaguchi daiginjo pours."
+          },
+          {
+            "title": "Winter Solstice Thermal Bath & Spa Ritual",
+            "scope": "on-property",
+            "detail": "Unwind in your private open-air bath and Bar Otozure's serene architectural sanctuary."
+          }
+        ],
+        "insiderTip": "Reserve late-December and New Year's stays 6+ months ahead, as all 18 suites fill rapidly with domestic holiday travelers."
+      }
+    }
+  }
+]

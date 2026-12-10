@@ -1,0 +1,1069 @@
+[
+  {
+    "hotelId": 264,
+    "hotelName": "平松酒店及度假村 賢島 (THE HIRAMATSU HOTELS & RESORTS Kashikojima)",
+    "city": "志摩",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11, 12],
+    "shoulderMonths": [1, 2, 5, 9],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "三度榮獲米其林一星鑰肯定並俯瞰伊勢志摩英虞灣珍珠筏海灣，這座僅設八間客房的美食秘境，將禮讚三重「御食國（Miketsu Kuni）」豐饒物產的法式料理，與可私人預約的露天風呂及日本首座 Clayd 海洋水療中心（Thalasso Spa）相結合；秋冬至春季的伊勢龍蝦季與靜謐海灣夕照構成其具代表性的月份[span_0](start_span)[span_0](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "2～10°C清爽晴朗的海岸冬日，帶來英虞灣清晰夕照、伊勢龍蝦旬味與伊勢神宮新年參拜[span_1](start_span)[span_1](end_span)。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "十月一日至四月三十日的伊勢龍蝦正值冬旬美味，搭配肥美的的矢灣牡蠣與松阪牛登上平松法式品嚐菜單，鄰近伊勢神宮亦迎來新年參拜人潮[span_2](start_span)[span_2](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "冬季伊勢志摩法式品嚐晚宴",
+            "scope": "on-property",
+            "detail": "搭配酒窖陳年勃根地佳釀，以經典法式醬汁細品在地捕撈的伊勢龍蝦、冬日牡蠣與松阪牛[span_3](start_span)[span_3](end_span)。"
+          },
+          {
+            "title": "海洋水療中心 150 分鐘 Clayd 護理儀式",
+            "scope": "on-property",
+            "detail": "整座水療空間由單組賓客包場體驗，結合溫熱海水水療、蒸氣土耳其浴沙漠黏土敷裹與全身精油護理[span_4](start_span)[span_4](end_span)。"
+          },
+          {
+            "title": "俯瞰英虞灣的私人貸切露天風呂",
+            "scope": "on-property",
+            "detail": "於清冽冬日空氣中，一邊浸泡熱氣地熱泉水，一邊眺望靜謐珍珠筏[span_5](start_span)[span_5](end_span)。"
+          }
+        ],
+        "insiderTip": "全館僅設八間客房（本館四間、別館四間附設房內半露天溫泉），若希望全天候享有房內私密泡湯可提早預約別館套房[span_6](start_span)[span_6](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "2～11°C寒冷晴朗的海岸冬日人潮較少，的矢牡蠣與伊勢龍蝦風味濃郁[span_7](start_span)[span_7](end_span)。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "的矢灣牡蠣處於冬日肥美期，搭配甘甜伊勢龍蝦，平穩乾燥的天空亦讓英虞灣谷灣海岸呈現絢麗冬日夕照[span_8](start_span)[span_8](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "英虞灣私人遊艇夕陽巡航",
+            "scope": "concierge-access",
+            "detail": "搭乘包船穿梭於養殖珍珠筏與松林島嶼間，看著冬暮將海灣染成金黃[span_9](start_span)[span_9](end_span)。"
+          },
+          {
+            "title": "伊勢神宮晨間參拜行程",
+            "scope": "concierge-access",
+            "detail": "安排約40分鐘專車往內陸移動，於靜謐杉木林間走訪神道聖地[span_10](start_span)[span_10](end_span)。"
+          }
+        ],
+        "insiderTip": "可自大阪、京都或名古屋搭乘近鐵特急「島風號（Shimakaze）」直達賢島站，再轉乘飯店提供約5分鐘車程的免費接駁[span_11](start_span)[span_11](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "5～14°C溫和晴朗的海岸春日，兼具海灣微風與季末伊勢龍蝦、春旬真鯛旬味[span_12](start_span)[span_12](end_span)。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "溫和春陽照亮橫山展望台全景海灣視野，法式廚房亦以伊勢龍蝦、春旬真鯛與三重柑橘展現春意[span_13](start_span)[span_13](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "橫山展望台與英虞灣全景散步",
+            "scope": "nearby-cultural",
+            "detail": "距飯店約15分鐘車程，站上木造臨崖觀景台眺望英虞灣約60座翠綠島嶼[span_14](start_span)[span_14](end_span)。"
+          },
+          {
+            "title": "侍酒師餐酒搭配春季法式晚宴",
+            "scope": "on-property",
+            "detail": "以珍稀香檳與羅亞爾河佳釀，搭配細緻伊勢志摩春旬貝類與松阪牛[span_15](start_span)[span_15](end_span)。"
+          }
+        ],
+        "insiderTip": "Clayd 水療中心（開放時間10:00～17:00）採同一時段僅接待一組賓客制，建議至少提前兩週預約[span_16](start_span)[span_16](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "10～19°C溫和春日帶來伊勢志摩櫻花，並迎來伊勢龍蝦季最後一個月[span_17](start_span)[span_17](end_span)。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "四月上旬伊勢宮川與志摩海岸山坡櫻花綻放，並可把握四月三十日伊勢龍蝦季結束前的最後幾週[span_18](start_span)[span_18](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "季末伊勢龍蝦法式品嚐套餐",
+            "scope": "on-property",
+            "detail": "五月一日夏季禁漁期開始前，把握品嚐甘甜伊勢龍蝦的機會[span_19](start_span)[span_19](end_span)。"
+          },
+          {
+            "title": "伊勢神宮與托福橫丁賞櫻散步",
+            "scope": "concierge-access",
+            "detail": "結合參拜行程、江戶老街與河畔盛開櫻花[span_20](start_span)[span_20](end_span)。"
+          }
+        ],
+        "insiderTip": "若以伊勢龍蝦為重點請於四月三十日前造訪，若希望直通庭園與海灣景致可考慮別館雙人或雙床套房[span_21](start_span)[span_21](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "15～23°C溫暖清爽的海岸春日，在黃金週後迎來伊勢志摩野生鮑魚季與翠綠谷灣[span_22](start_span)[span_22](end_span)。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "伊勢龍蝦進入夏季繁殖期休養之際，珍貴的野生伊勢志摩鮑魚成為餐桌焦點，谷灣島嶼一片翠綠，海灣亦適合划獨木舟[span_23](start_span)[span_23](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開季野生鮑魚法式套餐",
+            "scope": "on-property",
+            "detail": "以經典法式奶油與香草醬汁細品軟嫩的伊勢志摩鮑魚[span_24](start_span)[span_24](end_span)。"
+          },
+          {
+            "title": "海女小屋文化午餐體驗",
+            "scope": "concierge-access",
+            "detail": "前往鄰近御座或相差，與志摩傳統女性海女交流並認識永續採集歷史[span_25](start_span)[span_25](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月初黃金週假期高峰，改選五月中旬至下旬以享清幽海灣景致與較易預約的水療時段[span_26](start_span)[span_26](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "19～26°C梅雨帶來陣雨與海霧，遊船行程較受限[span_27](start_span)[span_27](end_span)。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "雨勢讓英虞灣松林島嶼化作水墨畫般的柔美景致，野生夏季鮑魚與室內海洋水療則為雨天提供療癒體驗[span_28](start_span)[span_28](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日海洋水療池與 Clayd 水療靜休",
+            "scope": "on-property",
+            "detail": "於陣雨午後在溫熱海水噴泉、蒸氣土耳其浴黏土敷裹與植物按摩中放鬆[span_29](start_span)[span_29](end_span)。"
+          },
+          {
+            "title": "私人貸切溫泉與餐酒搭配",
+            "scope": "on-property",
+            "detail": "聆聽梅雨落入英虞灣後，從容享用多道式法式晚餐[span_30](start_span)[span_30](end_span)。"
+          }
+        ],
+        "insiderTip": "六月適合以美食與水療為主的安靜行程，平日訂房較為從容[span_31](start_span)[span_31](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "23～30°C高溫潮濕讓日間走動較悶熱，但夏季鮑魚與清晨海灣划獨木舟具夏意[span_32](start_span)[span_32](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 30,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "野生伊勢志摩鮑魚、夏季岩牡蠣與冰涼三重白酒點亮晚宴，夏日英虞灣夕陽亦常現濃烈色彩[span_33](start_span)[span_33](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "英虞灣清晨海上獨木舟",
+            "scope": "concierge-access",
+            "detail": "趁正午高溫前，於平靜翡翠色海灣划行經過珍珠筏[span_34](start_span)[span_34](end_span)。"
+          },
+          {
+            "title": "夏季鮑魚與冰涼香檳晚宴",
+            "scope": "on-property",
+            "detail": "於靜謐優雅的餐廳中享用清爽夏日法式海鮮菜色[span_35](start_span)[span_35](end_span)。"
+          }
+        ],
+        "insiderTip": "七月戶外行程建議安排於上午10:00前，正午則可前往海洋水療中心與空調套房休息[span_36](start_span)[span_36](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "24～31°C暑氣與颱風風險較高，適合以室內水療、夕陽小酌與海岸微風為主[span_37](start_span)[span_37](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "夏季鮑魚、松阪牛與英虞灣暮色晚宴構成八月亮點，晴朗夜空下亦可見星辰[span_38](start_span)[span_38](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "暮色英虞灣私人溫泉泡湯",
+            "scope": "on-property",
+            "detail": "當傍晚海風吹涼海岸、珍珠筏燈火閃爍於灣面時放鬆[span_39](start_span)[span_39](end_span)。"
+          },
+          {
+            "title": "正午海洋水療與清涼臉部護理",
+            "scope": "on-property",
+            "detail": "於靜謐的 Clayd 水療空間躲避31°C暑氣[span_40](start_span)[span_40](end_span)。"
+          }
+        ],
+        "insiderTip": "八月下旬若遇太平洋颱風可能帶來豪雨或使海灣遊船暫停，建議保留行程彈性[span_41](start_span)[span_41](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "21～27°C溫暖海日偶有颱風陣雨，隨晚間轉涼與龍蝦季將至而渐趨舒適[span_42](start_span)[span_42](end_span)。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "shoulder-sweet-spot"],
+        "seasonalHighlights": "野生夏季鮑魚進入尾聲，三重秋收食材亦陸續登場，暑假人潮漸退[span_43](start_span)[span_43](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "季末野生鮑魚法式晚宴",
+            "scope": "on-property",
+            "detail": "把握伊勢志摩夏季鮑魚產季尾聲[span_44](start_span)[span_44](end_span)。"
+          },
+          {
+            "title": "賢島珍珠精品店與港口散步",
+            "scope": "nearby-cultural",
+            "detail": "走訪賢島港周邊歷史阿古屋珍珠工坊[span_45](start_span)[span_45](end_span)。"
+          }
+        ],
+        "insiderTip": "若以伊勢龍蝦為主要目標可安排十月一日以後，九月則較為安靜且適合鮑魚愛好者[span_46](start_span)[span_46](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "15～22°C清爽舒適的海岸秋日，迎來十月一日伊勢龍蝦開季[span_47](start_span)[span_47](end_span)。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wildlife-nature"],
+        "seasonalHighlights": "伊勢志摩代表性伊勢龍蝦於十月一日開季，十月中旬伊勢神宮亦舉行神嘗祭，英虞灣夕照亦漸趨清澈[span_48](start_span)[span_48](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "開季伊勢龍蝦法式美饌",
+            "scope": "on-property",
+            "detail": "搭配優質勃根地白酒，品嚐奶油水煮與爐烤伊勢龍蝦[span_49](start_span)[span_49](end_span)。"
+          },
+          {
+            "title": "伊勢神宮神嘗祭秋收祭典",
+            "scope": "concierge-access",
+            "detail": "十月中旬前往伊勢神宮，見證神道重要年度稻作感謝祭典[span_50](start_span)[span_50](end_span)。"
+          }
+        ],
+        "insiderTip": "伊勢龍蝦開季吸引眾多饕客造訪，十月住宿建議提前4至5個月預訂[span_51](start_span)[span_51](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "10～17°C涼爽晴朗的海岸秋日，帶來清晰英虞灣夕照、伊勢神宮紅葉與伊勢龍蝦盛期[span_52](start_span)[span_52](end_span)。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十一月中旬至下旬伊勢神宮五十鈴川畔紅葉綻放，伊勢龍蝦、的矢牡蠣與松阪牛亦處於美味時節[span_53](start_span)[span_53](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "伊勢神宮五十鈴川紅葉參訪",
+            "scope": "concierge-access",
+            "detail": "欣賞火紅楓葉倒映於神聖淨水川流，再回到英虞灣[span_54](start_span)[span_54](end_span)。"
+          },
+          {
+            "title": "十一月英虞灣夕陽泡湯",
+            "scope": "on-property",
+            "detail": "於露天風呂欣賞火紅十一月夕照後，從容享用法式品嚐晚餐[span_55](start_span)[span_55](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月兼具乾爽海岸天氣、紅葉景致與伊勢志摩海鮮盛期[span_56](start_span)[span_56](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "5～12°C乾爽清爽的初冬，結合海灣夕照、伊勢龍蝦與牡蠣盛宴及節慶法式菜單[span_57](start_span)[span_57](end_span)。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "十二月冬日海平線清澈，英虞灣暮色染上琥珀與靛藍，並搭配的矢牡蠣、伊勢龍蝦、黑松露與節慶晚餐[span_58](start_span)[span_58](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "節慶冬日松露與伊勢龍蝦晚宴",
+            "scope": "on-property",
+            "detail": "搭配陳年香檳，享用平松冬季節慶法式套餐歡慶佳節[span_59](start_span)[span_59](end_span)。"
+          },
+          {
+            "title": "歲末 Clayd 海洋水療重整",
+            "scope": "on-property",
+            "detail": "透過礦物海水與沙漠黏土護理舒緩假期旅途[span_60](start_span)[span_60](end_span)。"
+          }
+        ],
+        "insiderTip": "十二月下旬與跨年檔期建議提前6個月以上預訂，全館八間客房於伊勢神宮新年參拜旺季相當搶手[span_61](start_span)[span_61](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 273,
+    "hotelName": "馥府 奈良 (Fufu Nara)",
+    "city": "奈良",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "由隈研吾設計並隱身於奈良公園南側靜謐私人竹林間，馥府 奈良（Fufu Nara）設有30間吉野杉套房，每間皆配融入日本藥草香氣的私人天然溫泉露天風呂，並由餐廳「滴翠（Tekisui）」呈獻奈良懷石料理與鐵板燒，另設希思黎水療中心；春日賞櫻、三月修二會取水祭與東大寺及春日大社周邊秋楓構成其具代表性的季節[span_62](start_span)[span_62](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "0～9°C清爽晴朗的冬日帶來靜謐寺院散步、熱氣藥草泉湯與若草山燒山祭典[span_63](start_span)[span_63](end_span)。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "一月第四個週六舉行的若草山燒山於冬夜煙火中點亮若草山坡，館內藥草溫泉與滴翠暖心奈良香料料理則有助驅散冬寒[span_64](start_span)[span_64](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "若草山燒山與煙火",
+            "scope": "nearby-cultural",
+            "detail": "一月第四個週六走入奈良公園，見證古儀式火光蔓延若草山坡[span_65](start_span)[span_65](end_span)。"
+          },
+          {
+            "title": "私人藥草露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於吉野杉環抱的套房溫泉中，感受融入奈良傳統東方藥草的泉湯[span_66](start_span)[span_66](end_span)。"
+          },
+          {
+            "title": "滴翠冬季奈良懷石或鐵板燒",
+            "scope": "on-property",
+            "detail": "於靜謐庭園亭閣中，品味大和牛、在地傳統蔬菜與暖心藥草香料[span_67](start_span)[span_67](end_span)。"
+          }
+        ],
+        "insiderTip": "建議安排連住兩晚，第一晚體驗滴翠奈良懷石料理，第二晚體驗吧台鐵板燒[span_68](start_span)[span_68](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "0～10°C寒冷乾燥的冬日讓奈良公園維持清幽，並有節分萬燈籠與瑠璃繪燈飾[span_69](start_span)[span_69](end_span)。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "二月三日春日大社節分萬燈籠點亮3,000座石燈籠與釣燈籠，二月中旬則有串聯東大寺、興福寺與春日大社的冬日燈飾[span_70](start_span)[span_70](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春日大社節分萬燈籠之夜（二月三日）",
+            "scope": "nearby-cultural",
+            "detail": "步行約10分鐘走進原生林，欣賞3,000盞燈火於冬暮亮起[span_71](start_span)[span_71](end_span)。"
+          },
+          {
+            "title": "希思黎水療中心植物臉部與身體護理",
+            "scope": "on-property",
+            "detail": "於隈研吾木構水療空間中，以植物芳療護理舒緩乾燥冬氣[span_72](start_span)[span_72](end_span)。"
+          }
+        ],
+        "insiderTip": "可透過禮賓部預約私人人力車行程，在微寒冬日輕鬆走訪奈良町小巷[span_73](start_span)[span_73](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "3～14°C溫和漸暖的春日迎來東大寺擁有1,270年歷史的修二會（御水取）火把儀式與早開櫻花[span_74](start_span)[span_74](end_span)。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "cherry-blossom", "onsen-season"],
+        "seasonalHighlights": "三月一日至十四日東大寺二月堂每晚揮舞巨型松明火把，三月下旬亦可見早開櫻花綻放[span_75](start_span)[span_75](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "東大寺修二會松明火把儀式（三月一日至十四日）",
+            "scope": "nearby-cultural",
+            "detail": "於日本歷史悠久的連續法會中，見證火花自二月堂木造舞台傾瀉而下[span_76](start_span)[span_76](end_span)。"
+          },
+          {
+            "title": "私人藥草浴池時光",
+            "scope": "on-property",
+            "detail": "晚間觀賞寺院火把儀式後，回到專用藥草浴池暖身[span_77](start_span)[span_77](end_span)。"
+          }
+        ],
+        "insiderTip": "三月十二日火把規模較大，若想避開較多人潮可考慮三月一日至十一日前往[span_78](start_span)[span_78](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "9～20°C宜人春日讓奈良公園約1,700株櫻花與吉野山染上粉紅春色[span_79](start_span)[span_79](end_span)。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "四月上旬奈良公園鹿群漫步於櫻花樹下，往南約一小時車程外的吉野山則於四月中旬前依海拔陸續綻放約30,000株山櫻[span_80](start_span)[span_80](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "奈良公園與東大寺清晨賞櫻散步",
+            "scope": "nearby-cultural",
+            "detail": "趁一日遊人潮抵達前於6:30自私人竹林出發，捕捉落櫻與鹿群同框的晨景[span_81](start_span)[span_81](end_span)。"
+          },
+          {
+            "title": "吉野山專車賞櫻行程",
+            "scope": "concierge-access",
+            "detail": "安排專車於清晨往南出發，欣賞日本具代表性的滿山櫻花景致[span_82](start_span)[span_82](end_span)。"
+          },
+          {
+            "title": "滴翠春季下午茶與日本藥草飲品",
+            "scope": "on-property",
+            "detail": "賞櫻行程間隙，於俯瞰庭園的空間享用奈良點心與草本茶飲[span_83](start_span)[span_83](end_span)。"
+          }
+        ],
+        "insiderTip": "四月住宿建議提前5至6個月預訂，位處奈良公園內可享清晨東大寺與春日大社的靜謐氛圍[span_84](start_span)[span_84](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～24°C溫暖晴朗的春日展現春日大社紫藤花架與翠綠竹林[span_85](start_span)[span_85](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "五月初春日大社萬葉植物園綻放約20種紫藤花，五月下旬奈良公園亦迎來新生小鹿[span_86](start_span)[span_86](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春日大社紫藤與原生林散步",
+            "scope": "nearby-cultural",
+            "detail": "步行約10分鐘走進世界遺產神聖林木，欣賞垂掛的紫色紫藤花串[span_87](start_span)[span_87](end_span)。"
+          },
+          {
+            "title": "滴翠春季大和牛鐵板燒",
+            "scope": "on-property",
+            "detail": "於私密吧台欣賞主廚現煎軟嫩大和牛與初夏傳統蔬菜[span_88](start_span)[span_88](end_span)。"
+          }
+        ],
+        "insiderTip": "建議避開五月初黃金週假期高峰，改選五月中旬至下旬以享翠綠景致與較易預約的套房[span_89](start_span)[span_89](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "19～27°C梅雨帶來陣雨與高濕度，但雨中竹林與寺院繡球花別具靜謐感[span_90](start_span)[span_90](end_span)。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "onsen-season"],
+        "seasonalHighlights": "矢田寺繡球花绽放，雨勢則讓私人竹林與苔原綠意更顯深邃[span_91](start_span)[span_91](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日竹景溫泉與希思黎水療靜休",
+            "scope": "on-property",
+            "detail": "於有頂藥草露天浴池聆聽梅雨敲打竹葉，並搭配水療護理[span_92](start_span)[span_92](end_span)。"
+          },
+          {
+            "title": "奈良國立博物館佛教雕刻展館",
+            "scope": "nearby-cultural",
+            "detail": "步行約10分鐘即可於室內欣賞日本重要古代佛教造像收藏[span_93](start_span)[span_93](end_span)。"
+          }
+        ],
+        "insiderTip": "六月寺院人潮較少且房價較平穩，適合美術館與水療取向的假期[span_94](start_span)[span_94](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "23～31°C高溫潮濕讓正午寺院散步較吃力，適合清晨出門與竹林避暑[span_95](start_span)[span_95](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "清晨唐招提寺與藥師寺可見夏日蓮花，滴翠則以冰涼奈良素麵與夏蔬帶來清爽滋味[span_96](start_span)[span_96](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "唐招提寺清晨賞蓮",
+            "scope": "concierge-access",
+            "detail": "趁正午暑氣升起前於開門時造訪八世紀古寺，欣賞粉紅蓮花[span_97](start_span)[span_97](end_span)。"
+          },
+          {
+            "title": "滴翠夏季懷石與清酒",
+            "scope": "on-property",
+            "detail": "於隈研吾通風亭閣中，搭配冰涼奈良純米酒品味夏旬菜色[span_98](start_span)[span_98](end_span)。"
+          }
+        ],
+        "insiderTip": "七月寺院行程建議安排於上午10:00前，下午1:00至4:00高溫時段可於套房與水療中心休息[span_99](start_span)[span_99](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "24～33°C暑氣讓日間走動較吃力，但奈良燈花會為夏夜增添燈火魅力[span_100](start_span)[span_100](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 33,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "extreme-heat", "art-design"],
+        "seasonalHighlights": "八月五日至十四日奈良燈花會於飯店旁奈良公園每晚點亮20,000盞手點燭火，八月十四日至十五日則有春日大社中元萬燈籠與大文字火[span_101](start_span)[span_101](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "奈良燈花會 20,000 盞燭光夜遊（八月五日至十四日）",
+            "scope": "nearby-cultural",
+            "detail": "日落後步出馥府 奈良，於浮見堂與奈良公園燭光海間漫步[span_102](start_span)[span_102](end_span)。"
+          },
+          {
+            "title": "馥府 奈良酒吧手工調酒",
+            "scope": "on-property",
+            "detail": "燭光散步後，以日式植物系烈酒與冰涼大和茶飲消暑[span_103](start_span)[span_103](end_span)。"
+          }
+        ],
+        "insiderTip": "若於八月造訪，可鎖定八月五日至十五日，就近體驗奈良燈花會與春日大社夏夜燈火[span_104](start_span)[span_104](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "20～28°C溫和天候偶有颱風陣雨，隨晚間轉涼與采女祭登場而渐趨舒適[span_105](start_span)[span_105](end_span)。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "culinary-peak", "monsoon-risk"],
+        "seasonalHighlights": "采女祭於中秋時節以管弦船遊行點亮鄰近猿澤池，初秋菇蕈與奈良柿子亦陸續登場[span_106](start_span)[span_106](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "猿澤池賞月散步",
+            "scope": "nearby-cultural",
+            "detail": "往西步行約10分鐘，欣賞秋月倒映於興福寺五重塔旁池面[span_107](start_span)[span_107](end_span)。"
+          },
+          {
+            "title": "滴翠初秋奈良收穫晚宴",
+            "scope": "on-property",
+            "detail": "品嚐新收穫奈良柿子、栗子與芳香秋旬草本[span_108](start_span)[span_108](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬白日銀週過後，房價較為平穩，晚間泡湯氣溫亦更舒適[span_109](start_span)[span_109](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "13～22°C清爽舒適的秋日，於鄰近展館迎來年度正倉院展與鹿茸切割活動[span_110](start_span)[span_110](end_span)。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["art-design", "culinary-peak", "onsen-season"],
+        "seasonalHighlights": "十月下旬奈良國立博物館舉行僅展期逾兩週的年度正倉院展，呈獻八世紀絲綢之路皇室珍寶[span_111](start_span)[span_111](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "年度正倉院展",
+            "scope": "nearby-cultural",
+            "detail": "步行約10分鐘前往奈良國立博物館，欣賞每年僅短暫公開的八世紀絲綢之路文物[span_112](start_span)[span_112](end_span)。"
+          },
+          {
+            "title": "滴翠秋季松茸與大和牛懷石",
+            "scope": "on-property",
+            "detail": "搭配珍稀奈良清酒，品味在地菇蕈與傳統蔬菜[span_113](start_span)[span_113](end_span)。"
+          }
+        ],
+        "insiderTip": "正倉院展指定時段門票常迅速售罄，建議透過禮賓部盡早協助預約[span_114](start_span)[span_114](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "7～17°C涼爽晴朗的天候，讓奈良公園與庭園迎來火紅楓葉與金黃銀杏盛期[span_115](start_span)[span_115](end_span)。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十一月期間火紅楓葉與高聳金黃銀杏覆蓋東大寺、春日大社與依水園，並與正倉院展尾聲相銜接[span_116](start_span)[span_116](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "奈良公園與依水園清晨賞楓散步",
+            "scope": "nearby-cultural",
+            "detail": "日出時分步出飯店，欣賞鹿群佇立於金黃銀杏落葉與丹楓之間[span_117](start_span)[span_117](end_span)。"
+          },
+          {
+            "title": "賞楓後藥草露天風呂泡湯",
+            "scope": "on-property",
+            "detail": "於私人庭園眺望秋色，浸入熱氣藥草泉水中暖身[span_118](start_span)[span_118](end_span)。"
+          }
+        ],
+        "insiderTip": "十一月住宿建議提前5至6個月預訂，奈良兼具京都等級的秋楓與較從容的空間感[span_119](start_span)[span_119](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "2～11°C微寒乾燥的冬日可在十二月初捕捉晚楓，並迎來拥有880年歷史的春日若宮御祭[span_120](start_span)[span_120](end_span)。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "十二月十五日至十八日春日若宮御祭於緊鄰飯店的春日大社舉行延續880年的深夜松明行列與雅樂舞踊[span_121](start_span)[span_121](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春日若宮御祭古式行列（十二月十五日至十八日）",
+            "scope": "nearby-cultural",
+            "detail": "於距離飯店步行可達處，見證平安時代裝束行列與神聖夜間神社舞踊[span_122](start_span)[span_122](end_span)。"
+          },
+          {
+            "title": "歲末懷石與溫暖藥草浴",
+            "scope": "on-property",
+            "detail": "以奈良香料、大和牛與熱氣藥草泉湯歡慶冬至與假期[span_123](start_span)[span_123](end_span)。"
+          }
+        ],
+        "insiderTip": "十二月一日至七日奈良公園常仍見紅楓尾聲，且人潮較十一月少[span_124](start_span)[span_124](end_span)。"
+      }
+    }
+  },
+  {
+    "hotelId": 274,
+    "hotelName": "出雲絕壁酒店 (Izumo Hotel The Cliff)",
+    "city": "出雲",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [4, 5, 10, 11],
+    "shoulderMonths": [3, 7, 8, 9, 12],
+    "avoidMonths": [1, 2, 6],
+    "annualOverview": "直接構築於風之丘（Windy Farm）高出日本海約10公尺的海岸峭壁中，這座三度榮獲米其林一星鑰肯定的旅宿，設有八間面海洞穴套房（附私人露台按摩浴池與可預約海景桑拿）及一棟獨立別墅，並由 GARB CLIFF TERRACE 呈獻夕陽餐飲；清澈春秋夕照與十一月出雲大社神在月構成其具代表性的季節[span_125](start_span)[span_125](end_span)。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "1～8°C日本海冬日多風且雲量較多，強勁海風會影響戶外露台按摩浴池使用[span_126](start_span)[span_126](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "冬日海浪拍打峭壁洞穴下方，GARB CLIFF TERRACE 呈獻松葉蟹與島根和牛冬旬菜色，出雲大社亦迎來新年參拜人潮[span_127](start_span)[span_127](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "海景私人芬蘭浴桑拿體驗",
+            "scope": "on-property",
+            "detail": "於可預約的住客專屬海景桑拿中，隔著全景玻璃欣賞日本海冬日浪濤[span_128](start_span)[span_128](end_span)。"
+          },
+          {
+            "title": "出雲大社新年參拜",
+            "scope": "nearby-cultural",
+            "detail": "往北車程約20分鐘，於日本具代表性的大注連繩下進行新年參拜[span_129](start_span)[span_129](end_span)。"
+          }
+        ],
+        "insiderTip": "八間洞穴客房僅設室內淋浴與露台按摩浴池，若冬日希望擁有室內泡澡浴缸與私人木火桑拿，可考慮獨立別墅[span_130](start_span)[span_130](end_span)。"
+      },
+      "2": {
+        "monthName": "February",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "1～9°C寒冷多風的海岸冬日天色多陰，但島根冬鮮與清幽神社具特色[span_131](start_span)[span_131](end_span)。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 9,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "日本海松葉蟹、喉黑魚與宍道湖蜆貝皆處於冬季美味期[span_132](start_span)[span_132](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "GARB CLIFF TERRACE 冬季島根晚宴",
+            "scope": "on-property",
+            "detail": "俯瞰冬浪，品味當令島根海鮮、和牛與在地葡萄酒[span_133](start_span)[span_133](end_span)。"
+          },
+          {
+            "title": "足立美術館冬日庭園行程",
+            "scope": "concierge-access",
+            "detail": "往東安排一日遊，於冬日天色下欣賞知名日本庭園[span_134](start_span)[span_134](end_span)。"
+          }
+        ],
+        "insiderTip": "二月於島根自駕建議留意天候與胎況，私人桑拿時段可於辦理入住時提早預約[span_135](start_span)[span_135](end_span)。"
+      },
+      "3": {
+        "monthName": "March",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "4～13°C漸暖晴朗的海岸春日，海況漸趨平穩，夕照亦逐步重現[span_136](start_span)[span_136](end_span)。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "冬風漸歇，日本海地平線重現夕陽景致，松葉蟹季亦於三月二十日告一段落[span_137](start_span)[span_137](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "夕陽露台按摩浴池與海風",
+            "scope": "on-property",
+            "detail": "當三月暮色染亮海平線，於私人峭壁按摩浴池中放鬆[span_138](start_span)[span_138](end_span)。"
+          },
+          {
+            "title": "石見銀山世界遺產行程",
+            "scope": "concierge-access",
+            "detail": "往西南車程約35分鐘，走訪江戶礦山小鎮與林間石徑[span_139](start_span)[span_139](end_span)。"
+          }
+        ],
+        "insiderTip": "若想讓開胃酒搭配三月夕陽，晚餐時段可考慮選擇17:30或18:00左右場次[span_140](start_span)[span_140](end_span)。"
+      },
+      "4": {
+        "monthName": "April",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "9～19°C溫和晴朗的海岸春日，帶來日本海夕照與出雲大社及松江城櫻花[span_141](start_span)[span_141](end_span)。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "wellness-retreat"],
+        "seasonalHighlights": "四月上旬出雲大社周邊、斐伊川約800株櫻花堤防與松江城皆見櫻花綻放，溫和晚風亦適合露台按摩浴池[span_142](start_span)[span_142](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "出雲大社與稻佐之濱夕陽散步",
+            "scope": "nearby-cultural",
+            "detail": "將古社晨間賞櫻與辯天島夕陽剪影串聯[span_143](start_span)[span_143](end_span)。"
+          },
+          {
+            "title": "私人海景桑拿與露台泡湯",
+            "scope": "on-property",
+            "detail": "於芬蘭浴桑拿與平穩四月海景露台按摩浴池間交替舒緩[span_144](start_span)[span_144](end_span)。"
+          },
+          {
+            "title": "GARB CLIFF TERRACE 春季島根晚宴",
+            "scope": "on-property",
+            "detail": "於夕陽沉入海面時，享用春旬真鯛、島根牛與海岸時蔬[span_145](start_span)[span_145](end_span)。"
+          }
+        ],
+        "insiderTip": "八間洞穴套房各自面向略有不同的海岸角度，四月週末建議提前3至4個月預訂[span_146](start_span)[span_146](end_span)。"
+      },
+      "5": {
+        "monthName": "May",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～23°C溫暖晴朗的海岸春日，拥有清澈地平線，適合露台按摩浴池與峭壁用餐[span_147](start_span)[span_147](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["beach-weather", "shoulder-sweet-spot", "wildlife-nature"],
+        "seasonalHighlights": "乾爽明亮的五月晴空讓峭壁下方日本海呈現碧藍色彩，五月十四日至十六日亦有出雲大社春季大祭與清爽海風[span_148](start_span)[span_148](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "出雲大社春季大祭（五月十四日至十六日）",
+            "scope": "nearby-cultural",
+            "detail": "見證傳統勅使參向、神樂舞踊與流鏑馬神事[span_149](start_span)[span_149](end_span)。"
+          },
+          {
+            "title": "晨間海灘散步與露台籃式早餐",
+            "scope": "on-property",
+            "detail": "下坡約10公尺至沙灘散步後，於溫暖五月陽光下享用露台早餐[span_150](start_span)[span_150](end_span)。"
+          }
+        ],
+        "insiderTip": "五月黃金週後約22°C海況平穩，露台用餐氛圍從容[span_151](start_span)[span_151](end_span)。"
+      },
+      "6": {
+        "monthName": "June",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "18～25°C梅雨帶來陣雨與陰霾天色，較易遮蔽旅宿具代表性的夕照[span_152](start_span)[span_152](end_span)。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "松江寺院周邊繡球花绽放，日本海霧氣與浪聲則讓洞穴套房化為私密桑拿空間[span_153](start_span)[span_153](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日峭壁桑拿與洞穴靜休",
+            "scope": "on-property",
+            "detail": "於開鑿於峭壁的空間中，聆聽雨聲與浪聲並享受全景桑拿[span_154](start_span)[span_154](end_span)。"
+          },
+          {
+            "title": "島根縣立古代出雲歷史博物館參訪",
+            "scope": "nearby-cultural",
+            "detail": "於室內欣賞358把銅劍與出雲大社巨木柱遺構[span_155](start_span)[span_155](end_span)。"
+          }
+        ],
+        "insiderTip": "若以日本海夕陽為主要期待，六月梅雨季降雨機率較高，建議另擇月份[span_156](start_span)[span_156](end_span)。"
+      },
+      "7": {
+        "monthName": "July",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "23～29°C溫暖潮濕的海岸夏日在月中旬梅雨緩和後，可於峭壁下方沙灘戲水[span_157](start_span)[span_157](end_span)。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["beach-weather", "wildlife-nature", "monsoon-risk"],
+        "seasonalHighlights": "溫暖海況適合在風之丘下方海灘晨泳，夏季岩牡蠣與七月下旬海面夕陽亦具夏意[span_158](start_span)[span_158](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "峭壁下方晨間海泳",
+            "scope": "on-property",
+            "detail": "趁正午高溫前，步行下坡至靜謐沙灘海灣戲水[span_159](start_span)[span_159](end_span)。"
+          },
+          {
+            "title": "GARB CLIFF TERRACE 夕陽燒烤或套餐晚宴",
+            "scope": "on-property",
+            "detail": "搭配冰涼島根白酒與現烤海鮮，欣賞七月海面夕陽[span_160](start_span)[span_160](end_span)。"
+          }
+        ],
+        "insiderTip": "建議鎖定七月下旬梅雨結束後，較易遇見明亮藍天與海景[span_161](start_span)[span_161](end_span)。"
+      },
+      "8": {
+        "monthName": "August",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "24～31°C溫暖晴朗的海灘夏日，伴隨海面夕照、星空與日本海微風[span_162](start_span)[span_162](end_span)。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "moderate"
+        },
+        "tags": ["beach-weather", "extreme-heat", "culinary-peak"],
+        "seasonalHighlights": "晴朗八月地平線常見濃烈紅霞，露台按摩浴池晚間可仰望星空，出雲夏葡萄與海產亦處於產季[span_163](start_span)[span_163](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "暮色峭壁按摩浴池與觀星",
+            "scope": "on-property",
+            "detail": "於清爽晚間海風中，在無光害海平線下放鬆[span_164](start_span)[span_164](end_span)。"
+          },
+          {
+            "title": "日御碕燈塔與神社海岸兜風",
+            "scope": "nearby-cultural",
+            "detail": "往北車程約35分鐘，造訪聳立於海崖上的日本較高石造燈塔[span_165](start_span)[span_165](end_span)。"
+          }
+        ],
+        "insiderTip": "八月中旬盂蘭盆節車流較多，八月下旬若遇颱風則需留意海浪與行程彈性[span_166](start_span)[span_166](end_span)。"
+      },
+      "9": {
+        "monthName": "September",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "20～27°C溫暖海日偶有颱風陣雨，隨暑假人潮退去與島根葡萄、蕎麥登場而渐趨安靜[span_167](start_span)[span_167](end_span)。",
+        "weather": {
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "monsoon-risk", "shoulder-sweet-spot"],
+        "seasonalHighlights": "島根酒莊葡萄採收與新收穫出雲蕎麥陆续登場，海岸亦較八月清幽[span_168](start_span)[span_168](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "GARB CLIFF TERRACE 初秋夕陽晚宴",
+            "scope": "on-property",
+            "detail": "以島根秋收食材與在地葡萄酒搭配九月夕照[span_169](start_span)[span_169](end_span)。"
+          },
+          {
+            "title": "出雲傳統割子蕎麥麵 (Warigo Soba) 品嚐",
+            "scope": "nearby-cultural",
+            "detail": "於出雲大社周邊品嚐三層漆碗盛裝的在地蕎麥麵[span_170](start_span)[span_170](end_span)。"
+          }
+        ],
+        "insiderTip": "九月下旬氛圍安靜，露台按摩浴池晚間水溫仍舒適[span_171](start_span)[span_171](end_span)。"
+      },
+      "10": {
+        "monthName": "October",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "14～22°C清爽晴朗的秋日，帶來琥珀色日本海夕照、桑拿氣候與秋旬料理[span_172](start_span)[span_172](end_span)。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wellness-retreat", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "十月秋氣讓風之丘夕照格外鮮明，十月週末松江城護城河亦有水燈籠點燈，晚間亦可品嚐秋旬美饌[span_173](start_span)[span_173](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "秋日夕陽桑拿與露台按摩浴池儀式",
+            "scope": "on-property",
+            "detail": "於芬蘭浴桑拿暖身後，感受約16°C清爽海風與溫熱按摩浴池的對比[span_174](start_span)[span_174](end_span)。"
+          },
+          {
+            "title": "松江城與水燈籠晚間行程",
+            "scope": "concierge-access",
+            "detail": "十月週末往東車程約50分鐘，欣賞手工紙燈籠點亮護城河[span_175](start_span)[span_175](end_span)。"
+          }
+        ],
+        "insiderTip": "十月兼具舒適的戶外露台氣候與出雲秋季食材[span_176](start_span)[span_176](end_span)。"
+      },
+      "11": {
+        "monthName": "November",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "9～16°C涼爽清爽的秋日迎來出雲具代表性的「神在月」，並銜接松葉蟹開季[span_177](start_span)[span_177](end_span)。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 16,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "culinary-peak", "autumn-foliage"],
+        "seasonalHighlights": "農曆十月（多在十一月中旬）「神在月」期間，八百萬神明齊聚出雲大社，稻佐之濱並舉行神迎祭神事，同時恰逢十一月六日松葉蟹開季[span_178](start_span)[span_178](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "出雲大社神在月神事行程",
+            "scope": "nearby-cultural",
+            "detail": "於深具信仰底蘊的時節，感受參拜氛圍與古老神事儀式[span_179](start_span)[span_179](end_span)。"
+          },
+          {
+            "title": "GARB CLIFF TERRACE 開季島根蟹與秋旬晚宴",
+            "scope": "on-property",
+            "detail": "以新鮮日本海雪蟹與島根和牛歡慶十一月美食高峰[span_180](start_span)[span_180](end_span)。"
+          }
+        ],
+        "insiderTip": "神在月期間出雲周邊旅宿需求熱絡，建議提前5至6個月預訂[span_181](start_span)[span_181](end_span)。"
+      },
+      "12": {
+        "monthName": "December",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "4～11°C微寒多風的初冬帶來冬日海浪景致、冬蟹旬味與木火桑拿暖意[span_182](start_span)[span_182](end_span)。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 11,
+          "rainLevel": "high"
+        },
+        "tags": ["culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "松葉蟹、喉黑魚與歲末套餐點亮 GARB CLIFF TERRACE，洞穴下方冬浪亦拍打峭壁[span_183](start_span)[span_183](end_span)。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "歲末海景桑拿與冬旬盛宴",
+            "scope": "on-property",
+            "detail": "於全景桑拿暖身後，以島根冬鮮歡慶佳節[span_184](start_span)[span_184](end_span)。"
+          },
+          {
+            "title": "歲末清幽造訪出雲大社",
+            "scope": "nearby-cultural",
+            "detail": "於元旦人潮前，漫步於靜謐的松林參道[span_185](start_span)[span_185](end_span)。"
+          }
+        ],
+        "insiderTip": "十二月若希望擁有室內泡澡浴缸與不受海風干擾的木火桑拿，可考慮獨立別墅[span_186](start_span)[span_186](end_span)。"
+      }
+    }
+  }
+]

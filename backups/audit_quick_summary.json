@@ -1,0 +1,3947 @@
+{
+  "total": 404,
+  "placeholder_count": 58,
+  "placeholders": [
+    {
+      "id": 231,
+      "name": "Oyado Chikurintei",
+      "city": "Hakone",
+      "region": "japan-hakone",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 232,
+      "name": "Gora Kadan Fuji",
+      "city": "Hakone",
+      "region": "japan-hakone",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 233,
+      "name": "Capella Kyoto",
+      "city": "Kyoto",
+      "region": "japan-kyoto",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 234,
+      "name": "Kanamean Nishitomiya",
+      "city": "Nara",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 235,
+      "name": "Sansui Niseko",
+      "city": "Niseko",
+      "region": "japan-hokkaido",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 236,
+      "name": "SHIGUCHI",
+      "city": "Niseko",
+      "region": "japan-hokkaido",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 237,
+      "name": "MUWA NISEKO",
+      "city": "Niseko",
+      "region": "japan-hokkaido",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 238,
+      "name": "Setsu Niseko",
+      "city": "Niseko",
+      "region": "japan-hokkaido",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 239,
+      "name": "OSTERIA SINCERITA",
+      "city": "Yamagata",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 240,
+      "name": "Yamagata-za Takinami",
+      "city": "Yamagata",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 241,
+      "name": "Kinugawa Keisui",
+      "city": "Kinugawa Onsen",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 242,
+      "name": "Bettei Senjuan",
+      "city": "Minakami",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 243,
+      "name": "Auberge Tokito",
+      "city": "Tokyo",
+      "region": "japan-tokyo",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 244,
+      "name": "K5",
+      "city": "Tokyo",
+      "region": "japan-tokyo",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 245,
+      "name": "The Aoyama Grand Hotel",
+      "city": "Tokyo",
+      "region": "japan-tokyo",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 246,
+      "name": "The Tokyo Station Hotel",
+      "city": "Tokyo",
+      "region": "japan-tokyo",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 247,
+      "name": "TRUNK(HOTEL) YOYOGI PARK",
+      "city": "Tokyo",
+      "region": "japan-tokyo",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 248,
+      "name": "Espacio Hakone Geihinkan Rinpo Kiroku",
+      "city": "Hakone",
+      "region": "japan-hakone",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 249,
+      "name": "Satoyama Jujo",
+      "city": "Kamikochi",
+      "region": "japan-hakone",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 250,
+      "name": "Araya Totoan",
+      "city": "Hakone",
+      "region": "japan-hakone",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 251,
+      "name": "Hitoshi Notojima",
+      "city": "Hakone",
+      "region": "japan-hakone",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 252,
+      "name": "Beniya Mukayu",
+      "city": "Kaga",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 253,
+      "name": "Kofuyupo Beniya",
+      "city": "Awara",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 254,
+      "name": "Shishi-Iwa House Karuizawa",
+      "city": "Karuizawa",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 255,
+      "name": "Shoraiso",
+      "city": "Karuizawa",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 256,
+      "name": "BYAKU Narai",
+      "city": "Narai",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 257,
+      "name": "Fufu Karuizawa Yoko no Kaze",
+      "city": "Karuizawa",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 258,
+      "name": "Fufu Kyu-Karuizawa Seiyo no Mori",
+      "city": "Karuizawa",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 259,
+      "name": "Yamanosato",
+      "city": "Karuizawa",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 260,
+      "name": "Numazu Club",
+      "city": "Numazu",
+      "region": "japan-hakone",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 261,
+      "name": "Fugaku Gunjo",
+      "city": "Fuji",
+      "region": "japan-hakone",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 262,
+      "name": "The Tower Hotel Nagoya",
+      "city": "Nagoya",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 263,
+      "name": "Oyado The Earth",
+      "city": "Gifu",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 264,
+      "name": "THE HIRAMATSU HOTELS & RESORTS Kashikojima",
+      "city": "Shima",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 265,
+      "name": "Kifune Ugenta",
+      "city": "Kyoto",
+      "region": "japan-kyoto",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 266,
+      "name": "Genji Kyoto",
+      "city": "Kyoto",
+      "region": "japan-kyoto",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 267,
+      "name": "The Hotel Seiryu Kyoto Kiyomizu",
+      "city": "Kyoto",
+      "region": "japan-kyoto",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 268,
+      "name": "Dusit Thani Kyoto",
+      "city": "Kyoto",
+      "region": "japan-kyoto",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 269,
+      "name": "Hiiragiya",
+      "city": "Kyoto",
+      "region": "japan-kyoto",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 270,
+      "name": "Fufu Kyoto",
+      "city": "Kyoto",
+      "region": "japan-kyoto",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 271,
+      "name": "Hotel The Celestine Kyoto Gion",
+      "city": "Kyoto",
+      "region": "japan-kyoto",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 272,
+      "name": "InterContinental Hotel Osaka",
+      "city": "Osaka",
+      "region": "japan-osaka",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 273,
+      "name": "Fufu Nara",
+      "city": "Nara",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 274,
+      "name": "Izumo Hotel The Cliff",
+      "city": "Matsue",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 275,
+      "name": "SIMOSE ART GARDEN VILLA",
+      "city": "Shodoshima",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 276,
+      "name": "Ryokan Onomichi Nishiyama",
+      "city": "Onomichi",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 277,
+      "name": "Bettei Otozure",
+      "city": "Matsuyama",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 278,
+      "name": "Naoshima Ryokan Roka",
+      "city": "Naoshima",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 279,
+      "name": "Setouchi Retreat Aonagi by Onko Chishin",
+      "city": "Miyajima",
+      "region": "japan-other",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 280,
+      "name": "Goto Retreat ray by Onko Chishin",
+      "city": "Goto",
+      "region": "japan-kyushu",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 281,
+      "name": "Ryotei Hansuiro",
+      "city": "Beppu",
+      "region": "japan-kyushu",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 282,
+      "name": "TAYUTA",
+      "city": "Yufuin",
+      "region": "japan-kyushu",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 283,
+      "name": "Yufuin Tamanoyu",
+      "city": "Yufuin",
+      "region": "japan-kyushu",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 284,
+      "name": "sankara hotel & spa Yakushima",
+      "city": "Yakushima",
+      "region": "japan-kyushu",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 285,
+      "name": "Myoken Ishiharaso",
+      "city": "Yakushima",
+      "region": "japan-kyushu",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 286,
+      "name": "THE HIRAMATSU HOTELS & RESORTS Ginoza",
+      "city": "Ginoza",
+      "region": "japan-okinawa",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 287,
+      "name": "Hyakuna Garan",
+      "city": "Onna",
+      "region": "japan-okinawa",
+      "country": "Japan",
+      "website": ""
+    },
+    {
+      "id": 288,
+      "name": "One Suite The Grand",
+      "city": "Naha",
+      "region": "japan-okinawa",
+      "country": "Japan",
+      "website": ""
+    }
+  ],
+  "out_of_bounds": [],
+  "duplicate_coord_groups": [
+    {
+      "lat": 35.6984,
+      "lng": 139.704,
+      "items": [
+        [
+          17,
+          "Bellustar Tokyo",
+          "Tokyo"
+        ],
+        [
+          229,
+          "Bellustar Tokyo, a Pan Pacific Hotel",
+          "Tokyo"
+        ]
+      ]
+    },
+    {
+      "lat": 35.0116,
+      "lng": 135.768,
+      "items": [
+        [
+          32,
+          "Six Senses Kyoto",
+          "Kyoto"
+        ],
+        [
+          44,
+          "Imperial Hotel Kyoto",
+          "Kyoto"
+        ],
+        [
+          47,
+          "Du Ceti Kyoto",
+          "Kyoto"
+        ]
+      ]
+    },
+    {
+      "lat": 34.996,
+      "lng": 135.783,
+      "items": [
+        [
+          35,
+          "Banyan Tree Higashiyama Kyoto",
+          "Kyoto"
+        ],
+        [
+          46,
+          "The Hotel Azure Kyoto Kiyomizu",
+          "Kyoto"
+        ]
+      ]
+    },
+    {
+      "lat": 35.005,
+      "lng": 135.77,
+      "items": [
+        [
+          41,
+          "The Well Kyoto",
+          "Kyoto"
+        ],
+        [
+          45,
+          "Fashion Hotel Kyoto",
+          "Kyoto"
+        ]
+      ]
+    },
+    {
+      "lat": 34.687,
+      "lng": 135.513,
+      "items": [
+        [
+          53,
+          "Four Seasons Hotel Osaka",
+          "Osaka"
+        ],
+        [
+          55,
+          "Patina Osaka",
+          "Osaka"
+        ]
+      ]
+    },
+    {
+      "lat": 35.242,
+      "lng": 139.108,
+      "items": [
+        [
+          66,
+          "Espacio Hakone Geihinkan Rinpo Karyu",
+          "Hakone"
+        ],
+        [
+          67,
+          "Hakone Gora Karaku",
+          "Hakone"
+        ]
+      ]
+    },
+    {
+      "lat": 35.25,
+      "lng": 139.08,
+      "items": [
+        [
+          69,
+          "The Hiramatsu Hotels & Resorts Sengokuhara",
+          "Hakone"
+        ],
+        [
+          209,
+          "Fufu Sengokuhara",
+          "Hakone"
+        ]
+      ]
+    },
+    {
+      "lat": 33.284,
+      "lng": 131.491,
+      "items": [
+        [
+          87,
+          "ANA InterContinental Beppu Resort & Spa",
+          "Beppu"
+        ],
+        [
+          208,
+          "Fufu Beppu",
+          "Beppu"
+        ],
+        [
+          228,
+          "Beppu Shinsen",
+          "Beppu"
+        ]
+      ]
+    },
+    {
+      "lat": 33.256,
+      "lng": 131.354,
+      "items": [
+        [
+          90,
+          "ENOWA Yufu",
+          "Yufuin"
+        ],
+        [
+          226,
+          "Sanso Murata",
+          "Yufuin"
+        ],
+        [
+          227,
+          "KAI Yufuin",
+          "Yufuin"
+        ]
+      ]
+    },
+    {
+      "lat": 34.685,
+      "lng": 135.805,
+      "items": [
+        [
+          97,
+          "JW Marriott Hotel Nara",
+          "Nara"
+        ],
+        [
+          98,
+          "Shisui",
+          "Nara"
+        ]
+      ]
+    },
+    {
+      "lat": 35.171,
+      "lng": 136.906,
+      "items": [
+        [
+          100,
+          "Conrad Nagoya",
+          "Nagoya"
+        ],
+        [
+          110,
+          "TIAD Autograph Collection",
+          "Nagoya"
+        ]
+      ]
+    },
+    {
+      "lat": 34.459,
+      "lng": 133.996,
+      "items": [
+        [
+          105,
+          "Benesse House",
+          "Naoshima"
+        ],
+        [
+          106,
+          "Azumi Setoda",
+          "Setoda"
+        ],
+        [
+          218,
+          "Amanoya",
+          "Naoshima"
+        ]
+      ]
+    },
+    {
+      "lat": 35.457,
+      "lng": 139.638,
+      "items": [
+        [
+          108,
+          "The Kahala Hotel & Resort Yokohama",
+          "Yokohama"
+        ],
+        [
+          197,
+          "InterContinental Yokohama Pier 8",
+          "Yokohama"
+        ]
+      ]
+    },
+    {
+      "lat": 35.18,
+      "lng": 129.075,
+      "items": [
+        [
+          113,
+          "Signiel Busan",
+          "Busan"
+        ],
+        [
+          124,
+          "Park Hyatt Busan",
+          "Busan"
+        ]
+      ]
+    },
+    {
+      "lat": 37.5,
+      "lng": 127.037,
+      "items": [
+        [
+          115,
+          "Josun Palace",
+          "Seoul"
+        ],
+        [
+          120,
+          "Park Hyatt Seoul",
+          "Seoul"
+        ],
+        [
+          123,
+          "Andaz Seoul Gangnam",
+          "Seoul"
+        ]
+      ]
+    },
+    {
+      "lat": 37.556,
+      "lng": 127.005,
+      "items": [
+        [
+          118,
+          "The Shilla Seoul",
+          "Seoul"
+        ],
+        [
+          122,
+          "Grand Hyatt Seoul",
+          "Seoul"
+        ]
+      ]
+    },
+    {
+      "lat": 37.56,
+      "lng": 126.983,
+      "items": [
+        [
+          121,
+          "Lotte Hotel Seoul",
+          "Seoul"
+        ],
+        [
+          125,
+          "The Plaza Hotel Seoul",
+          "Seoul"
+        ]
+      ]
+    },
+    {
+      "lat": 1.306,
+      "lng": 103.832,
+      "items": [
+        [
+          128,
+          "Four Seasons Hotel Singapore",
+          "Singapore"
+        ],
+        [
+          132,
+          "St. Regis Singapore",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "lat": 1.293,
+      "lng": 103.859,
+      "items": [
+        [
+          129,
+          "Mandarin Oriental, Singapore",
+          "Singapore"
+        ],
+        [
+          131,
+          "The Ritz-Carlton, Millenia Singapore",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "lat": 13.723,
+      "lng": 100.514,
+      "items": [
+        [
+          136,
+          "Mandarin Oriental, Bangkok",
+          "Bangkok"
+        ],
+        [
+          138,
+          "Four Seasons Hotel Bangkok at Chao Phraya River",
+          "Bangkok"
+        ]
+      ]
+    },
+    {
+      "lat": 9.548,
+      "lng": 100.061,
+      "items": [
+        [
+          143,
+          "Samujana Villas",
+          "Koh Samui"
+        ],
+        [
+          211,
+          "Six Senses Samui",
+          "Koh Samui"
+        ]
+      ]
+    },
+    {
+      "lat": 13.746,
+      "lng": 100.54,
+      "items": [
+        [
+          144,
+          "Anantara Siam Bangkok Hotel",
+          "Bangkok"
+        ],
+        [
+          145,
+          "The Athenee Hotel",
+          "Bangkok"
+        ]
+      ]
+    },
+    {
+      "lat": -8.83,
+      "lng": 115.085,
+      "items": [
+        [
+          149,
+          "Bulgari Resort Bali",
+          "Uluwatu"
+        ],
+        [
+          215,
+          "Six Senses Bali",
+          "Uluwatu"
+        ]
+      ]
+    },
+    {
+      "lat": -8.507,
+      "lng": 115.262,
+      "items": [
+        [
+          150,
+          "Four Seasons Resort Bali at Sayan",
+          "Ubud"
+        ],
+        [
+          152,
+          "Capella Ubud",
+          "Ubud"
+        ],
+        [
+          157,
+          "Alila Ubud",
+          "Ubud"
+        ]
+      ]
+    },
+    {
+      "lat": -8.803,
+      "lng": 115.227,
+      "items": [
+        [
+          154,
+          "St. Regis Bali Resort",
+          "Nusa Dua"
+        ],
+        [
+          155,
+          "The Apurva Kempinski Bali",
+          "Nusa Dua"
+        ],
+        [
+          160,
+          "The Ritz-Carlton Bali",
+          "Nusa Dua"
+        ],
+        [
+          195,
+          "Sofitel Bali Nusa Dua Beach Resort",
+          "Nusa Dua"
+        ],
+        [
+          196,
+          "The Mulia Bali",
+          "Nusa Dua"
+        ]
+      ]
+    },
+    {
+      "lat": -8.681,
+      "lng": 115.161,
+      "items": [
+        [
+          156,
+          "The Legian Bali",
+          "Seminyak"
+        ],
+        [
+          159,
+          "W Bali - Seminyak",
+          "Seminyak"
+        ]
+      ]
+    },
+    {
+      "lat": 12.05,
+      "lng": 109.2,
+      "items": [
+        [
+          161,
+          "Amanoi",
+          "Ninh Van Bay"
+        ],
+        [
+          214,
+          "Six Senses Ninh Van Bay",
+          "Ninh Van Bay"
+        ]
+      ]
+    },
+    {
+      "lat": 10.777,
+      "lng": 106.701,
+      "items": [
+        [
+          164,
+          "Park Hyatt Saigon",
+          "Ho Chi Minh City"
+        ],
+        [
+          166,
+          "InterContinental HCMC",
+          "Ho Chi Minh City"
+        ]
+      ]
+    },
+    {
+      "lat": 6.35,
+      "lng": 99.8,
+      "items": [
+        [
+          167,
+          "The Datai Langkawi",
+          "Langkawi"
+        ],
+        [
+          191,
+          "Banyan Tree Langkawi",
+          "Langkawi"
+        ]
+      ]
+    },
+    {
+      "lat": 3.158,
+      "lng": 101.712,
+      "items": [
+        [
+          168,
+          "Four Seasons Hotel Kuala Lumpur",
+          "Kuala Lumpur"
+        ],
+        [
+          169,
+          "The St. Regis Kuala Lumpur",
+          "Kuala Lumpur"
+        ],
+        [
+          170,
+          "W Kuala Lumpur",
+          "Kuala Lumpur"
+        ],
+        [
+          192,
+          "JW Marriott Kuala Lumpur",
+          "Kuala Lumpur"
+        ]
+      ]
+    },
+    {
+      "lat": 14.555,
+      "lng": 121.024,
+      "items": [
+        [
+          171,
+          "Shangri-La at the Fort",
+          "Manila"
+        ],
+        [
+          172,
+          "The Peninsula Manila",
+          "Manila"
+        ],
+        [
+          185,
+          "Raffles Makati",
+          "Manila"
+        ]
+      ]
+    },
+    {
+      "lat": 11.183,
+      "lng": 119.398,
+      "items": [
+        [
+          173,
+          "Pangulasian Island Resort",
+          "El Nido"
+        ],
+        [
+          184,
+          "El Nido Resorts Lagen Island",
+          "El Nido"
+        ]
+      ]
+    },
+    {
+      "lat": 25.048,
+      "lng": 121.565,
+      "items": [
+        [
+          175,
+          "The St. Regis Taipei",
+          "Taipei"
+        ],
+        [
+          177,
+          "Grand Hyatt Taipei",
+          "Taipei"
+        ]
+      ]
+    },
+    {
+      "lat": 13.367,
+      "lng": 103.867,
+      "items": [
+        [
+          178,
+          "Amansara",
+          "Siem Reap"
+        ],
+        [
+          190,
+          "Park Hyatt Siem Reap",
+          "Siem Reap"
+        ]
+      ]
+    }
+  ],
+  "named_targets": [
+    {
+      "id": 58,
+      "name": "The Grand Hotel Naniwa B&B",
+      "city": "Osaka",
+      "country": "Japan",
+      "lat": 34.675,
+      "lng": 135.5,
+      "website": "https://www.grandhotel-naniwa.jp/"
+    },
+    {
+      "id": 105,
+      "name": "Benesse House",
+      "city": "Naoshima",
+      "country": "Japan",
+      "lat": 34.459,
+      "lng": 133.996,
+      "website": "https://www.benesse-house.co.jp/"
+    },
+    {
+      "id": 174,
+      "name": "The Grand Hotel",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.048,
+      "lng": 121.517,
+      "website": "https://www.grandhotel.com.tw"
+    },
+    {
+      "id": 175,
+      "name": "The St. Regis Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.048,
+      "lng": 121.565,
+      "website": "https://www.marriott.com/hotels/travel/tpest-the-st-regis-taipei"
+    },
+    {
+      "id": 176,
+      "name": "W Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.033,
+      "lng": 121.565,
+      "website": "https://www.marriott.com/hotels/travel/tpeew-w-taipei"
+    },
+    {
+      "id": 177,
+      "name": "Grand Hyatt Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.048,
+      "lng": 121.565,
+      "website": "https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh"
+    },
+    {
+      "id": 218,
+      "name": "Amanoya",
+      "city": "Naoshima",
+      "country": "Japan",
+      "lat": 34.459,
+      "lng": 133.996,
+      "website": "https://www.aman.com/resorts/amanoya"
+    },
+    {
+      "id": 230,
+      "name": "Capella Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.052,
+      "lng": 121.565,
+      "website": "https://www.capellahotels.com/taipei"
+    },
+    {
+      "id": 245,
+      "name": "The Aoyama Grand Hotel",
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 36.0,
+      "lng": 138.0,
+      "website": ""
+    },
+    {
+      "id": 278,
+      "name": "Naoshima Ryokan Roka",
+      "city": "Naoshima",
+      "country": "Japan",
+      "lat": 36.0,
+      "lng": 138.0,
+      "website": ""
+    },
+    {
+      "id": 345,
+      "name": "Kimpton Da An Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0416,
+      "lng": 121.5458,
+      "website": "https://www.kimptondaanhotel.com/"
+    },
+    {
+      "id": 346,
+      "name": "Mandarin Oriental, Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0557,
+      "lng": 121.5484,
+      "website": "https://www.mandarinoriental.com/en/taipei/songshan"
+    },
+    {
+      "id": 349,
+      "name": "Villa 32",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.1378,
+      "lng": 121.5112,
+      "website": "https://www.villa32.com/en/"
+    },
+    {
+      "id": 351,
+      "name": "Hotel Proverbs Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0434,
+      "lng": 121.545,
+      "website": "https://www.hotel-proverbs.com/en/"
+    },
+    {
+      "id": 352,
+      "name": "Regent Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0542,
+      "lng": 121.5245,
+      "website": "https://www.regenttaiwan.com/"
+    },
+    {
+      "id": 353,
+      "name": "Shangri-La Far Eastern, Taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "lat": 25.0263,
+      "lng": 121.5493,
+      "website": "https://www.shangri-la.com/taipei/fareasternplazashangrila/"
+    }
+  ],
+  "url_status_counts": {
+    "BOT_BLOCKED_REVIEW": 127,
+    "DEAD_HTTP_301": 1,
+    "DEAD_HTTP_308": 1,
+    "DEAD_HTTP_404": 25,
+    "DNS_OR_CONN_ERROR": 53,
+    "MISSING": 62,
+    "REDIRECT_DIFF_HOST": 1,
+    "TIMEOUT_OR_ERR": 1,
+    "OK": 103,
+    "OK_REDIRECT": 30
+  },
+  "non_ok_urls": [
+    {
+      "id": 10,
+      "name": "The Peninsula Tokyo",
+      "country": "Japan",
+      "website": "https://www.peninsula.com/en/tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.peninsula.com/en/tokyo",
+      "note": "Forbidden"
+    },
+    {
+      "id": 100,
+      "name": "Conrad Nagoya",
+      "country": "Japan",
+      "website": "https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 11,
+      "name": "JANU Tokyo",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/tyoju-janu-tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/tyoju-janu-tokyo/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 110,
+      "name": "TIAD Autograph Collection",
+      "country": "Japan",
+      "website": "https://www.marriott.com/en-us/hotels/ngota-tiad-autograph-collection/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/ngota-tiad-autograph-collection/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 112,
+      "name": "Four Seasons Hotel Seoul",
+      "country": "South Korea",
+      "website": "https://www.fourseasons.com/seoul",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/seoul",
+      "note": "Forbidden"
+    },
+    {
+      "id": 115,
+      "name": "Josun Palace",
+      "country": "South Korea",
+      "website": "https://www.marriott.com/hotels/travel/seljp-josun-palace",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/seljp-josun-palace/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 116,
+      "name": "JW Marriott Jeju Resort & Spa",
+      "country": "South Korea",
+      "website": "https://www.marriott.com/hotels/travel/cjujm-jw-marriott-jeju",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/cjujm-jw-marriott-jeju/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 12,
+      "name": "The Tokyo EDITION",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/tyoei-the-tokyo-edition-toranomon",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/tyoei-the-tokyo-edition-toranomon/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 120,
+      "name": "Park Hyatt Seoul",
+      "country": "South Korea",
+      "website": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-seoul/selph",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-seoul/selph",
+      "note": "Forbidden"
+    },
+    {
+      "id": 122,
+      "name": "Grand Hyatt Seoul",
+      "country": "South Korea",
+      "website": "https://www.hyatt.com/en-US/hotel/south-korea/grand-hyatt-seoul/selgh",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/south-korea/grand-hyatt-seoul/selgh",
+      "note": "Forbidden"
+    },
+    {
+      "id": 123,
+      "name": "Andaz Seoul Gangnam",
+      "country": "South Korea",
+      "website": "https://www.hyatt.com/en-US/hotel/south-korea/andaz-seoul-gangnam",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/south-korea/andaz-seoul-gangnam",
+      "note": "Forbidden"
+    },
+    {
+      "id": 124,
+      "name": "Park Hyatt Busan",
+      "country": "South Korea",
+      "website": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-busan",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-busan",
+      "note": "Forbidden"
+    },
+    {
+      "id": 127,
+      "name": "Capella Singapore",
+      "country": "Singapore",
+      "website": "https://www.capellahotels.com/singapore",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.capellahotels.com/singapore",
+      "note": "Forbidden"
+    },
+    {
+      "id": 128,
+      "name": "Four Seasons Hotel Singapore",
+      "country": "Singapore",
+      "website": "https://www.fourseasons.com/singapore",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/singapore",
+      "note": "Forbidden"
+    },
+    {
+      "id": 132,
+      "name": "St. Regis Singapore",
+      "country": "Singapore",
+      "website": "https://www.marriott.com/hotels/travel/sinst-the-st-regis-singapore",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/sinst-the-st-regis-singapore/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 135,
+      "name": "Duxton Reserve",
+      "country": "Singapore",
+      "website": "https://www.ihg.com/vignette/hotels/singapore",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/vignette/hotels/singapore",
+      "note": "Forbidden"
+    },
+    {
+      "id": 138,
+      "name": "Four Seasons Hotel Bangkok at Chao Phraya River",
+      "country": "Thailand",
+      "website": "https://www.fourseasons.com/bangkok",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/bangkok",
+      "note": "Forbidden"
+    },
+    {
+      "id": 139,
+      "name": "The St. Regis Bangkok",
+      "country": "Thailand",
+      "website": "https://www.marriott.com/hotels/travel/bkkst-the-st-regis-bangkok",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/bkkst-the-st-regis-bangkok/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 141,
+      "name": "Four Seasons Resort Chiang Mai",
+      "country": "Thailand",
+      "website": "https://www.fourseasons.com/chiangmai",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/chiangmai",
+      "note": "Forbidden"
+    },
+    {
+      "id": 144,
+      "name": "Anantara Siam Bangkok Hotel",
+      "country": "Thailand",
+      "website": "https://www.anantara.com/en/siam-bangkok",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.anantara.com/en/siam-bangkok",
+      "note": "Forbidden"
+    },
+    {
+      "id": 145,
+      "name": "The Athenee Hotel",
+      "country": "Thailand",
+      "website": "https://www.marriott.com/hotels/travel/bkkat-the-athenee-hotel",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/bkkat-the-athenee-hotel/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 149,
+      "name": "Bulgari Resort Bali",
+      "country": "Indonesia",
+      "website": "https://www.bulgarihotels.com/bali",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.bulgarihotels.com/bali",
+      "note": "Forbidden"
+    },
+    {
+      "id": 15,
+      "name": "Shangri-La Tokyo",
+      "country": "Japan",
+      "website": "https://www.shangri-la.com/tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.shangri-la.com/tokyo",
+      "note": "Forbidden"
+    },
+    {
+      "id": 150,
+      "name": "Four Seasons Resort Bali at Sayan",
+      "country": "Indonesia",
+      "website": "https://www.fourseasons.com/sayan",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/sayan",
+      "note": "Forbidden"
+    },
+    {
+      "id": 151,
+      "name": "Four Seasons Resort Bali at Jimbaran Bay",
+      "country": "Indonesia",
+      "website": "https://www.fourseasons.com/jimbaranbay",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/jimbaranbay",
+      "note": "Forbidden"
+    },
+    {
+      "id": 152,
+      "name": "Capella Ubud",
+      "country": "Indonesia",
+      "website": "https://www.capellahotels.com/ubud",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.capellahotels.com/ubud",
+      "note": "Forbidden"
+    },
+    {
+      "id": 154,
+      "name": "St. Regis Bali Resort",
+      "country": "Indonesia",
+      "website": "https://www.marriott.com/hotels/travel/dpsst-the-st-regis-bali",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/dpsst-the-st-regis-bali/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 158,
+      "name": "COMO Uma Canggu",
+      "country": "Indonesia",
+      "website": "https://www.comohotels.com/umacanggu",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.comohotels.com/umacanggu",
+      "note": "Forbidden"
+    },
+    {
+      "id": 159,
+      "name": "W Bali - Seminyak",
+      "country": "Indonesia",
+      "website": "https://www.marriott.com/hotels/travel/dpswi-w-bali",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/dpswi-w-bali/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 162,
+      "name": "Four Seasons Resort Nam An Bang",
+      "country": "Vietnam",
+      "website": "https://www.fourseasons.com/namancuanbang",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/namancuanbang",
+      "note": "Forbidden"
+    },
+    {
+      "id": 163,
+      "name": "JW Marriott Marriott Resort & Spa Da Nang",
+      "country": "Vietnam",
+      "website": "https://www.marriott.com/hotels/travel/dadja-jw-marriott",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/dadja-jw-marriott/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 164,
+      "name": "Park Hyatt Saigon",
+      "country": "Vietnam",
+      "website": "https://www.hyatt.com/en-US/hotel/vietnam/park-hyatt-saigon/saopg",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/vietnam/park-hyatt-saigon/saopg",
+      "note": "Forbidden"
+    },
+    {
+      "id": 165,
+      "name": "InterContinental Asia Ho Tram",
+      "country": "Vietnam",
+      "website": "https://www.ihg.com/intercontinental/hotels/hotram",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/hotram",
+      "note": "Forbidden"
+    },
+    {
+      "id": 166,
+      "name": "InterContinental HCMC",
+      "country": "Vietnam",
+      "website": "https://www.ihg.com/intercontinental/hotels/hcmc",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/hcmc",
+      "note": "Forbidden"
+    },
+    {
+      "id": 168,
+      "name": "Four Seasons Hotel Kuala Lumpur",
+      "country": "Malaysia",
+      "website": "https://www.fourseasons.com/kuala-lumpur",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/kuala-lumpur",
+      "note": "Forbidden"
+    },
+    {
+      "id": 169,
+      "name": "The St. Regis Kuala Lumpur",
+      "country": "Malaysia",
+      "website": "https://www.marriott.com/hotels/travel/kulst-the-st-regis-kuala-lumpur",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/kulst-the-st-regis-kuala-lumpur/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 170,
+      "name": "W Kuala Lumpur",
+      "country": "Malaysia",
+      "website": "https://www.marriott.com/hotels/travel/kulwi-w-kuala-lumpur",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/kulwi-w-kuala-lumpur/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 171,
+      "name": "Shangri-La at the Fort",
+      "country": "Philippines",
+      "website": "https://www.shangri-la.com/manila",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.shangri-la.com/manila",
+      "note": "Forbidden"
+    },
+    {
+      "id": 172,
+      "name": "The Peninsula Manila",
+      "country": "Philippines",
+      "website": "https://www.peninsula.com/manila",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.peninsula.com/manila",
+      "note": "Forbidden"
+    },
+    {
+      "id": 175,
+      "name": "The St. Regis Taipei",
+      "country": "Taiwan",
+      "website": "https://www.marriott.com/hotels/travel/tpest-the-st-regis-taipei",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/tpest-the-st-regis-taipei/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 176,
+      "name": "W Taipei",
+      "country": "Taiwan",
+      "website": "https://www.marriott.com/hotels/travel/tpeew-w-taipei",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/tpeew-w-taipei/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 177,
+      "name": "Grand Hyatt Taipei",
+      "country": "Taiwan",
+      "website": "https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh",
+      "note": "Forbidden"
+    },
+    {
+      "id": 18,
+      "name": "Grand Hyatt Tokyo",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh",
+      "note": "Forbidden"
+    },
+    {
+      "id": 181,
+      "name": "Capella Bangkok",
+      "country": "Thailand",
+      "website": "https://www.capellahotels.com/bangkok",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.capellahotels.com/bangkok",
+      "note": "Forbidden"
+    },
+    {
+      "id": 182,
+      "name": "Capella Hanoi",
+      "country": "Vietnam",
+      "website": "https://www.capellahotels.com/hanoi",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.capellahotels.com/hanoi",
+      "note": "Forbidden"
+    },
+    {
+      "id": 189,
+      "name": "Shangri-La Mactan",
+      "country": "Philippines",
+      "website": "https://www.shangri-la.com/mactan",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.shangri-la.com/mactan",
+      "note": "Forbidden"
+    },
+    {
+      "id": 190,
+      "name": "Park Hyatt Siem Reap",
+      "country": "Cambodia",
+      "website": "https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap",
+      "note": "Forbidden"
+    },
+    {
+      "id": 191,
+      "name": "Banyan Tree Langkawi",
+      "country": "Malaysia",
+      "website": "https://www.banyantree.com/langkawi",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.banyantree.com/langkawi",
+      "note": "Forbidden"
+    },
+    {
+      "id": 192,
+      "name": "JW Marriott Kuala Lumpur",
+      "country": "Malaysia",
+      "website": "https://www.marriott.com/hotels/travel/kulja-jw-marriott",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/kulja-jw-marriott/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 197,
+      "name": "InterContinental Yokohama Pier 8",
+      "country": "Japan",
+      "website": "https://www.ihg.com/intercontinental/hotels/jp/yokohama/yokpi/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/jp/yokohama/yokpi/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 2,
+      "name": "Palace Hotel Tokyo",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/tyops-palace-hotel-tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/tyops-palace-hotel-tokyo/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 20,
+      "name": "The Prince Gallery Tokyo Kioicho",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/tyoat-the-prince-gallery-tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/tyoat-the-prince-gallery-tokyo/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 205,
+      "name": "Hotel Toranomon Hills",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan",
+      "note": "Forbidden"
+    },
+    {
+      "id": 206,
+      "name": "Hyatt Centric Ginza",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza",
+      "note": "Forbidden"
+    },
+    {
+      "id": 21,
+      "name": "JW Marriott Hotel Tokyo",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/tyojw-jw-marriott-hotel-tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/tyojw-jw-marriott-hotel-tokyo/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 211,
+      "name": "Six Senses Samui",
+      "country": "Thailand",
+      "website": "https://www.sixsenses.com/samui",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.sixsenses.com/samui",
+      "note": "Forbidden"
+    },
+    {
+      "id": 212,
+      "name": "Six Senses Yao Noi",
+      "country": "Thailand",
+      "website": "https://www.sixsenses.com/yaonoi",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.sixsenses.com/yaonoi",
+      "note": "Forbidden"
+    },
+    {
+      "id": 213,
+      "name": "Six Senses Con Dao",
+      "country": "Vietnam",
+      "website": "https://www.sixsenses.com/condao",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.sixsenses.com/condao",
+      "note": "Forbidden"
+    },
+    {
+      "id": 214,
+      "name": "Six Senses Ninh Van Bay",
+      "country": "Vietnam",
+      "website": "https://www.sixsenses.com/ninhvanbay",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.sixsenses.com/ninhvanbay",
+      "note": "Forbidden"
+    },
+    {
+      "id": 215,
+      "name": "Six Senses Bali",
+      "country": "Indonesia",
+      "website": "https://www.sixsenses.com/bali",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.sixsenses.com/bali",
+      "note": "Forbidden"
+    },
+    {
+      "id": 216,
+      "name": "Six Senses Krabey Island",
+      "country": "Cambodia",
+      "website": "https://www.sixsenses.com/krabeyisland",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.sixsenses.com/krabeyisland",
+      "note": "Forbidden"
+    },
+    {
+      "id": 217,
+      "name": "Six Senses Bhutan",
+      "country": "Bhutan",
+      "website": "https://www.sixsenses.com/bhutan",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.sixsenses.com/bhutan",
+      "note": "Forbidden"
+    },
+    {
+      "id": 219,
+      "name": "Four Seasons Hotel Tokyo at Marunouchi",
+      "country": "Japan",
+      "website": "https://www.fourseasons.com/marunouchi",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/marunouchi",
+      "note": "Forbidden"
+    },
+    {
+      "id": 22,
+      "name": "Conrad Tokyo",
+      "country": "Japan",
+      "website": "https://www.hilton.com/en/hotels/tyocici-conrad-tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hilton.com/en/hotels/tyocici-conrad-tokyo",
+      "note": "Forbidden"
+    },
+    {
+      "id": 230,
+      "name": "Capella Taipei",
+      "country": "Taiwan",
+      "website": "https://www.capellahotels.com/taipei",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.capellahotels.com/taipei",
+      "note": "Forbidden"
+    },
+    {
+      "id": 24,
+      "name": "The Strings by InterContinental Tokyo",
+      "country": "Japan",
+      "website": "https://www.ihg.com/intercontinental",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental",
+      "note": "Forbidden"
+    },
+    {
+      "id": 25,
+      "name": "Kimpton Shinjuku Tokyo",
+      "country": "Japan",
+      "website": "https://www.ihg.com/kimpton/hotels/tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/kimpton/hotels/tokyo",
+      "note": "Forbidden"
+    },
+    {
+      "id": 290,
+      "name": "Four Seasons Resort Langkawi",
+      "country": "Malaysia",
+      "website": "https://www.fourseasons.com/langkawi/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/langkawi/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 294,
+      "name": "Park Hyatt Kuala Lumpur",
+      "country": "Malaysia",
+      "website": "https://www.hyatt.com/park-hyatt/en-US/kulph-park-hyatt-kuala-lumpur",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/park-hyatt/en-US/kulph-park-hyatt-kuala-lumpur",
+      "note": "Forbidden"
+    },
+    {
+      "id": 297,
+      "name": "Anantara Desaru Coast Resort & Villas",
+      "country": "Malaysia",
+      "website": "https://www.anantara.com/en/desaru-coast",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.anantara.com/en/desaru-coast",
+      "note": "Forbidden"
+    },
+    {
+      "id": 3,
+      "name": "Park Hyatt Tokyo",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph",
+      "note": "Forbidden"
+    },
+    {
+      "id": 30,
+      "name": "Park Hyatt Kyoto",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk",
+      "note": "Forbidden"
+    },
+    {
+      "id": 304,
+      "name": "The Singapore EDITION",
+      "country": "Singapore",
+      "website": "https://www.editionhotels.com/singapore/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.editionhotels.com/singapore/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 306,
+      "name": "Conrad Singapore Marina Bay",
+      "country": "Singapore",
+      "website": "https://www.hilton.com/en/hotels/sincici-conrad-centennial-singapore/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hilton.com/en/hotels/sincici-conrad-centennial-singapore/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 308,
+      "name": "Mandai Rainforest Resort by Banyan Tree",
+      "country": "Singapore",
+      "website": "https://www.banyantree.com/singapore/mandai-rainforest-resort-by-banyan-tree",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.banyantree.com/singapore/mandai-rainforest-resort-by-banyan-tree",
+      "note": "Forbidden"
+    },
+    {
+      "id": 31,
+      "name": "ROKU KYOTO, LXR Hotels & Resorts",
+      "country": "Japan",
+      "website": "https://www.hilton.com/en/hotels/rokukl-roku-kyoto",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hilton.com/en/hotels/rokukl-roku-kyoto",
+      "note": "Forbidden"
+    },
+    {
+      "id": 310,
+      "name": "Shangri-La Singapore",
+      "country": "Singapore",
+      "website": "https://www.shangri-la.com/singapore/shangrila/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.shangri-la.com/singapore/shangrila/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 319,
+      "name": "Anantara Golden Triangle Elephant Camp & Resort",
+      "country": "Thailand",
+      "website": "https://www.anantara.com/en/golden-triangle-chiang-rai",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.anantara.com/en/golden-triangle-chiang-rai",
+      "note": "Forbidden"
+    },
+    {
+      "id": 32,
+      "name": "Six Senses Kyoto",
+      "country": "Japan",
+      "website": "https://www.sixsenses.com/kyoto",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.sixsenses.com/kyoto",
+      "note": "Forbidden"
+    },
+    {
+      "id": 320,
+      "name": "Banyan Tree Krabi",
+      "country": "Thailand",
+      "website": "https://www.banyantree.com/thailand/krabi",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.banyantree.com/thailand/krabi",
+      "note": "Forbidden"
+    },
+    {
+      "id": 321,
+      "name": "Banyan Tree Samui",
+      "country": "Thailand",
+      "website": "https://www.banyantree.com/thailand/samui",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.banyantree.com/thailand/samui",
+      "note": "Forbidden"
+    },
+    {
+      "id": 323,
+      "name": "Four Seasons Resort Koh Samui",
+      "country": "Thailand",
+      "website": "https://www.fourseasons.com/kohsamui/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/kohsamui/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 326,
+      "name": "Park Hyatt Bangkok",
+      "country": "Thailand",
+      "website": "https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok",
+      "note": "Forbidden"
+    },
+    {
+      "id": 34,
+      "name": "Four Seasons Hotel Kyoto",
+      "country": "Japan",
+      "website": "https://www.fourseasons.com/kyoto",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/kyoto",
+      "note": "Forbidden"
+    },
+    {
+      "id": 343,
+      "name": "SHISUI, a Luxury Collection Hotel, Nara",
+      "country": "Japan",
+      "website": "https://marriott.com",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/default.mi",
+      "note": "Forbidden"
+    },
+    {
+      "id": 35,
+      "name": "Banyan Tree Higashiyama Kyoto",
+      "country": "Japan",
+      "website": "https://www.banyantree.com/japan/kyoto",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.banyantree.com/japan/kyoto",
+      "note": "Forbidden"
+    },
+    {
+      "id": 353,
+      "name": "Shangri-La Far Eastern, Taipei",
+      "country": "Taiwan",
+      "website": "https://www.shangri-la.com/taipei/fareasternplazashangrila/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.shangri-la.com/taipei/fareasternplazashangrila/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 355,
+      "name": "Aleenta Hua Hin - Pranburi Resort & Spa",
+      "country": "Thailand",
+      "website": "https://www.aleenta.com/huahin/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.aleenta.com/huahin/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 356,
+      "name": "Aleenta Phuket - Phang Nga Resort & Spa",
+      "country": "Thailand",
+      "website": "https://www.aleenta.com/phuket/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.aleenta.com/phuket/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 357,
+      "name": "Aleenta Retreat Chiang Mai",
+      "country": "Thailand",
+      "website": "https://www.aleenta.com/chiang-mai/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.aleenta.com/chiang-mai/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 358,
+      "name": "Anantara Hua Hin Resort",
+      "country": "Thailand",
+      "website": "https://www.anantara.com/en/hua-hin",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.anantara.com/en/hua-hin",
+      "note": "Forbidden"
+    },
+    {
+      "id": 359,
+      "name": "Anantara Lawana Koh Samui Resort",
+      "country": "Thailand",
+      "website": "https://www.anantara.com/en/lawana-koh-samui",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.anantara.com/en/lawana-koh-samui",
+      "note": "Forbidden"
+    },
+    {
+      "id": 360,
+      "name": "Anantara Rasananda Koh Phangan Villas",
+      "country": "Thailand",
+      "website": "https://www.anantara.com/en/rasananda-koh-phangan",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.anantara.com/en/rasananda-koh-phangan",
+      "note": "Forbidden"
+    },
+    {
+      "id": 362,
+      "name": "Andaz One Bangkok",
+      "country": "Thailand",
+      "website": "https://www.hyatt.com/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 363,
+      "name": "Andaz Pattaya Jomtien Beach",
+      "country": "Thailand",
+      "website": "https://www.hyatt.com/andaz/en-US/utpaz-andaz-pattaya-jomtien-beach",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/andaz/en-US/utpaz-andaz-pattaya-jomtien-beach",
+      "note": "Forbidden"
+    },
+    {
+      "id": 364,
+      "name": "Cape Fahn Hotel, Koh Samui",
+      "country": "Thailand",
+      "website": "https://www.capefahnhotel.com/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.capefahnhotel.com/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 371,
+      "name": "Garrya Tongsai Bay Samui",
+      "country": "Thailand",
+      "website": "https://www.garrya.com/en/destinations/samui",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.garrya.com/en/destinations/samui",
+      "note": "Forbidden"
+    },
+    {
+      "id": 376,
+      "name": "Kimpton Maa-Lai Bangkok",
+      "country": "Thailand",
+      "website": "https://www.kimptonmaalaibangkok.com/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.kimptonmaalaibangkok.com/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 377,
+      "name": "Maison Mystique Khao Yai",
+      "country": "Thailand",
+      "website": "https://maisonmystique.com/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hugedomains.com/domain_profile.cfm?d=maisonmystique.com",
+      "note": "Forbidden"
+    },
+    {
+      "id": 38,
+      "name": "Suiran",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/tyolc-suiran",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/tyolc-suiran/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 39,
+      "name": "Ace Hotel Kyoto",
+      "country": "Japan",
+      "website": "https://www.acehotel.com/kyoto",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.acehotel.com/kyoto",
+      "note": "Forbidden"
+    },
+    {
+      "id": 390,
+      "name": "The Peninsula Bangkok",
+      "country": "Thailand",
+      "website": "https://www.peninsula.com/en/bangkok/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.peninsula.com/en/bangkok/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 392,
+      "name": "The Retreat Koh Chang",
+      "country": "Thailand",
+      "website": "https://www.theretreatkohchang.com/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.theretreatkohchang.com/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 397,
+      "name": "Banyan Tree Phuket",
+      "country": "Thailand",
+      "website": "https://www.banyantree.com/thailand/phuket",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.banyantree.com/thailand/phuket",
+      "note": "Forbidden"
+    },
+    {
+      "id": 399,
+      "name": "Four Seasons Tented Camp Golden Triangle",
+      "country": "Thailand",
+      "website": "https://www.fourseasons.com/goldentriangle/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/goldentriangle/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 4,
+      "name": "Bvlgari Hotel Tokyo",
+      "country": "Japan",
+      "website": "https://www.bulgarihotels.com/en_US/tokyo",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.bulgarihotels.com/en_US/tokyo",
+      "note": "Forbidden"
+    },
+    {
+      "id": 48,
+      "name": "Conrad Osaka",
+      "country": "Japan",
+      "website": "https://www.hilton.com/en/hotels/osakcn-conrad-osaka",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hilton.com/en/hotels/osakcn-conrad-osaka",
+      "note": "Forbidden"
+    },
+    {
+      "id": 5,
+      "name": "Four Seasons Hotel Tokyo at Otemachi",
+      "country": "Japan",
+      "website": "https://www.fourseasons.com/otemachi",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/otemachi",
+      "note": "Forbidden"
+    },
+    {
+      "id": 50,
+      "name": "W Osaka",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/osawa-w-osaka",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/osawa-w-osaka/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 51,
+      "name": "Waldorf Astoria Osaka",
+      "country": "Japan",
+      "website": "https://www.hilton.com/en/hotels/osawa-waldorf-astoria-osaka",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hilton.com/en/hotels/osawa-waldorf-astoria-osaka",
+      "note": "Forbidden"
+    },
+    {
+      "id": 52,
+      "name": "St. Regis Osaka",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/osaks-the-st-regis-osaka",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/osaks-the-st-regis-osaka/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 53,
+      "name": "Four Seasons Hotel Osaka",
+      "country": "Japan",
+      "website": "https://www.fourseasons.com/osaka",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/osaka",
+      "note": "Forbidden"
+    },
+    {
+      "id": 54,
+      "name": "InterContinental Osaka",
+      "country": "Japan",
+      "website": "https://www.ihg.com/intercontinental/hotels/osaka",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/osaka",
+      "note": "Forbidden"
+    },
+    {
+      "id": 56,
+      "name": "Capella Osaka",
+      "country": "Japan",
+      "website": "https://www.capellahotels.com/osaka/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.capellahotels.com/osaka/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 57,
+      "name": "Hyatt Regency Osaka",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-regency-osaka/osare",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan/hyatt-regency-osaka/osare",
+      "note": "Forbidden"
+    },
+    {
+      "id": 60,
+      "name": "Park Hyatt Niseko Hanazono",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-niseko-hanazono",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-niseko-hanazono",
+      "note": "Forbidden"
+    },
+    {
+      "id": 61,
+      "name": "InterContinental Sapporo",
+      "country": "Japan",
+      "website": "https://www.ihg.com/intercontinental/hotels/jp/sapporo/sphjc/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/jp/sapporo/sphjc/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 79,
+      "name": "IRAPH SUI",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/okoin-iraph-sui",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/okoin-iraph-sui/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 81,
+      "name": "Four Seasons Resort Okinawa",
+      "country": "Japan",
+      "website": "https://www.fourseasons.com/okinawa",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.fourseasons.com/okinawa",
+      "note": "Forbidden"
+    },
+    {
+      "id": 84,
+      "name": "ANA InterContinental Ishigaki Resort",
+      "country": "Japan",
+      "website": "https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 85,
+      "name": "ANA InterContinental Manza Beach Resort",
+      "country": "Japan",
+      "website": "https://www.ihg.com/intercontinental/hotels/okinawa",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/okinawa",
+      "note": "Forbidden"
+    },
+    {
+      "id": 87,
+      "name": "ANA InterContinental Beppu Resort & Spa",
+      "country": "Japan",
+      "website": "https://www.ihg.com/intercontinental/hotels/beppu",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/beppu",
+      "note": "Forbidden"
+    },
+    {
+      "id": 89,
+      "name": "Grand Hyatt Fukuoka",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh",
+      "note": "Forbidden"
+    },
+    {
+      "id": 9,
+      "name": "Andaz Tokyo Toranomon Hills",
+      "country": "Japan",
+      "website": "https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota",
+      "note": "Forbidden"
+    },
+    {
+      "id": 97,
+      "name": "JW Marriott Hotel Nara",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/ijosn-jw-marriott-hotel-nara",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/ijosn-jw-marriott-hotel-nara/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 98,
+      "name": "Shisui",
+      "country": "Japan",
+      "website": "https://www.marriott.com/hotels/travel/ijosn-shisui",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.marriott.com/en-us/hotels/ijosn-shisui/overview/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 99,
+      "name": "ANA InterContinental Appi Kogen Resort",
+      "country": "Japan",
+      "website": "https://www.ihg.com/intercontinental/hotels/jp/hachimantai/appic/",
+      "status": "BOT_BLOCKED_REVIEW",
+      "code": 403,
+      "final_url": "https://www.ihg.com/intercontinental/hotels/jp/hachimantai/appic/",
+      "note": "Forbidden"
+    },
+    {
+      "id": 393,
+      "name": "The Ritz-Carlton, Bangkok",
+      "country": "Thailand",
+      "website": "https://www.ritzcarlton.com/en/hotels/bkkrr-the-ritz-carlton-bangkok/overview/",
+      "status": "DEAD_HTTP_301",
+      "code": 301,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/bkkrr-rayong-marriott-resort-and-spa/overview/",
+      "note": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
+    },
+    {
+      "id": 184,
+      "name": "El Nido Resorts Lagen Island",
+      "country": "Philippines",
+      "website": "https://www.elnidoresorts.com",
+      "status": "DEAD_HTTP_308",
+      "code": 308,
+      "final_url": "https://www.elnidoresorts.com",
+      "note": "Permanent Redirect"
+    },
+    {
+      "id": 102,
+      "name": "Atami Izusan Karaku",
+      "country": "Japan",
+      "website": "https://www.karaku.jp/atami/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.karaku.jp/atami/",
+      "note": "Not Found"
+    },
+    {
+      "id": 114,
+      "name": "Fairmont Ambassador Seoul",
+      "country": "South Korea",
+      "website": "https://www.fairmont.com/ambassador-seoul",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fairmont.com/en/ambassador-seoul",
+      "note": "Not Found"
+    },
+    {
+      "id": 142,
+      "name": "Phulay Bay",
+      "country": "Thailand",
+      "website": "https://www.ritzcarlton.com/en/hotels/krabi",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/krabi/",
+      "note": "Not Found"
+    },
+    {
+      "id": 195,
+      "name": "Sofitel Bali Nusa Dua Beach Resort",
+      "country": "Indonesia",
+      "website": "https://www.sofitel.com/bali",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://sofitel.accor.com/en/bali",
+      "note": "Not Found"
+    },
+    {
+      "id": 207,
+      "name": "Fufu Kyotango",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/kyotango/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/kyotango/",
+      "note": "Not Found"
+    },
+    {
+      "id": 208,
+      "name": "Fufu Beppu",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/beppu/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/beppu/",
+      "note": "Not Found"
+    },
+    {
+      "id": 209,
+      "name": "Fufu Sengokuhara",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/sengokuhara/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/sengokuhara/",
+      "note": "Not Found"
+    },
+    {
+      "id": 210,
+      "name": "Fufu Mishima",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/mishima/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/mishima/",
+      "note": "Not Found"
+    },
+    {
+      "id": 27,
+      "name": "Fufu Marunouchi",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/marunouchi/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/marunouchi/",
+      "note": "Not Found"
+    },
+    {
+      "id": 312,
+      "name": "The Laurus, a Luxury Collection Resort, Singapore",
+      "country": "Singapore",
+      "website": "https://www.rwsentosa.com/en/hotels/the-laurus",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.rwsentosa.com/en/hotels/the-laurus",
+      "note": "Not Found"
+    },
+    {
+      "id": 33,
+      "name": "The Ritz-Carlton Kyoto",
+      "country": "Japan",
+      "website": "https://www.ritzcarlton.com/en/hotels/kyoto",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/kyoto/",
+      "note": "Not Found"
+    },
+    {
+      "id": 383,
+      "name": "SALA Samui Choengmon Beach Resort",
+      "country": "Thailand",
+      "website": "https://www.salahospitality.com/choengmon/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.salahospitality.com/choengmon/",
+      "note": "Not Found"
+    },
+    {
+      "id": 403,
+      "name": "Vana Belle, a Luxury Collection Resort, Koh Samui",
+      "country": "Thailand",
+      "website": "https://www.marriott.com/en-us/hotels/usmlc-vana-belle-a-luxury-collection-resort-koh-samui/overview/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.marriott.com/en-us/hotels/usmlc-vana-belle-a-luxury-collection-resort-koh-samui/overview/",
+      "note": "Not Found"
+    },
+    {
+      "id": 49,
+      "name": "The Ritz-Carlton, Osaka",
+      "country": "Japan",
+      "website": "https://www.ritzcarlton.com/en/hotels/osaka",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/osaka/",
+      "note": "Not Found"
+    },
+    {
+      "id": 59,
+      "name": "Higashiyama Niseko Village",
+      "country": "Japan",
+      "website": "https://www.ritzcarlton.com/en/hotels/niseko",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/niseko/",
+      "note": "Not Found"
+    },
+    {
+      "id": 67,
+      "name": "Hakone Gora Karaku",
+      "country": "Japan",
+      "website": "https://www.karaku.jp/hakone/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.karaku.jp/hakone/",
+      "note": "Not Found"
+    },
+    {
+      "id": 68,
+      "name": "Fufu Hakone",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/hakone/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/hakone/",
+      "note": "Not Found"
+    },
+    {
+      "id": 72,
+      "name": "Fufu Kawaguchiko",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/kawaguchiko/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/kawaguchiko/",
+      "note": "Not Found"
+    },
+    {
+      "id": 76,
+      "name": "Fufu Gora",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/gora/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/gora/",
+      "note": "Not Found"
+    },
+    {
+      "id": 8,
+      "name": "The Ritz-Carlton Tokyo",
+      "country": "Japan",
+      "website": "https://www.ritzcarlton.com/en/hotels/tokyo",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/tokyo/",
+      "note": "Not Found"
+    },
+    {
+      "id": 80,
+      "name": "The Ritz-Carlton Okinawa",
+      "country": "Japan",
+      "website": "https://www.ritzcarlton.com/en/hotels/okinawa",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/okinawa/",
+      "note": "Not Found"
+    },
+    {
+      "id": 88,
+      "name": "The Ritz-Carlton Fukuoka",
+      "country": "Japan",
+      "website": "https://www.ritzcarlton.com/en/hotels/fukuoka",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/fukuoka/",
+      "note": "Not Found"
+    },
+    {
+      "id": 93,
+      "name": "GOTO RETREAT by Onko Chishin",
+      "country": "Japan",
+      "website": "https://www.onko.jp/goto/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://onko.jp/goto/",
+      "note": "Not Found"
+    },
+    {
+      "id": 95,
+      "name": "The Ritz-Carlton Nikko",
+      "country": "Japan",
+      "website": "https://www.ritzcarlton.com/en/hotels/nikko",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.ritzcarlton.com/en/hotels/nikko/",
+      "note": "Not Found"
+    },
+    {
+      "id": 96,
+      "name": "Fufu Nikko",
+      "country": "Japan",
+      "website": "https://www.fufujapan.jp/en/nikko/",
+      "status": "DEAD_HTTP_404",
+      "code": 404,
+      "final_url": "https://www.fufujapan.jp/en/nikko/",
+      "note": "Not Found"
+    },
+    {
+      "id": 101,
+      "name": "Espacio Nagoya Castle",
+      "country": "Japan",
+      "website": "https://www.espacio-nagoya.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 104,
+      "name": "Sekitei",
+      "country": "Japan",
+      "website": "https://www.sekitei.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "timed out"
+    },
+    {
+      "id": 105,
+      "name": "Benesse House",
+      "country": "Japan",
+      "website": "https://www.benesse-house.co.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 107,
+      "name": "THE HIRAMATSU Karuizawa Miyota",
+      "country": "Japan",
+      "website": "https://www.hiramatsu-hotels.jp/karuizawa/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 108,
+      "name": "The Kahala Hotel & Resort Yokohama",
+      "country": "Japan",
+      "website": "https://www.kahala.co.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "timed out"
+    },
+    {
+      "id": 109,
+      "name": "Fuji Speedway Hotel",
+      "country": "Japan",
+      "website": "https://www.fujispeedwayhotel.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)"
+    },
+    {
+      "id": 111,
+      "name": "Signiel Seoul",
+      "country": "South Korea",
+      "website": "https://www.signielseoul.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 113,
+      "name": "Signiel Busan",
+      "country": "South Korea",
+      "website": "https://www.signielbusan.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 117,
+      "name": "Art Paradiso at Paradise City",
+      "country": "South Korea",
+      "website": "https://www.paradisecity.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "timed out"
+    },
+    {
+      "id": 118,
+      "name": "The Shilla Seoul",
+      "country": "South Korea",
+      "website": "https://www.shillaseoul.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 119,
+      "name": "Yuwonjae",
+      "country": "South Korea",
+      "website": "https://www.yuwonjae.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 125,
+      "name": "The Plaza Hotel Seoul",
+      "country": "South Korea",
+      "website": "https://www.theplazaseoul.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 133,
+      "name": "The Fullerton Hotel Singapore",
+      "country": "Singapore",
+      "website": "https://www.fullertonhotel.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 61] Connection refused"
+    },
+    {
+      "id": 155,
+      "name": "The Apurva Kempinski Bali",
+      "country": "Indonesia",
+      "website": "https://www.theapurvakempinski.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 157,
+      "name": "Alila Ubud",
+      "country": "Indonesia",
+      "website": "https://www.alilaresorts.com/ubud",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 167,
+      "name": "The Datai Langkawi",
+      "country": "Malaysia",
+      "website": "https://www.the-datai.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 173,
+      "name": "Pangulasian Island Resort",
+      "country": "Philippines",
+      "website": "https://www.pangulasian.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 174,
+      "name": "The Grand Hotel",
+      "country": "Taiwan",
+      "website": "https://www.grandhotel.com.tw",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 183,
+      "name": "Sofitel Legend Metropole Hanoi",
+      "country": "Vietnam",
+      "website": "https://www.sofitellegend-metropole-hanoi.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 186,
+      "name": "NUSTAR Hotel Cebu",
+      "country": "Philippines",
+      "website": "https://www.nustarhotel.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 187,
+      "name": "Hotel Okura Manila at Newport World Resorts",
+      "country": "Philippines",
+      "website": "https://www.okura-manila.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 194,
+      "name": "Alila Manggis",
+      "country": "Indonesia",
+      "website": "https://www.alilaresorts.com/manggis",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 198,
+      "name": "Nikko Hotel Kaneyoshiro",
+      "country": "Japan",
+      "website": "https://www.kaneyoshiro.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 221,
+      "name": "Takachiho Hanare no Yado Kamigakure",
+      "country": "Japan",
+      "website": "https://www.kamigakure.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 222,
+      "name": "Ryokan Shinsen",
+      "country": "Japan",
+      "website": "https://www.shinsen-takachiho.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 224,
+      "name": "Gekkoju Kurokawa",
+      "country": "Japan",
+      "website": "https://www.gekkoju.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 225,
+      "name": "Angel Gran Villa Yufuin",
+      "country": "Japan",
+      "website": "https://angel-gran-villa.yufuin.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1129)"
+    },
+    {
+      "id": 226,
+      "name": "Sanso Murata",
+      "country": "Japan",
+      "website": "https://www.sanso-murata.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 228,
+      "name": "Beppu Shinsen",
+      "country": "Japan",
+      "website": "https://ryokanshinsen-beppu.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 26,
+      "name": "HIGASHIYA HONKAN",
+      "country": "Japan",
+      "website": "https://www.higashiya-honkan.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 289,
+      "name": "Ochiairo",
+      "country": "Japan",
+      "website": "https://www.ochiairo.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 29,
+      "name": "Hotel The Mitsui Kyoto",
+      "country": "Japan",
+      "website": "https://www.the-mitsui-kyoto.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 315,
+      "name": "Grand InterContinental Seoul Parnas",
+      "country": "South Korea",
+      "website": "https://grandicparnas.com/eng/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)"
+    },
+    {
+      "id": 334,
+      "name": "GAJOEN (Myoken Onsen)",
+      "country": "Japan",
+      "website": "https://gajouen.jp",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 336,
+      "name": "Casa CABaN HAYAMA",
+      "country": "Japan",
+      "website": "https://caban.jp",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 345,
+      "name": "Kimpton Da An Taipei",
+      "country": "Taiwan",
+      "website": "https://www.kimptondaanhotel.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)"
+    },
+    {
+      "id": 374,
+      "name": "Kerem Luxury Beachfront Villas",
+      "country": "Thailand",
+      "website": "https://www.keremsamui.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 388,
+      "name": "The Okura Prestige Bangkok",
+      "country": "Thailand",
+      "website": "https://www.okurabangkok.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 40,
+      "name": "Garrya Nijo Castle Kyoto",
+      "country": "Japan",
+      "website": "https://www.garrya.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 41,
+      "name": "The Well Kyoto",
+      "country": "Japan",
+      "website": "https://www.thewellkyoto.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 42,
+      "name": "Sowaka",
+      "country": "Japan",
+      "website": "https://www.sowaka.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1129)"
+    },
+    {
+      "id": 43,
+      "name": "Hakuya",
+      "country": "Japan",
+      "website": "https://www.hakuya.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hakuya.jp'. (_ssl.c:1129)"
+    },
+    {
+      "id": 46,
+      "name": "The Hotel Azure Kyoto Kiyomizu",
+      "country": "Japan",
+      "website": "https://www.hotel-azure.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 47,
+      "name": "Du Ceti Kyoto",
+      "country": "Japan",
+      "website": "https://www.duceti.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 55,
+      "name": "Patina Osaka",
+      "country": "Japan",
+      "website": "https://www.patina-osaka.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 58,
+      "name": "The Grand Hotel Naniwa B&B",
+      "country": "Japan",
+      "website": "https://www.grandhotel-naniwa.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 66,
+      "name": "Espacio Hakone Geihinkan Rinpo Karyu",
+      "country": "Japan",
+      "website": "https://www.espacio-hakone.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 69,
+      "name": "The Hiramatsu Hotels & Resorts Sengokuhara",
+      "country": "Japan",
+      "website": "https://www.hiramatsu-hotels.jp/sengokuhara/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 73,
+      "name": "The East Hotel Hakone",
+      "country": "Japan",
+      "website": "https://www.theeasthotels.jp/hakone/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 74,
+      "name": "Arcana Izu",
+      "country": "Japan",
+      "website": "https://www.arcanaizu.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 77,
+      "name": "Halekulani Okinawa",
+      "country": "Japan",
+      "website": "https://www.halekulaniokinawa.com",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 86,
+      "name": "Iriguniya Miyako",
+      "country": "Japan",
+      "website": "https://www.iriguniya.com/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 92,
+      "name": "Shorensei-en",
+      "country": "Japan",
+      "website": "https://www.shorensei-en.jp/",
+      "status": "DNS_OR_CONN_ERROR",
+      "code": "",
+      "final_url": "",
+      "note": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": 231,
+      "name": "Oyado Chikurintei",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 232,
+      "name": "Gora Kadan Fuji",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 233,
+      "name": "Capella Kyoto",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 234,
+      "name": "Kanamean Nishitomiya",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 235,
+      "name": "Sansui Niseko",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 236,
+      "name": "SHIGUCHI",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 237,
+      "name": "MUWA NISEKO",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 238,
+      "name": "Setsu Niseko",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 239,
+      "name": "OSTERIA SINCERITA",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 240,
+      "name": "Yamagata-za Takinami",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 241,
+      "name": "Kinugawa Keisui",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 242,
+      "name": "Bettei Senjuan",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 243,
+      "name": "Auberge Tokito",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 244,
+      "name": "K5",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 245,
+      "name": "The Aoyama Grand Hotel",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 246,
+      "name": "The Tokyo Station Hotel",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 247,
+      "name": "TRUNK(HOTEL) YOYOGI PARK",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 248,
+      "name": "Espacio Hakone Geihinkan Rinpo Kiroku",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 249,
+      "name": "Satoyama Jujo",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 250,
+      "name": "Araya Totoan",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 251,
+      "name": "Hitoshi Notojima",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 252,
+      "name": "Beniya Mukayu",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 253,
+      "name": "Kofuyupo Beniya",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 254,
+      "name": "Shishi-Iwa House Karuizawa",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 255,
+      "name": "Shoraiso",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 256,
+      "name": "BYAKU Narai",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 257,
+      "name": "Fufu Karuizawa Yoko no Kaze",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 258,
+      "name": "Fufu Kyu-Karuizawa Seiyo no Mori",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 259,
+      "name": "Yamanosato",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 260,
+      "name": "Numazu Club",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 261,
+      "name": "Fugaku Gunjo",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 262,
+      "name": "The Tower Hotel Nagoya",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 263,
+      "name": "Oyado The Earth",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 264,
+      "name": "THE HIRAMATSU HOTELS & RESORTS Kashikojima",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 265,
+      "name": "Kifune Ugenta",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 266,
+      "name": "Genji Kyoto",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 267,
+      "name": "The Hotel Seiryu Kyoto Kiyomizu",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 268,
+      "name": "Dusit Thani Kyoto",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 269,
+      "name": "Hiiragiya",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 270,
+      "name": "Fufu Kyoto",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 271,
+      "name": "Hotel The Celestine Kyoto Gion",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 272,
+      "name": "InterContinental Hotel Osaka",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 273,
+      "name": "Fufu Nara",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 274,
+      "name": "Izumo Hotel The Cliff",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 275,
+      "name": "SIMOSE ART GARDEN VILLA",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 276,
+      "name": "Ryokan Onomichi Nishiyama",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 277,
+      "name": "Bettei Otozure",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 278,
+      "name": "Naoshima Ryokan Roka",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 279,
+      "name": "Setouchi Retreat Aonagi by Onko Chishin",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 280,
+      "name": "Goto Retreat ray by Onko Chishin",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 281,
+      "name": "Ryotei Hansuiro",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 282,
+      "name": "TAYUTA",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 283,
+      "name": "Yufuin Tamanoyu",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 284,
+      "name": "sankara hotel & spa Yakushima",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 285,
+      "name": "Myoken Ishiharaso",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 286,
+      "name": "THE HIRAMATSU HOTELS & RESORTS Ginoza",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 287,
+      "name": "Hyakuna Garan",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 288,
+      "name": "One Suite The Grand",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 335,
+      "name": "AZUMA FARM Koiwai",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 339,
+      "name": "Hotel Hakurin Hakodate",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 340,
+      "name": "JIVANA Miyakojima",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 342,
+      "name": "Tsuruko",
+      "country": "Japan",
+      "website": "",
+      "status": "MISSING",
+      "code": "",
+      "final_url": "",
+      "note": "Empty URL"
+    },
+    {
+      "id": 324,
+      "name": "Iniala Beach House",
+      "country": "Thailand",
+      "website": "https://www.inialathailand.com/",
+      "status": "REDIRECT_DIFF_HOST",
+      "code": 200,
+      "final_url": "https://www.iniala.com/iniala-beach-house",
+      "note": "inialathailand.com -> iniala.com"
+    },
+    {
+      "id": 130,
+      "name": "Marina Bay Sands",
+      "country": "Singapore",
+      "website": "https://www.marinabaysands.com",
+      "status": "TIMEOUT_OR_ERR",
+      "code": "",
+      "final_url": "",
+      "note": "The read operation timed out"
+    }
+  ]
+}

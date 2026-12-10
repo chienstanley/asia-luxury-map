@@ -1,0 +1,1091 @@
+[
+  {
+    "hotelId": 97,
+    "hotelName": "奈良JW萬豪酒店 (JW Marriott Hotel Nara)",
+    "city": "奈良",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "作為奈良首間國際奢華品牌酒店，奈良JW萬豪酒店將溫潤木質工藝與鹿影藝術美學，與日本料理「校倉（Azekura）」、絲綢之路餐廳（Silk Road Dining）、飛鹿大廳酒廊（Flying Stag）、室內泳池及 Spa by JW 完美融合。其古都旅遊節奏於三月修二會火祭、四月賞櫻與十一月正倉院展及紅葉步入巔峰，而盛夏則受內陸盆地酷熱影響較為悶熱。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽寒冷的冬日（0至9°C，降雨偏低）展現奈良震撼的若草山燒山祭與絲綢之路餐廳新年套餐，假期過後房價亦格外親民。",
+        "weather": {
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "絲綢之路餐廳供應歲末新年限定套餐至 2027 年 1 月 4 日。一月第四個週六，若草山點燃綿延百年的「若草山燒山祭」與冬夜煙火，火光照亮整片奈良冬空。",
+        "oneTimeEvents": [
+          {
+            "title": "絲綢之路餐廳歲末新年限定套餐",
+            "startDate": "2026-12-27",
+            "endDate": "2027-01-04",
+            "note": "館內融合東西方冬季旬味的節慶午晚間限定套餐。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "若草山燒山祭與冬夜煙火",
+            "scope": "nearby-cultural",
+            "detail": "於一月第四個週六見證冬夜煙火過後，33 公頃若草山坡化為壯闊火海的千年盛典。"
+          },
+          {
+            "title": "校倉（Azekura）懷石、壽司與鐵板燒",
+            "scope": "on-property",
+            "detail": "以奈良在地冬日懷石暖胃，並於私密鐵板煎台欣賞主廚現煎頂級大和牛。"
+          },
+          {
+            "title": "Spa by JW 與四樓恆溫室內泳池",
+            "scope": "on-property",
+            "detail": "在微寒冬日參拜古寺歸來後，於恆溫泳池、按摩池與乾蒸桑拿徹底舒展。"
+          }
+        ],
+        "insiderTip": "推薦預訂行政客房以享有二樓行政酒廊禮遇，傍晚供應豐盛開胃點心與免費奈良在地清酒。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷清朗的日子（1至10°C，降雨偏低）適合清幽參訪世界遺產古寺、欣賞春日大社節分萬燈籠，並品嚐奈良古都華草莓下午茶。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "2 月 3 日春日大社點亮全部 3,000 座青銅與石燈籠舉行「節分萬燈籠」；館內飛鹿酒廊（Flying Stag）則以奈良引以為傲、極致香甜的「古都華（Kotoka）」草莓推出冬季下午茶。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春日大社節分萬燈籠祭典",
+            "scope": "nearby-cultural",
+            "detail": "於 2 月 3 日黃昏漫步在 3,000 座朱紅與石造燈籠搖曳生輝的神聖參道中。"
+          },
+          {
+            "title": "飛鹿酒廊奈良古都華草莓下午茶",
+            "scope": "on-property",
+            "detail": "於奈良藝術品環繞的大廳酒廊，細品當地現採的冬季古都華草莓與職人茗茶。"
+          }
+        ],
+        "insiderTip": "善用酒店往返 JR 奈良站與近鐵奈良站的免費接駁巴士，免去寒風中步行 15 分鐘之苦。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和早春氣溫（4至14°C，降雨適中）迎來東大寺傳承 1,250 年的修二會火祭，以及三月下旬奈良公園初綻櫻花。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 14,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "cherry-blossom", "art-design"],
+        "seasonalHighlights": "3 月 1 日至 14 日每晚，僧侶於東大寺二月堂木造迴廊揮舞巨型松明火把舉行「修二會（取水節）」，為奈良宣告春天降臨，月底櫻花亦陸續綻放。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "東大寺二月堂修二會（お水取り）火把儀式",
+            "scope": "nearby-cultural",
+            "detail": "3 月 1 至 14 日每晚親睹長達 8 公尺的燃燒松明火把在山腰古殿灑落漫天火星。"
+          },
+          {
+            "title": "東大寺與奈良公園晨間賞鹿散步",
+            "scope": "concierge-access",
+            "detail": "趕在京都與大阪的一日遊巴士抵達前，於大佛殿開門第一時間靜謐參拜。"
+          }
+        ],
+        "insiderTip": "觀賞修二會建議選擇 3 月 2 日至 11 日（或 13 日）以避開 3 月 12 日最大人潮，並穿著羊毛或純棉材質外套以防火星。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人春光（9至20°C，降雨適中）結合奈良公園 1,700 株滿開櫻花，以及前往吉野山 3 萬株山櫻花海的經典一日遊。",
+        "weather": {
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "wildlife-nature", "culinary-peak"],
+        "seasonalHighlights": "四月初奈良公園垂櫻映襯悠閒鹿群與古老佛塔，向南搭乘近鐵一小時即達的吉野山亦將整片山脊染成夢幻粉紅。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "吉野山三萬株山櫻花海專車巡禮",
+            "scope": "concierge-access",
+            "detail": "預約私人專車或搭乘近鐵特急，朝聖全日本最負盛名的山岳賞櫻聖地。"
+          },
+          {
+            "title": "校倉（Azekura）春季大和懷石",
+            "scope": "on-property",
+            "detail": "以春筍、櫻鯛與奈良傳統大和蔬菜佐配在地清酒，細品古都春味。"
+          }
+        ],
+        "insiderTip": "四月住宿請提前 4 至 6 個月預訂——奈良搭乘近鐵特急至京都僅 35 分鐘，是避開京都滿房潮的靜謐高質感據點。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖晴朗的日子（14至24°C，降雨適中）在黃金週過後展現春日大社盛開紫藤與翠綠古寺森林。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "wildlife-nature", "art-design"],
+        "seasonalHighlights": "五月初至中旬春日大社萬葉植物園內 20 種芬芳紫藤如瀑布般垂墜盛放，歷史悠久的奈良町商街亦微風習習、極適合散步。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "春日大社萬葉植物園紫藤鑑賞",
+            "scope": "nearby-cultural",
+            "detail": "於明媚五月陽光下漫步在紫白交織的垂墜花架之下。"
+          },
+          {
+            "title": "JW 香草園草本調酒體驗",
+            "scope": "on-property",
+            "detail": "於飛鹿酒廊品飲以館內自種香草調製的招牌植物系雞尾酒。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日古寺清幽，萬豪旅享家升等套房亦較為從容。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與攀升濕度（18至27°C，降雨偏高）影響戶外古寺漫步，但雨霧中的青苔庭園與繡球花格外動人。",
+        "weather": {
+          "tempMinC": 18,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "wildlife-nature"],
+        "seasonalHighlights": "長谷寺與「繡球花之寺」矢田寺迎來萬株雨潤藍紫繡球花盛開，奈良國立博物館則提供絕佳的乾爽文化庇護。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Spa by JW 雨日全方位芳療儀式",
+            "scope": "on-property",
+            "detail": "於六月大雨午後退守館內，享受芳療按摩、乾蒸桑拿與室內泳池暢游。"
+          },
+          {
+            "title": "奈良國立博物館佛教雕塑殿堂",
+            "scope": "nearby-cultural",
+            "detail": "全程免淋雨，近距離鑑賞全日本最珍貴的古代佛教造像收藏。"
+          }
+        ],
+        "insiderTip": "六月住房較為平緩，是預訂獅鷲套房（Griffin Suite）與行政客房的全年最佳性價比窗口。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷熱難耐的內陸盆地高溫與濕氣（23至32°C，降雨偏高）使日間觀光吃力，最適合清晨參拜與館內沁涼美饌。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "絲綢之路餐廳推出沁涼的東南亞風味夏季菜單，包含香辣天使細麵冷盤與熱帶水果；唐招提寺亦迎來夏日蓮花綻放。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "唐招提寺晨曦賞蓮",
+            "scope": "nearby-cultural",
+            "detail": "趁暑氣攀升前，於開門時間造訪向西 10 分鐘車程的八世紀世界遺產古剎賞粉紅蓮花。"
+          },
+          {
+            "title": "絲綢之路餐廳盛夏亞洲風味午宴",
+            "scope": "on-property",
+            "detail": "於開放式廚房餐廳品嚐酸香開胃、柑橘點綴的沁涼夏季佳餚。"
+          }
+        ],
+        "insiderTip": "七月請將所有奈良公園與奈良町散步行程安排於上午 9:30 前，午後酷熱時段則回到室內泳池消暑。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "酷暑盆地高溫（24至33°C，降雨偏高）與颱風風險考驗日間行程，但夢幻的「奈良燈花會」點亮了八月古都夏夜。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 33,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "八月上旬至中旬一連十晚，「奈良燈花會」以兩萬盞手作燭火點亮奈良公園，隨後 8 月 14 至 15 日春日大社「中元萬燈籠」亦點亮 3,000 座古燈。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "奈良燈花會兩萬燭光夜色散步",
+            "scope": "nearby-cultural",
+            "detail": "日落後漫步奈良公園，看兩萬盞搖曳燭火照亮古塔與靜臥鹿群。"
+          },
+          {
+            "title": "行政酒廊與室內泳池午間避暑",
+            "scope": "on-property",
+            "detail": "於酷熱午間留守館內享用冰涼飲品與泳池暢游，待入夜降溫再出門。"
+          }
+        ],
+        "insiderTip": "8 月 14 至 15 日（盂蘭盆節與中元萬燈籠）請務必提早訂房，濕熱午後建議以計程車代步。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "餘暑未消且適逢颱風降雨高峰（19至28°C，降雨偏高），氣候較不穩定，但猿澤池中秋采女祭增添詩意秋韻。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "festivals", "culinary-peak"],
+        "seasonalHighlights": "九月中下旬迎來猿澤池「采女祭」（中秋龍頭船遊行），校倉亦開始推出初秋菇蕈與奈良柿子料理。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "校倉（Azekura）初秋旬味懷石",
+            "scope": "on-property",
+            "detail": "搶先品味松茸、秋栗與奈良名產柿子交織的季節轉換。"
+          },
+          {
+            "title": "奈良町工藝與清酒藏漫步",
+            "scope": "nearby-cultural",
+            "detail": "於陣雨空檔步入歷史木造町家，造訪春鹿酒造品飲在地清酒。"
+          }
+        ],
+        "insiderTip": "九月颱風預報期間，往返京都或大阪的近鐵電車行程請預留彈性。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的晴朗秋日（13至22°C，降雨適中）最適合暢遊奈良古寺，並迎來舉世聞名的年度「正倉院展」。",
+        "weather": {
+          "tempMinC": 13,
+          "tempMaxC": 22,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "art-design", "culinary-peak"],
+        "seasonalHighlights": "十月下旬奈良國立博物館揭幕為期 17 天的年度盛事「正倉院展」，珍稀呈現東大寺傳承千年的八世紀絲綢之路皇室寶物——與絲綢之路餐廳主題完美呼應。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "年度正倉院皇室寶物特展",
+            "scope": "nearby-cultural",
+            "detail": "預訂指定時段門票，一睹一年僅公開展出一次的八世紀絲路國寶。"
+          },
+          {
+            "title": "絲綢之路餐廳秋季饗宴與招牌漢堡",
+            "scope": "on-property",
+            "detail": "品嚐奈良柿子醬汁入菜的創意料理與季節絲路美饌。"
+          }
+        ],
+        "insiderTip": "正倉院展現場票每日皆會售罄，請務必提前數週透過禮賓部預訂指定入場時段門票。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "乾爽清冽的秋日（7至17°C，降雨偏低）將奈良公園、東大寺與依水園染成火紅楓葉與金黃銀杏，並銜接正倉院展壓軸展期。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 17,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "art-design", "culinary-peak"],
+        "seasonalHighlights": "整個十一月火紅楓葉與金黃銀杏落葉鋪滿奈良公園與靜謐依水園，展現媲美京都的頂級紅葉，卻保有更從容舒心的遊賞空間。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "依水園與吉城園賞楓散步",
+            "scope": "nearby-cultural",
+            "detail": "漫步兩座靜謐的明治庭園，欣賞火紅楓葉借景東大寺大佛殿飛簷。"
+          },
+          {
+            "title": "校倉（Azekura）深秋鐵板燒晚宴",
+            "scope": "on-property",
+            "detail": "品嚐油花細密的大和牛與秋季野菇，佐以珍稀奈良清酒。"
+          }
+        ],
+        "insiderTip": "十一月住宿請提前 4 至 6 個月預訂，並建議清晨 7:30 漫步奈良公園，在金色晨光中享受靜謐鹿群相伴。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清冽乾爽的初冬（2至11°C，降雨偏低）迎來春日若宮御祭（12月15日至18日）、絲綢之路餐廳聖誕套餐與撒馬爾罕節慶調酒。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "春日大社於 12 月 15 至 18 日舉行傳承 880 年的「春日若宮御祭」與火把古樂舞；館內絲綢之路餐廳推出 2026 聖誕限定套餐（12月20日至26日），飛鹿酒廊亦供應撒馬爾罕靈感聖誕調酒。",
+        "oneTimeEvents": [
+          {
+            "title": "絲綢之路餐廳 2026 聖誕限定套餐",
+            "startDate": "2026-12-20",
+            "endDate": "2026-12-26",
+            "note": "館內歡慶聖誕佳節的午晚間限定節慶套餐。"
+          },
+          {
+            "title": "絲綢之路餐廳歲末新年限定套餐",
+            "startDate": "2026-12-27",
+            "endDate": "2027-01-04",
+            "note": "館內絲綢之路餐廳歲末跨年歡慶美饌。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "春日若宮御祭千年古禮鑑賞",
+            "scope": "nearby-cultural",
+            "detail": "於 12 月 17 日親睹春日大社平安時代古裝遊行與神聖古典樂舞。"
+          },
+          {
+            "title": "飛鹿酒廊撒馬爾罕聖誕特調",
+            "scope": "on-property",
+            "detail": "於溫暖大廳壁爐旁，啜飲融入奈良植物與香料的節慶雞尾酒。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬晴朗宜人，既能參與歷史悠久的若宮御祭，房價亦較跨年週平緩許多。"
+      }
+    }
+  },
+  {
+    "hotelId": 99,
+    "hotelName": "安比高原全日空洲際度假酒店 (ANA InterContinental Appi Kogen Resort)",
+    "city": "八幡平",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [1, 2, 8, 10],
+    "shoulderMonths": [3, 7, 9, 12],
+    "avoidMonths": [4, 5, 6, 11],
+    "annualOverview": "榮獲 2026 世界滑雪大獎「日本最佳滑雪酒店」殊榮，這座位於岩手東北高原、僅設 38 間客房的超奢華滑進滑出（Ski-in/Ski-out）聖殿，集結檜木與岩石天然溫泉浴場、每日免費下午茶與餐前酒時光，以及「白露（Shiratsuyu）」主餐廳。其山岳節奏於一至二月「阿斯匹靈粉雪」滑雪季、八月涼爽高原避暑與十月火紅八幡平紅葉步入巔峰。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "零下乾爽粉雪氣候（-10至-2°C，降雪豐沛）呈現安比高原傳奇的極輕「阿斯匹靈粉雪」滑進滑出體驗、蒸氣露天風呂與洲際尊榮禮遇。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -2,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "一月是東北粉雪季核心，安比 21 條壓雪與樹林雪道排隊人潮遠少於二世古。每位住客皆享有每日免費下午茶與「畚（Mocco）」酒吧餐前酒時光，隨後於「白露」享用岩手風土晚宴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "滑進滑出頭班極致粉雪暢滑",
+            "scope": "on-property",
+            "detail": "直接自酒店滑雪管家中心滑上未經觸碰、輕如羽毛的東北粉雪雪道。"
+          },
+          {
+            "title": "檜木與岩石天然露天風呂雪後泡湯",
+            "scope": "on-property",
+            "detail": "沉浸於深厚雪牆環繞的蒸氣露天溫泉，徹底融化滑雪後的疲憊。"
+          },
+          {
+            "title": "免費餐前酒時光與「白露」岩手晚宴",
+            "scope": "on-property",
+            "detail": "先以免費香檳與精緻小點慶賀滑雪日，再細品岩手前澤牛與三陸海岸鮮美海味。"
+          }
+        ],
+        "insiderTip": "冬季高峰期間度假村內所有餐廳極易客滿，「白露」與周邊安比餐廳晚宴請務必提前數月預訂。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "深厚乾爽的高山積雪（-10至-1°C，降雪豐沛）維持巔峰野雪樹林雪況與前森山樹冰景致，搭配爐邊奢華氛圍格外迷人。",
+        "weather": {
+          "tempMinC": -10,
+          "tempMaxC": -1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "二月迎來安比全年最厚積雪與霧冰山毛櫸林雪鞋健行黃金期，歸來後正適合體驗 Lavila Spa 療程與「畚（Mocco）」酒吧威士忌品飲。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雪貓（Cat-Ski）或樹林野雪粉雪導覽",
+            "scope": "concierge-access",
+            "detail": "在安比專業山岳嚮導帶領下，深入人煙稀少的純淨白樺林野雪秘境。"
+          },
+          {
+            "title": "Lavila Spa 滑雪後修復療程",
+            "scope": "on-property",
+            "detail": "泡入天然溫泉前，以客製化草本芳療徹底舒緩滑雪疲憊肌群。"
+          }
+        ],
+        "insiderTip": "建議自東京搭乘東北新幹線至盛岡站（約 2 小時 10 分鐘），再轉乘 50 分鐘度假村接駁巴士或私人專車，切勿在二月大雪中自駕。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "陽光普照的春季滑雪天氣（-6至4°C，降雪適中）帶來悠長晴空與鬆軟春雪，一路延續至三月底雪季尾聲。",
+        "weather": {
+          "tempMinC": -6,
+          "tempMaxC": 4,
+          "rainLevel": "moderate"
+        },
+        "tags": ["ski-snow", "onsen-season", "shoulder-sweet-spot"],
+        "seasonalHighlights": "晴朗的三月藍天自山頂纜車站展現岩手山壯麗全景，春季滑雪住宿方案則持續至 2027 年 3 月 28 日，性價比極佳。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "晴空春季長距離雪道暢滑",
+            "scope": "on-property",
+            "detail": "在清朗東北藍天下，幾乎免排隊暢滑 5 公里長的寬闊暖陽雪道。"
+          },
+          {
+            "title": "雪道景觀免費下午茶",
+            "scope": "on-property",
+            "detail": "一邊欣賞滑雪者滑下前森山坡，一邊悠閒享用免費三層架甜點與茗茶。"
+          }
+        ],
+        "insiderTip": "推薦預訂附設私人檜木溫泉浴池的「尊榮套房（Premier Suite）」，享受從容的春滑清晨。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "融雪泥濘與纜車減班（-1至10°C，降雨適中）標誌安比由雪季轉入綠季的寧靜過渡期，惟山下盛岡月底迎來櫻花。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 10,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "seasonal-closure", "wellness-retreat"],
+        "seasonalHighlights": "滑雪纜車於四月初至中旬陸續結束營運，部分季節餐廳休館至夏季；四月中旬著名的「八幡平盾形火山線（Aspite Line）」重新通車，展現高達 8 公尺的壯觀雪之迴廊。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "八幡平盾形火山線雪之迴廊自駕",
+            "scope": "nearby-cultural",
+            "detail": "四月中旬公路開通後驅車 30 分鐘，穿越高聳壯觀的純白雪牆公路。"
+          },
+          {
+            "title": "靜謐溫泉與美食靜養假期",
+            "scope": "on-property",
+            "detail": "在近乎獨享的 38 間客房空間裡，悠閒體驗每日免費下午茶與餐前酒。"
+          }
+        ],
+        "insiderTip": "四月適逢安比轉入綠季，預訂前請先向禮賓部確認確切的纜車與餐廳營業日程。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "涼爽多風的高原氣候（5至17°C，降雨適中）帶來初露新綠與八幡平「龍之眼」融雪奇景，但多數夏季設施至七月方開放。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 17,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "五月下旬八幡平鏡沼融雪形成如夢似幻的藍綠色「八幡平龍之眼（Dragon Eye）」自然奇觀，安比山毛櫸林亦抽出嫩綠新芽。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "八幡平「龍之眼」融雪健行奇觀",
+            "scope": "nearby-cultural",
+            "detail": "五月下旬前往 40 分鐘車程外的鏡沼，親睹短暫現身的藍綠色火山口融雪奇景。"
+          },
+          {
+            "title": "「白露」春季東北山菜懷石",
+            "scope": "on-property",
+            "detail": "品嚐鮮採東北野生山菜與三陸沿岸鮮美海味。"
+          }
+        ],
+        "insiderTip": "五月高海拔步道仍殘留積雪與泥濘，請務必備妥保暖衣物與防水登山靴。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨雲霧與清涼山霧（10至21°C，降雨偏高）常籠罩群峰，最適合靜謐高爾夫、室內溫泉與從容餐飲。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 21,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "onsen-season", "wellness-retreat"],
+        "seasonalHighlights": "安比高原高爾夫俱樂部 36 洞蔥鬱球道於清靜的六月空氣中開放，細雨森林亦令館內天然溫泉更添靜謐韻味。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "安比高原高爾夫俱樂部高原揮桿",
+            "scope": "nearby-cultural",
+            "detail": "趁六月雨歇空檔，在薄霧白樺林環繞下暢打人煙稀少的 18 洞。"
+          },
+          {
+            "title": "雨日溫泉與免費下午茶時光",
+            "scope": "on-property",
+            "detail": "於館內從容享用每日甜點、香檳餐前酒與礦物溫泉泡湯。"
+          }
+        ],
+        "insiderTip": "六月低住房率帶來全年最親民房價，升等至寬敞套房的機會亦最高。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "清涼舒爽的高原空氣（15至25°C，降雨偏高）使安比成為遠離東京酷暑的綠季勝地，山頂纜車與雲海觀景同步展開。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "high"
+        },
+        "tags": ["wildlife-nature", "wellness-retreat", "monsoon-risk"],
+        "seasonalHighlights": "夏季綠季盛大展開，可搭乘晨間纜車登上前森山頂欣賞壯闊雲海、暢打涼爽高山高爾夫，並在日本最大次生山毛櫸林中享受森林浴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "前森山晨曦雲海纜車觀景",
+            "scope": "nearby-cultural",
+            "detail": "清晨搭纜車登上 1,304 公尺山頂，手捧咖啡俯瞰翻湧的高山雲海。"
+          },
+          {
+            "title": "安比山毛櫸林專人導覽漫步",
+            "scope": "concierge-access",
+            "detail": "在舒爽 22°C 高原空氣中，漫步於參天山毛櫸樹蔭下的清涼步道。"
+          }
+        ],
+        "insiderTip": "搭乘清晨雲海纜車前，請於前一晚向禮賓部確認翌晨的雲海出現機率預報。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清涼微風的高山氣候（16至26°C，降雨適中）使安比高原成為躲避平地熱浪的絕佳避暑勝地，並可順遊盛岡三颯舞祭與觀星。",
+        "weather": {
+          "tempMinC": 16,
+          "tempMaxC": 26,
+          "rainLevel": "moderate"
+        },
+        "tags": ["wildlife-nature", "festivals", "wellness-retreat"],
+        "seasonalHighlights": "當東京酷熱難耐，安比高原依然涼爽宜人，適合高原高爾夫、夜間觀星纜車與暮色泡湯；鄰近盛岡亦於 8 月 1 至 4 日舉行金氏世界紀錄「盛岡三颯舞祭」。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "盛岡三颯舞祭太鼓遊行之旅",
+            "scope": "nearby-cultural",
+            "detail": "8 月 1 至 4 日向南 50 分鐘前往盛岡，親身感受數千名太鼓手齊鳴的震撼遊行。"
+          },
+          {
+            "title": "前森山夜間觀星纜車體驗",
+            "scope": "nearby-cultural",
+            "detail": "入夜後搭纜車登頂，仰望零光害的璀璨夏日銀河。"
+          }
+        ],
+        "insiderTip": "東北夏日祭典與涼爽避暑氣候吸引眾多日本資深旅人，八月住宿請務必提前 3 個月預訂。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "轉涼清朗的氣溫（11至21°C，降雨偏高）為八幡平高海拔群峰染上第一抹秋色，惟過境颱風偶爾帶來豐沛雨勢。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 21,
+          "rainLevel": "high"
+        },
+        "tags": ["shoulder-sweet-spot", "monsoon-risk", "culinary-peak"],
+        "seasonalHighlights": "九月下旬八幡平高山濕原迎來日本本州最早的紅葉，館內「白露」亦同步推出岩手珍貴的秋季松茸料理。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "初秋八幡平濕原木棧道散步",
+            "scope": "nearby-cultural",
+            "detail": "漫步木棧道，欣賞高山草海與花楸樹率先轉為金紅交織。"
+          },
+          {
+            "title": "「白露」岩手松茸與三陸秋收晚宴",
+            "scope": "on-property",
+            "detail": "以岩手精釀清酒與佳釀佐配東北巔峰秋收山海珍饈。"
+          }
+        ],
+        "insiderTip": "鎖定九月下旬造訪，搶先在十月週末塞車前捕捉八幡平第一波早秋紅葉。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "清冽晴朗的秋日（5至15°C，降雨適中）將安比山毛櫸林與八幡平盾形火山線點燃成全日本最壯麗的紅金楓海。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["autumn-foliage", "onsen-season", "culinary-peak"],
+        "seasonalHighlights": "整個十月金黃山毛櫸林環抱度假村，絕美的八幡平盾形火山線滿山火紅與琥珀交織——與熱氣騰騰的露天風呂堪稱絕配。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "八幡平盾形火山線賞楓兜風",
+            "scope": "nearby-cultural",
+            "detail": "驅車 30 分鐘馳騁日本首屈一指的山岳紅葉公路，俯瞰燃燒般的山谷。"
+          },
+          {
+            "title": "紅葉纜車與天然溫泉雙重饗宴",
+            "scope": "on-property",
+            "detail": "先搭纜車滑過金紅交織的白樺山坡，再浸入蒸氣天然溫泉徹底放鬆。"
+          }
+        ],
+        "insiderTip": "十月住宿請提前 4 個月預訂，並建議於盛岡站租車以便深入探索八幡平各大秋季山嶺公路。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "limited",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "寒冷蕭瑟的初冬（-1至8°C，降雨適中）適逢八幡平盾形火山線與高爾夫球場冬季封閉，而雪場須待十二月才開季。",
+        "weather": {
+          "tempMinC": -1,
+          "tempMaxC": 8,
+          "rainLevel": "moderate"
+        },
+        "tags": ["onsen-season", "seasonal-closure", "wellness-retreat"],
+        "seasonalHighlights": "八幡平盾形火山線於十一月初冬季封路、高爾夫亦歇業，安比高原步入降雪前的寂靜空窗，僅適合純粹館內泡湯與美食靜養。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "入冬前靜謐溫泉與水療靜養",
+            "scope": "on-property",
+            "detail": "在近乎無人的靜謐氛圍中，獨享每日免費下午茶、餐前酒與礦物泡湯。"
+          },
+          {
+            "title": "盛岡城跡公園壓軸紅葉巡禮",
+            "scope": "nearby-cultural",
+            "detail": "向南 50 分鐘前往海拔較低的盛岡市區，捕捉最後一抹火紅楓色。"
+          }
+        ],
+        "insiderTip": "除非專程為淡季超值房價與純粹館內泡湯而來，否則建議待十二月雪季開幕後再訪。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "寒峭多雪的初冬（-7至1°C，降雪豐沛）歡慶安比雪場 45 週年開季（2026年12月5日）與聖誕粉雪，惟月初積雪厚度視氣候而定。",
+        "weather": {
+          "tempMinC": -7,
+          "tempMaxC": 1,
+          "rainLevel": "high"
+        },
+        "tags": ["ski-snow", "onsen-season", "festivals"],
+        "seasonalHighlights": "安比雪山度假村於 2026 年 12 月歡慶 45 週年（12 月 5 日開季，並於 12 月 15 日舉行 45 週年特別慶典），12 月 19 日起全面推出完整冬季纜車與餐飲方案。",
+        "oneTimeEvents": [
+          {
+            "title": "安比高原 45 週年慶典活動",
+            "startDate": "2026-12-15",
+            "endDate": "2026-12-15",
+            "note": "於安比雪山度假村雪道盛大舉辦的 45 週年全園區慶祝活動。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "早季首滑與 45 週年紀念滑雪",
+            "scope": "on-property",
+            "detail": "直接自雪具管家中心滑出，搶先在十二月新雪上刻劃第一道雪痕。"
+          },
+          {
+            "title": "「白露」節慶冬日岩手晚宴",
+            "scope": "on-property",
+            "detail": "以岩手頂級和牛、三陸海鮮與香檳歡慶聖誕與歲末佳節。"
+          }
+        ],
+        "insiderTip": "建議鎖定 12 月 19 日以後入住，享有更豐厚的雪道積雪與全面開放的冬季餐廳陣容。"
+      }
+    }
+  },
+  {
+    "hotelId": 100,
+    "hotelName": "名古屋康萊德酒店 (Conrad Nagoya)",
+    "city": "名古屋",
+    "country": "日本",
+    "researchedAt": "2026-12-09",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 12],
+    "avoidMonths": [6, 7, 8, 9],
+    "annualOverview": "於 2026 年 7 月 31 日盛大開幕、雄踞於「The Landmark Nagoya Sakae」31 至 40 樓並直通地鐵榮站，名古屋康萊德酒店擁有 170 間寬敞客房（50 平方公尺起）與 32 樓專屬養生樓層，並匯聚 Casa Oliva、40 樓高空壽司與鐵板燒、Sundrop 爵士大廳酒廊及露天高空酒吧 House of Mon 等六大餐飲空間。其高空視角於清朗春秋步入巔峰，冬日則呈現澄澈無霧的天際線全景。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽晴朗的冬日（1至9°C，降雨偏低）帶來俯瞰榮區與名古屋城的澄澈視野、32 樓高空室內泳池暢游與平緩的年後房價。",
+        "weather": {
+          "tempMinC": 1,
+          "tempMaxC": 9,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "乾爽冬日空氣於 40 樓壽司與鐵板燒板前展現璀璨夜景，搭乘名城線向南 15 分鐘即達的熱田神宮亦迎來絡繹不絕的新年初詣參拜者。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "32 樓高空養生泳池與私人水療套房",
+            "scope": "on-property",
+            "detail": "於 18 公尺高空室內泳池暢游，並在四間私密芳療室之一徹底放鬆身心。"
+          },
+          {
+            "title": "Sundrop 現場爵士樂與暮色調酒",
+            "scope": "on-property",
+            "detail": "落座 31 樓大廳酒廊，伴隨每晚現場爵士演奏細品職人調酒。"
+          },
+          {
+            "title": "熱田神宮新年初詣參拜",
+            "scope": "nearby-cultural",
+            "detail": "自樓下榮站直搭名城線，造訪日本神道最受尊崇的古杉聖地之一。"
+          }
+        ],
+        "insiderTip": "推薦預訂「尊貴客房（Premium Room）」享受泡澡直望城市全景，或選擇行政客房享有高樓層行政酒廊禮遇。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷晴空（2至11°C，降雨偏低）適合清幽參觀德川美術館百年雛人形特展，並於 Casa Oliva 享用溫馨義式美饌。",
+        "weather": {
+          "tempMinC": 2,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "wellness-retreat"],
+        "seasonalHighlights": "車程 15 分鐘的德川美術館於二月初揭幕年度「尾張德川家雛人形展」，館內 Songbird 則供應職人冬季烘焙甜點與精品咖啡。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "德川美術館尾張德川家雛人形展",
+            "scope": "nearby-cultural",
+            "detail": "於清幽冬日展廳中，細賞傳承數百年的幕府大名嫁妝人偶與武家珍寶。"
+          },
+          {
+            "title": "Casa Oliva 義式冬日饗宴",
+            "scope": "on-property",
+            "detail": "於 31 樓品嚐嚴選愛知冬季農產打造的當代義大利料理。"
+          }
+        ],
+        "insiderTip": "自中部國際機場搭乘名鐵機場特急至名古屋站，轉乘東山線兩站即可直達酒店樓下的榮站。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和春氣（5至15°C，降雨適中）迎來 40 樓 House of Mon 露天露台微醺之夜重啟，以及三月下旬名古屋城初綻櫻花。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "三月下旬點燃名古屋城（搭名城線向北僅兩站）1,000 株櫻花與山崎川櫻花大道，40 樓 House of Mon 露天露台亦回暖迎來迷人日落調酒時光。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "名古屋城與本丸御殿賞櫻巡禮",
+            "scope": "nearby-cultural",
+            "detail": "搭乘名城線向北兩站，欣賞粉嫩櫻花映襯金碧輝煌的江戶御殿。"
+          },
+          {
+            "title": "House of Mon 40 樓高空日落開胃酒",
+            "scope": "on-property",
+            "detail": "於露天高空露台俯瞰榮區 MIRAI TOWER 與城市天際線，啜飲客製調酒。"
+          }
+        ],
+        "insiderTip": "預訂時請先確認 40 樓壽司、鐵板燒與 House of Mon 的當月營業日，部分餐廳採精選營業制。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "peak",
+        "ratingReason": "宜人春光（10至20°C，降雨適中）帶來名古屋城與鶴舞公園櫻花滿開盛景，以及愜意的高空露天夜晚。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "四月初名古屋城護城河與酒店門外的久屋大通公園步入櫻花滿開，Sundrop 亦推出春季主題下午茶。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Sundrop 31 樓春季下午茶",
+            "scope": "on-property",
+            "detail": "俯瞰榮區繁華街景，細品春季限定法式甜點與精選茗茶。"
+          },
+          {
+            "title": "40 樓高空壽司與鐵板燒晚宴",
+            "scope": "on-property",
+            "detail": "於頂樓板前品嚐春季伊勢灣鮮魚與頂級日本和牛。"
+          }
+        ],
+        "insiderTip": "受 2026 年全新開幕熱度與榮區核心地段帶動，四月春季住宿請務必提前 3 至 4 個月預訂。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "溫暖微風的天氣（15至25°C，降雨適中）在黃金週過後最適合漫步久屋大通公園，並順遊吉卜力公園或犬山城。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 25,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "art-design", "culinary-peak"],
+        "seasonalHighlights": "五月新綠覆蓋門外的久屋大通公園與 MIRAI TOWER，溫和夏夜更讓 40 樓 House of Mon 露天露台大放異彩。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "House of Mon 40 樓露天微風之夜",
+            "scope": "on-property",
+            "detail": "於名古屋市中心 40 樓高空迎著五月舒爽夜風悠閒小酌。"
+          },
+          {
+            "title": "犬山城與木曾川國寶一日遊",
+            "scope": "nearby-cultural",
+            "detail": "搭乘名鐵電車向北 30 分鐘，探訪日本最古老的現存木造天守閣。"
+          }
+        ],
+        "insiderTip": "避開 5 月 1 日至 6 日黃金週；五月中下旬平日養生樓層清幽，餐廳訂位亦從容。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "梅雨季豪雨與高濕度（19至27°C，降雨偏高）影響 House of Mon 露天露台開放，但地下直通榮站讓日常移動全程乾爽。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "地下連通道直接串聯 The Landmark Nagoya Sakae、榮站、松坂屋與三越百貨及龐大地下街，全程免撐傘即可盡享都會便利。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "32 樓雨日高空水療與泳池療癒",
+            "scope": "on-property",
+            "detail": "於雨霧午後在 32 樓高空泳池暢游，並享受客製化芳療護理。"
+          },
+          {
+            "title": "豐田產業技術紀念館室內文化之旅",
+            "scope": "nearby-cultural",
+            "detail": "車程 15 分鐘即可於寬敞紅磚室內展館深入探索愛知工業設計傳奇。"
+          }
+        ],
+        "insiderTip": "六月較低的住房率大幅提升希爾頓榮譽客會會員升等至寬敞轉角套房的機率。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "high",
+        "ratingReason": "酷熱高濕的都會夏季（23至32°C，降雨偏高）使日間步行吃力，但七月大相撲名古屋場所帶來熱血沸騰的文化能量。",
+        "weather": {
+          "tempMinC": 23,
+          "tempMaxC": 32,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "festivals"],
+        "seasonalHighlights": "每年七月為期 15 天的大相撲名古屋場所就在向北僅兩站名城線的 IG Arena 舉行，使名古屋康萊德酒店成為相撲迷首選奢華據點。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "七月大相撲名古屋場所觀賽",
+            "scope": "nearby-cultural",
+            "detail": "搭乘地鐵或計程車向北僅 10 分鐘，親臨日本熱血夏季相撲大賽現場。"
+          },
+          {
+            "title": "Sundrop 爵士樂與沁涼特調之夜",
+            "scope": "on-property",
+            "detail": "精彩相撲賽事後回到 31 樓高空，伴隨現場爵士與冰鎮調酒徹底消暑。"
+          }
+        ],
+        "insiderTip": "大相撲名古屋場所門票請於五月開賣當日搶購，並提早預訂 15 天賽期內的七月客房。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "酷暑高溫（25至34°C，降雨偏高）與颱風風險使日間觀光吃力，32 樓養生聖殿與榮區冷氣地下街成為絕佳避暑綠洲。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 34,
+          "rainLevel": "high"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "八月下旬「日本正中央祭（Domatsuri）」舞蹈節為門外的久屋大通公園注入熱力，而酒店 31 至 40 樓則提供極致沁涼的雲端靜謐。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "行政酒廊全日高空避暑時光",
+            "scope": "on-property",
+            "detail": "於午後最酷熱時段留守酒廊，享用冰涼飲品、精緻輕食與遼闊天際線。"
+          },
+          {
+            "title": "Songbird 冰滴咖啡與職人甜點",
+            "scope": "on-property",
+            "detail": "午間以精緻甜點消暑，傍晚再前往 32 樓泳池舒暢游泳。"
+          }
+        ],
+        "insiderTip": "八月正午酷暑期間，善用直通大廈地下的榮區冷氣地下街輕鬆移動。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "餘暑與颱風降雨高峰（21至29°C，降雨偏高）影響 House of Mon 露天露台穩定度，但愛知秋季藝術與美食季已悄然展開。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 29,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "art-design", "culinary-peak"],
+        "seasonalHighlights": "隨著九月下旬暑氣漸褪，Casa Oliva 與 40 樓日式板前陸續推出初秋野菇與伊勢灣時令海鮮。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "愛知縣美術館當代藝術巡禮",
+            "scope": "nearby-cultural",
+            "detail": "步行 5 分鐘至綠洲 21 文化中心，在室內欣賞現代藝術特展並避開九月陣雨。"
+          },
+          {
+            "title": "Casa Oliva 初秋義式手工麵晚宴",
+            "scope": "on-property",
+            "detail": "俯瞰薄霧籠罩的榮區天際線，品嚐季節手工義大利麵與醇厚佳釀。"
+          }
+        ],
+        "insiderTip": "九月颱風預報期間，自名古屋站（向西兩站）出發的東海道新幹線行程請預留彈性。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "秋高氣爽的舒適秋氣（14至23°C，降雨適中）最適合 House of Mon 40 樓露天露台、名古屋祭武士遊行與德川園漫步。",
+        "weather": {
+          "tempMinC": 14,
+          "tempMaxC": 23,
+          "rainLevel": "moderate"
+        },
+        "tags": ["shoulder-sweet-spot", "festivals", "culinary-peak"],
+        "seasonalHighlights": "十月中旬盛大的「名古屋祭」就在榮區主幹道上演，重現織田信長、豐臣秀吉與德川家康三英傑武士大遊行。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "名古屋祭三英傑武士大遊行鑑賞",
+            "scope": "nearby-cultural",
+            "detail": "十月中旬步出酒店即可於榮區大道直擊震撼的戰國武將歷史遊行。"
+          },
+          {
+            "title": "House of Mon 秋日暮色高空調酒",
+            "scope": "on-property",
+            "detail": "在 18°C 清涼秋夜中，於 40 樓露天露台舉杯敬璀璨城市暮色。"
+          }
+        ],
+        "insiderTip": "十月為名古屋商務與觀光雙重旺季，住宿請務必提前 3 個月預訂。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的秋日（8至18°C，降雨偏低）映襯德川園與香嵐溪火紅楓葉，以及 40 樓澄澈無霧的天際線全景。",
+        "weather": {
+          "tempMinC": 8,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["autumn-foliage", "culinary-peak", "art-design"],
+        "seasonalHighlights": "車程 15 分鐘的德川園池畔點亮火紅夜楓，向東一小時車程的香嵐溪更綻放 4,000 株火紅楓樹，為中部地區首屈一指的賞楓盛景。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "德川園夜間點燈紅葉散步",
+            "scope": "nearby-cultural",
+            "detail": "漫步歷史大名庭園，欣賞火紅楓葉倒映於靜謐池水的絕美夜色。"
+          },
+          {
+            "title": "40 樓高空秋季鐵板燒與清酒佐餐",
+            "scope": "on-property",
+            "detail": "於璀璨榮區高空細品秋季頂級日本和牛與時令海味。"
+          }
+        ],
+        "insiderTip": "建議透過禮賓部預約平日清晨私人專車前往香嵐溪，完美避開週末賞楓塞車潮。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽晴朗的冬日（3至12°C，降雨偏低）帶來璀璨榮區與久屋大通冬日燈海、Casa Oliva 節慶菜單與 Sundrop 熱絡爵士夜。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "festivals", "art-design"],
+        "seasonalHighlights": "門外的久屋大通公園與 MIRAI TOWER 閃耀著冬季彩燈與名古屋聖誕市集，名古屋康萊德酒店六大餐飲空間亦共同歡慶開幕後首個十二月佳節。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Casa Oliva 節慶晚宴與 Sundrop 爵士夜",
+            "scope": "on-property",
+            "detail": "於 31 樓高空以義式聖誕節慶套餐與現場爵士樂歡度十二月。"
+          },
+          {
+            "title": "久屋大通聖誕市集與冬日燈海",
+            "scope": "nearby-cultural",
+            "detail": "步出酒店 3 分鐘即可啜飲熱紅酒、逛節慶攤位並仰望閃耀高塔。"
+          }
+        ],
+        "insiderTip": "十二月上旬至中旬即可享受完整榮區燈海且房價相對平緩，能避開 12 月 23 日至 31 日的年末高峰價位。"
+      }
+    }
+  }
+]

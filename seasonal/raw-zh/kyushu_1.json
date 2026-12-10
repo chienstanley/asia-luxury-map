@@ -1,0 +1,1317 @@
+[
+  {
+    "hotelId": 88,
+    "hotelName": "福岡麗思卡爾頓酒店 (The Ritz-Carlton, Fukuoka)",
+    "city": "福岡",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "雄踞天神核心地標「福岡大名花園城」高樓層，福岡麗思卡爾頓酒店將博多織傳統工藝美學、壯麗博多灣全景、24 樓 ESPA 水療與室內泳池，以及五大九州主題餐飲空間融為一體。步行即可暢遊大濠公園、中洲屋台並輕鬆前往太宰府，於春櫻、秋祭與清冽冬日美食季最為耀眼。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽冬日（3–10°C）降雨稀少，新年後人潮漸退，正是品嚐玄界灘冬季極品漁獲與享受 24 樓高空水療景致的絕佳時節。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "櫛田神社與太宰府天滿宮的新年初詣（1 月 1–3 日）過後，福岡進入迷人的冬日美食季。「幻珠（Genjyu）」以唐津燒器皿盛裝肥美寒鰤、河豚與壹岐牛；Diva 咖啡廳則端出正值巔峰的福岡甘王草莓下午茶。",
+        "oneTimeEvents": [
+          {
+            "title": "細田守的創作原點特展",
+            "startDate": "2027-01-22",
+            "endDate": "2027-03-28",
+            "note": "大濠公園內福岡市美術館動畫藝術特展，步行 15 分鐘即達。"
+          },
+          {
+            "title": "銘：茶道具命名的美學",
+            "startDate": "2027-01-13",
+            "endDate": "2027-03-28",
+            "note": "福岡市美術館松永紀念茶道名品收藏特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "幻珠（Genjyu）冬季懷石與壽司",
+            "scope": "on-property",
+            "detail": "於手作九州陶磁上細品當令玄界灘極品海味與珍稀壹岐和牛。"
+          },
+          {
+            "title": "24 樓 ESPA 水療與海景室內泳池",
+            "scope": "on-property",
+            "detail": "以板付稻米與艾草修復療程驅散冬寒，並在俯瞰博多灣的恆溫泳池暢游。"
+          },
+          {
+            "title": "長濱魚市場「從海洋到餐桌」私房導覽",
+            "scope": "concierge-access",
+            "detail": "親歷冬季清晨熱鬧的長濱魚市拍賣，隨後大啖極致鮮甜的海鮮午宴。"
+          }
+        ],
+        "insiderTip": "建議預訂 20 至 23 樓的博多灣景觀客房飽覽清朗冬日海上落日，或加購 24 樓行政酒廊禮遇，欣賞週六現場爵士演出。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷清幽的氣候（4–11°C）結合福岡全年最靜謐的月份，以及太宰府天滿宮 6,000 株梅花齊放的暗香盛景。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "2 月 3 日櫛田神社節分祭豎起巨型阿多福面具大門，緊接著太宰府天滿宮 6,000 株梅樹芬芳綻放。館內則以 Diva 的甘王草莓聖代與博多傳統工藝體驗最受青睞。",
+        "oneTimeEvents": [
+          {
+            "title": "大和繪的世界",
+            "startDate": "2027-02-09",
+            "endDate": "2027-03-31",
+            "note": "福岡市美術館日本古典繪畫特展，步行 15 分鐘可達。"
+          },
+          {
+            "title": "富田溪仙逝世 90 週年紀念展",
+            "startDate": "2026-12-22",
+            "endDate": "2027-03-22",
+            "note": "福岡市美術館近代日本畫大師回顧展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "太宰府天滿宮賞梅雅行",
+            "scope": "nearby-cultural",
+            "detail": "自鄰近天神站搭乘西鐵電車 45 分鐘，漫步於 6,000 株梅花盛開的芬芳參道。"
+          },
+          {
+            "title": "博多曲物（Magemono）手工杉木便當盒工坊",
+            "scope": "on-property",
+            "detail": "於微寒冬日午後跟隨認證職人親手打造傳統彎木杉木便當盒。"
+          },
+          {
+            "title": "八女茶品茗體驗",
+            "scope": "on-property",
+            "detail": "以精選九州茶器品飲福岡引以為傲的頂級覆下栽培八女玉露。"
+          }
+        ],
+        "insiderTip": "二月是預訂幻珠私密壽司吧檯，以及安排太宰府私人包車接駁最從容的月份。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和的 7–15°C 春日搭配適中降雨，迎來鄰近舞鶴公園與大濠公園三月中下旬率先綻放的櫻花。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "art-design"],
+        "seasonalHighlights": "福岡名列日本最早開櫻的大城市之一：往西步行 15 分鐘即達舞鶴公園（福岡城跡）與大濠公園，逾千株櫻花於三月下旬盛放並點亮夜櫻。Viridis 餐廳亦換上九州春筍與櫻鯛等季節旬味。",
+        "oneTimeEvents": [
+          {
+            "title": "細田守的創作原點特展",
+            "startDate": "2027-01-22",
+            "endDate": "2027-03-28",
+            "note": "大濠公園內福岡市美術館特展最終展期。"
+          },
+          {
+            "title": "大和繪的世界",
+            "startDate": "2027-02-09",
+            "endDate": "2027-03-31",
+            "note": "福岡市美術館日本古典繪畫特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "舞鶴公園與大濠公園清晨賞櫻",
+            "scope": "nearby-cultural",
+            "detail": "清晨 7:00 往西步行 15 分鐘，獨享千株櫻花映襯福岡城古老石垣的壯麗春景。"
+          },
+          {
+            "title": "博多織傳統織布藝術體驗",
+            "scope": "on-property",
+            "detail": "透過親手織作體驗，深入認識傳承 780 年的福岡絲織工藝。"
+          },
+          {
+            "title": "Bay 屋頂酒吧日落調酒與 DJ 之夜",
+            "scope": "on-property",
+            "detail": "俯瞰博多灣漸長的春日暮色，以炭烤九州下酒小點佐特調舉杯。"
+          }
+        ],
+        "insiderTip": "福岡櫻花通常較京都與東京更早滿開，三月下旬賞櫻住房務必提前 4 至 6 個月預訂。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 11–20°C 氣候結合四月初櫻吹雪、九州產地直送美饌與絕佳海岸出遊條件。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "wildlife-nature"],
+        "seasonalHighlights": "四月上旬舞鶴公園與西公園迎來極盛櫻花與浪漫櫻吹雪，中下旬則由紫藤與杜鵑接棒。溫煦春風讓騎乘單車環遊大濠公園與於 Bay 屋頂露台小酌格外愜意。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "有田燒百年窯元私人探訪",
+            "scope": "concierge-access",
+            "detail": "由禮賓部安排私人專車前往鄰近佐賀縣，深度參訪國寶級有田燒磁器名窯。"
+          },
+          {
+            "title": "Viridis 九州永續食材早午餐",
+            "scope": "on-property",
+            "detail": "於陽光灑落的 18 樓餐廳品嚐九州春季鮮蔬、生蠔與頂級和牛。"
+          },
+          {
+            "title": "免費單車環遊大濠公園",
+            "scope": "on-property",
+            "detail": "借用酒店單車滑過櫻花掩映的湖畔步道與典雅日本庭園。"
+          }
+        ],
+        "insiderTip": "避開 4 月 29 日至 5 月 5 日的日本黃金週（博多咚打鼓人潮湧現），四月上中旬清幽許多。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "晴暖的 15–24°C 日子迎來盛大的博多咚打鼓祭（5 月 3–4 日），黃金週過後則進入微風徐徐的完美平季。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "shoulder-sweet-spot", "art-design"],
+        "seasonalHighlights": "5 月 3–4 日逾兩百萬人齊聚天神，參與日本黃金週規模最大的「博多咚打鼓港祭」，華麗花車與敲擊飯匙的傳統舞步就在酒店旁上演。5 月 5 日後則由新綠與 22°C 絕佳露台氣候接管。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "博多咚打鼓港祭大遊行",
+            "scope": "nearby-cultural",
+            "detail": "5 月 3–4 日步行 5 分鐘至明治通，親身感受傳統飯匙舞與繽紛花車的熱烈氛圍。"
+          },
+          {
+            "title": "Bay 露天露台日落小點",
+            "scope": "on-property",
+            "detail": "於全年最舒爽的屋頂氣候中俯瞰博多灣，伴隨現場 DJ 樂聲微醺。"
+          },
+          {
+            "title": "天神與中洲屋台夜遊",
+            "scope": "nearby-cultural",
+            "detail": "趁五月微涼晚風漫步街頭，於福岡招牌露天屋台大啖豚骨拉麵與炭烤串燒。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，既可享全年最棒的屋頂酒吧氣候，又免付黃金週高昂房價。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "溫暖潮濕（19–27°C）伴隨九州梅雨季豪雨，戶外行程較受限，惟館內高空水療與美饌表現亮眼。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "六月是福岡梅雨季雨勢最豐沛的月份，傾盆大雨常令露天屋台暫停營業。館內 24 樓 ESPA 水療、俯瞰煙雨博多灣的室內泳池與 Diva 夏季下午茶，提供最優雅的避雨聖地。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "24 樓 ESPA 水療與室內泳池雨日靜修",
+            "scope": "on-property",
+            "detail": "於雨雲之上暢游，並享受融入九州在地植物的身心煥活療程。"
+          },
+          {
+            "title": "Diva 季節限定下午茶",
+            "scope": "on-property",
+            "detail": "於 18 樓珠寶工坊風格咖啡廳品嚐精緻法點與八女茶，靜候陣雨停歇。"
+          },
+          {
+            "title": "八女茶私人品茗體驗",
+            "scope": "on-property",
+            "detail": "全程留守乾爽室內，深度品味福岡最頂級的玉露茗茶。"
+          }
+        ],
+        "insiderTip": "六月房價為全年最親民時段，若以美食與水療宅度假為主而非離島出遊，性價比極高。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "酷熱潮濕（24–31°C）加上梅雨尾聲令正午觀光耗神，惟世界無形文化遺產「博多祇園山笠」熱血沸騰。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "extreme-heat", "monsoon-risk"],
+        "seasonalHighlights": "7 月 1–15 日聯合國教科文組織無形文化遺產「博多祇園山笠」點燃全城，華麗飾山笠林立街頭，並於 7 月 15 日清晨 4:59 櫛田神社「追山笠」競速達到最高潮。退回 24 樓泳池即可瞬間消暑。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "博多祇園山笠「追山笠」拂曉競速",
+            "scope": "nearby-cultural",
+            "detail": "7 月 15 日清晨 4:59 前搭計程車 10 分鐘抵達櫛田神社，親睹壯漢扛著一噸重山笠狂奔。"
+          },
+          {
+            "title": "正午 24 樓高空泳池與蒸氣室避暑",
+            "scope": "on-property",
+            "detail": "於城市天際線之上的恆溫養生樓層，徹底遠離 31°C 悶熱濕氣。"
+          },
+          {
+            "title": "幻珠（Genjyu）沁涼夏季懷石",
+            "scope": "on-property",
+            "detail": "於涼爽室內品嚐玄界灘夏季鮮魚與冰鎮九州清酒。"
+          }
+        ],
+        "insiderTip": "若專程為山笠（7 月 12–15 日）而來，務必提前數月訂房並請禮賓部預約 7 月 15 日清晨 4:00 的計程車。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "福岡最酷熱的月份（25–33°C），悶熱濕氣、強烈日照與較高的九州颱風風險考驗戶外行程。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 33,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "正午氣溫常飆破 33°C，入夜後博多灣海風則為城市降溫。行政酒廊、天神地下街與 Bay 屋頂酒吧的夏夜微風調酒，是八月最從容的度假節奏。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Bay 屋頂酒吧暮色海風調酒",
+            "scope": "on-property",
+            "detail": "待日落後踏上 24 樓露台，吹拂博多灣海風啜飲冰涼招牌調酒。"
+          },
+          {
+            "title": "ESPA 沁涼草本水療儀式",
+            "scope": "on-property",
+            "detail": "於正午最高溫時段留在靜謐水療套房徹底降溫充電。"
+          },
+          {
+            "title": "天神地下街冷氣購物與亞洲美術館巡禮",
+            "scope": "nearby-cultural",
+            "detail": "步行 5 分鐘即達冷氣舒爽的天神地下街與鄰近福岡亞洲美術館。"
+          }
+        ],
+        "insiderTip": "八月請密切留意九州颱風動態，前往能古島或壹岐島的渡輪行程務必保留彈性。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（21–28°C），月初雖有颱風風險，但九月下旬迎來「放生會」秋祭與舒爽海風。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "9 月 12–18 日筥崎宮舉行博多三大祭之一「放生會」，參道兩旁綿延數百個熱鬧攤位與傳統玻璃吹笛「ちゃんぽん」。九月下旬暑濕漸退，秋季新菜單亦隨之登場。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "筥崎宮「放生會」秋季大祭",
+            "scope": "nearby-cultural",
+            "detail": "9 月 12–18 日搭乘地鐵 15 分鐘北上，親身感受博多充滿生命力的感恩秋祭。"
+          },
+          {
+            "title": "大廳酒廊九州茗茶與威士忌品飲",
+            "scope": "on-property",
+            "detail": "遇九月陣雨時於高空酒廊悠然品飲，俯瞰城市天際線。"
+          },
+          {
+            "title": "大濠公園傍晚納涼漫步",
+            "scope": "nearby-cultural",
+            "detail": "趁九月下旬微涼秋風漫步湖畔步道與日本庭園。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、住房氛圍清幽，且能欣賞 Bay 露台清朗的海上落日。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 15–23°C 晴日降雨稀少，帶來福岡全年最宜人的散步、單車與露天餐飲條件。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "art-design", "wildlife-nature"],
+        "seasonalHighlights": "澄澈秋空讓能古島的大波斯菊花海與糸島海岸兜風閃耀動人。博多舊城區的承天寺亦開放罕見的「洗濤庭」枯山水秋季賞景，九州秋收美食更達巔峰。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Viridis 與幻珠（Genjyu）秋季旬味饗宴",
+            "scope": "on-property",
+            "detail": "品嚐九州丹波栗、秋茸與玄界灘肥美秋鯖。"
+          },
+          {
+            "title": "糸島半島私人專車一日遊",
+            "scope": "concierge-access",
+            "detail": "請禮賓部安排專車向西馳行 40 分鐘，探訪海濱職人工作室、手作海鹽坊與牡蠣小屋。"
+          },
+          {
+            "title": "大名獨立酒吧與天神屋台微醺夜",
+            "scope": "nearby-cultural",
+            "detail": "於 18°C 舒爽秋夜穿梭大名質感酒吧與燈火搖曳的天神屋台。"
+          }
+        ],
+        "insiderTip": "十月晴朗無雲的週末最能展現博多灣銳利海景，務必提前預訂 Bay 屋頂酒吧的日落露台席。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽舒適的 10–18°C 日子匯聚大相撲九州場所、博多舊城點燈與耀眼楓紅。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "autumn-foliage", "culinary-peak"],
+        "seasonalHighlights": "十一月中下旬，為期 15 天的「大相撲九州場所」於福岡國際中心（車程 10 分鐘）熱血開戰，天神街頭隨處可見身著和服的相撲力士。同期間「博多舊城燈光漫步」點亮承天寺秋庭與櫛田神社千年黃金銀杏。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "大相撲九州場所觀賽",
+            "scope": "concierge-access",
+            "detail": "委託禮賓部代訂升席包廂，近距離感受日本十一月最具震撼力的國技盛事。"
+          },
+          {
+            "title": "博多舊城秋季夜間點燈漫步",
+            "scope": "nearby-cultural",
+            "detail": "黃昏探訪平時鮮少開放的承天寺「洗濤庭」與夜間點燈的歷史古剎。"
+          },
+          {
+            "title": "幻珠（Genjyu）壹岐和牛鐵板燒晚宴",
+            "scope": "on-property",
+            "detail": "結束微寒的秋日散策後，於板前品嚐頂級九州和牛暖身。"
+          }
+        ],
+        "insiderTip": "大相撲九州場所吸引大量國內外旅客，十一月住房請務必提前 4 至 6 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冽的 5–12°C 氣候，結合熱鬧的天神聖誕市集、璀璨燈海與溫馨冬日海鮮饗宴。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "福岡著名的「聖誕降臨節（Christmas Advent）」市集直接照亮酒店樓下的大名花園城廣場與天神街區，滿溢熱紅酒香氣與現場樂聲。冬季生蠔、河豚與甘王草莓成為館內節慶菜單主角。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "大名花園城福岡聖誕市集",
+            "scope": "nearby-cultural",
+            "detail": "直下樓梯即步入燈火輝煌的節慶廣場，欣賞現場聖歌與歐風市集。"
+          },
+          {
+            "title": "Diva 歲末節慶下午茶",
+            "scope": "on-property",
+            "detail": "佐以香檳細品當令福岡甘王草莓與頂級巧克力法式甜點。"
+          },
+          {
+            "title": "24 樓行政酒廊週六現場爵士夜",
+            "scope": "on-property",
+            "detail": "手執日本威士忌，伴隨璀璨高空夜景與現場爵士歡慶佳節。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 8–22 日）兼享濃厚聖誕燈海與輕鬆訂位，可避開 12 月 29 日起的日本新年公休潮。"
+      }
+    }
+  },
+  {
+    "hotelId": 89,
+    "hotelName": "福岡君悅酒店 (Grand Hyatt Fukuoka)",
+    "city": "福岡",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "與博多運河城無縫相連，距中洲河畔屋台與櫛田神社僅數步之遙，福岡君悅酒店揉合經典大型奢華酒店氣度、2025 年 7 月全新翻新的嘉賓軒客房與庭園露台行政酒廊。其絕佳博多地利於七月山笠祭、十一月大相撲與徒步探索博多舊城古剎時尤為出色。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽冬日（3–10°C）降雨稀少，帶來靜謐的博多舊城清晨與 Martini's 威士忌酒吧的溫暖冬夜。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "wellness-retreat", "shoulder-sweet-spot"],
+        "seasonalHighlights": "鄰近櫛田神社（步行 5 分鐘）初詣人潮散去後，博多歷史巷弄重歸清幽。THE MARKET F 端出炭烤九州冬季美饌，翻新後的嘉賓軒酒廊亦於晨間提供現做海鮮丼飯。",
+        "oneTimeEvents": [
+          {
+            "title": "細田守的創作原點特展",
+            "startDate": "2027-01-22",
+            "endDate": "2027-03-28",
+            "note": "福岡市美術館動畫藝術特展，搭計程車約 15 分鐘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Martini's 日本威士忌與雪茄微醺夜",
+            "scope": "on-property",
+            "detail": "於經典優雅的大廳酒吧細品珍稀日本威士忌，驅散冬日寒意。"
+          },
+          {
+            "title": "4 樓 Club Olympus 室內恆溫泳池與桑拿",
+            "scope": "on-property",
+            "detail": "嘉賓軒住客可免費使用室內溫水泳池與日式浴池，徹底消除旅途疲勞。"
+          },
+          {
+            "title": "櫛田神社與博多町家故鄉館晨間散策",
+            "scope": "nearby-cultural",
+            "detail": "往東步行 5 分鐘，於清幽晨光中探索博多精神中心並欣賞博多織現場織作。"
+          }
+        ],
+        "insiderTip": "強烈建議指定 2025 年 7 月全新翻新、與嘉賓軒酒廊同樓層的「嘉賓軒客房（Grand Club Room）」，享最新穎空間與最便捷的酒廊動線。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷氣候（4–11°C）結合鄰近櫛田神社盛大的節分祭典與親民的冬季房價。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "2 月 3 日步行 5 分鐘的櫛田神社豎起全日本最大的「阿多福面具」大門，舉辦熱鬧的節分撒豆祭。二月下旬則可前往太宰府欣賞 6,000 株梅花，並於 Bar Fizz 品嚐甘王草莓下午茶。",
+        "oneTimeEvents": [
+          {
+            "title": "大和繪的世界",
+            "startDate": "2027-02-09",
+            "endDate": "2027-03-31",
+            "note": "福岡市美術館日本古典繪畫特展，車程約 15 分鐘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "櫛田神社節分祭",
+            "scope": "nearby-cultural",
+            "detail": "2 月 3 日往東步行 5 分鐘，穿過巨型阿多福笑口祈求整年好運。"
+          },
+          {
+            "title": "Bar Fizz 季節下午茶與現場演出",
+            "scope": "on-property",
+            "detail": "於 B1 酒廊品嚐福岡甘王草莓聖代，入夜則伴隨現場樂聲小酌。"
+          },
+          {
+            "title": "日式豪華套房私人檜木浴池體驗",
+            "scope": "on-property",
+            "detail": "預訂榻榻米起居風格的日式套房，於私人庭園景致旁浸潤檜木暖浴。"
+          }
+        ],
+        "insiderTip": "善用步行僅 3 分鐘的「櫛田神社前地鐵站」，冬日往返博多車站與天神皆全程免吹冷風。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和的 7–15°C 春日搭配適中降雨，為那珂川畔與鄰近舞鶴公園帶來初綻早櫻。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "art-design"],
+        "seasonalHighlights": "三月下旬那珂川與舞鶴公園古城牆周邊的櫻花相繼綻放。嘉賓軒酒廊的戶外庭園露台亦重新成為春季晨間朝食與暮色調酒的迷人據點。",
+        "oneTimeEvents": [
+          {
+            "title": "細田守的創作原點特展",
+            "startDate": "2027-01-22",
+            "endDate": "2027-03-28",
+            "note": "福岡市美術館動畫藝術特展最終展期。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "嘉賓軒酒廊庭園露台朝食",
+            "scope": "on-property",
+            "detail": "於春意盎然的庭園露台享用現做海鮮丼與法式吐司。"
+          },
+          {
+            "title": "那珂川夜遊船與中洲屋台散策",
+            "scope": "nearby-cultural",
+            "detail": "步行 3 分鐘即達中洲水岸，沉浸於燈火拉麵攤與春日水面倒影。"
+          },
+          {
+            "title": "THE MARKET F 春季小酒館美饌晚宴",
+            "scope": "on-property",
+            "detail": "於活潑的大廳餐廳品嚐炭烤九州肉品與春季鮮蔬。"
+          }
+        ],
+        "insiderTip": "福岡早櫻向來領先關西與關東，全新翻新的嘉賓軒客房於三月下旬極快售罄，務必提早預訂。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 11–20°C 氣候展現四月初滿開櫻花，並造就徒步探索博多舊城的絕佳條件。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "art-design"],
+        "seasonalHighlights": "四月上旬福岡城跡與距離酒店數步之遙的清流公園迎來滿開粉櫻。和煦氣溫最適合夜遊那珂川，並自鄰近博多車站搭乘新幹線展開九州輕旅行。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "博多舊城古剎與櫻花散策",
+            "scope": "nearby-cultural",
+            "detail": "自酒店向東漫步，一次串聯櫛田神社、東長寺與日本最古禪寺聖福寺。"
+          },
+          {
+            "title": "嘉賓軒庭園露台暮色調酒",
+            "scope": "on-property",
+            "detail": "於點燈庭園旁享用主廚現做熱食小點與氣泡酒。"
+          },
+          {
+            "title": "中洲河畔屋台深夜食堂",
+            "scope": "nearby-cultural",
+            "detail": "自大廳步行 3 分鐘，坐上木凳大啖豚骨拉麵與明太子玉子燒。"
+          }
+        ],
+        "insiderTip": "避開 4 月 29 日至 5 月 5 日的日本黃金週，屆時博多運河城將湧入年度最高峰的家庭遊客。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "晴暖的 15–24°C 日子於酒店數分鐘外迎來博多咚打鼓祭（5 月 3–4 日），黃金週後則轉為清幽春日。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "shoulder-sweet-spot", "culinary-peak"],
+        "seasonalHighlights": "5 月 3–4 日博多咚打鼓的熱鬧遊行與傳統演舞台就在博多運河城與櫛田神社周邊沸騰上演。5 月 6 日後，22°C 微風讓嘉賓軒露台與河畔漫步格外迷人。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "博多咚打鼓港祭慶典",
+            "scope": "nearby-cultural",
+            "detail": "5 月 3–4 日步出大門即可近距離觀賞華麗花車與博多傳統舞踊。"
+          },
+          {
+            "title": "Bar Fizz 現場 R&B 與工藝調酒",
+            "scope": "on-property",
+            "detail": "享受熱力十足的現場音樂演出與九州風味招牌調酒。"
+          },
+          {
+            "title": "柳川水鄉搖櫓船與蒸籠鰻魚飯一日遊",
+            "scope": "nearby-cultural",
+            "detail": "上午搭電車南下柳川，乘舟穿梭垂柳運河並品嚐名物蒸籠鰻魚飯。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，入住流暢、酒廊清晨清幽且步行氣候最為舒適。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "溫暖潮濕（19–27°C）伴隨梅雨豪雨限制戶外行程，惟直通博多運河城的室內連通道讓吃喝逛買全程不淋雨。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "culinary-peak"],
+        "seasonalHighlights": "六月豪雨經常令中洲露天屋台休市，此時福岡君悅直通博多運河城劇院、商場與拉麵競技場的室內連通優勢格外實用。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "4 樓 Club Olympus 室內泳池、按摩池與桑拿",
+            "scope": "on-property",
+            "detail": "雨天午後於室內泳池暢游並體驗日式浴池設施徹底放鬆。"
+          },
+          {
+            "title": "THE MARKET F 雨日半自助午宴",
+            "scope": "on-property",
+            "detail": "無須踏出酒店，從容享用精緻小酒館料理與現烤烘焙。"
+          },
+          {
+            "title": "博多運河城室內劇院與購物散策",
+            "scope": "nearby-cultural",
+            "detail": "直接自酒店步入商場，欣賞水舞秀、看電影並品嚐九州各地拉麵。"
+          }
+        ],
+        "insiderTip": "六月凱悅天地（World of Hyatt）點數房釋出充裕，平日入住相當寧靜，適合室內慢遊行程。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "酷熱高濕（24–31°C）相當考驗體力，惟酒店距博多祇園山笠核心櫛田神社僅 5 分鐘步程。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "extreme-heat", "monsoon-risk"],
+        "seasonalHighlights": "福岡君悅堪稱參與「博多祇園山笠」（7 月 1–15 日）地利最佳的奢華酒店：巨型飾山笠直接矗立於運河城內與 5 分鐘外的櫛田神社，7 月 15 日清晨 4:59「追山笠」更可步行往返。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "博多祇園山笠「追山笠」拂曉競速",
+            "scope": "nearby-cultural",
+            "detail": "7 月 15 日清晨步行 5 分鐘抵達櫛田神社，直擊壯漢扛山笠衝刺的震撼瞬間。"
+          },
+          {
+            "title": "正午 Club Olympus 室內清涼暢游",
+            "scope": "on-property",
+            "detail": "於 4 樓恆溫養生樓層徹底逃離午後 31°C 的悶熱濕氣。"
+          },
+          {
+            "title": "Martini's 酒吧冰鎮馬丁尼",
+            "scope": "on-property",
+            "detail": "於經典深色原木酒吧內以冰鎮調酒消解祭典暑氣。"
+          }
+        ],
+        "insiderTip": "若專程為山笠而來，7 月 12–15 日務必提前 6 個月訂房——清晨 5:00 觀賽後步行 5 分鐘即可回房補眠，無可取代。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "全年最炎熱的月份（25–33°C），悶熱濕氣與九州颱風風險令正午戶外觀光格外疲憊。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 33,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "八月正午氣溫動輒突破 33°C，在地生活轉入冷氣商場與入夜後的河畔晚風。嘉賓軒酒廊、室內泳池與館內酒吧構築出最舒適的盛夏節奏。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "Bar Fizz 夜間調酒與現場音樂",
+            "scope": "on-property",
+            "detail": "以冰涼季節水果聖代與現場樂聲遠離盛夏濕熱。"
+          },
+          {
+            "title": "福岡亞洲美術館冷氣賞藝",
+            "scope": "nearby-cultural",
+            "detail": "往北步行 8 分鐘，於正午酷暑時段在冷氣展間欣賞當代亞洲藝術。"
+          },
+          {
+            "title": "中洲河畔屋台深夜漫步",
+            "scope": "nearby-cultural",
+            "detail": "晚間 8:00 後待河風吹散暑氣，再悠閒步出體驗露天屋台。"
+          }
+        ],
+        "insiderTip": "善用步行 3 分鐘的櫛田神社前地鐵站搭乘冷氣地鐵穿梭市區，避免於正午烈日下長途步行。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（21–28°C），月初雖有颱風風險，但九月下旬迎來放生會秋祭與極佳平季價值。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "筥崎宮熱鬧的「放生會」（9 月 12–18 日）以數百個攤位與傳統工藝歡慶秋日來臨。九月下旬暑濕漸消，中洲水岸重拾涼爽宜人的夜晚。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "筥崎宮「放生會」秋祭",
+            "scope": "nearby-cultural",
+            "detail": "9 月 12–18 日搭地鐵 15 分鐘北上，體驗博多經典的秋季祭典。"
+          },
+          {
+            "title": "嘉賓軒酒廊秋夜露台微醺",
+            "scope": "on-property",
+            "detail": "於九月下旬微涼暮色中無限享用調酒與輪替熱食小點。"
+          },
+          {
+            "title": "川端通商店街懷舊散策",
+            "scope": "nearby-cultural",
+            "detail": "往北步行 4 分鐘逛進博多最古老的有頂商店街，品嚐紅豆湯圓與在地工藝品。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、套房升等機率更高且房價相對親民。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 15–23°C 晴日降雨稀少，最適合漫步博多舊城與展開九州一日遊。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["culinary-peak", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "乾爽晴朗的十月讓漫步博多寺町與自博多車站（步行 12 分鐘）搭乘新幹線出遊無比輕鬆。THE MARKET F 亦換上九州秋季豐收美饌。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "THE MARKET F 秋季小酒館晚宴",
+            "scope": "on-property",
+            "detail": "品嚐炭烤九州肉品與當令秋季時蔬。"
+          },
+          {
+            "title": "九州國立博物館與太宰府秋日雅行",
+            "scope": "nearby-cultural",
+            "detail": "在 20°C 和煦秋陽下探訪日本第四座國立博物館與太宰府天滿宮。"
+          },
+          {
+            "title": "中洲屋台與 Martini's 威士忌夜遊",
+            "scope": "nearby-cultural",
+            "detail": "先於熱鬧的秋夜河畔屋台飽餐，再回 Martini's 享用睡前單一麥芽威士忌。"
+          }
+        ],
+        "insiderTip": "十月是十一月大相撲人潮湧入前的黃金甜蜜期，建議指定面向靜謐內庭的全新翻新嘉賓軒客房。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽清朗的 10–18°C 日子將福岡大相撲九州場所與數分鐘外的博多舊城秋夜點燈完美結合。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "autumn-foliage", "culinary-peak"],
+        "seasonalHighlights": "十一月中下旬，15 天的大相撲九州場所於北側 10 分鐘車程的福岡國際中心盛大舉行；鄰近櫛田神社的千年銀杏化作耀眼金黃，博多舊城夜間點燈更照亮周邊歷史古剎。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "大相撲九州場所觀賽",
+            "scope": "concierge-access",
+            "detail": "前往酒店北側僅 10 分鐘車程的場館，親身體驗日本尊榮的十一月相撲大賽。"
+          },
+          {
+            "title": "博多舊城秋季夜間點燈漫步",
+            "scope": "nearby-cultural",
+            "detail": "黃昏往東步行 5 分鐘，欣賞櫛田神社、承天寺與東長寺在秋葉映襯下點燈。"
+          },
+          {
+            "title": "Martini's 秋夜威士忌微醺",
+            "scope": "on-property",
+            "detail": "結束微寒的秋夜古寺漫步後，以日本單一麥芽威士忌暖身。"
+          }
+        ],
+        "insiderTip": "大相撲九州場所期間博多區酒店極速滿房，十一月請務必提前 4 至 6 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冽的 5–12°C 氣候，結合運河城節慶點燈、博多聖誕市集與 Bar Fizz 跨年盛會。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "整個十二月，博多運河城與鄰近博多車站廣場皆洋溢福岡聖誕市集的璀璨燈火。12 月 31 日晚間，Bar Fizz 更舉辦優雅的跨年倒數派對，結合現場 R&B、福音演出與無限暢飲香檳。",
+        "oneTimeEvents": [
+          {
+            "title": "福岡君悅酒店 2026–2027 跨年倒數之夜",
+            "startDate": "2026-12-31",
+            "endDate": "2026-12-31",
+            "note": "Bar Fizz 跨年盛會，含現場 R&B／福音演出與香檳無限暢飲。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "Bar Fizz 2026–2027 跨年倒數派對",
+            "scope": "on-property",
+            "detail": "12 月 31 日伴隨現場音樂與無限暢飲香檳、粉紅酒優雅迎接新年。"
+          },
+          {
+            "title": "博多車站聖誕市集與璀璨燈海",
+            "scope": "nearby-cultural",
+            "detail": "往東步行 12 分鐘品飲熱紅酒、收藏限定馬克杯並欣賞冬日燈飾。"
+          },
+          {
+            "title": "THE MARKET F 節慶半自助午宴",
+            "scope": "on-property",
+            "detail": "品嚐冬季小酒館季節美饌與歲末節慶法點。"
+          }
+        ],
+        "insiderTip": "欲參加 12 月 31 日 Bar Fizz 跨年倒數之夜，請務必提早預訂前排「座席無限暢飲方案（Seated Free-Flow Plan）」。"
+      }
+    }
+  },
+  {
+    "hotelId": 220,
+    "hotelName": "ONE FUKUOKA 酒店 (ONE FUKUOKA HOTEL)",
+    "city": "福岡",
+    "country": "日本",
+    "researchedAt": "2026-12-08",
+    "bestMonths": [3, 4, 10, 11],
+    "shoulderMonths": [1, 2, 5, 9, 12],
+    "avoidMonths": [6, 7, 8],
+    "annualOverview": "雄踞天神站正上方地標建築「ONE FUKUOKA BLDG」18 至 19 樓，這座由 Plan・Do・See 打造的摩登奢華生活風格酒店，結合高空大浴場桑拿與壯麗博多灣全景。19 樓屋頂酒吧 THE ROOF 的水鏡池畔與 Pierre Hermé Paris 下午茶，以及 WAN STEAK HOUSE 鐵板燒全年皆具迷人魅力。",
+    "months": {
+      "1": {
+        "monthName": "一月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "清冽冬日（3–10°C）降雨稀少，於天神高空享受大浴場暖湯與桑拿格外愜意。",
+        "weather": {
+          "tempMinC": 3,
+          "tempMaxC": 10,
+          "rainLevel": "low"
+        },
+        "tags": ["wellness-retreat", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "地下直通天神站東口（距福岡機場僅 11 分鐘車程），讓冬日旅人全程無縫室內移動。夜晚聚焦於 WAN STEAK HOUSE 的九州鐵板燒，以及俯瞰冬日天際線的熱騰騰高空桑拿。",
+        "oneTimeEvents": [
+          {
+            "title": "細田守的創作原點特展",
+            "startDate": "2027-01-22",
+            "endDate": "2027-03-28",
+            "note": "福岡市美術館動畫藝術特展，往西約 15 分鐘。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "18 樓高空大浴場、桑拿與休憩酒廊",
+            "scope": "on-property",
+            "detail": "結束微寒冬日散策後，於摩登高空浴場與按摩椅休憩區徹底回暖。"
+          },
+          {
+            "title": "WAN STEAK HOUSE 九州冬季鐵板燒",
+            "scope": "on-property",
+            "detail": "於 19 樓欣賞主廚現場炙烤頂級九州和牛與冬季當令海鮮。"
+          },
+          {
+            "title": "THE KITCHEN 長濱魚市鮮魚晚宴",
+            "scope": "on-property",
+            "detail": "俯瞰天神璀璨夜景，品嚐每日自長濱市場直送的新鮮冬魚。"
+          }
+        ],
+        "insiderTip": "建議指定高樓層面向博多灣的客房，或預訂附私人露台浴池的套房，獨享清冽冬日天際線。"
+      },
+      "2": {
+        "monthName": "二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "乾冷氣候（4–11°C）結合親民冬日房價，以及樓下西鐵電車直達太宰府 6,000 株梅林的絕佳便利。",
+        "weather": {
+          "tempMinC": 4,
+          "tempMaxC": 11,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "毗鄰西鐵福岡（天神）站，輕鬆即可直奔太宰府天滿宮賞梅。回到 19 樓，THE ROOF 於倒映天光的水鏡池畔端出每日限席的 Pierre Hermé Paris 季節下午茶。",
+        "oneTimeEvents": [
+          {
+            "title": "大和繪的世界",
+            "startDate": "2027-02-09",
+            "endDate": "2027-03-31",
+            "note": "福岡市美術館日本古典繪畫特展。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "THE ROOF 聯名 Pierre Hermé Paris 季節下午茶",
+            "scope": "on-property",
+            "detail": "搶訂每日限量 30 席，俯瞰天神天際線細品頂級法式甜點。"
+          },
+          {
+            "title": "太宰府天滿宮梅林電車輕旅行",
+            "scope": "nearby-cultural",
+            "detail": "自大廳步行數分鐘搭乘西鐵電車，欣賞 6,000 株梅樹盛開。"
+          },
+          {
+            "title": "THE ROOF 酒吧煙燻 ONE Highball",
+            "scope": "on-property",
+            "detail": "於夜間點燈的水鏡池畔，以木片煙燻威士忌蘇打佐極薄義大利生火腿。"
+          }
+        ],
+        "insiderTip": "THE ROOF 的 Pierre Hermé Paris 下午茶每日嚴格限量 30 位，務必於前一日下午 2:00 前完成預約。"
+      },
+      "3": {
+        "monthName": "三月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "溫和的 7–15°C 春日搭配適中降雨，為鄰近天神中央公園與舞鶴公園帶來初綻早櫻。",
+        "weather": {
+          "tempMinC": 7,
+          "tempMaxC": 15,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "art-design", "culinary-peak"],
+        "seasonalHighlights": "三月下旬天神中央公園（往東步行 5 分鐘）與舞鶴公園城跡櫻花陸續盛放。THE ROOF 設有 30 席的露天露台成為俯瞰博多灣春日夕陽的絕佳高空據點。",
+        "oneTimeEvents": [
+          {
+            "title": "細田守的創作原點特展",
+            "startDate": "2027-01-22",
+            "endDate": "2027-03-28",
+            "note": "福岡市美術館特展最終展期。"
+          }
+        ],
+        "topActivities": [
+          {
+            "title": "THE ROOF 露台日落調酒",
+            "scope": "on-property",
+            "detail": "於天神高空靜賞春日暮色倒映於致敬菅原道真的「水鏡」池面。"
+          },
+          {
+            "title": "天神中央公園與 ACROS 福岡階梯花園晨間漫步",
+            "scope": "nearby-cultural",
+            "detail": "往東步行 5 分鐘，欣賞盛開櫻花與建築大師打造的階梯綠屋頂相映成趣。"
+          },
+          {
+            "title": "19 樓 THE KITCHEN 海景朝食",
+            "scope": "on-property",
+            "detail": "以自家烘焙麵包、九州鮮果與現點現做主餐開啟明媚春晨。"
+          }
+        ],
+        "insiderTip": "憑藉直通天神站的絕佳地利，三月下旬極速滿房，務必提前 4 個月以上鎖定客房。"
+      },
+      "4": {
+        "monthName": "四月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "宜人的 11–20°C 氣候帶來四月初滿開櫻花，以及博多灣上空微風徐徐的屋頂之夜。",
+        "weather": {
+          "tempMinC": 11,
+          "tempMaxC": 20,
+          "rainLevel": "moderate"
+        },
+        "tags": ["cherry-blossom", "culinary-peak", "art-design"],
+        "seasonalHighlights": "四月上旬舞鶴公園與大濠公園（樓下搭地鐵僅兩站）迎來極盛櫻花。溫和的 18°C 夜晚最適合於一樓明治通旁的 THE CAFE 享用露天餐前酒，再到 THE ROOF 賞夕陽。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "舞鶴公園清晨賞櫻散策",
+            "scope": "nearby-cultural",
+            "detail": "自樓下搭地鐵兩站至大濠公園站，於清幽晨光中獨享滿開櫻景。"
+          },
+          {
+            "title": "THE ROOF 九州季節鮮果調酒",
+            "scope": "on-property",
+            "detail": "於 19 樓露天露台品飲以九州柑橘與莓果調製的春日雞尾酒。"
+          },
+          {
+            "title": "WAN STEAK HOUSE 春季鐵板燒",
+            "scope": "on-property",
+            "detail": "以頂級九州和牛與鮮嫩春筍歡慶花季。"
+          }
+        ],
+        "insiderTip": "若偏好清幽的 THE ROOF 露台席次，建議避開 4 月 29 日至 5 月 5 日的日本黃金週。"
+      },
+      "5": {
+        "monthName": "五月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "peak",
+        "ratingReason": "晴暖的 15–24°C 日子讓您坐擁明治通第一排觀賞博多咚打鼓祭（5 月 3–4 日），黃金週後則享絕佳屋頂氣候。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 24,
+          "rainLevel": "moderate"
+        },
+        "tags": ["festivals", "art-design", "shoulder-sweet-spot"],
+        "seasonalHighlights": "5 月 3–4 日「博多咚打鼓」盛大遊行直接沿著一樓 THE CAFE 門外的明治通行進。5 月 6 日黃金週人潮散去後，五月迎來全年最宜人的屋頂小憩與天神漫步氣候。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "明治通第一排觀賞博多咚打鼓遊行",
+            "scope": "nearby-cultural",
+            "detail": "5 月 3–4 日步出大門即可近距離觀賞日本黃金週最盛大祭典。"
+          },
+          {
+            "title": "1 樓 THE CAFE 露天咖啡時光",
+            "scope": "on-property",
+            "detail": "於 22°C 和煦春陽下沿林蔭明治通悠閒品飲咖啡。"
+          },
+          {
+            "title": "夜間高空桑拿與庭園酒廊放鬆",
+            "scope": "on-property",
+            "detail": "結束全日徒步後於摩登大浴場與綠意酒廊徹底舒緩。"
+          }
+        ],
+        "insiderTip": "鎖定五月中下旬（5 月 6 日之後）造訪，獨享 22°C 理想屋頂夜色且免受黃金週人潮打擾。"
+      },
+      "6": {
+        "monthName": "六月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "low",
+        "ratingReason": "溫暖潮濕（19–27°C）伴隨梅雨豪雨限制戶外行程，惟地下直通車站與地下街讓全程乾爽無憂。",
+        "weather": {
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "rainLevel": "high"
+        },
+        "tags": ["monsoon-risk", "wellness-retreat", "art-design"],
+        "seasonalHighlights": "在福岡雨量最豐沛的六月，ONE FUKUOKA HOTEL 直通天神站與天神地下街的優勢盡顯——從機場抵達、逛街採買到館內用餐全程無須撐傘。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "雨日高空大浴場與桑拿循環",
+            "scope": "on-property",
+            "detail": "於天神高空的熱湯、桑拿與休憩酒廊中優雅度過六月豪雨。"
+          },
+          {
+            "title": "THE KITCHEN 全日美饌與九州佳釀",
+            "scope": "on-property",
+            "detail": "俯瞰煙雨城市景致，從容享用布拉塔起司義麵、長濱鮮魚與九州葡萄酒。"
+          },
+          {
+            "title": "天神地下街全程無雨購物散策",
+            "scope": "nearby-cultural",
+            "detail": "直接下樓步入長達 600 公尺的歐風地下購物長廊。"
+          }
+        ],
+        "insiderTip": "若雨季造訪福岡並重視無縫機場地鐵接駁與館內餐飲品質，此處堪稱六月最聰明的都會據點。"
+      },
+      "7": {
+        "monthName": "七月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "peak",
+        "ratingReason": "酷熱高濕（24–31°C）令白天步行吃力，惟博多祇園山笠華麗花車為天神與博多注入滿滿活力。",
+        "weather": {
+          "tempMinC": 24,
+          "tempMaxC": 31,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "extreme-heat", "monsoon-risk"],
+        "seasonalHighlights": "博多祇園山笠（7 月 1–15 日）於天神與博多各處豎起華麗飾山笠，並於 7 月 15 日清晨（搭地鐵往東僅兩站）迎來追山笠高潮。入夜後 19 樓屋頂的冰涼調酒最能消暑。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "博多祇園山笠飾山笠巡禮",
+            "scope": "nearby-cultural",
+            "detail": "漫步天神欣賞高聳飾山笠，並搭地鐵兩站前往櫛田神社感受祭典熱潮。"
+          },
+          {
+            "title": "THE ROOF 夏夜冰涼鮮果調酒",
+            "scope": "on-property",
+            "detail": "日落後於 19 樓吹拂博多灣晚風，品飲九州鮮果雞尾酒。"
+          },
+          {
+            "title": "THE KITCHEN 高空冷氣午宴",
+            "scope": "on-property",
+            "detail": "於街道上方遠離正午 31°C 悶熱濕氣，享用清爽季節料理。"
+          }
+        ],
+        "insiderTip": "善用樓下直通的地鐵站，於冷氣車廂中輕鬆往返山笠各觀賞點與博多車站。"
+      },
+      "8": {
+        "monthName": "八月",
+        "propertyStatus": "open",
+        "visitRating": 1,
+        "crowdLevel": "moderate",
+        "ratingReason": "全年最炎熱的月份（25–33°C），悶熱濕氣與九州颱風風險令正午戶外觀光格外耗神。",
+        "weather": {
+          "tempMinC": 25,
+          "tempMaxC": 33,
+          "rainLevel": "moderate"
+        },
+        "tags": ["extreme-heat", "monsoon-risk", "wellness-retreat"],
+        "seasonalHighlights": "當白晝高溫飆破 33°C，冷氣開放的天神地下街、19 樓高空餐廳與入夜後的屋頂海風，為盛夏旅人提供毫不費力的都會避暑方案。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "THE ROOF 日落煙燻 Highball",
+            "scope": "on-property",
+            "detail": "待黃昏降溫後踏上 19 樓露台，在海風中品飲招牌煙燻 ONE Highball。"
+          },
+          {
+            "title": "18 樓桑拿與按摩椅身心修復",
+            "scope": "on-property",
+            "detail": "於靜謐的高空浴場與休憩酒廊徹底消除盛夏旅途疲勞。"
+          },
+          {
+            "title": "天神屋台深夜散策",
+            "scope": "nearby-cultural",
+            "detail": "晚間 8:00 後步出大樓，數步之遙即可大啖炭烤串燒與豚骨拉麵。"
+          }
+        ],
+        "insiderTip": "八月離島渡輪行程請保持彈性以因應颱風警報；若航班異動，樓下直通機場的地鐵將是最可靠的後盾。"
+      },
+      "9": {
+        "monthName": "九月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "low",
+        "ratingReason": "氣溫由暖漸涼（21–28°C），月初雖有颱風風險，但九月下旬迎來放生會秋祭與清朗屋頂夜色。",
+        "weather": {
+          "tempMinC": 21,
+          "tempMaxC": 28,
+          "rainLevel": "high"
+        },
+        "tags": ["festivals", "shoulder-sweet-spot", "monsoon-risk"],
+        "seasonalHighlights": "筥崎宮「放生會」（9 月 12–18 日）自樓下搭地鐵僅 15 分鐘即達。九月下旬暑濕漸退，THE ROOF 露天露台再度綻放迷人魅力。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "筥崎宮「放生會」秋祭",
+            "scope": "nearby-cultural",
+            "detail": "9 月 12–18 日直接自樓下搭地鐵北上，感受博多熱鬧的秋季祭典。"
+          },
+          {
+            "title": "THE KITCHEN 初秋海景晚宴",
+            "scope": "on-property",
+            "detail": "俯瞰天神夜色，品嚐長濱鮮魚與季節小點。"
+          },
+          {
+            "title": "THE ROOF 秋夜微醺",
+            "scope": "on-property",
+            "detail": "捕捉九月下旬微涼清朗的博多灣暮色。"
+          }
+        ],
+        "insiderTip": "鎖定九月最後十天造訪，颱風風險降低、週末較易訂房且房價相對親民。"
+      },
+      "10": {
+        "monthName": "十月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "moderate",
+        "ratingReason": "秋高氣爽的 15–23°C 晴日降雨稀少，帶來全年最棒的屋頂酒吧氣候與輕鬆都會散策。",
+        "weather": {
+          "tempMinC": 15,
+          "tempMaxC": 23,
+          "rainLevel": "low"
+        },
+        "tags": ["art-design", "culinary-peak", "shoulder-sweet-spot"],
+        "seasonalHighlights": "乾爽澄澈的十月天空讓 THE ROOF 呈現極致銳利的博多灣落日，宜人氣溫亦最適合細逛大名選物店與大濠公園。WAN STEAK HOUSE 則主打九州秋季時蔬與頂級和牛。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "THE ROOF 秋日夕陽與現切生火腿",
+            "scope": "on-property",
+            "detail": "於 19°C 清朗暮色中在 19 樓露台品嚐現切義大利生火腿與九州調酒。"
+          },
+          {
+            "title": "WAN STEAK HOUSE 秋季鐵板燒",
+            "scope": "on-property",
+            "detail": "於板前欣賞主廚現場炙烤九州和牛與香氣四溢的秋茸。"
+          },
+          {
+            "title": "大名潮流選物與獨立咖啡館散策",
+            "scope": "nearby-cultural",
+            "detail": "於和煦秋陽下往西步行 5 分鐘，探索福岡最具品味的潮流小店與烘焙坊。"
+          }
+        ],
+        "insiderTip": "十月建議提前預約 THE ROOF 下午 5:00 的露天露台席次，精準捕捉博多灣黃金落日時刻。"
+      },
+      "11": {
+        "monthName": "十一月",
+        "propertyStatus": "open",
+        "visitRating": 3,
+        "crowdLevel": "high",
+        "ratingReason": "乾爽舒適的 10–18°C 日子結合福岡大相撲九州場所、古剎秋夜點燈與暖心高空浴場。",
+        "weather": {
+          "tempMinC": 10,
+          "tempMaxC": 18,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "autumn-foliage", "culinary-peak"],
+        "seasonalHighlights": "十一月中下旬，為期 15 天的大相撲九州場所於北側 10 分鐘車程處熱烈開戰，同期間博多舊城亦舉行秋季點燈。結束微寒夜遊後回到 18 樓高空浴場與桑拿回暖，堪稱一大享受。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "大相撲九州場所觀賽",
+            "scope": "nearby-cultural",
+            "detail": "前往北側 10 分鐘車程的福岡國際中心，感受日本十一月最具張力的相撲盛事。"
+          },
+          {
+            "title": "夜遊歸來後的 18 樓高空大浴場與桑拿",
+            "scope": "on-property",
+            "detail": "結束微寒的古寺點燈漫步後，於天神天際線之上徹底暖身。"
+          },
+          {
+            "title": "THE ROOF 秋季聯名 Pierre Hermé 下午茶",
+            "scope": "on-property",
+            "detail": "預訂以秋季果實為靈感的限定聯名下午茶。"
+          }
+        ],
+        "insiderTip": "大相撲九州場所推升天神區住房率，十一月請務必提前 4 至 6 個月預訂。"
+      },
+      "12": {
+        "monthName": "十二月",
+        "propertyStatus": "open",
+        "visitRating": 2,
+        "crowdLevel": "moderate",
+        "ratingReason": "乾爽清冽的 5–12°C 氣候，結合樓下璀璨的天神聖誕市集與 19 樓節慶 Pierre Hermé 下午茶。",
+        "weather": {
+          "tempMinC": 5,
+          "tempMaxC": 12,
+          "rainLevel": "low"
+        },
+        "tags": ["festivals", "culinary-peak", "art-design"],
+        "seasonalHighlights": "整個十二月，福岡聖誕市集就在大樓外的天神廣場璀璨點亮。19 樓 THE ROOF 推出聖誕限定 Pierre Hermé Paris 下午茶，WAN STEAK HOUSE 亦呈獻歲末節慶鐵板燒晚宴。",
+        "oneTimeEvents": [],
+        "topActivities": [
+          {
+            "title": "天神聖誕降臨節市集散策",
+            "scope": "nearby-cultural",
+            "detail": "步出大門即置身燈火輝煌的節慶廣場，品味熱紅酒並欣賞現場音樂。"
+          },
+          {
+            "title": "THE ROOF 聖誕限定 Pierre Hermé 下午茶",
+            "scope": "on-property",
+            "detail": "於點燈水鏡池畔以節慶法式甜點歡慶佳節。"
+          },
+          {
+            "title": "WAN STEAK HOUSE 歲末冬季鐵板燒饗宴",
+            "scope": "on-property",
+            "detail": "俯瞰天神聖誕燈海，盡享頂級九州和牛與冬季當令海鮮。"
+          }
+        ],
+        "insiderTip": "十二月中旬（12 月 8–22 日）兼享濃厚節慶氛圍與從容訂位，可避開跨年週公休潮。"
+      }
+    }
+  }
+]
