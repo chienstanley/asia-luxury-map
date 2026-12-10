@@ -2,6 +2,7 @@ import { initializeApp, getApps, getApp } from 'firebase/app';
 import {
   getAuth,
   GoogleAuthProvider,
+  OAuthProvider,
   signInWithPopup,
   signOut,
   onAuthStateChanged,
@@ -82,6 +83,7 @@ export interface AsiaLuxuryCloudBridge {
   ready: boolean;
   getUser: () => CloudUserInfo | null;
   signInWithGoogle: () => Promise<CloudUserInfo>;
+  signInWithApple: () => Promise<CloudUserInfo>;
   signOutUser: () => Promise<void>;
   syncAfterSignIn: (
     localStays: Record<string, StayEntry>,
@@ -108,6 +110,9 @@ export const db = getFirestore(app, firebaseConfig.firestoreDatabaseId);
 export const auth = getAuth(app);
 const googleProvider = new GoogleAuthProvider();
 googleProvider.setCustomParameters({ prompt: 'select_account' });
+const appleProvider = new OAuthProvider('apple.com');
+appleProvider.addScope('email');
+appleProvider.addScope('name');
 
 export function handleFirestoreError(
   error: unknown,
@@ -486,6 +491,14 @@ async function signInWithGoogle(): Promise<CloudUserInfo> {
   return info;
 }
 
+async function signInWithApple(): Promise<CloudUserInfo> {
+  const result = await signInWithPopup(auth, appleProvider);
+  currentUser = result.user;
+  const info = toCloudUserInfo(result.user);
+  if (!info) throw new Error('Sign-in did not return a user.');
+  return info;
+}
+
 async function signOutUser(): Promise<void> {
   profileReadyPromise = null;
   await signOut(auth);
@@ -514,6 +527,7 @@ const bridge: AsiaLuxuryCloudBridge = {
   },
   getUser: () => toCloudUserInfo(currentUser),
   signInWithGoogle,
+  signInWithApple,
   signOutUser,
   syncAfterSignIn,
   createStay,

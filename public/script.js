@@ -109,6 +109,8 @@ var i18n = {
     rankElevated: 'Rank Elevated',
     viewPassport: 'Passport',
     signInGoogle: 'Sign in with Google to Sync',
+    signInMulti: 'Sign in to Sync',
+    continueWithApple: 'Continue with Apple',
     continueWithGoogle: 'Continue with Google',
     signingIn: 'Signing in...',
     signOut: 'Sign out',
@@ -123,11 +125,19 @@ var i18n = {
     authModalStayTitle: 'Save Your Travel Passport',
     authModalShortlistTitle: 'Save Your Trip Shortlist',
     authModalDesc: 'Sign in with Google to keep your stays, ratings, and trip shortlist safely synced across all your devices.',
+    authModalDescMulti: 'Sign in with Apple or Google to keep your stays, ratings, and trip shortlist safely synced across all your devices.',
     authContinueDevice: 'Continue on this device only',
     authPopupBlocked: 'Sign-in popup was closed or blocked. Please try again.',
+    authAppleNotEnabled: 'Apple Sign-In is not enabled in Firebase Console yet. Enable it under Authentication \u2192 Sign-in method.',
+    authAccountExists: 'An account already exists with this email using another sign-in method.',
     cloudBannerTitle: 'Back up to the cloud',
     cloudBannerDesc: 'Sign in with Google to sync across devices.',
-    cloudBannerBtn: 'Sign in'
+    cloudBannerDescMulti: 'Sign in with Apple or Google to sync across devices.',
+    cloudBannerBtn: 'Sign in',
+    slideToRate: 'Slide to rate',
+    shortlistShort: 'Shortlist',
+    shortlistedShort: 'Saved',
+    ratedToastPrefix: 'Rated'
   },
   'zh-TW': {
     appTitle: '\u4e9e\u6d32\u9802\u7d1a\u9152\u5e97\u5730\u5716',
@@ -222,6 +232,8 @@ var i18n = {
     rankElevated: '\u7b49\u7d1a\u6649\u5347',
     viewPassport: '\u8b77\u7167',
     signInGoogle: '\u4f7f\u7528 Google \u767b\u5165\u4ee5\u540c\u6b65\u96f2\u7aef',
+    signInMulti: '\u767b\u5165\u4ee5\u540c\u6b65\u96f2\u7aef',
+    continueWithApple: '\u4f7f\u7528 Apple \u5e33\u865f\u7e7c\u7e8c',
     continueWithGoogle: '\u4f7f\u7528 Google \u5e33\u865f\u7e7c\u7e8c',
     signingIn: '\u767b\u5165\u4e2d...',
     signOut: '\u767b\u51fa',
@@ -236,11 +248,19 @@ var i18n = {
     authModalStayTitle: '\u5132\u5b58\u60a8\u7684\u65c5\u5bbf\u8b77\u7167',
     authModalShortlistTitle: '\u5132\u5b58\u60a8\u7684\u65c5\u884c\u6e05\u55ae',
     authModalDesc: '\u4f7f\u7528 Google \u767b\u5165\uff0c\u5c07\u60a8\u7684\u53bb\u904e\u7d00\u9304\u3001\u8a55\u5206\u8207\u65c5\u884c\u6e05\u55ae\u5b89\u5168\u540c\u6b65\u81f3\u96f2\u7aef\uff0c\u8de8\u88dd\u7f6e\u96a8\u6642\u67e5\u770b\u3002',
+    authModalDescMulti: '\u4f7f\u7528 Apple \u6216 Google \u767b\u5165\uff0c\u5c07\u60a8\u7684\u53bb\u904e\u7d00\u9304\u3001\u8a55\u5206\u8207\u65c5\u884c\u6e05\u55ae\u5b89\u5168\u540c\u6b65\u81f3\u96f2\u7aef\uff0c\u8de8\u88dd\u7f6e\u96a8\u6642\u67e5\u770b\u3002',
     authContinueDevice: '\u50c5\u5728\u6b64\u88dd\u7f6e\u66ab\u5b58',
     authPopupBlocked: '\u767b\u5165\u8996\u7a97\u5df2\u95dc\u9589\u6216\u88ab\u5c01\u9396\uff0c\u8acb\u518d\u8a66\u4e00\u6b21\u3002',
+    authAppleNotEnabled: '\u5c1a\u672a\u5728 Firebase \u63a7\u5236\u53f0\u555f\u7528 Apple \u767b\u5165\uff0c\u8acb\u5148\u65bc Authentication \u555f\u7528 Apple \u767b\u5165\u65b9\u5f0f\u3002',
+    authAccountExists: '\u6b64\u96fb\u5b50\u90f5\u4ef6\u5df2\u4f7f\u7528\u5176\u4ed6\u767b\u5165\u65b9\u5f0f\u8a3b\u518a\uff0c\u8acb\u6539\u7528\u539f\u767b\u5165\u65b9\u5f0f\u3002',
     cloudBannerTitle: '\u5099\u4efd\u4e26\u540c\u6b65\u81f3\u96f2\u7aef',
     cloudBannerDesc: '\u767b\u5165 Google \u5e33\u865f\u5373\u53ef\u8de8\u88dd\u7f6e\u4fdd\u5b58\u60a8\u7684\u7d00\u9304\u3002',
-    cloudBannerBtn: '\u767b\u5165'
+    cloudBannerDescMulti: '\u767b\u5165 Apple \u6216 Google \u5e33\u865f\u5373\u53ef\u8de8\u88dd\u7f6e\u4fdd\u5b58\u60a8\u7684\u7d00\u9304\u3002',
+    cloudBannerBtn: '\u767b\u5165',
+    slideToRate: '\u6ed1\u52d5\u8a55\u5206',
+    shortlistShort: '\u52a0\u5165\u6e05\u55ae',
+    shortlistedShort: '\u5df2\u5132\u5b58',
+    ratedToastPrefix: '\u5df2\u8a55\u5206'
   }
 };
 
@@ -303,6 +323,7 @@ function toggleLanguage() {
     openDetail(state.currentProperty.id, true);
   }
   if (document.getElementById('list-overlay').classList.contains('open')) renderListOverlay();
+  refreshOpenMapQuickMenu();
 }
 
 // ═══════════════════════════════════════════════════════════
@@ -841,10 +862,329 @@ function createMarkers() {
     });
     marker.propertyId = prop.id;
     marker.bindPopup(function() { return buildPopupHTML(prop); }, { maxWidth: 295, closeButton: true });
-    marker.on('click', function() { state.currentProperty = prop; });
+    marker.on('add', function() { bindMarkerLongPress(marker, prop); });
+    marker.on('contextmenu', function(e) {
+      if (e.originalEvent) e.originalEvent.preventDefault();
+      map.closePopup();
+      openMapQuickMenu(prop);
+    });
+    marker.on('popupopen', function() {
+      if (Date.now() < suppressMarkerClickUntil) {
+        marker.closePopup();
+      }
+    });
+    marker.on('click', function() {
+      if (Date.now() < suppressMarkerClickUntil) {
+        marker.closePopup();
+        return;
+      }
+      closeMapQuickMenu();
+      state.currentProperty = prop;
+    });
     state.markers[prop.id] = marker;
   });
 }
+
+// ═══════════════════════════════════════════════════════════
+//  MAP LONG-PRESS QUICK-ACTION & SLIDE-TO-RATE MENU
+// ═══════════════════════════════════════════════════════════
+var activeQuickMenuPropId = null;
+var suppressMarkerClickUntil = 0;
+
+function bindMarkerLongPress(marker, prop) {
+  var el = marker && marker.getElement ? marker.getElement() : null;
+  if (!el || el.dataset.lpBound === '1') return;
+  el.dataset.lpBound = '1';
+  el.style.webkitTouchCallout = 'none';
+  el.style.userSelect = 'none';
+  el.style.webkitUserSelect = 'none';
+
+  var holdTimer = null;
+  var startX = 0;
+  var startY = 0;
+  var triggered = false;
+
+  function cancelHold() {
+    if (holdTimer) {
+      clearTimeout(holdTimer);
+      holdTimer = null;
+    }
+  }
+
+  function startHold(x, y) {
+    cancelHold();
+    startX = x;
+    startY = y;
+    triggered = false;
+    holdTimer = setTimeout(function() {
+      holdTimer = null;
+      triggered = true;
+      suppressMarkerClickUntil = Date.now() + 550;
+      if (navigator.vibrate) {
+        try { navigator.vibrate(14); } catch (e) {}
+      }
+      map.closePopup();
+      openMapQuickMenu(prop);
+    }, 420);
+  }
+
+  function checkMove(x, y) {
+    if (!holdTimer) return;
+    if (Math.hypot(x - startX, y - startY) > 10) {
+      cancelHold();
+    }
+  }
+
+  el.addEventListener('touchstart', function(e) {
+    if (!e.touches || e.touches.length !== 1) { cancelHold(); return; }
+    startHold(e.touches[0].clientX, e.touches[0].clientY);
+  }, { passive: true });
+
+  el.addEventListener('touchmove', function(e) {
+    if (!e.touches || e.touches.length !== 1) { cancelHold(); return; }
+    checkMove(e.touches[0].clientX, e.touches[0].clientY);
+  }, { passive: true });
+
+  el.addEventListener('touchend', function(e) {
+    cancelHold();
+    if (triggered) {
+      e.preventDefault();
+      triggered = false;
+    }
+  }, { passive: false });
+
+  el.addEventListener('touchcancel', cancelHold, { passive: true });
+
+  el.addEventListener('mousedown', function(e) {
+    if (e.button !== 0) return;
+    startHold(e.clientX, e.clientY);
+  });
+  el.addEventListener('mousemove', function(e) {
+    checkMove(e.clientX, e.clientY);
+  });
+  el.addEventListener('mouseup', cancelHold);
+  el.addEventListener('mouseleave', cancelHold);
+}
+
+function positionMapQuickMenu(prop) {
+  var menu = document.getElementById('map-quick-menu');
+  if (!menu || !prop) return;
+  var pt = map.latLngToContainerPoint([prop.lat, prop.lng]);
+  var rect = map.getContainer().getBoundingClientRect();
+  var anchorX = rect.left + pt.x;
+  var anchorY = rect.top + pt.y;
+
+  var menuW = menu.offsetWidth || 256;
+  var menuH = menu.offsetHeight || 152;
+  var margin = 12;
+
+  var left = Math.round(anchorX - menuW / 2);
+  left = Math.max(margin, Math.min(window.innerWidth - menuW - margin, left));
+
+  var top = Math.round(anchorY - menuH - 28);
+  if (top < margin) {
+    top = Math.round(anchorY + 22);
+  }
+  top = Math.max(margin, Math.min(window.innerHeight - menuH - margin, top));
+
+  menu.style.left = left + 'px';
+  menu.style.top = top + 'px';
+}
+
+function renderMapQuickMenu(prop) {
+  var menu = document.getElementById('map-quick-menu');
+  if (!menu || !prop) return;
+  var t = getT();
+  var stay = state.stays[prop.id];
+  var isVisited = !!stay;
+  var isSaved = state.shortlist.indexOf(prop.id) !== -1;
+  var isPushpin = state.pinStyle === 'pushpin';
+  var beenIcon = isVisited ? (isPushpin ? 'fa-thumbtack' : 'fa-check') : (isPushpin ? 'fa-thumbtack' : 'fa-check');
+  var currentRating = isVisited ? (stay.rating || 0) : 0;
+
+  var ratingHTML = '';
+  if (isVisited) {
+    var starsHTML = '';
+    for (var s = 1; s <= 5; s++) {
+      starsHTML += '<span class="mqm-star-item' + (s <= currentRating ? ' filled' : '') + '" data-star="' + s + '"><i class="' + (s <= currentRating ? 'fas' : 'far') + ' fa-star"></i></span>';
+    }
+    var pct = (currentRating / 5) * 100;
+    ratingHTML =
+      '<div class="mqm-rating">' +
+        '<div class="mqm-rating-head">' +
+          '<span>' + t.slideToRate + '</span>' +
+          '<span class="mqm-rating-val" id="mqm-rating-val">' + (currentRating > 0 ? (currentRating + ' / 5') : t.unratedLabel) + '</span>' +
+        '</div>' +
+        '<div class="mqm-star-track" id="mqm-star-track" role="slider" aria-label="' + escapeHtml(t.slideToRate) + '" aria-valuemin="1" aria-valuemax="5" aria-valuenow="' + currentRating + '">' +
+          starsHTML +
+          '<div class="mqm-star-rail"><div class="mqm-star-rail-fill" id="mqm-star-rail-fill" style="width:' + pct + '%"></div></div>' +
+        '</div>' +
+      '</div>';
+  }
+
+  menu.innerHTML =
+    '<div class="mqm-header">' +
+      '<div class="mqm-title-wrap">' +
+        '<div class="mqm-title">' + escapeHtml(getPropName(prop)) + '</div>' +
+        '<div class="mqm-sub">' + escapeHtml(getPropCity(prop) + ', ' + getPropCountry(prop)) + '</div>' +
+      '</div>' +
+      '<button type="button" class="mqm-close" id="mqm-close-btn" aria-label="Close"><i class="fas fa-times"></i></button>' +
+    '</div>' +
+    '<div class="mqm-actions">' +
+      '<button type="button" class="mqm-btn been' + (isVisited ? ' active' : '') + (isVisited && isPushpin ? ' is-pushpin' : '') + '" id="mqm-been-btn">' +
+        '<i class="fas ' + beenIcon + '"></i> <span>' + (isVisited ? t.beenThereDone : t.beenThere) + '</span>' +
+      '</button>' +
+      '<button type="button" class="mqm-btn shortlist' + (isSaved ? ' saved' : '') + '" id="mqm-shortlist-btn">' +
+        '<i class="' + (isSaved ? 'fas' : 'far') + ' fa-heart"></i> <span>' + (isSaved ? t.shortlistedShort : t.shortlistShort) + '</span>' +
+      '</button>' +
+    '</div>' +
+    ratingHTML;
+
+  var closeBtn = document.getElementById('mqm-close-btn');
+  if (closeBtn) closeBtn.addEventListener('click', closeMapQuickMenu);
+
+  var beenBtn = document.getElementById('mqm-been-btn');
+  if (beenBtn) {
+    beenBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      toggleBeenThere(prop.id, beenBtn);
+    });
+  }
+
+  var slBtn = document.getElementById('mqm-shortlist-btn');
+  if (slBtn) {
+    slBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      toggleShortlistFromList(prop.id);
+    });
+  }
+
+  var track = document.getElementById('mqm-star-track');
+  if (track) {
+    bindQuickMenuSlideRating(track, prop.id);
+  }
+}
+
+function bindQuickMenuSlideRating(track, propId) {
+  var activePointerId = null;
+  var startX = 0;
+  var moved = false;
+  var previewVal = state.stays[propId] ? (state.stays[propId].rating || 0) : 0;
+  var initialRating = previewVal;
+
+  function calcStarFromX(clientX) {
+    var rect = track.getBoundingClientRect();
+    var ratio = (clientX - rect.left) / Math.max(1, rect.width);
+    var clamped = Math.max(0, Math.min(1, ratio));
+    return Math.min(5, Math.max(1, Math.ceil(clamped * 5)));
+  }
+
+  function applyPreview(val, highlightCurrent) {
+    previewVal = val;
+    var items = track.querySelectorAll('.mqm-star-item');
+    items.forEach(function(item, idx) {
+      var starNum = idx + 1;
+      var filled = starNum <= val;
+      item.classList.toggle('filled', filled);
+      item.classList.toggle('current', !!(highlightCurrent && starNum === val));
+      var icon = item.querySelector('i');
+      if (icon) icon.className = (filled ? 'fas' : 'far') + ' fa-star';
+    });
+    var fillEl = document.getElementById('mqm-star-rail-fill');
+    if (fillEl) fillEl.style.width = ((val / 5) * 100) + '%';
+    var valEl = document.getElementById('mqm-rating-val');
+    if (valEl) valEl.textContent = val > 0 ? (val + ' / 5') : getT().unratedLabel;
+    track.setAttribute('aria-valuenow', String(val));
+  }
+
+  track.addEventListener('pointerdown', function(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    activePointerId = e.pointerId;
+    startX = e.clientX;
+    moved = false;
+    initialRating = state.stays[propId] ? (state.stays[propId].rating || 0) : 0;
+    try { track.setPointerCapture(e.pointerId); } catch (err) {}
+    track.classList.add('is-sliding');
+    var v = calcStarFromX(e.clientX);
+    applyPreview(v, true);
+  });
+
+  track.addEventListener('pointermove', function(e) {
+    if (activePointerId !== e.pointerId) return;
+    e.preventDefault();
+    if (Math.abs(e.clientX - startX) > 4) moved = true;
+    var v = calcStarFromX(e.clientX);
+    if (v !== previewVal) {
+      applyPreview(v, true);
+      if (navigator.vibrate) {
+        try { navigator.vibrate(6); } catch (err) {}
+      }
+    }
+  });
+
+  function finishSlide(e, commit) {
+    if (activePointerId !== e.pointerId) return;
+    activePointerId = null;
+    try { track.releasePointerCapture(e.pointerId); } catch (err) {}
+    track.classList.remove('is-sliding');
+    track.querySelectorAll('.mqm-star-item.current').forEach(function(item) {
+      item.classList.remove('current');
+    });
+    if (!commit) {
+      applyPreview(initialRating, false);
+      return;
+    }
+    var finalVal = (!moved && previewVal === initialRating) ? 0 : previewVal;
+    applyPreview(finalVal, false);
+    if (finalVal !== initialRating) {
+      setStayRating(propId, finalVal, { showToast: true });
+    }
+  }
+
+  track.addEventListener('pointerup', function(e) { finishSlide(e, true); });
+  track.addEventListener('pointercancel', function(e) { finishSlide(e, false); });
+}
+
+function openMapQuickMenu(prop) {
+  var menu = document.getElementById('map-quick-menu');
+  if (!menu || !prop) return;
+  activeQuickMenuPropId = prop.id;
+  renderMapQuickMenu(prop);
+  positionMapQuickMenu(prop);
+  menu.classList.add('open');
+  menu.setAttribute('aria-hidden', 'false');
+}
+
+function closeMapQuickMenu() {
+  var menu = document.getElementById('map-quick-menu');
+  activeQuickMenuPropId = null;
+  if (!menu) return;
+  menu.classList.remove('open');
+  menu.setAttribute('aria-hidden', 'true');
+}
+
+function refreshOpenMapQuickMenu(targetId) {
+  if (!activeQuickMenuPropId) return;
+  if (targetId && targetId !== activeQuickMenuPropId) return;
+  var prop = asiaLuxuryProperties.find(function(p) { return p.id === activeQuickMenuPropId; });
+  if (!prop) { closeMapQuickMenu(); return; }
+  renderMapQuickMenu(prop);
+  positionMapQuickMenu(prop);
+}
+
+(function initMapQuickMenuDismiss() {
+  document.addEventListener('pointerdown', function(e) {
+    if (!activeQuickMenuPropId) return;
+    if (e.target.closest('#map-quick-menu')) return;
+    if (e.target.closest('#auth-modal-overlay')) return;
+    closeMapQuickMenu();
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && activeQuickMenuPropId) closeMapQuickMenu();
+  });
+  map.on('movestart zoomstart', closeMapQuickMenu);
+})();
 
 // ═══════════════════════════════════════════════════════════
 //  RENDER FILTERS (Preserves Active State + Smart Country->Region)
@@ -1329,6 +1669,7 @@ function openDetail(id, skipFly) {
   updateSaveButton(prop.id);
   updateStaySection(prop.id);
 
+  closeMapQuickMenu();
   if (isMobile()) closeSidebar();
 
   document.getElementById('detail-overlay').classList.add('open');
@@ -1401,6 +1742,7 @@ function performToggleShortlist(id) {
   renderShortlist();
   updateShortlistCount();
   if (document.getElementById('list-overlay').classList.contains('open')) renderListOverlay();
+  refreshOpenMapQuickMenu(id);
 
   if (state.user && window.AsiaLuxuryCloud) {
     var op = added
@@ -1462,6 +1804,7 @@ function removeFromShortlist(id) {
   updateShortlistCount();
   if (state.currentProperty && state.currentProperty.id === id) updateSaveButton(id);
   if (document.getElementById('list-overlay').classList.contains('open')) renderListOverlay();
+  refreshOpenMapQuickMenu(id);
   showToast(getT().removedShortlist);
   if (state.user && window.AsiaLuxuryCloud) {
     window.AsiaLuxuryCloud.removeShortlistItem(id).catch(handleCloudWriteError);
@@ -1560,6 +1903,7 @@ function setVisitedPinStyle(style) {
   if (document.getElementById('list-overlay').classList.contains('open')) {
     renderListOverlay();
   }
+  refreshOpenMapQuickMenu();
   if (state.user && window.AsiaLuxuryCloud) {
     window.AsiaLuxuryCloud.updatePinStyle(style).catch(handleCloudWriteError);
   }
@@ -1973,11 +2317,45 @@ function performToggleBeenThere(id, triggerEl) {
     }
   }
 
+  refreshOpenMapQuickMenu(id);
+
   if (state.user && window.AsiaLuxuryCloud) {
     var cloudOp = wasVisited
       ? window.AsiaLuxuryCloud.deleteStay(id)
       : window.AsiaLuxuryCloud.createStay(id, 0, stayDateStr);
     cloudOp.catch(handleCloudWriteError);
+  }
+}
+
+function setStayRating(id, newRating, opts) {
+  if (!state.stays[id]) return;
+  var clamped = Math.max(0, Math.min(5, parseInt(newRating, 10) || 0));
+  state.stays[id].rating = clamped;
+  localStorage.setItem('asia-luxury-stays', JSON.stringify(state.stays));
+
+  if (state.currentProperty && state.currentProperty.id === id) {
+    updateStaySection(id);
+  }
+  renderStays();
+  updateMapMarkers();
+
+  var prop = asiaLuxuryProperties.find(function(p) { return p.id === id; });
+  var marker = state.markers[id];
+  if (prop && marker && marker.isPopupOpen && marker.isPopupOpen()) {
+    marker.setPopupContent(buildPopupHTML(prop));
+  }
+  if (document.getElementById('list-overlay').classList.contains('open')) {
+    renderListOverlay();
+  }
+  refreshOpenMapQuickMenu(id);
+
+  if (opts && opts.showToast) {
+    var t = getT();
+    showToast(clamped > 0 ? (t.ratedToastPrefix + ' ' + clamped + '/5 \u2605') : t.unratedLabel);
+  }
+
+  if (state.user && window.AsiaLuxuryCloud) {
+    window.AsiaLuxuryCloud.updateStayRating(id, clamped).catch(handleCloudWriteError);
   }
 }
 
@@ -1994,18 +2372,7 @@ document.getElementById('star-rating').addEventListener('click', function(e) {
   if (!state.stays[id]) return;
   // Tap the currently selected star again to clear rating back to unrated (0)
   var newRating = state.stays[id].rating === rating ? 0 : rating;
-  state.stays[id].rating = newRating;
-  localStorage.setItem('asia-luxury-stays', JSON.stringify(state.stays));
-  updateStaySection(id);
-  renderStays();
-  updateMapMarkers();
-  var marker = state.markers[id];
-  if (marker && marker.isPopupOpen && marker.isPopupOpen()) {
-    marker.setPopupContent(buildPopupHTML(state.currentProperty));
-  }
-  if (state.user && window.AsiaLuxuryCloud) {
-    window.AsiaLuxuryCloud.updateStayRating(id, newRating).catch(handleCloudWriteError);
-  }
+  setStayRating(id, newRating);
 });
 
 document.getElementById('star-rating').addEventListener('mouseover', function(e) {
@@ -2188,6 +2555,7 @@ function removeStay(id) {
   updateMapMarkers();
   applyFilters();
   if (state.currentProperty && state.currentProperty.id === id) updateStaySection(id);
+  refreshOpenMapQuickMenu(id);
   showToast(getT().removedStays);
   if (state.user && window.AsiaLuxuryCloud) {
     window.AsiaLuxuryCloud.deleteStay(id).catch(handleCloudWriteError);
@@ -2231,6 +2599,7 @@ function updateMapMarkers(justStampedId) {
       var isVisited = !!state.stays[prop.id];
       marker.setIcon(createMarkerIcon(prop, justStampedId === prop.id));
       marker.setZIndexOffset(isVisited ? 650 : 0);
+      bindMarkerLongPress(marker, prop);
     }
   });
   if (markerClusterGroup && markerClusterGroup.refreshClusters) {
@@ -2328,6 +2697,7 @@ function showToast(msg) {
 //  LIST VIEW (Viewport-Filtered Responsive Grid)
 // ═══════════════════════════════════════════════════════════
 function openListView() {
+  closeMapQuickMenu();
   document.getElementById('list-overlay').classList.add('open');
   document.getElementById('list-toggle').classList.add('active');
   renderListOverlay();
@@ -2340,6 +2710,7 @@ function closeListView() {
 
 function renderListOverlay() {
   var container = document.getElementById('list-overlay-body');
+  var prevScrollTop = container ? container.scrollTop : 0;
   var countEl = document.getElementById('list-overlay-count');
   var sortSelect = document.getElementById('list-sort');
   var t = getT();
@@ -2417,6 +2788,10 @@ function renderListOverlay() {
       stayBadge = '<span class="stay-badge"><i class="fas ' + sbIcon + '"></i> ' + t.beenThereDone + starsHTML + '</span>';
     }
 
+    var isPushpin = state.pinStyle === 'pushpin';
+    var beenActionIcon = isPushpin ? 'fa-thumbtack' : 'fa-check';
+    var beenActionCls = 'list-card-action been' + (stay ? ' active' : '') + (stay && isPushpin ? ' is-pushpin' : '');
+
     return '<div class="list-card" onclick="openDetail(' + prop.id + '); closeListView();">' +
       '<div class="list-card-pin" style="background:' + mc.color + '"></div>' +
       '<div class="list-card-info">' +
@@ -2425,10 +2800,18 @@ function renderListOverlay() {
       '<div class="list-card-badges">' + allBadges.map(function(b) { return '<span class="list-card-badge ' + b.cls + '">' + b.text + '</span>'; }).join('') + '</div>' +
       ((yearBadge || onsenBadge || stayBadge || seasonBadge) ? '<div class="list-card-meta">' + seasonBadge + yearBadge + onsenBadge + stayBadge + '</div>' : '') +
       '<div class="list-card-highlight">' + getPropHighlight(prop) + '</div></div>' +
-      '<button class="list-card-heart ' + (isSaved ? 'saved' : '') + '" onclick="event.stopPropagation(); toggleShortlistFromList(' + prop.id + ')" title="' + (isSaved ? t.saved : t.saveToTrip) + '"><i class="' + (isSaved ? 'fas' : 'far') + ' fa-heart"></i></button></div>';
+      '<div class="list-card-actions">' +
+      '<button type="button" class="' + beenActionCls + '" onclick="event.stopPropagation(); toggleBeenThereFromList(' + prop.id + ', this)" title="' + (stay ? t.beenThereDone : t.beenThere) + '" aria-label="' + (stay ? t.beenThereDone : t.beenThere) + '" aria-pressed="' + (stay ? 'true' : 'false') + '"><i class="fas ' + beenActionIcon + '"></i></button>' +
+      '<button type="button" class="list-card-action heart ' + (isSaved ? 'saved' : '') + '" onclick="event.stopPropagation(); toggleShortlistFromList(' + prop.id + ')" title="' + (isSaved ? t.saved : t.saveToTrip) + '" aria-label="' + (isSaved ? t.saved : t.saveToTrip) + '" aria-pressed="' + (isSaved ? 'true' : 'false') + '"><i class="' + (isSaved ? 'fas' : 'far') + ' fa-heart"></i></button>' +
+      '</div></div>';
   }).join('');
 
   container.innerHTML = '<div class="list-grid">' + cardsHTML + '</div>';
+  container.scrollTop = prevScrollTop;
+}
+
+function toggleBeenThereFromList(id, btnEl) {
+  toggleBeenThere(id, btnEl);
 }
 
 function toggleShortlistFromList(id) {
@@ -2484,13 +2867,18 @@ function handleCloudWriteError(err) {
   }
 }
 
+var ENABLE_APPLE_SIGNIN = false;
+
 function buildCloudSyncBannerHTML() {
   if (state.user) return '';
   var t = getT();
+  var desc = ENABLE_APPLE_SIGNIN ? t.cloudBannerDescMulti : t.cloudBannerDesc;
+  var action = ENABLE_APPLE_SIGNIN ? "openAuthModal('stay')" : 'triggerGoogleSignIn()';
+  var icon = ENABLE_APPLE_SIGNIN ? '<i class="fas fa-cloud"></i>' : GOOGLE_G_SVG;
   return '<div class="cloud-sync-banner">' +
-    '<div class="cloud-sync-banner-text"><strong>' + t.cloudBannerTitle + '</strong>' + t.cloudBannerDesc + '</div>' +
-    '<button type="button" class="cloud-sync-banner-btn" onclick="triggerGoogleSignIn()">' +
-      GOOGLE_G_SVG + '<span>' + t.cloudBannerBtn + '</span>' +
+    '<div class="cloud-sync-banner-text"><strong>' + t.cloudBannerTitle + '</strong>' + desc + '</div>' +
+    '<button type="button" class="cloud-sync-banner-btn" onclick="' + action + '">' +
+      icon + '<span>' + t.cloudBannerBtn + '</span>' +
     '</button>' +
   '</div>';
 }
@@ -2519,9 +2907,14 @@ function renderAccountBar() {
         '<button type="button" class="account-signout-btn" onclick="triggerGoogleSignOut()">' + t.signOut + '</button>' +
       '</div>';
   } else {
+    var action = ENABLE_APPLE_SIGNIN ? "openAuthModal('stay')" : 'triggerGoogleSignIn()';
+    var icon = ENABLE_APPLE_SIGNIN
+      ? '<i class="fas fa-cloud" style="color:var(--gold-dark);font-size:12px;"></i>'
+      : GOOGLE_G_SVG;
+    var label = ENABLE_APPLE_SIGNIN ? t.signInMulti : t.signInGoogle;
     bar.innerHTML =
-      '<button type="button" class="google-signin-btn" id="sidebar-google-signin" onclick="triggerGoogleSignIn()">' +
-        GOOGLE_G_SVG + '<span>' + t.signInGoogle + '</span>' +
+      '<button type="button" class="google-signin-btn" id="sidebar-google-signin" onclick="' + action + '">' +
+        icon + '<span>' + label + '</span>' +
       '</button>';
   }
 }
@@ -2533,13 +2926,17 @@ function syncAuthModalLanguage() {
   var kicker = document.getElementById('auth-modal-kicker');
   var title = document.getElementById('auth-modal-title');
   var desc = document.getElementById('auth-modal-desc');
+  var appleBtn = document.getElementById('auth-modal-apple-btn');
+  var appleLabel = document.getElementById('auth-modal-apple-label');
   var googleLabel = document.getElementById('auth-modal-google-label');
   var guestBtn = document.getElementById('auth-modal-guest-btn');
   var crest = document.getElementById('auth-modal-crest');
 
   if (kicker) kicker.textContent = t.passportKicker;
   if (title) title.textContent = currentAuthModalReason === 'shortlist' ? t.authModalShortlistTitle : t.authModalStayTitle;
-  if (desc) desc.textContent = t.authModalDesc;
+  if (desc) desc.textContent = ENABLE_APPLE_SIGNIN ? t.authModalDescMulti : t.authModalDesc;
+  if (appleBtn) appleBtn.hidden = !ENABLE_APPLE_SIGNIN;
+  if (appleLabel) appleLabel.textContent = t.continueWithApple;
   if (googleLabel) googleLabel.textContent = t.continueWithGoogle;
   if (guestBtn) guestBtn.textContent = t.authContinueDevice;
   if (crest) {
@@ -2578,21 +2975,27 @@ function requireCloudAuthOrGuest(reason, actionFn) {
 
 var explicitSignInRequested = false;
 
-function triggerGoogleSignIn(fromModal) {
+function triggerProviderSignIn(provider, fromModal) {
   if (!window.AsiaLuxuryCloud) {
     showToast(getT().cloudSyncError);
     return;
   }
   var t = getT();
-  var modalBtn = document.getElementById('auth-modal-google-btn');
+  var appleBtn = document.getElementById('auth-modal-apple-btn');
+  var googleBtn = document.getElementById('auth-modal-google-btn');
   var sidebarBtn = document.getElementById('sidebar-google-signin');
   var errEl = document.getElementById('auth-modal-error');
   if (errEl) { errEl.style.display = 'none'; errEl.textContent = ''; }
-  if (modalBtn) modalBtn.disabled = true;
+  if (appleBtn) appleBtn.disabled = true;
+  if (googleBtn) googleBtn.disabled = true;
   if (sidebarBtn) sidebarBtn.disabled = true;
 
   explicitSignInRequested = true;
-  window.AsiaLuxuryCloud.signInWithGoogle()
+  var signInPromise = provider === 'apple'
+    ? window.AsiaLuxuryCloud.signInWithApple()
+    : window.AsiaLuxuryCloud.signInWithGoogle();
+
+  signInPromise
     .then(function() {
       closeAuthModal(false);
     })
@@ -2600,7 +3003,14 @@ function triggerGoogleSignIn(fromModal) {
       explicitSignInRequested = false;
       var code = err && err.code ? String(err.code) : '';
       var isCancelled = code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request' || code === 'auth/popup-blocked';
-      var message = isCancelled ? t.authPopupBlocked : t.cloudSyncError;
+      var message = t.cloudSyncError;
+      if (isCancelled) {
+        message = t.authPopupBlocked;
+      } else if (provider === 'apple' && (code === 'auth/operation-not-allowed' || code === 'auth/invalid-credential')) {
+        message = t.authAppleNotEnabled;
+      } else if (code === 'auth/account-exists-with-different-credential') {
+        message = t.authAccountExists;
+      }
       if (fromModal && errEl) {
         errEl.textContent = message;
         errEl.style.display = 'block';
@@ -2609,9 +3019,18 @@ function triggerGoogleSignIn(fromModal) {
       }
     })
     .finally(function() {
-      if (modalBtn) modalBtn.disabled = false;
+      if (appleBtn) appleBtn.disabled = false;
+      if (googleBtn) googleBtn.disabled = false;
       if (sidebarBtn) sidebarBtn.disabled = false;
     });
+}
+
+function triggerGoogleSignIn(fromModal) {
+  triggerProviderSignIn('google', fromModal);
+}
+
+function triggerAppleSignIn(fromModal) {
+  triggerProviderSignIn('apple', fromModal);
 }
 
 function triggerGoogleSignOut() {
@@ -2636,6 +3055,7 @@ function refreshAllPersonalUI() {
   if (document.getElementById('list-overlay').classList.contains('open')) {
     renderListOverlay();
   }
+  refreshOpenMapQuickMenu();
 }
 
 var cloudBridgeBound = false;
@@ -2712,6 +3132,7 @@ function bindCloudBridge() {
 (function initAuthModalControls() {
   var overlay = document.getElementById('auth-modal-overlay');
   var closeBtn = document.getElementById('auth-modal-close');
+  var appleBtn = document.getElementById('auth-modal-apple-btn');
   var googleBtn = document.getElementById('auth-modal-google-btn');
   var guestBtn = document.getElementById('auth-modal-guest-btn');
 
@@ -2721,8 +3142,11 @@ function bindCloudBridge() {
       if (e.target === overlay) closeAuthModal(true);
     });
   }
+  if (appleBtn) {
+    appleBtn.addEventListener('click', function() { triggerProviderSignIn('apple', true); });
+  }
   if (googleBtn) {
-    googleBtn.addEventListener('click', function() { triggerGoogleSignIn(true); });
+    googleBtn.addEventListener('click', function() { triggerProviderSignIn('google', true); });
   }
   if (guestBtn) {
     guestBtn.addEventListener('click', function() {

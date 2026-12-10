@@ -1044,7 +1044,7 @@ html, body {
 .list-card-pin {
   width: 10px; height: 10px; border-radius: 50%; margin-top: 6px; flex-shrink: 0;
 }
-.list-card-info { flex: 1; min-width: 0; padding-right: 34px; }
+.list-card-info { flex: 1; min-width: 0; padding-right: 44px; }
 .list-card-name {
   font-family: var(--font-serif); font-size: 18px; font-weight: 700;
   color: var(--navy); line-height: 1.22;
@@ -1081,14 +1081,29 @@ html, body {
   padding: 2px 8px; border-radius: 999px; font-size: 10px; font-weight: 700;
   background: var(--emerald-light); color: var(--emerald); white-space: nowrap;
 }
-.list-card-heart {
+.list-card-actions {
   position: absolute; top: 12px; right: 12px;
-  width: 32px; height: 32px; border-radius: 50%; border: none;
-  background: var(--bg); cursor: pointer; font-size: 14px; color: #B7B0A2;
-  display: flex; align-items: center; justify-content: center; transition: all .15s;
+  display: flex; flex-direction: column; gap: 6px;
 }
-.list-card-heart:hover { color: #DC2626; background: #FEF2F2; }
-.list-card-heart.saved { color: #DC2626; background: #FEF2F2; }
+.list-card-action {
+  width: 34px; height: 34px; border-radius: 50%; border: 1px solid transparent;
+  background: var(--bg); cursor: pointer; font-size: 13.5px; color: #A69F91;
+  display: flex; align-items: center; justify-content: center;
+  transition: background .16s, color .16s, border-color .16s, transform .14s;
+  position: relative;
+}
+.list-card-action:active { transform: scale(.92); }
+.list-card-action.heart:hover { color: #DC2626; background: #FEF2F2; border-color: #FECACA; }
+.list-card-action.heart.saved { color: #DC2626; background: #FEF2F2; border-color: #FCA5A5; }
+.list-card-action.been:hover { color: var(--emerald); background: var(--emerald-light); border-color: #A7DFCA; }
+.list-card-action.been.active {
+  background: var(--emerald); color: #FFFFFF; border-color: #C9A24B;
+  box-shadow: 0 2px 6px rgba(11,110,79,.28);
+}
+.list-card-action.been.active.is-pushpin {
+  background: #B92B3A; border-color: #E7C878;
+  box-shadow: 0 2px 6px rgba(185,43,58,.28);
+}
 
 /* ── Toast & Passport Stamp Progress Card ───────────────── */
 .toast {
@@ -1530,8 +1545,28 @@ html, body {
 .auth-modal-desc {
   font-size: 13px; line-height: 1.6; color: #4A515E; margin-bottom: 18px;
 }
+.auth-modal-providers {
+  display: flex; flex-direction: column; gap: 10px;
+}
+.auth-modal-apple-btn {
+  width: 100%; min-height: 44px; padding: 11px 16px; border-radius: 10px;
+  background: #111827; color: #FFFFFF;
+  border: 1.5px solid #111827; cursor: pointer;
+  font-family: var(--font); font-size: 13.5px; font-weight: 600;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  box-shadow: 0 2px 8px rgba(17,24,39,.18);
+  transition: background .16s, border-color .16s, box-shadow .16s, transform .14s;
+}
+.auth-modal-apple-btn:hover {
+  background: #1F2937; border-color: var(--gold);
+  box-shadow: 0 4px 14px rgba(17,24,39,.24);
+}
+.auth-modal-apple-btn:active { transform: scale(.985); }
+.auth-modal-apple-btn:disabled { opacity: .65; cursor: wait; }
+.auth-modal-apple-btn[hidden] { display: none; }
+.apple-logo-icon { width: 15px; height: 15px; flex-shrink: 0; display: block; fill: currentColor; }
 .auth-modal-google-btn {
-  width: 100%; padding: 11px 16px; border-radius: 10px;
+  width: 100%; min-height: 44px; padding: 11px 16px; border-radius: 10px;
   background: #FFFFFF; color: var(--navy);
   border: 1.5px solid #D5CEC0; cursor: pointer;
   font-family: var(--font); font-size: 13.5px; font-weight: 600;
@@ -1552,7 +1587,114 @@ html, body {
 }
 .auth-modal-guest-btn:hover { color: var(--navy); background: rgba(20,32,56,.05); }
 .auth-modal-error {
-  margin-top: 10px; font-size: 11.5px; color: #B91C1C; display: none;
+  margin-top: 10px; font-size: 11.5px; color: #B91C1C; display: none; line-height: 1.45;
+}
+
+/* ── Map Long-Press Quick-Action & Slide-to-Rate Popover ── */
+.map-quick-menu {
+  position: fixed; z-index: 2600; width: 256px;
+  background: rgba(250,248,244,.97); backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(182,145,64,.48); border-radius: 14px;
+  box-shadow: 0 18px 42px rgba(16,26,46,.26), 0 2px 6px rgba(16,26,46,.08);
+  padding: 12px 13px 13px; color: var(--text); font-family: var(--font);
+  opacity: 0; pointer-events: none;
+  transform: translate3d(0, 8px, 0) scale(.95);
+  transition: opacity .18s cubic-bezier(.16,1,.3,1), transform .2s cubic-bezier(.16,1,.3,1);
+  user-select: none; -webkit-user-select: none;
+}
+.map-quick-menu.open {
+  opacity: 1; pointer-events: auto;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+.mqm-header {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
+  margin-bottom: 10px;
+}
+.mqm-title-wrap { min-width: 0; flex: 1; }
+.mqm-title {
+  font-family: var(--font-serif); font-size: 17px; font-weight: 700;
+  color: var(--navy); line-height: 1.15;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mqm-sub {
+  font-size: 11px; color: var(--text-muted); margin-top: 2px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mqm-close {
+  width: 26px; height: 26px; border-radius: 50%; border: none;
+  background: rgba(20,32,56,.06); color: var(--text-muted);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; font-size: 11px; flex-shrink: 0;
+  transition: background .14s, color .14s;
+}
+.mqm-close:hover { background: rgba(20,32,56,.12); color: var(--navy); }
+.mqm-actions {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+}
+.mqm-btn {
+  min-height: 42px; padding: 8px 10px; border-radius: 10px;
+  border: 1px solid var(--border); background: #FFFFFF; color: var(--navy);
+  font-family: var(--font); font-size: 12px; font-weight: 600;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  cursor: pointer; white-space: nowrap;
+  transition: background .16s, border-color .16s, color .16s, transform .14s;
+}
+.mqm-btn:active { transform: scale(.96); }
+.mqm-btn.been:hover { border-color: var(--emerald); color: var(--emerald); }
+.mqm-btn.been.active {
+  background: linear-gradient(135deg, #0C7C58 0%, #07543B 100%);
+  border-color: #C9A24B; color: #FFFFFF;
+}
+.mqm-btn.been.active.is-pushpin {
+  background: linear-gradient(135deg, #C82D3F 0%, #861624 100%);
+  border-color: #E7C878; color: #FFFFFF;
+}
+.mqm-btn.shortlist:hover { border-color: #DC2626; color: #DC2626; }
+.mqm-btn.shortlist.saved {
+  background: #FEF2F2; border-color: #FCA5A5; color: #DC2626;
+}
+.mqm-rating {
+  margin-top: 10px; padding-top: 10px;
+  border-top: 1px solid rgba(20,32,56,.09);
+}
+.mqm-rating-head {
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 11px; color: var(--text-muted); margin-bottom: 6px;
+}
+.mqm-rating-val {
+  font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums;
+}
+.mqm-star-track {
+  position: relative; display: flex; align-items: center; justify-content: space-between;
+  padding: 6px 8px 10px; border-radius: 10px;
+  background: #FFFFFF; border: 1px solid var(--border);
+  touch-action: none; cursor: ew-resize;
+}
+.mqm-star-track.is-sliding {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(182,145,64,.16);
+}
+.mqm-star-item {
+  width: 36px; height: 32px; display: flex; align-items: center; justify-content: center;
+  font-size: 20px; color: #D4CFC4; pointer-events: none;
+  transition: transform .12s cubic-bezier(.16,1,.3,1), color .12s;
+}
+.mqm-star-item.filled { color: #E59D1C; }
+.mqm-star-item.current { transform: scale(1.2); }
+.mqm-star-rail {
+  position: absolute; left: 10px; right: 10px; bottom: 4px; height: 3px;
+  border-radius: 999px; background: rgba(20,32,56,.09); overflow: hidden;
+  pointer-events: none;
+}
+.mqm-star-rail-fill {
+  height: 100%; border-radius: 999px;
+  background: linear-gradient(90deg, #D99B26 0%, #EAB308 100%);
+  transition: width .1s ease-out;
+}
+.mqm-star-track.is-sliding .mqm-star-rail-fill { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .map-quick-menu, .mqm-star-item, .mqm-star-rail-fill { transition: none !important; }
 }
 </style>
 </head>
@@ -1733,6 +1875,8 @@ html, body {
   </div>
 </div>
 
+<div id="map-quick-menu" class="map-quick-menu" role="dialog" aria-hidden="true"></div>
+
 <div id="auth-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
   <div class="auth-modal">
     <div class="auth-modal-hero">
@@ -1743,10 +1887,16 @@ html, body {
     </div>
     <div class="auth-modal-body">
       <p class="auth-modal-desc" id="auth-modal-desc">Sign in with Google to keep your stays, ratings, and trip shortlist safely synced across all your devices.</p>
-      <button type="button" class="auth-modal-google-btn" id="auth-modal-google-btn">
-        <svg class="google-g-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
-        <span id="auth-modal-google-label">Continue with Google</span>
-      </button>
+      <div class="auth-modal-providers">
+        <button type="button" class="auth-modal-apple-btn" id="auth-modal-apple-btn" hidden>
+          <svg class="apple-logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></svg>
+          <span id="auth-modal-apple-label">Continue with Apple</span>
+        </button>
+        <button type="button" class="auth-modal-google-btn" id="auth-modal-google-btn">
+          <svg class="google-g-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+          <span id="auth-modal-google-label">Continue with Google</span>
+        </button>
+      </div>
       <div class="auth-modal-error" id="auth-modal-error"></div>
       <button type="button" class="auth-modal-guest-btn" id="auth-modal-guest-btn">Continue on this device only</button>
     </div>
