@@ -1339,6 +1339,7 @@ function applyFilters(flyToRegion) {
 function updateQuickPills() {
   document.querySelectorAll('.quick-pill').forEach(function(pill) {
     var q = pill.dataset.quick;
+    if (!q) return;
     var active = false;
     if (q === 'prime-month') {
       active = state.filters.primeMonthOnly;
@@ -1354,6 +1355,7 @@ document.getElementById('quick-filters').addEventListener('click', function(e) {
   var pill = e.target.closest('.quick-pill');
   if (!pill) return;
   var q = pill.dataset.quick;
+  if (!q) return;
   if (q === 'prime-month') {
     state.filters.primeMonthOnly = !state.filters.primeMonthOnly;
   } else if (q === 'onsen') {
@@ -1576,7 +1578,10 @@ fitCtrl.addTo(map);
 
 var inlineClear = document.getElementById('inline-clear-btn');
 if (inlineClear) {
-  inlineClear.addEventListener('click', function() { document.getElementById('reset-btn').click(); });
+  inlineClear.addEventListener('click', function(e) {
+    e.stopPropagation();
+    document.getElementById('reset-btn').click();
+  });
 }
 
 var _origUpdateFilterBar = updateFilterBar;
