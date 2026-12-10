@@ -7,6 +7,10 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#142038">
 <title>Asia Luxury Hotels & Resorts — Interactive Map</title>
+<meta name="description" content="Bilingual (EN / 繁體中文) interactive luxury hotel map and 12-month seasonal cultural trip planner across Asia." />
+<meta property="og:title" content="Asia Luxury Hotels & Resorts — Interactive Map" />
+<meta property="og:description" content="Bilingual (EN / 繁體中文) interactive luxury hotel map and 12-month seasonal cultural trip planner across Asia." />
+<meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
@@ -481,11 +485,76 @@ html, body {
 
 /* ── Custom Marker & Cluster ─────────────────────────────── */
 .custom-marker {
-  width: 32px; height: 42px; position: relative; cursor: pointer;
+  width: 24px; height: 31px; position: relative; cursor: pointer;
   filter: drop-shadow(0 3px 5px rgba(20,32,56,.28));
-  transition: transform .18s, filter .18s;
+  transition: transform .18s cubic-bezier(.16,1,.3,1), filter .18s;
 }
 .custom-marker:hover { transform: translateY(-2px) scale(1.12); filter: drop-shadow(0 6px 10px rgba(20,32,56,.38)); }
+.custom-marker.is-visited {
+  width: 32px; height: 42px;
+  filter: drop-shadow(0 4px 8px rgba(20,32,56,.34)) drop-shadow(0 0 6px rgba(182,145,64,.42));
+}
+.custom-marker.is-visited:hover {
+  transform: translateY(-3px) scale(1.1);
+  filter: drop-shadow(0 7px 14px rgba(20,32,56,.4)) drop-shadow(0 0 10px rgba(182,145,64,.62));
+}
+.custom-marker.is-visited.is-pushpin {
+  width: 34px; height: 44px;
+  filter: drop-shadow(0 3px 6px rgba(20,32,56,.32));
+}
+.custom-marker.is-visited.is-pushpin:hover {
+  transform: translateY(-3px) scale(1.09);
+  filter: drop-shadow(0 6px 12px rgba(20,32,56,.4)) drop-shadow(0 0 8px rgba(185,43,58,.38));
+}
+.custom-marker .pin-svg-wrap {
+  position: relative; width: 100%; height: 100%; display: block;
+}
+.custom-marker.just-stamped .pin-svg-wrap {
+  animation: passportStampDrop .42s cubic-bezier(.22,1.35,.36,1) both;
+}
+.custom-marker.is-pushpin.just-stamped .pin-svg-wrap {
+  animation: passportPushpinDrop .4s cubic-bezier(.22,1.25,.36,1) both;
+}
+.custom-marker .stamp-ripple {
+  position: absolute; left: 50%; top: 38%; width: 26px; height: 26px;
+  border-radius: 50%; border: 2px solid #D8B25E;
+  transform: translate(-50%, -50%) scale(.5); opacity: 0; pointer-events: none;
+  animation: passportRipple .75s cubic-bezier(.16,1,.3,1) forwards;
+}
+.custom-marker.is-pushpin .stamp-ripple {
+  left: 38%; top: 90%; width: 22px; height: 12px;
+  border: 2px solid #C82D3F;
+  box-shadow: 0 0 0 1.5px rgba(223,193,120,.65);
+}
+@keyframes passportStampDrop {
+  0% { transform: translateY(-14px) scale(1.22); opacity: .7; }
+  58% { transform: translateY(2px) scale(.94); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+@keyframes passportPushpinDrop {
+  0% { transform: translate(5px, -16px) scale(1.16); opacity: .72; }
+  62% { transform: translate(-1px, 1.5px) scale(.97); opacity: 1; }
+  100% { transform: translate(0, 0) scale(1); opacity: 1; }
+}
+@keyframes passportRipple {
+  0% { transform: translate(-50%, -50%) scale(.55); opacity: .95; }
+  100% { transform: translate(-50%, -50%) scale(2.35); opacity: 0; }
+}
+.stamp-burst-dot {
+  position: fixed; width: 6px; height: 6px; border-radius: 50%;
+  pointer-events: none; z-index: 3200;
+  animation: stampBurstFly .56s cubic-bezier(.16,1,.3,1) forwards;
+}
+@keyframes stampBurstFly {
+  0% { transform: translate(-50%, -50%) translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -50%) translate(var(--dx), var(--dy)) scale(.15); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .custom-marker.just-stamped .pin-svg-wrap,
+  .custom-marker .stamp-ripple,
+  .stamp-burst-dot { animation: none !important; }
+}
+
 .marker-cluster-small, .marker-cluster-medium, .marker-cluster-large {
   background: rgba(20,32,56,.18) !important;
 }
@@ -493,6 +562,133 @@ html, body {
   background: var(--navy) !important; color: #fff !important;
   font-weight: 700; font-family: var(--font);
   border: 2px solid rgba(182,145,64,.65);
+  position: relative;
+}
+.marker-cluster.has-visited {
+  background: rgba(182,145,64,.26) !important;
+}
+.marker-cluster.has-visited div {
+  border: 2px solid #D8B25E !important;
+  box-shadow: 0 2px 8px rgba(182,145,64,.38);
+}
+.marker-cluster.all-visited div {
+  background: linear-gradient(145deg, #0D7D59 0%, #074F38 100%) !important;
+  border: 2px solid #E4C16B !important;
+}
+.marker-cluster.all-visited.pin-pushpin div {
+  background: linear-gradient(145deg, #C82D3F 0%, #861624 100%) !important;
+  border: 2px solid #F0D588 !important;
+}
+.cluster-visited-badge {
+  position: absolute; top: -7px; right: -8px;
+  min-width: 17px; height: 17px; padding: 0 4px;
+  border-radius: 999px; background: linear-gradient(135deg, #0D7D59 0%, #074F38 100%);
+  color: #FAF8F4; border: 1.5px solid #E4C16B;
+  font-size: 9px; font-weight: 700; line-height: 14px; text-align: center;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 4px rgba(20,32,56,.3);
+  pointer-events: none;
+}
+.cluster-visited-badge.is-pushpin {
+  background: linear-gradient(135deg, #C82D3F 0%, #861624 100%);
+  border-color: #F0D588;
+}
+
+/* ── Passport Collector Card (My Stays Tab) ──────────────── */
+.passport-card {
+  padding: 15px 16px; border-radius: 14px; margin-bottom: 14px;
+  background: linear-gradient(145deg, #101B30 0%, #1C2E4F 100%);
+  border: 1px solid rgba(216,178,94,.42); color: #FAF8F4;
+  box-shadow: 0 6px 18px rgba(20,32,56,.16);
+}
+.passport-top {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+}
+.passport-kicker {
+  font-size: 10.5px; letter-spacing: .08em; color: #DFC178; font-weight: 600;
+}
+.passport-tier {
+  font-family: var(--font-serif); font-size: 21px; font-weight: 700;
+  color: #FFFFFF; line-height: 1.15; margin-top: 2px;
+}
+.passport-seal {
+  width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(145deg, #0D7D59 0%, #074F38 100%);
+  border: 1.8px solid #DFC178; color: #FAF8F4;
+  display: flex; align-items: center; justify-content: center; font-size: 14px;
+  box-shadow: 0 3px 8px rgba(0,0,0,.22);
+}
+.passport-metrics {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin-top: 11px; font-size: 11.5px; color: rgba(250,248,244,.86);
+  font-variant-numeric: tabular-nums;
+}
+.passport-metrics strong { color: #FFFFFF; font-weight: 700; }
+.passport-sep { color: rgba(223,193,120,.55); }
+.passport-bar-wrap { margin-top: 10px; }
+.passport-bar-track {
+  height: 5px; border-radius: 999px; background: rgba(255,255,255,.14); overflow: hidden;
+}
+.passport-bar-fill {
+  height: 100%; border-radius: 999px;
+  background: linear-gradient(90deg, #0E8A62 0%, #DFC178 100%);
+  transition: width .35s cubic-bezier(.16,1,.3,1);
+}
+.passport-bar-meta {
+  display: flex; justify-content: space-between; margin-top: 5px;
+  font-size: 10.5px; color: rgba(250,248,244,.72); font-variant-numeric: tabular-nums;
+}
+.passport-seal.is-pushpin {
+  background: linear-gradient(145deg, #C82D3F 0%, #861624 100%);
+  border-color: #F0D588;
+}
+.passport-show-btn {
+  margin-top: 11px; width: 100%; padding: 8px 12px; border-radius: 9px;
+  background: rgba(223,193,120,.16); border: 1px solid rgba(223,193,120,.45);
+  color: #F6E6BE; font-family: var(--font); font-size: 12px; font-weight: 600;
+  cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 7px;
+  transition: background .16s, color .16s;
+}
+.passport-show-btn:hover { background: rgba(223,193,120,.28); color: #FFFFFF; }
+.passport-style-row {
+  margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.12);
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.passport-style-label {
+  font-size: 10.5px; color: rgba(250,248,244,.74); font-weight: 500;
+}
+.pin-style-switch {
+  display: inline-flex; padding: 2px; border-radius: 8px;
+  background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16);
+  gap: 2px;
+}
+.pin-style-switch button {
+  border: none; background: transparent; color: rgba(250,248,244,.75);
+  font-family: var(--font); font-size: 10.5px; font-weight: 600;
+  padding: 4px 8px; border-radius: 6px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 4px; transition: all .15s;
+}
+.pin-style-switch button:hover { color: #FFFFFF; }
+.pin-style-switch button.active {
+  background: rgba(240,213,136,.24); color: #FFF8E6;
+  box-shadow: inset 0 0 0 1px rgba(240,213,136,.48);
+}
+.pin-style-switch.light {
+  background: var(--bg); border-color: var(--border); width: 100%;
+}
+.pin-style-switch.light button {
+  flex: 1; justify-content: center; color: var(--text-muted); padding: 4px 6px; font-size: 10px;
+}
+.pin-style-switch.light button:hover { color: var(--navy); }
+.pin-style-switch.light button.active {
+  background: var(--navy); color: #FFFFFF; box-shadow: none;
+}
+.legend-style-row {
+  margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border);
+}
+.legend-style-title {
+  font-size: 9.5px; font-weight: 600; color: var(--text-muted);
+  margin-bottom: 5px; letter-spacing: .04em; text-transform: uppercase;
 }
 
 /* ── Popup ───────────────────────────────────────────────── */
@@ -501,9 +697,12 @@ html, body {
   padding: 0 !important; border: 1px solid var(--border);
 }
 .leaflet-popup-content { margin: 0 !important; font-family: var(--font) !important; }
-.popup-content { padding: 14px 16px; min-width: 225px; }
+.popup-content { padding: 14px 16px; min-width: 235px; }
 .popup-accent {
   height: 5px; margin: -14px -16px 11px -16px; border-radius: 12px 12px 0 0;
+}
+.popup-accent.is-visited {
+  background: linear-gradient(90deg, #0A6C4D 0%, #C9A24B 100%) !important;
 }
 .popup-content h3 {
   font-family: var(--font-serif); font-size: 18px; font-weight: 700;
@@ -511,12 +710,41 @@ html, body {
 }
 .popup-content .popup-city { font-size: 11.5px; color: var(--text-muted); margin-bottom: 9px; }
 .popup-content .popup-badges { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 11px; }
+.popup-visited-line {
+  font-size: 11px; font-weight: 600; color: var(--emerald);
+  margin-bottom: 9px; display: flex; align-items: center; gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.popup-actions { display: flex; gap: 6px; align-items: stretch; }
 .popup-content .view-btn {
-  display: block; width: 100%; padding: 8px 10px; border-radius: 8px;
+  flex: 1; display: block; padding: 8px 10px; border-radius: 8px;
   background: var(--navy); color: #fff; border: none; cursor: pointer;
   font-size: 12px; font-weight: 600; font-family: var(--font); transition: background .15s;
+  white-space: nowrap;
 }
 .popup-content .view-btn:hover { background: var(--navy-light); }
+.popup-been-btn {
+  padding: 8px 10px; border-radius: 8px; cursor: pointer;
+  border: 1.5px solid var(--border); background: var(--bg); color: var(--slate);
+  font-size: 11.5px; font-weight: 600; font-family: var(--font);
+  display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+  transition: border-color .16s, background .16s, color .16s, transform .14s;
+}
+.popup-been-btn:hover { border-color: var(--emerald); color: var(--emerald); }
+.popup-been-btn.active {
+  background: linear-gradient(135deg, #0C7C58 0%, #07543B 100%);
+  border-color: #C9A24B; color: #FFFFFF;
+}
+.legend-dot.visited {
+  background: linear-gradient(145deg, #0D7D59 0%, #074F38 100%);
+  border: 1.8px solid #D8B25E; color: #FFFFFF;
+  box-shadow: 0 1px 4px rgba(182,145,64,.4);
+}
+.legend-dot.visited.is-pushpin {
+  background: linear-gradient(145deg, #C82D3F 0%, #861624 100%);
+  border-color: #F0D588;
+  box-shadow: 0 1px 4px rgba(185,43,58,.42);
+}
 
 /* ── List View Overlay (Responsive Grid — No Overlap) ────── */
 #list-overlay {
@@ -671,7 +899,7 @@ html, body {
   .legend h4::after { content: '\25B6'; font-size: 8px; transition: transform .2s; }
   .legend.expanded h4::after { transform: rotate(90deg); }
   .legend-body { max-height: 0; overflow: hidden; transition: max-height .28s; padding: 0 12px; }
-  .legend.expanded .legend-body { max-height: 200px; padding: 0 12px 10px; }
+  .legend.expanded .legend-body { max-height: 295px; padding: 0 12px 10px; }
 
   .list-overlay-body { padding: 12px; }
   .list-grid { grid-template-columns: 1fr; }
@@ -809,7 +1037,7 @@ html, body {
 .inline-clear-pill { background: #FEE2E2 !important; color: #B83B3B !important; border-color: #FECACA !important; }
 .inline-clear-pill:hover { background: #B83B3B !important; color: #fff !important; }
 
-.legend { padding: 0; overflow: hidden; max-width: 195px; }
+.legend { padding: 0; overflow: hidden; max-width: 208px; }
 .legend h4 {
   padding: 8px 12px; margin: 0; cursor: pointer;
   display: flex; align-items: center; justify-content: space-between; gap: 10px;
@@ -817,9 +1045,11 @@ html, body {
 .legend h4::after { content: '\25B6'; font-size: 8px; transition: transform .2s; }
 .legend.expanded h4::after { transform: rotate(90deg); }
 .legend-body { max-height: 0; overflow: hidden; transition: max-height .25s; padding: 0 12px; }
-.legend.expanded .legend-body { max-height: 200px; padding: 0 12px 10px; }
+.legend.expanded .legend-body { max-height: 300px; padding: 0 12px 10px; }
 
 .custom-marker { width: 24px; height: 31px; filter: drop-shadow(0 2px 3px rgba(20,32,56,.25)); }
+.custom-marker.is-visited { width: 32px; height: 42px; filter: drop-shadow(0 4px 8px rgba(20,32,56,.34)) drop-shadow(0 0 6px rgba(182,145,64,.42)); }
+.custom-marker.is-visited.is-pushpin { width: 34px; height: 44px; filter: drop-shadow(0 3px 6px rgba(20,32,56,.32)); }
 .marker-cluster-small div, .marker-cluster-medium div, .marker-cluster-large div {
   font-size: 11px !important; width: 28px !important; height: 28px !important; margin-left: 3px !important; margin-top: 3px !important; line-height: 24px !important;
 }
@@ -931,11 +1161,19 @@ html, body {
     <div class="legend" id="legend">
       <h4 onclick="document.getElementById('legend').classList.toggle('expanded')">Pin Legend</h4>
       <div class="legend-body">
+        <div class="legend-item"><div class="legend-dot visited is-pushpin" id="legend-visited-dot"><i class="fas fa-thumbtack" style="font-size:7px"></i></div> <span>Been There (Stayed)</span></div>
         <div class="legend-item"><div class="legend-dot gold"><i class="fas fa-key" style="font-size:7px"></i></div> <span>Michelin Key</span></div>
         <div class="legend-item"><div class="legend-dot navy"></div> <span>Amex FHR</span></div>
         <div class="legend-item"><div class="legend-dot emerald"></div> <span>Chase The Edit</span></div>
         <div class="legend-item"><div class="legend-dot purple"><i class="fas fa-star" style="font-size:7px"></i></div> <span>Multi-Program</span></div>
         <div class="legend-item"><div class="legend-dot slate"></div> <span>Other Luxury</span></div>
+        <div class="legend-style-row">
+          <div class="legend-style-title" id="legend-style-title">Visited Pin Style</div>
+          <div class="pin-style-switch light" id="legend-pin-switch">
+            <button type="button" data-pin-style="pushpin" onclick="setVisitedPinStyle('pushpin')"><i class="fas fa-thumbtack"></i> <span>Pushpin</span></button>
+            <button type="button" data-pin-style="seal" onclick="setVisitedPinStyle('seal')"><i class="fas fa-check"></i> <span>Check Seal</span></button>
+          </div>
+        </div>
       </div>
     </div>
   </div>

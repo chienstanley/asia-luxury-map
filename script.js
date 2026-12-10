@@ -70,12 +70,13 @@ var i18n = {
     averageRating: 'Average rating:',
     removedShortlist: 'Removed from shortlist',
     savedShortlist: 'Saved to your shortlist!',
-    markedVisited: 'Marked as visited! Rate your stay below.',
+    markedVisited: 'Marked as visited! Tap stars below to rate (optional).',
     removedStays: 'Removed from your stays',
     exportedAs: 'Shortlist exported as',
     staysExported: 'Stays exported as',
     noMatch: 'No properties match your filters or current map view.<br>Try zooming out or adjusting filters.',
     legendTitle: 'Pin Legend',
+    legendVisited: 'Been There (Stayed)',
     legendMichelin: 'Michelin Key',
     legendFHR: 'Amex FHR',
     legendEdit: 'Chase The Edit',
@@ -84,7 +85,21 @@ var i18n = {
     michelinKeySingular: 'Michelin Key',
     michelinKeyPlural: 'Michelin Keys',
     otherLuxury: 'Other Luxury',
-    independent: 'Independent / Boutique'
+    independent: 'Independent / Boutique',
+    passportKicker: 'Asia Luxury Passport',
+    showMyPins: 'Show My Pins on Map',
+    showAllPins: 'Show All Hotels',
+    nextRankPrefix: 'Next rank:',
+    moreStays: 'more',
+    maxRankReached: 'Highest collector rank unlocked',
+    keysStayed: 'Michelin Keys',
+    newCountryPrefix: 'New country unlocked:',
+    stayedCountSuffix: 'pinned',
+    optionalRatingHint: 'Optional \u2014 tap stars to rate',
+    unratedLabel: 'Not rated',
+    pinStyleLabel: 'Visited Pin Style',
+    pinStylePushpin: 'Pushpin',
+    pinStyleSeal: 'Check Seal'
   },
   'zh-TW': {
     appTitle: '\u4e9e\u6d32\u9802\u7d1a\u9152\u5e97\u5730\u5716',
@@ -146,12 +161,13 @@ var i18n = {
     averageRating: '\u5e73\u5747\u8a55\u5206\uff1a',
     removedShortlist: '\u5df2\u5f9e\u6e05\u55ae\u4e2d\u79fb\u9664',
     savedShortlist: '\u5df2\u5132\u5b58\u5230\u60a8\u7684\u6e05\u55ae\uff01',
-    markedVisited: '\u5df2\u6a19\u8a18\u70ba\u53bb\u904e\uff01\u8acb\u5728\u4e0b\u65b9\u8a55\u5206\u3002',
+    markedVisited: '\u5df2\u6a19\u8a18\u70ba\u53bb\u904e\uff01\u8a55\u5206\u70ba\u9078\u586b\u3002',
     removedStays: '\u5df2\u5f9e\u4f4f\u5bbf\u7d00\u9304\u4e2d\u79fb\u9664',
     exportedAs: '\u6e05\u55ae\u5df2\u532f\u51fa\u70ba',
     staysExported: '\u4f4f\u5bbf\u7d00\u9304\u5df2\u532f\u51fa\u70ba',
     noMatch: '\u6c92\u6709\u7269\u696d\u7b26\u5408\u7be9\u9078\u6216\u7576\u524d\u5730\u5716\u7bc4\u570d\u3002<br>\u8acb\u5617\u8a66\u7e2e\u5c0f\u5730\u5716\u6216\u8abf\u6574\u7be9\u9078\u3002',
     legendTitle: '\u5716\u4f8b',
+    legendVisited: '\u53bb\u904e\uff08\u5df2\u5165\u4f4f\uff09',
     legendMichelin: '\u7c73\u5176\u6797\u9470\u5319',
     legendFHR: 'Amex FHR',
     legendEdit: 'Chase The Edit',
@@ -160,7 +176,21 @@ var i18n = {
     michelinKeySingular: '\u628a\u7c73\u5176\u6797\u9470\u5319',
     michelinKeyPlural: '\u628a\u7c73\u5176\u6797\u9470\u5319',
     otherLuxury: '\u5176\u4ed6\u9802\u7d1a\u9152\u5e97',
-    independent: '\u7368\u7acb / \u7cbe\u54c1\u9152\u5e97'
+    independent: '\u7368\u7acb / \u7cbe\u54c1\u9152\u5e97',
+    passportKicker: '\u4e9e\u6d32\u5962\u83ef\u65c5\u5bbf\u8b77\u7167',
+    showMyPins: '\u5728\u5730\u5716\u986f\u793a\u6211\u7684\u8db3\u8de1',
+    showAllPins: '\u986f\u793a\u5168\u90e8\u9152\u5e97',
+    nextRankPrefix: '\u4e0b\u4e00\u7b49\u7d1a\uff1a',
+    moreStays: '\u9593\u9054\u6210',
+    maxRankReached: '\u5df2\u89e3\u9396\u6700\u9ad8\u6536\u85cf\u5bb6\u7b49\u7d1a',
+    keysStayed: '\u7c73\u5176\u6797\u9470\u5319',
+    newCountryPrefix: '\u89e3\u9396\u65b0\u570b\u5bb6\uff1a',
+    stayedCountSuffix: '\u9593\u5df2\u6536\u96c6',
+    optionalRatingHint: '\u9078\u586b\uff1a\u9ede\u64ca\u661f\u661f\u8a55\u5206',
+    unratedLabel: '\u672a\u8a55\u5206',
+    pinStyleLabel: '\u53bb\u904e\u5716\u91dd\u6a23\u5f0f',
+    pinStylePushpin: '\u5716\u91dd',
+    pinStyleSeal: '\u5370\u7ae0'
   }
 };
 
@@ -250,6 +280,7 @@ var state = {
   searchQuery: '',
   shortlist: JSON.parse(localStorage.getItem('asia-luxury-shortlist') || '[]'),
   stays: JSON.parse(localStorage.getItem('asia-luxury-stays') || '{}'),
+  pinStyle: localStorage.getItem('asia-luxury-pin-style') || 'pushpin',
   markers: {},
   currentProperty: null
 };
@@ -337,12 +368,26 @@ var markerClusterGroup = L.markerClusterGroup({
   showCoverageOnHover: false,
   iconCreateFunction: function(cluster) {
     var count = cluster.getChildCount();
+    var visitedCount = 0;
+    cluster.getAllChildMarkers().forEach(function(m) {
+      if (m && m.propertyId && state.stays[m.propertyId]) visitedCount++;
+    });
     var size = 'small';
     if (count > 25) size = 'large';
     else if (count > 9) size = 'medium';
+    var isPushpin = state.pinStyle === 'pushpin';
+    var extraClass = '';
+    if (visitedCount > 0) {
+      extraClass = visitedCount === count ? ' has-visited all-visited' : ' has-visited';
+      if (isPushpin) extraClass += ' pin-pushpin';
+    }
+    var badgeHTML = visitedCount > 0
+      ? '<span class="cluster-visited-badge' + (isPushpin ? ' is-pushpin' : '') + '" title="' + visitedCount + ' visited">' +
+        (isPushpin ? '<i class="fas fa-thumbtack" style="font-size:7px;margin-right:2px;"></i>' : '\u2713') + visitedCount + '</span>'
+      : '';
     return L.divIcon({
-      html: '<div><span>' + count + '</span></div>',
-      className: 'marker-cluster marker-cluster-' + size,
+      html: '<div><span>' + count + '</span>' + badgeHTML + '</div>',
+      className: 'marker-cluster marker-cluster-' + size + extraClass,
       iconSize: L.point(34, 34)
     });
   }
@@ -536,7 +581,106 @@ function getMarkerColor(prop) {
   return { color: '#5B6475', icon: '' };
 }
 
-function createMarkerIcon(prop) {
+function createMarkerIcon(prop, justStamped) {
+  var stay = state.stays[prop.id];
+  var extraSvgStyle = '';
+  if (state.filters.travelMonth > 0 && seasonalIndex[String(prop.id)]) {
+    var mRating = seasonalIndex[String(prop.id)].r[state.filters.travelMonth - 1];
+    if (mRating === 3) extraSvgStyle = 'filter:drop-shadow(0 0 6px rgba(182,145,64,.95));';
+    else if (mRating <= 1) extraSvgStyle = 'opacity:0.45;';
+  }
+
+  // Visited "Been There" marker: Luxury Ruby-Lacquer Travel Pushpin (default) OR Brushed-Gold Check Seal
+  if (stay) {
+    var gid = 'v' + prop.id;
+    var isFiveStar = (stay.rating || 0) >= 5;
+
+    if (state.pinStyle === 'pushpin') {
+      var capStar = isFiveStar
+        ? '<path d="M20 7.2 L20.9 9.5 L23.2 10.4 L20.9 11.3 L20 13.6 L19.1 11.3 L16.8 10.4 L19.1 9.5 Z" fill="#FFF7DE" stroke="#7C5C14" stroke-width="0.6"/>'
+        : '';
+      var pushpinSvg =
+        '<span class="pin-svg-wrap">' +
+        (justStamped ? '<span class="stamp-ripple"></span>' : '') +
+        '<svg xmlns="http://www.w3.org/2000/svg" width="34" height="44" viewBox="0 0 38 48"' +
+        (extraSvgStyle ? ' style="' + extraSvgStyle + '"' : '') + '>' +
+        '<defs>' +
+        '<linearGradient id="pNeedle-' + gid + '" x1="0%" y1="0%" x2="100%" y2="0%">' +
+        '<stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="#B8C2D1"/><stop offset="100%" stop-color="#4B5565"/>' +
+        '</linearGradient>' +
+        '<linearGradient id="pBrass-' + gid + '" x1="0%" y1="0%" x2="100%" y2="100%">' +
+        '<stop offset="0%" stop-color="#F6E09B"/><stop offset="50%" stop-color="#C89F43"/><stop offset="100%" stop-color="#7C5C14"/>' +
+        '</linearGradient>' +
+        '<linearGradient id="pRuby-' + gid + '" x1="15%" y1="0%" x2="85%" y2="100%">' +
+        '<stop offset="0%" stop-color="#E23E51"/><stop offset="55%" stop-color="#B31F31"/><stop offset="100%" stop-color="#70101D"/>' +
+        '</linearGradient>' +
+        '</defs>' +
+        // Ground shadow & puncture point anchored right at the needle tip (14, 43)
+        '<ellipse cx="18.2" cy="43.8" rx="6.6" ry="2.2" fill="rgba(20,32,56,0.28)"/>' +
+        '<circle cx="14" cy="43" r="1.45" fill="rgba(20,32,56,0.55)"/>' +
+        // Tapered polished steel needle piercing straight into (14, 43)
+        '<polygon points="18.2,26.6 21.1,27.6 14.0,43.0" fill="url(#pNeedle-' + gid + ')" stroke="#334155" stroke-width="0.55" stroke-linejoin="round"/>' +
+        '<line x1="18.9" y1="27.4" x2="14.5" y2="41.4" stroke="rgba(255,255,255,0.75)" stroke-width="0.7" stroke-linecap="round"/>' +
+        // Sculpted tilted ruby-lacquer & brushed-gold pushpin body
+        '<g transform="rotate(19 20 20)">' +
+        // Outer white halo silhouette for crisp contrast over every map style
+        '<path d="M12.4 24.4 C12.4 26.8 27.6 26.8 27.6 24.4 L27.6 22.8 C27.6 21.1 25.0 20.1 23.8 19.7 L23.5 14.7 C26.0 13.8 27.4 11.9 27.4 9.7 C27.4 6.6 24.1 4.4 20.0 4.4 C15.9 4.4 12.6 6.6 12.6 9.7 C12.6 11.9 14.0 13.8 16.5 14.7 L16.2 19.7 C15.0 20.1 12.4 21.1 12.4 22.8 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>' +
+        // Brushed-gold brass lower flange
+        '<ellipse cx="20" cy="24.3" rx="7.6" ry="2.55" fill="url(#pBrass-' + gid + ')" stroke="#7C5C14" stroke-width="0.55"/>' +
+        '<ellipse cx="20" cy="23.0" rx="7.6" ry="2.35" fill="url(#pRuby-' + gid + ')"/>' +
+        // Tapered lacquer neck
+        '<path d="M16.5 14.2 L23.5 14.2 L24.1 22.6 C22.5 23.4 17.5 23.4 15.9 22.6 Z" fill="url(#pRuby-' + gid + ')"/>' +
+        '<path d="M17.4 14.8 L18.5 14.8 L18.1 22.2 L17.0 22.0 Z" fill="rgba(255,255,255,0.22)"/>' +
+        // Brushed-gold collar ring under dome
+        '<ellipse cx="20" cy="14.3" rx="4.2" ry="1.25" fill="url(#pBrass-' + gid + ')"/>' +
+        // Glossy ruby-crimson domed cap
+        '<ellipse cx="20" cy="10.2" rx="7.5" ry="5.4" fill="url(#pRuby-' + gid + ')" stroke="url(#pBrass-' + gid + ')" stroke-width="1.05"/>' +
+        // Specular lacquer highlight crescent
+        '<path d="M14.7 8.8 C15.4 6.5 18.6 5.6 21.8 6.1" fill="none" stroke="rgba(255,255,255,0.52)" stroke-width="1.5" stroke-linecap="round"/>' +
+        capStar +
+        '</g>' +
+        '</svg></span>';
+
+      return L.divIcon({
+        html: pushpinSvg,
+        className: 'custom-marker is-visited is-pushpin' + (justStamped ? ' just-stamped' : ''),
+        iconSize: [34, 44],
+        iconAnchor: [13, 40],
+        popupAnchor: [4, -36]
+      });
+    }
+
+    var crownStar = isFiveStar
+      ? '<path d="M18 1.2 L19.1 4.1 L22 5.2 L19.1 6.3 L18 9.2 L16.9 6.3 L14 5.2 L16.9 4.1 Z" fill="#FFF7DE" stroke="#8C6D27" stroke-width="0.7"/>'
+      : '';
+    var visitedSvg =
+      '<span class="pin-svg-wrap">' +
+      (justStamped ? '<span class="stamp-ripple"></span>' : '') +
+      '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="42" viewBox="0 0 36 47"' +
+      (extraSvgStyle ? ' style="' + extraSvgStyle + '"' : '') + '>' +
+      '<defs>' +
+      '<linearGradient id="gRim-' + gid + '" x1="0%" y1="0%" x2="100%" y2="100%">' +
+      '<stop offset="0%" stop-color="#F0D588"/><stop offset="48%" stop-color="#C69D42"/><stop offset="100%" stop-color="#8B6920"/>' +
+      '</linearGradient>' +
+      '<linearGradient id="gGem-' + gid + '" x1="15%" y1="0%" x2="85%" y2="100%">' +
+      '<stop offset="0%" stop-color="#118E66"/><stop offset="100%" stop-color="#064A34"/>' +
+      '</linearGradient>' +
+      '</defs>' +
+      '<path d="M18 4C9.716 4 3 10.716 3 19c0 11.2 15 26 15 26s15-14.8 15-26C33 10.716 26.284 4 18 4z" fill="url(#gRim-' + gid + ')" stroke="#FFFFFF" stroke-width="1.9"/>' +
+      '<circle cx="18" cy="18.8" r="10.4" fill="url(#gGem-' + gid + ')" stroke="#FAF8F4" stroke-width="1.35"/>' +
+      '<path d="M13.1 19.0 L16.4 22.3 L23.3 15.2" fill="none" stroke="#FFFFFF" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round"/>' +
+      crownStar +
+      '</svg></span>';
+
+    return L.divIcon({
+      html: visitedSvg,
+      className: 'custom-marker is-visited' + (justStamped ? ' just-stamped' : ''),
+      iconSize: [32, 42],
+      iconAnchor: [16, 41],
+      popupAnchor: [0, -37]
+    });
+  }
+
   var mc = getMarkerColor(prop);
   var innerText = '';
   if (prop.michelinKeys > 0 && mc.icon === 'key') {
@@ -545,22 +689,13 @@ function createMarkerIcon(prop) {
     innerText = prop.michelinKeys > 0 ? String(prop.michelinKeys) : '\u2605';
   }
 
-  var stayRing = '';
-  if (state.stays[prop.id]) {
-    stayRing = '<circle cx="16" cy="14" r="12.5" stroke="#0A6C4D" stroke-width="2.6" fill="none"/>';
-  }
-
-  var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="31" viewBox="0 0 32 42">' +
+  var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="31" viewBox="0 0 32 42"' +
+    (extraSvgStyle ? ' style="' + extraSvgStyle + '"' : '') + '>' +
     '<path d="M16 1C7.716 1 1 7.716 1 16c0 11.4 15 25 15 25s15-13.6 15-25C31 7.716 24.284 1 16 1z" fill="' + mc.color + '" stroke="rgba(255,255,255,.9)" stroke-width="1.8"/>' +
     '<circle cx="16" cy="14" r="7" fill="rgba(255,255,255,.22)"/>' +
     (innerText ? '<text x="16" y="18" text-anchor="middle" font-size="11" font-weight="700" font-family="Inter,sans-serif" fill="#fff">' + innerText + '</text>' : '') +
-    stayRing + '</svg>';
+    '</svg>';
 
-  if (state.filters.travelMonth > 0 && seasonalIndex[String(prop.id)]) {
-    var mRating = seasonalIndex[String(prop.id)].r[state.filters.travelMonth - 1];
-    if (mRating === 3) svg = svg.replace('<svg ', '<svg style="filter:drop-shadow(0 0 6px rgba(182,145,64,.95));" ');
-    else if (mRating <= 1) svg = svg.replace('<svg ', '<svg style="opacity:0.42;" ');
-  }
   return L.divIcon({
     html: svg,
     className: 'custom-marker',
@@ -608,26 +743,50 @@ function getTypeLabel(type) {
 // ═══════════════════════════════════════════════════════════
 function buildPopupHTML(prop) {
   var mc = getMarkerColor(prop);
+  var t = getT();
   var badges = getProgramBadges(prop);
   var chainBadges = prop.chains.map(function(c) { return { text: getChainLabel(c), cls: 'chain' }; });
   var allBadges = badges.concat(chainBadges);
+  var stay = state.stays[prop.id];
+  var visitedLine = '';
+  if (stay) {
+    var parts = [t.beenThereDone];
+    if (stay.rating > 0) {
+      var stars = '';
+      for (var s = 0; s < 5; s++) stars += s < stay.rating ? '\u2605' : '\u2606';
+      parts.push(stars);
+    }
+    if (stay.date) parts.push(stay.date);
+    var vIcon = state.pinStyle === 'pushpin' ? 'fa-thumbtack' : 'fa-check-circle';
+    visitedLine = '<div class="popup-visited-line"><i class="fas ' + vIcon + '"></i> <span>' + parts.join(' \u00B7 ') + '</span></div>';
+  }
 
   return '<div class="popup-content">' +
-    '<div class="popup-accent" style="background:' + mc.color + '"></div>' +
+    '<div class="popup-accent' + (stay ? ' is-visited' : '') + '" style="background:' + mc.color + '"></div>' +
     '<h3>' + getPropName(prop) + '</h3>' +
     '<div class="popup-city">' + getPropCity(prop) + ', ' + getPropCountry(prop) + ' \u00B7 ' + getTypeLabel(prop.type) + '</div>' +
+    visitedLine +
     '<div class="popup-badges">' +
     allBadges.map(function(b) { return '<span class="program-badge ' + b.cls + '" style="padding:2px 8px;font-size:10px;">' + b.text + '</span>'; }).join('') +
     '</div>' +
-    '<button class="view-btn" onclick="openDetail(' + prop.id + ')">' + getT().viewDetails + '</button>' +
+    '<div class="popup-actions">' +
+    '<button class="view-btn" onclick="openDetail(' + prop.id + ')">' + t.viewDetails + '</button>' +
+    '<button class="popup-been-btn' + (stay ? ' active' : '') + '" onclick="event.stopPropagation(); toggleBeenThere(' + prop.id + ', this)" title="' + t.beenThere + '">' +
+    '<i class="fas ' + (stay ? (state.pinStyle === 'pushpin' ? 'fa-thumbtack' : 'fa-check') : 'fa-thumbtack') + '"></i> ' + (stay ? t.beenThereDone : t.beenThere) +
+    '</button>' +
+    '</div>' +
     '</div>';
 }
 
 function createMarkers() {
   asiaLuxuryProperties.forEach(function(prop) {
-    var marker = L.marker([prop.lat, prop.lng], { icon: createMarkerIcon(prop) });
+    var isVisited = !!state.stays[prop.id];
+    var marker = L.marker([prop.lat, prop.lng], {
+      icon: createMarkerIcon(prop),
+      zIndexOffset: isVisited ? 650 : 0
+    });
     marker.propertyId = prop.id;
-    marker.bindPopup(function() { return buildPopupHTML(prop); }, { maxWidth: 280, closeButton: true });
+    marker.bindPopup(function() { return buildPopupHTML(prop); }, { maxWidth: 295, closeButton: true });
     marker.on('click', function() { state.currentProperty = prop; });
     state.markers[prop.id] = marker;
   });
@@ -896,8 +1055,9 @@ function applyLanguage() {
   document.querySelector('.legend h4').textContent = t.legendTitle;
 
   var legendSpans = document.querySelectorAll('.legend-item span');
-  var legendLabels = [t.legendMichelin, t.legendFHR, t.legendEdit, t.legendMulti, t.legendOther];
+  var legendLabels = [t.legendVisited, t.legendMichelin, t.legendFHR, t.legendEdit, t.legendMulti, t.legendOther];
   legendSpans.forEach(function(el, i) { if (legendLabels[i]) el.textContent = legendLabels[i]; });
+  syncPinStyleUI();
 
   var quickMap = {
     'michelin-key': (LANG === 'zh-TW' ? '\u7c73\u5176\u6797\u9470\u5319' : 'Key'),
@@ -1251,13 +1411,16 @@ function updateStaySection(id) {
   var stars = document.querySelectorAll('#star-rating i');
 
   if (stay) {
+    var r = stay.rating || 0;
     beenBtn.classList.add('active');
-    beenBtn.innerHTML = '<i class="fas fa-check-circle"></i> ' + t.beenThereDone;
+    beenBtn.innerHTML = '<i class="fas ' + (state.pinStyle === 'pushpin' ? 'fa-thumbtack' : 'fa-check-circle') + '"></i> ' + t.beenThereDone;
     ratingDiv.style.display = 'flex';
     stars.forEach(function(s, i) {
-      s.className = i < stay.rating ? 'fas fa-star active' : 'far fa-star';
+      s.className = i < r ? 'fas fa-star active' : 'far fa-star';
     });
-    ratingText.textContent = stay.rating + '/5' + (stay.date ? ' \u00B7 ' + stay.date : '');
+    ratingText.textContent = r > 0
+      ? (r + '/5' + (stay.date ? ' \u00B7 ' + stay.date : ''))
+      : (t.optionalRatingHint + (stay.date ? ' \u00B7 ' + stay.date : ''));
   } else {
     beenBtn.classList.remove('active');
     beenBtn.innerHTML = '<i class="fas fa-suitcase"></i> ' + t.beenThere;
@@ -1267,22 +1430,166 @@ function updateStaySection(id) {
   }
 }
 
-document.getElementById('detail-been-there').addEventListener('click', function() {
-  if (!state.currentProperty) return;
-  var id = state.currentProperty.id;
-  if (state.stays[id]) {
-    delete state.stays[id];
-    showToast(getT().removedStays);
-  } else {
-    state.stays[id] = { rating: 5, date: new Date().toISOString().slice(0, 7) };
-    showToast(getT().markedVisited);
+function syncPinStyleUI() {
+  var t = getT();
+  var isPushpin = state.pinStyle === 'pushpin';
+  var dot = document.getElementById('legend-visited-dot');
+  if (dot) {
+    dot.classList.toggle('is-pushpin', isPushpin);
+    dot.innerHTML = '<i class="fas ' + (isPushpin ? 'fa-thumbtack' : 'fa-check') + '" style="font-size:7px"></i>';
   }
+  var titleEl = document.getElementById('legend-style-title');
+  if (titleEl) titleEl.textContent = t.pinStyleLabel;
+  document.querySelectorAll('[data-pin-style]').forEach(function(btn) {
+    var st = btn.dataset.pinStyle;
+    btn.classList.toggle('active', st === state.pinStyle);
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = st === 'pushpin' ? t.pinStylePushpin : t.pinStyleSeal;
+  });
+}
+
+function setVisitedPinStyle(style) {
+  if (style !== 'pushpin' && style !== 'seal') return;
+  state.pinStyle = style;
+  localStorage.setItem('asia-luxury-pin-style', style);
+  syncPinStyleUI();
+  updateMapMarkers();
+  renderStays();
+  if (state.currentProperty && document.getElementById('detail-panel').classList.contains('open')) {
+    updateStaySection(state.currentProperty.id);
+  }
+  if (state.currentProperty) {
+    var m = state.markers[state.currentProperty.id];
+    if (m && m.isPopupOpen && m.isPopupOpen()) {
+      m.setPopupContent(buildPopupHTML(state.currentProperty));
+    }
+  }
+  if (document.getElementById('list-overlay').classList.contains('open')) {
+    renderListOverlay();
+  }
+}
+
+function getCollectorTier(count) {
+  var isZh = LANG === 'zh-TW';
+  var tiers = [
+    { min: 1, next: 3, en: 'First Stamp', zh: '\u521d\u555f\u884c\u65c5' },
+    { min: 3, next: 6, en: 'Discerning Traveler', zh: '\u54c1\u5473\u884c\u5bb6' },
+    { min: 6, next: 15, en: 'Grand Connoisseur', zh: '\u5962\u83ef\u9451\u8cde\u5bb6' },
+    { min: 15, next: 30, en: 'Asia Luminary', zh: '\u4e9e\u6d32\u540d\u5bbf\u6536\u85cf\u5bb6' },
+    { min: 30, next: null, en: 'Master Collector', zh: '\u6bbf\u5802\u7d1a\u65c5\u5bbf\u5927\u5e2b' }
+  ];
+  var current = tiers[0];
+  for (var i = 0; i < tiers.length; i++) {
+    if (count >= tiers[i].min) current = tiers[i];
+  }
+  var nextTier = null;
+  for (var j = 0; j < tiers.length; j++) {
+    if (tiers[j].min > count) { nextTier = tiers[j]; break; }
+  }
+  return {
+    name: isZh ? current.zh : current.en,
+    nextName: nextTier ? (isZh ? nextTier.zh : nextTier.en) : null,
+    nextTarget: nextTier ? nextTier.min : null,
+    prevTarget: current.min
+  };
+}
+
+function playStampChime() {
+  try {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    var ctx = new AudioCtx();
+    var now = ctx.currentTime;
+    [587.33, 880.0].forEach(function(freq, idx) {
+      var osc = ctx.createOscillator();
+      var gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, now + idx * 0.065);
+      gain.gain.setValueAtTime(0.0001, now + idx * 0.065);
+      gain.gain.exponentialRampToValueAtTime(0.055, now + idx * 0.065 + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.065 + 0.36);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now + idx * 0.065);
+      osc.stop(now + idx * 0.065 + 0.38);
+    });
+    setTimeout(function() { if (ctx.close) ctx.close(); }, 600);
+  } catch (e) {}
+}
+
+function spawnStampBurst(el) {
+  if (!el || !el.getBoundingClientRect) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var rect = el.getBoundingClientRect();
+  var cx = rect.left + rect.width / 2;
+  var cy = rect.top + rect.height / 2;
+  var colors = state.pinStyle === 'pushpin'
+    ? ['#DFC178', '#C82D3F', '#F5E1A4', '#B69140']
+    : ['#DFC178', '#B69140', '#0D825D', '#F5E1A4'];
+  for (var i = 0; i < 8; i++) {
+    var angle = (Math.PI * 2 * i) / 8 + (Math.random() * 0.25 - 0.12);
+    var dist = 24 + Math.random() * 18;
+    var dot = document.createElement('span');
+    dot.className = 'stamp-burst-dot';
+    dot.style.left = cx + 'px';
+    dot.style.top = cy + 'px';
+    dot.style.background = colors[i % colors.length];
+    dot.style.setProperty('--dx', Math.round(Math.cos(angle) * dist) + 'px');
+    dot.style.setProperty('--dy', Math.round(Math.sin(angle) * dist) + 'px');
+    document.body.appendChild(dot);
+    setTimeout(function(node) { if (node && node.parentNode) node.parentNode.removeChild(node); }, 620, dot);
+  }
+}
+
+function toggleBeenThere(id, triggerEl) {
+  var prop = asiaLuxuryProperties.find(function(p) { return p.id === id; });
+  if (!prop) return;
+  var t = getT();
+  var wasVisited = !!state.stays[id];
+
+  var hadCountryBefore = false;
+  if (!wasVisited) {
+    Object.keys(state.stays).forEach(function(sid) {
+      var sp = asiaLuxuryProperties.find(function(p) { return p.id === parseInt(sid, 10); });
+      if (sp && sp.country === prop.country) hadCountryBefore = true;
+    });
+  }
+
+  if (wasVisited) {
+    delete state.stays[id];
+    showToast(t.removedStays);
+  } else {
+    state.stays[id] = { rating: 0, date: new Date().toISOString().slice(0, 7) };
+    playStampChime();
+    spawnStampBurst(triggerEl);
+    var totalStays = Object.keys(state.stays).length;
+    if (!hadCountryBefore) {
+      showToast(t.newCountryPrefix + ' ' + getPropCountry(prop) + '! \u00B7 ' + totalStays + ' ' + t.stayedCountSuffix);
+    } else if (totalStays === 3 || totalStays === 6 || totalStays === 15 || totalStays === 30) {
+      var tier = getCollectorTier(totalStays);
+      showToast('\u2605 ' + tier.name + ' \u00B7 ' + totalStays + ' ' + t.stayedCountSuffix);
+    } else {
+      showToast(t.markedVisited);
+    }
+  }
+
   localStorage.setItem('asia-luxury-stays', JSON.stringify(state.stays));
-  updateStaySection(id);
+  if (state.currentProperty && state.currentProperty.id === id) updateStaySection(id);
   updateStaysCount();
   renderStays();
-  updateMapMarkers();
+  updateMapMarkers(wasVisited ? null : id);
   applyFilters();
+
+  var marker = state.markers[id];
+  if (marker && marker.isPopupOpen && marker.isPopupOpen()) {
+    marker.setPopupContent(buildPopupHTML(prop));
+  }
+}
+
+document.getElementById('detail-been-there').addEventListener('click', function() {
+  if (!state.currentProperty) return;
+  toggleBeenThere(state.currentProperty.id, this);
 });
 
 document.getElementById('star-rating').addEventListener('click', function(e) {
@@ -1291,11 +1598,16 @@ document.getElementById('star-rating').addEventListener('click', function(e) {
   var rating = parseInt(star.dataset.star, 10);
   var id = state.currentProperty.id;
   if (!state.stays[id]) return;
-  state.stays[id].rating = rating;
+  // Tap the currently selected star again to clear rating back to unrated (0)
+  state.stays[id].rating = state.stays[id].rating === rating ? 0 : rating;
   localStorage.setItem('asia-luxury-stays', JSON.stringify(state.stays));
   updateStaySection(id);
   renderStays();
   updateMapMarkers();
+  var marker = state.markers[id];
+  if (marker && marker.isPopupOpen && marker.isPopupOpen()) {
+    marker.setPopupContent(buildPopupHTML(state.currentProperty));
+  }
 });
 
 document.getElementById('star-rating').addEventListener('mouseover', function(e) {
@@ -1317,11 +1629,30 @@ document.getElementById('star-rating').addEventListener('mouseout', function() {
 });
 
 // ═══════════════════════════════════════════════════════════
-//  MY STAYS
+//  MY STAYS & PASSPORT COLLECTOR PROGRESS
 // ═══════════════════════════════════════════════════════════
 function updateStaysCount() {
   var el = document.getElementById('stays-count');
   if (el) el.textContent = Object.keys(state.stays).length;
+}
+
+function showMyVisitedPins() {
+  state.filters.stayedOnly = !state.filters.stayedOnly;
+  applyFilters();
+  renderStays();
+  if (state.filters.stayedOnly) {
+    var coords = [];
+    Object.keys(state.stays).forEach(function(id) {
+      var p = asiaLuxuryProperties.find(function(x) { return x.id === parseInt(id, 10); });
+      if (p) coords.push([p.lat, p.lng]);
+    });
+    if (coords.length === 1) {
+      map.setView(coords[0], 12, { animate: true });
+    } else if (coords.length > 1) {
+      map.fitBounds(L.latLngBounds(coords), { padding: [55, 55], maxZoom: 12 });
+    }
+    if (isMobile()) closeSidebar();
+  }
 }
 
 function renderStays() {
@@ -1337,30 +1668,92 @@ function renderStays() {
   var stays = stayIds.map(function(id) {
     var prop = asiaLuxuryProperties.find(function(p) { return p.id === parseInt(id, 10); });
     return prop ? { prop: prop, stay: state.stays[id] } : null;
-  }).filter(Boolean).sort(function(a, b) { return b.stay.rating - a.stay.rating || a.prop.name.localeCompare(b.prop.name); });
+  }).filter(Boolean).sort(function(a, b) {
+    return (b.stay.rating || 0) - (a.stay.rating || 0) || a.prop.name.localeCompare(b.prop.name);
+  });
+
+  var isPushpin = state.pinStyle === 'pushpin';
+  var pinDotStyle = isPushpin
+    ? 'background:linear-gradient(145deg,#C82D3F,#861624);border:1.5px solid #F0D588;'
+    : 'background:linear-gradient(145deg,#0D7D59,#074F38);border:1.5px solid #D8B25E;';
 
   var items = stays.map(function(entry) {
     var prop = entry.prop, stay = entry.stay;
-    var mc = getMarkerColor(prop);
-    var starsHTML = '';
-    for (var i = 0; i < 5; i++) {
-      starsHTML += '<i class="' + (i < stay.rating ? 'fas' : 'far') + ' fa-star" style="font-size:13px;color:' + (i < stay.rating ? '#E59D1C' : '#D4CFC4') + '"></i>';
+    var r = stay.rating || 0;
+    var ratingRowHTML = '';
+    if (r > 0) {
+      var starsHTML = '';
+      for (var i = 0; i < 5; i++) {
+        starsHTML += '<i class="' + (i < r ? 'fas' : 'far') + ' fa-star" style="font-size:13px;color:' + (i < r ? '#E59D1C' : '#D4CFC4') + '"></i>';
+      }
+      ratingRowHTML = '<div style="margin-top:4px;display:flex;align-items:center;gap:6px;">' + starsHTML +
+        '<span style="font-size:10.5px;color:#888E99;">' + r + '/5' + (stay.date ? ' \u00B7 ' + stay.date : '') + '</span></div>';
+    } else {
+      ratingRowHTML = '<div style="margin-top:4px;font-size:10.5px;color:#888E99;">' +
+        t.unratedLabel + (stay.date ? ' \u00B7 ' + stay.date : '') + '</div>';
     }
     return '<div class="shortlist-item" onclick="openDetail(' + prop.id + ')">' +
-      '<div class="sl-pin" style="background:' + mc.color + '"></div>' +
+      '<div class="sl-pin" style="' + pinDotStyle + '"></div>' +
       '<div class="sl-info"><div class="sl-name">' + getPropName(prop) + '</div><div class="sl-city">' + getPropCity(prop) + ', ' + getPropCountry(prop) + '</div>' +
-      '<div style="margin-top:4px;display:flex;align-items:center;gap:6px;">' + starsHTML +
-      '<span style="font-size:10.5px;color:#888E99;">' + stay.rating + '/5' + (stay.date ? ' \u00B7 ' + stay.date : '') + '</span></div></div>' +
+      ratingRowHTML + '</div>' +
       '<button class="sl-remove" onclick="event.stopPropagation(); removeStay(' + prop.id + ')" title="Remove"><i class="fas fa-times"></i></button></div>';
   }).join('');
 
-  var avgRating = (stays.reduce(function(sum, s) { return sum + s.stay.rating; }, 0) / stays.length).toFixed(1);
+  var ratedStays = stays.filter(function(s) { return (s.stay.rating || 0) > 0; });
+  var avgRatingText = ratedStays.length > 0
+    ? ('\u2605 ' + (ratedStays.reduce(function(sum, s) { return sum + s.stay.rating; }, 0) / ratedStays.length).toFixed(1) + '/5')
+    : '';
+  var totalKeys = stays.reduce(function(sum, s) { return sum + (s.prop.michelinKeys || 0); }, 0);
   var countries = [];
-  stays.forEach(function(s) { if (countries.indexOf(s.prop.country) === -1) countries.push(s.prop.country); });
+  stays.forEach(function(s) {
+    var cName = getPropCountry(s.prop);
+    if (countries.indexOf(cName) === -1) countries.push(cName);
+  });
 
-  container.innerHTML = '<div style="padding:12px 14px;background:#EFF8F4;border:1px solid #C6E8D8;border-radius:12px;margin-bottom:12px;">' +
-    '<div style="font-size:13px;font-weight:700;color:#0A6C4D;margin-bottom:3px;"><i class="fas fa-suitcase"></i> ' + stays.length + ' ' + t.staysAcross + ' ' + countries.length + ' ' + (countries.length === 1 ? t.countryLabel : t.countriesLabel) + '</div>' +
-    '<div style="font-size:12px;color:#117A58;">' + t.averageRating + ' ' + avgRating + '/5 \u00B7 ' + countries.join(', ') + '</div></div>' +
+  var allCountries = {};
+  asiaLuxuryProperties.forEach(function(p) { allCountries[p.country] = true; });
+  var totalCountryCount = Object.keys(allCountries).length;
+
+  var tier = getCollectorTier(stays.length);
+  var pct = tier.nextTarget
+    ? Math.min(100, Math.round(((stays.length - tier.prevTarget + 1) / (tier.nextTarget - tier.prevTarget + 1)) * 100))
+    : 100;
+  var progressLabel = tier.nextTarget
+    ? (t.nextRankPrefix + ' ' + tier.nextName + ' (' + (tier.nextTarget - stays.length) + ' ' + t.moreStays + ')')
+    : t.maxRankReached;
+
+  var passportHTML =
+    '<div class="passport-card">' +
+      '<div class="passport-top">' +
+        '<div>' +
+          '<div class="passport-kicker">' + t.passportKicker + '</div>' +
+          '<div class="passport-tier">' + tier.name + '</div>' +
+        '</div>' +
+        '<div class="passport-seal' + (isPushpin ? ' is-pushpin' : '') + '" aria-hidden="true"><i class="fas ' + (isPushpin ? 'fa-thumbtack' : 'fa-check') + '"></i></div>' +
+      '</div>' +
+      '<div class="passport-metrics">' +
+        '<span><strong>' + stays.length + '</strong> / ' + asiaLuxuryProperties.length + ' ' + t.properties + '</span>' +
+        '<span class="passport-sep">\u00B7</span>' +
+        '<span><strong>' + countries.length + '</strong> / ' + totalCountryCount + ' ' + (countries.length === 1 ? t.countryLabel : t.countriesLabel) + '</span>' +
+        (totalKeys > 0 ? '<span class="passport-sep">\u00B7</span><span><strong>' + totalKeys + '</strong> ' + t.keysStayed + '</span>' : '') +
+      '</div>' +
+      '<div class="passport-bar-wrap">' +
+        '<div class="passport-bar-track"><div class="passport-bar-fill" style="width:' + pct + '%"></div></div>' +
+        '<div class="passport-bar-meta"><span>' + progressLabel + '</span>' + (avgRatingText ? '<span>' + avgRatingText + '</span>' : '') + '</div>' +
+      '</div>' +
+      '<button class="passport-show-btn" onclick="showMyVisitedPins()">' +
+        '<i class="fas fa-thumbtack"></i> ' + (state.filters.stayedOnly ? t.showAllPins : t.showMyPins) +
+      '</button>' +
+      '<div class="passport-style-row">' +
+        '<span class="passport-style-label">' + t.pinStyleLabel + '</span>' +
+        '<div class="pin-style-switch">' +
+          '<button type="button" data-pin-style="pushpin" class="' + (isPushpin ? 'active' : '') + '" onclick="setVisitedPinStyle(\'pushpin\')"><i class="fas fa-thumbtack"></i> <span>' + t.pinStylePushpin + '</span></button>' +
+          '<button type="button" data-pin-style="seal" class="' + (!isPushpin ? 'active' : '') + '" onclick="setVisitedPinStyle(\'seal\')"><i class="fas fa-check"></i> <span>' + t.pinStyleSeal + '</span></button>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+
+  container.innerHTML = passportHTML +
     items + '<div class="export-btns">' +
     '<button class="export-btn" onclick="exportStays(\'csv\')"><i class="fas fa-file-csv"></i> ' + t.exportCSV + '</button>' +
     '<button class="export-btn" onclick="exportStays(\'json\')"><i class="fas fa-code"></i> ' + t.exportJSON + '</button></div>';
@@ -1383,14 +1776,14 @@ function exportStays(format) {
   var items = stayIds.map(function(id) {
     var prop = asiaLuxuryProperties.find(function(p) { return p.id === parseInt(id, 10); });
     if (!prop) return null;
-    return Object.assign({}, prop, { myRating: state.stays[id].rating, stayDate: state.stays[id].date });
+    return Object.assign({}, prop, { myRating: state.stays[id].rating || null, stayDate: state.stays[id].date });
   }).filter(Boolean);
 
   var blob, filename;
   if (format === 'csv') {
     var headers = ['Name', 'City', 'Country', 'Type', 'Michelin Keys', 'Programs', 'Open Year', 'Private Onsen', 'My Rating', 'Stay Date', 'Latitude', 'Longitude'];
     var rows = items.map(function(p) {
-      return ['"' + p.name + '"', p.city, p.country, p.type, p.michelinKeys, '"' + p.programs.join('; ') + '"', p.openYear || '', p.privateOnsen ? 'Yes' : 'No', p.myRating, p.stayDate, p.lat, p.lng];
+      return ['"' + p.name + '"', p.city, p.country, p.type, p.michelinKeys, '"' + p.programs.join('; ') + '"', p.openYear || '', p.privateOnsen ? 'Yes' : 'No', p.myRating || '', p.stayDate, p.lat, p.lng];
     });
     var csv = [headers.join(',')].concat(rows.map(function(r) { return r.join(','); })).join('\n');
     blob = new Blob([csv], { type: 'text/csv' });
@@ -1407,11 +1800,18 @@ function exportStays(format) {
   showToast(getT().staysExported + ' ' + format.toUpperCase());
 }
 
-function updateMapMarkers() {
+function updateMapMarkers(justStampedId) {
   asiaLuxuryProperties.forEach(function(prop) {
     var marker = state.markers[prop.id];
-    if (marker) marker.setIcon(createMarkerIcon(prop));
+    if (marker) {
+      var isVisited = !!state.stays[prop.id];
+      marker.setIcon(createMarkerIcon(prop, justStampedId === prop.id));
+      marker.setZIndexOffset(isVisited ? 650 : 0);
+    }
   });
+  if (markerClusterGroup && markerClusterGroup.refreshClusters) {
+    markerClusterGroup.refreshClusters();
+  }
 }
 
 // ═══════════════════════════════════════════════════════════
@@ -1511,8 +1911,8 @@ function renderListOverlay() {
     if (sortBy === 'newest') return (b.openYear || 0) - (a.openYear || 0) || a.name.localeCompare(b.name);
     if (sortBy === 'oldest') return (a.openYear || 9999) - (b.openYear || 9999) || a.name.localeCompare(b.name);
     if (sortBy === 'myRating') {
-      var ra = state.stays[a.id] ? state.stays[a.id].rating : 0;
-      var rb = state.stays[b.id] ? state.stays[b.id].rating : 0;
+      var ra = state.stays[a.id] ? (state.stays[a.id].rating || 0) : -1;
+      var rb = state.stays[b.id] ? (state.stays[b.id].rating || 0) : -1;
       return rb - ra || a.name.localeCompare(b.name);
     }
     return 0;
@@ -1559,10 +1959,14 @@ function renderListOverlay() {
     var stayBadge = '';
     if (stay) {
       var starsHTML = '';
-      for (var i = 0; i < 5; i++) {
-        starsHTML += '<i class="' + (i < stay.rating ? 'fas' : 'far') + ' fa-star" style="font-size:9px;color:' + (i < stay.rating ? '#E59D1C' : '#D4CFC4') + '"></i>';
+      if ((stay.rating || 0) > 0) {
+        starsHTML = ' ';
+        for (var i = 0; i < 5; i++) {
+          starsHTML += '<i class="' + (i < stay.rating ? 'fas' : 'far') + ' fa-star" style="font-size:9px;color:' + (i < stay.rating ? '#E59D1C' : '#D4CFC4') + '"></i>';
+        }
       }
-      stayBadge = '<span class="stay-badge"><i class="fas fa-check-circle"></i> ' + t.beenThereDone + ' ' + starsHTML + '</span>';
+      var sbIcon = state.pinStyle === 'pushpin' ? 'fa-thumbtack' : 'fa-check-circle';
+      stayBadge = '<span class="stay-badge"><i class="fas ' + sbIcon + '"></i> ' + t.beenThereDone + starsHTML + '</span>';
     }
 
     return '<div class="list-card" onclick="openDetail(' + prop.id + '); closeListView();">' +
