@@ -1,0 +1,6 @@
+{
+  "name": "Asia Luxury Hotels & Resorts — Interactive Map",
+  "description": "Bilingual (EN / 繁體中文) interactive luxury hotel map and 12-month seasonal cultural trip planner across Asia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

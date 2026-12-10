@@ -1,0 +1,507 @@
+{
+  "hotelId": 18,
+  "hotelName": "東京君悅酒店 (Grand Hyatt Tokyo)",
+  "city": "東京",
+  "country": "Japan",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    12
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "annualOverview": "直通六本木新城並坐落於櫸坂通（Keyakizaka Street）旁，東京君悅酒店（Grand Hyatt Tokyo）集結十間餐飲空間——包含 The Oak Door、The French Kitchen、Fiorentina、旬坊（Shunbou）、六六（Roku Roku）與現場爵士酒吧 Maduro——以及紅花崗岩泳池的 Nagomi 水療中心；都市節奏在毛利庭園春櫻、秋日楓葉與櫸坂通冬日燈飾中最為亮眼[span_146](start_span)[span_146](end_span)[span_147](start_span)[span_147](end_span)。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～10°C清爽晴朗的冬日結合 Fiorentina 草莓下午茶與 Nagomi 水療熱湯，假期後人潮較平穩[span_148](start_span)[span_148](end_span)[span_149](start_span)[span_149](end_span)。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fiorentina 於十二月二十六日至二月二十八日推出季節草莓下午茶，旬坊與六六呈獻冬旬懷石與壽司套餐，Maduro 亦有每晚現場爵士演出[span_150](start_span)[span_150](end_span)[span_151](start_span)[span_151](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "Fiorentina 季節草莓下午茶 (Seasonal Strawberry Afternoon Tea at Fiorentina)",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-28",
+          "note": "於義式咖啡廳呈獻以日本冬日草莓與鹹點為主題的下午茶[span_152](start_span)[span_152](end_span)[span_153](start_span)[span_153](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nagomi 水療中心紅花崗岩泳池與日式浴池",
+          "scope": "on-property",
+          "detail": "於五樓燈光映照的花崗岩泳池、按摩浴池與乾式桑拿中暖身[span_154](start_span)[span_154](end_span)[span_155](start_span)[span_155](end_span)。"
+        },
+        {
+          "title": "Maduro 現場爵士與雪茄時光",
+          "scope": "on-property",
+          "detail": "於四樓酒吧伴隨每晚現場爵士樂與珍稀威士忌度過冬夜[span_156](start_span)[span_156](end_span)[span_157](start_span)[span_157](end_span)。"
+        },
+        {
+          "title": "The Oak Door 木火牛排晚宴",
+          "scope": "on-property",
+          "detail": "於六本木牛排館品味乾式熟成牛排與新世界酒款[span_158](start_span)[span_158](end_span)[span_159](start_span)[span_159](end_span)。"
+        }
+      ],
+      "insiderTip": "若希望使用十樓嘉宾軒酒廊（Grand Club）享早餐、下午茶與晚間香檳及熱食小點，可考慮預訂對應客房或套房[span_160](start_span)[span_160](end_span)[span_161](start_span)[span_161](end_span)。"
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "3～11°C寒冷乾燥的天空提供從容的餐飲體驗與草莓下午茶尾聲，並可室內串遊六本木新城[span_162](start_span)[span_162](end_span)[span_163](start_span)[span_163](end_span)。",
+      "weather": {
+        "tempMinC": 3,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "Fiorentina 糕點店於情人節期間推出手工巧克力，草莓下午茶亦持續至二月二十八日，中餐「Chinaroom」則供應暖心點心與北京烤鴨[span_164](start_span)[span_164](end_span)[span_165](start_span)[span_165](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "Fiorentina 季節草莓下午茶 (Seasonal Strawberry Afternoon Tea at Fiorentina)",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-28",
+          "note": "冬季草莓下午茶最後一個月（15:00～17:00）[span_166](start_span)[span_166](end_span)[span_167](start_span)[span_167](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Chinaroom 點心與粵菜美饌",
+          "scope": "on-property",
+          "detail": "於六樓餐廳享用手工點心與冬日中華料理[span_168](start_span)[span_168](end_span)[span_169](start_span)[span_169](end_span)。"
+        },
+        {
+          "title": "東京城市景觀展望台 (Tokyo City View) 晴空賞景",
+          "scope": "nearby-cultural",
+          "detail": "室內步行約3分鐘至森大樓52樓展望台，於冬日晴空下眺望富士山[span_170](start_span)[span_170](end_span)[span_171](start_span)[span_171](end_span)。"
+        }
+      ],
+      "insiderTip": "二月是預約櫸坂鐵板燒與六六壽司吧台席位相對輕鬆的月份[span_172](start_span)[span_172](end_span)[span_173](start_span)[span_173](end_span)。"
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "6～14°C溫和春氣讓鄰近毛利庭園與櫻坂於三月下旬迎來點燈櫻花[span_174](start_span)[span_174](end_span)[span_175](start_span)[span_175](end_span)。",
+      "weather": {
+        "tempMinC": 6,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "三月下旬距櫸坂入口僅數步之遙的毛利庭園與櫻坂染上櫻花，Fiorentina 露台亦漸添春意[span_176](start_span)[span_176](end_span)[span_177](start_span)[span_177](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約8分鐘車程的國立新美術館推出的維多利亞與艾伯特博物館特展[span_178](start_span)[span_178](end_span)[span_179](start_span)[span_179](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "毛利庭園與櫻坂晚間賞櫻散步",
+          "scope": "nearby-cultural",
+          "detail": "步出酒店即可於江戶池泉旁欣賞點燈櫻花[span_180](start_span)[span_180](end_span)[span_181](start_span)[span_181](end_span)。"
+        },
+        {
+          "title": "Fiorentina 戶外露台濃縮咖啡與午餐",
+          "scope": "on-property",
+          "detail": "於面櫸坂通的明亮義式露台上，感受六本木春日氣息[span_182](start_span)[span_182](end_span)[span_183](start_span)[span_183](end_span)。"
+        }
+      ],
+      "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂[span_184](start_span)[span_184](end_span)[span_185](start_span)[span_185](end_span)。"
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "peak",
+      "ratingReason": "11～19°C宜人春日帶來六本木與麻布十番櫻花盛景，森美術館亦於四月下旬推出年度特展[span_186](start_span)[span_186](end_span)[span_187](start_span)[span_187](end_span)。",
+      "weather": {
+        "tempMinC": 11,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "四月上旬六本木新城與鄰近青山靈園櫻花盛開，直通的森美術館亦於四月二十九日推出2027年度當代藝術特展[span_188](start_span)[span_188](end_span)[span_189](start_span)[span_189](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "於國立新美術館舉行的舞台與銀幕經典藝術特展[span_190](start_span)[span_190](end_span)[span_191](start_span)[span_191](end_span)。"
+        },
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "於六本木新城直通的森美術館舉行的2027年度重要特展[span_192](start_span)[span_192](end_span)[span_193](start_span)[span_193](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The French Kitchen 戶外露台早午餐",
+          "scope": "on-property",
+          "detail": "於溫和春陽下，搭配香檳享用季節法式小酒館早午餐[span_194](start_span)[span_194](end_span)[span_195](start_span)[span_195](end_span)。"
+        },
+        {
+          "title": "麻布十番街區散步",
+          "scope": "nearby-cultural",
+          "detail": "往山下步行約8分鐘，走訪百年鯛魚燒店、烘焙坊與特色小店[span_196](start_span)[span_196](end_span)[span_197](start_span)[span_197](end_span)。"
+        }
+      ],
+      "insiderTip": "若想自高樓層直望櫸坂通與東京鐵塔夜色，可考慮高樓層東京鐵塔景觀客房[span_198](start_span)[span_198](end_span)[span_199](start_span)[span_199](end_span)。"
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "16～24°C溫暖微風的天候在黃金週後適合 The Oak Door 與 Fiorentina 露台用餐及參觀森美術館[span_200](start_span)[span_200](end_span)[span_201](start_span)[span_201](end_span)。",
+      "weather": {
+        "tempMinC": 16,
+        "tempMaxC": 24,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "酒店旁櫸坂通櫸木染上翠綠，營造林蔭大道氛圍，適合戶外餐前小酌[span_202](start_span)[span_202](end_span)[span_203](start_span)[span_203](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "直通六本木新城的森美術館2027年度重要特展[span_204](start_span)[span_204](end_span)[span_205](start_span)[span_205](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "森美術館與高空展望台午後",
+          "scope": "nearby-cultural",
+          "detail": "於53樓欣賞當代藝術展後，前往戶外東京城市景觀展望台[span_206](start_span)[span_206](end_span)[span_207](start_span)[span_207](end_span)。"
+        },
+        {
+          "title": "櫸坂鐵板燒午餐",
+          "scope": "on-property",
+          "detail": "於四樓鐵板燒餐廳欣賞主廚現煎春旬蔬菜與和牛[span_208](start_span)[span_208](end_span)[span_209](start_span)[span_209](end_span)。"
+        }
+      ],
+      "insiderTip": "建議避開五月一日至六日黃金週，改選五月月中旬至下旬平日以享較從容的 Nagomi 水療時段[span_210](start_span)[span_210](end_span)[span_211](start_span)[span_211](end_span)。"
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨陣雨與高濕度影響露台用餐，但六本木新城室內商場、影城與地鐵通道讓移動不受雨淋[span_212](start_span)[span_212](end_span)[span_213](start_span)[span_213](end_span)。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "wellness-retreat",
+        "art-design"
+      ],
+      "seasonalHighlights": "室內連通道直接連接六本木新城逾200間店舖、TOHO 影城、森美術館與六本木站，雨天無須撐傘[span_214](start_span)[span_214](end_span)[span_215](start_span)[span_215](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "DIVA",
+          "startDate": "2027-03-24",
+          "endDate": "2027-07-19",
+          "note": "距此約8分鐘車程的國立新美術館雨日藝文行程[span_216](start_span)[span_216](end_span)[span_217](start_span)[span_217](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "Nagomi 水療中心雨日身心護理",
+          "scope": "on-property",
+          "detail": "於六月陣雨時於室內體驗檜木香氛按摩與花崗岩泳池暢游[span_218](start_span)[span_218](end_span)[span_219](start_span)[span_219](end_span)。"
+        },
+        {
+          "title": "六六 (Roku Roku) 雨日壽司割烹",
+          "scope": "on-property",
+          "detail": "於六樓清幽檜木板前品味當令豐洲海鮮[span_220](start_span)[span_220](end_span)[span_221](start_span)[span_221](end_span)。"
+        }
+      ],
+      "insiderTip": "六月訂房較為從容，凱悅天地（World of Hyatt）高階會員升等套房的機會相對較佳[span_222](start_span)[span_222](end_span)[span_223](start_span)[span_223](end_span)。"
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，但 The French Kitchen 夏季露台與六本木新城室內設施具吸引力[span_224](start_span)[span_224](end_span)[span_225](start_span)[span_225](end_span)。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 31,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "The Oak Door 與 The French Kitchen 推出夏季晚間啤酒與香檳暢飲方案，六本木新城亦舉辦夏季活動[span_226](start_span)[span_226](end_span)[span_227](start_span)[span_227](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "直通六本木新城的空調當代藝術展[span_228](start_span)[span_228](end_span)[span_229](start_span)[span_229](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "The Oak Door Bar 晚間香檳暢飲",
+          "scope": "on-property",
+          "detail": "於室內搭配冰涼調酒、漢堡與熱鬧國際氛圍消暑[span_230](start_span)[span_230](end_span)[span_231](start_span)[span_231](end_span)。"
+        },
+        {
+          "title": "旬坊 (Shunbou) 清涼夏季懷石",
+          "scope": "on-property",
+          "detail": "於沉靜日式空間中，搭配冰涼清酒品味當季香魚[span_232](start_span)[span_232](end_span)[span_233](start_span)[span_233](end_span)。"
+        }
+      ],
+      "insiderTip": "七月正午可利用六本木新城地下通道前往日比谷線車站，減少戶外日曬[span_234](start_span)[span_234](end_span)[span_235](start_span)[span_235](end_span)。"
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "25～33°C暑氣與颱風潛勢讓正午戶外散步較吃力，但八月下旬麻布十番納涼祭增添在地活力[span_236](start_span)[span_236](end_span)[span_237](start_span)[span_237](end_span)。",
+      "weather": {
+        "tempMinC": 25,
+        "tempMaxC": 33,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "extreme-heat",
+        "monsoon-risk",
+        "festivals"
+      ],
+      "seasonalHighlights": "八月下旬步行約8分鐘下坡即可抵達麻布十番納涼祭，六本木新城亦常有盆踊舞活動[span_238](start_span)[span_238](end_span)[span_239](start_span)[span_239](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
+          "startDate": "2027-04-29",
+          "endDate": "2027-09-23",
+          "note": "六本木森美術館重要當代藝術展[span_240](start_span)[span_240](end_span)[span_241](start_span)[span_241](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "麻布十番納涼夏祭行程",
+          "scope": "nearby-cultural",
+          "detail": "八月下旬下坡漫步，品嚐周邊餐廳推出的特色夏日小吃[span_242](start_span)[span_242](end_span)[span_243](start_span)[span_243](end_span)。"
+        },
+        {
+          "title": "嘉宾軒酒廊 (Grand Club Lounge) 全日避暑",
+          "scope": "on-property",
+          "detail": "八月正午高溫時，於十樓酒廊享用冰涼飲品與輕食[span_244](start_span)[span_244](end_span)[span_245](start_span)[span_245](end_span)。"
+        }
+      ],
+      "insiderTip": "可向禮賓部查詢六本木新城盆踊舞確切日期，體驗穿著浴衣參與夏夜活動[span_246](start_span)[span_246](end_span)[span_247](start_span)[span_247](end_span)。"
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "moderate",
+      "ratingReason": "21～28°C仍有餘溫且處於颱風降雨期，露台天候較多變，但鄰近美術館秋季特展陸續揭幕[span_248](start_span)[span_248](end_span)[span_249](start_span)[span_249](end_span)。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 28,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "art-design",
+        "culinary-peak"
+      ],
+      "seasonalHighlights": "距此約8分鐘車程外的國立新美術館推出歐洲古典名畫展，旬坊與 The French Kitchen 亦逐步加入初秋菇蕈與栗子[span_250](start_span)[span_250](end_span)[span_251](start_span)[span_251](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "距此約8分鐘車程的國立新美術館舉行的歐洲古典名畫特展[span_252](start_span)[span_252](end_span)[span_253](start_span)[span_253](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "列支敦士登王室珍藏歐洲名畫展",
+          "scope": "nearby-cultural",
+          "detail": "九月雨天午後往返約8分鐘即可欣賞歐洲藝術館藏[span_254](start_span)[span_254](end_span)[span_255](start_span)[span_255](end_span)。"
+        },
+        {
+          "title": "The French Kitchen 初秋晚宴",
+          "scope": "on-property",
+          "detail": "以初秋日本食材演繹經典小酒館菜色[span_256](start_span)[span_256](end_span)[span_257](start_span)[span_257](end_span)。"
+        }
+      ],
+      "insiderTip": "九月於 Fiorentina 訂位時可保留室內或露台彈性，室內亦可感受櫸坂通氛圍[span_258](start_span)[span_258](end_span)[span_259](start_span)[span_259](end_span)。"
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的秋氣讓櫸坂通露台用餐、六本木看展與旬坊松茸懷石皆十分自在[span_260](start_span)[span_260](end_span)[span_261](start_span)[span_261](end_span)。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "shoulder-sweet-spot",
+        "culinary-peak",
+        "art-design"
+      ],
+      "seasonalHighlights": "約20°C舒適秋陽照亮櫸坂通精品店與毛利庭園，旬坊亦迎來松茸旬味[span_262](start_span)[span_262](end_span)[span_263](start_span)[span_263](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲藝術特展[span_264](start_span)[span_264](end_span)[span_265](start_span)[span_265](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "旬坊 (Shunbou) 秋季松茸懷石",
+          "scope": "on-property",
+          "detail": "於六樓品味香氣松茸高湯與當令日式旬味[span_266](start_span)[span_266](end_span)[span_267](start_span)[span_267](end_span)。"
+        },
+        {
+          "title": "根津美術館與表參道秋日散步",
+          "scope": "nearby-cultural",
+          "detail": "搭計程車約10分鐘前往隈研吾設計的竹林美術館與林間庭園[span_268](start_span)[span_268](end_span)[span_269](start_span)[span_269](end_span)。"
+        }
+      ],
+      "insiderTip": "十月是六本木商務與休閒旅遊旺季，建議提前3至4個月預訂[span_270](start_span)[span_270](end_span)[span_271](start_span)[span_271](end_span)。"
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C乾爽晴朗的秋日結合秋色與十一月中旬起點燈的櫸坂通約80萬顆銀藍燈飾[span_272](start_span)[span_272](end_span)[span_273](start_span)[span_273](end_span)。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "十一月上旬至中旬起，Fiorentina 窗外的櫸坂通點亮約80萬顆「雪與藍（Snow & Blue）」LED燈飾，並框出點燈的東京鐵塔[span_274](start_span)[span_274](end_span)[span_275](start_span)[span_275](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "古韻回響：列支敦士登王室珍藏歐洲名畫展 (Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein)",
+          "startDate": "2027-09-08",
+          "endDate": "2027-12-06",
+          "note": "於國立新美術館舉行的歐洲名畫特展[span_276](start_span)[span_276](end_span)[span_277](start_span)[span_277](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "櫸坂通燈飾與東京鐵塔散步",
+          "scope": "nearby-cultural",
+          "detail": "17:00左右步出即可欣賞約400公尺櫸木大道點亮的銀藍燈海[span_278](start_span)[span_278](end_span)[span_279](start_span)[span_279](end_span)。"
+        },
+        {
+          "title": "Fiorentina 靠窗晚宴",
+          "scope": "on-property",
+          "detail": "搭配義大利葡萄酒與手工義大利麵，俯瞰櫸坂通節慶燈火[span_280](start_span)[span_280](end_span)[span_281](start_span)[span_281](end_span)。"
+        }
+      ],
+      "insiderTip": "十一月燈飾點燈後 Fiorentina 靠窗座位相當熱門，建議提前數週預約[span_282](start_span)[span_282](end_span)[span_283](start_span)[span_283](end_span)。"
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽晴朗的冬日帶來六本木聖誕市集、十間餐廳節慶晚宴與櫸坂通璀璨燈飾[span_284](start_span)[span_284](end_span)[span_285](start_span)[span_285](end_span)。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "culinary-peak",
+        "festivals",
+        "art-design"
+      ],
+      "seasonalHighlights": "相鄰六本木新城舉行德式聖誕市集，酒店亦於各餐廳推出聖誕晚宴、12月31日至1月3日新年套餐，並自12月26日起推出草莓下午茶[span_286](start_span)[span_286](end_span)[span_287](start_span)[span_287](end_span)。",
+      "oneTimeEvents": [
+        {
+          "title": "Fiorentina 季節草莓下午茶 (Seasonal Strawberry Afternoon Tea at Fiorentina)",
+          "startDate": "2026-12-26",
+          "endDate": "2027-02-28",
+          "note": "於義式咖啡廳呈獻的日本冬日草莓下午茶[span_288](start_span)[span_288](end_span)[span_289](start_span)[span_289](end_span)。"
+        }
+      ],
+      "topActivities": [
+        {
+          "title": "六本木新城聖誕市集與燈飾",
+          "scope": "nearby-cultural",
+          "detail": "步行約2分鐘即可前往，品嚐熱紅酒並欣賞櫸坂通燈海[span_290](start_span)[span_290](end_span)[span_291](start_span)[span_291](end_span)。"
+        },
+        {
+          "title": "The Oak Door 或旬坊節慶晚宴",
+          "scope": "on-property",
+          "detail": "以節慶套餐與 Maduro 現場爵士樂歡慶聖誕與跨年[span_292](start_span)[span_292](end_span)[span_293](start_span)[span_293](end_span)。"
+        }
+      ],
+      "insiderTip": "十二月上旬至中旬兼具完整燈飾與聖誕市集氛圍，房價亦較十二月二十三日至三十一日高峰平穩[span_294](start_span)[span_294](end_span)[span_295](start_span)[span_295](end_span)。"
+    }
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "hotelId": 263,
+  "hotelName": "御宿 The Earth (Oyado The Earth)",
+  "city": "鳥羽",
+  "country": "日本",
+  "researchedAt": "2026-12-09",
+  "bestMonths": [
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "shoulderMonths": [
+    1,
+    2,
+    5,
+    9
+  ],
+  "avoidMonths": [
+    6,
+    7,
+    8
+  ],
+  "annualOverview": "坐擁伊勢志摩國立公園內俯瞰太平洋的松林海岬，這座僅接待13歲以上賓客的旅宿，每間海景套房皆配私人「龍之巢（Ryunosu）」露天風呂，並設24小時開放的海濱大浴場與提供伊勢志摩懷石料理的 Dining Arashi；秋冬至春季的伊勢龍蝦季與清澈海上日出構成其亮眼時段[span_133](start_span)[span_133](end_span)。",
+  "months": {
+    "1": {
+      "monthName": "一月",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "high",
+      "ratingReason": "2～10°C清爽晴朗的太平洋冬日，帶來海面日出、伊勢龍蝦旬味與伊勢神宮新年參拜[span_134](start_span)[span_134](end_span)。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 10,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "festivals"
+      ],
+      "seasonalHighlights": "十月一日至四月三十日的伊勢龍蝦季正值冬旬美味，搭配肥美鳥羽牡蠣與松阪牛登上 Dining Arashi 餐桌，鄰近伊勢神宮亦迎來初詣參拜人潮[span_135](start_span)[span_135](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "海岬私人露天風呂太平洋日出泡湯",
+          "scope": "on-property",
+          "detail": "於套房龍之巢溫泉露台池中，看著朝陽自太平洋海面升起[span_136](start_span)[span_136](end_span)。"
+        },
+        {
+          "title": "Dining Arashi 冬季伊勢龍蝦與松阪牛懷石",
+          "scope": "on-property",
+          "detail": "俯瞰海岬，搭配日本葡萄酒品嚐新鮮鳥羽伊勢龍蝦與冬日牡蠣[span_137](start_span)[span_137](end_span)。"
+        },
+        {
+          "title": "伊勢神宮（內宮與外宮）晨間參拜",
+          "scope": "concierge-access",
+          "detail": "往內陸車程約35分鐘，於古老杉木林間走訪神道聖地[span_138](start_span)[span_138](end_span)。"
+        }
+      ],
+      "insiderTip": "本館僅接待13歲以上賓客，且全館（包含私人浴池套房）皆嚴格禁止刺青，預訂前請先留意相關規範[span_139](start_span)[span_139](end_span)。"
+    },
+    "2": {
+      "monthName": "February",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "2～11°C寒冷晴朗的海岸冬日人潮較少，鳥羽冬季牡蠣與伊勢龍蝦風味濃郁[span_140](start_span)[span_140](end_span)。",
+      "weather": {
+        "tempMinC": 2,
+        "tempMaxC": 11,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "浦村牡蠣與甘甜伊勢龍蝦處於冬日肥美期，冬夜晴空下觀景台亦適合仰望星辰[span_141](start_span)[span_141](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "24小時海濱大浴場（UNERI 與 URUMI）",
+          "scope": "on-property",
+          "detail": "於冬夜星光下泡湯，聆聽太平洋浪濤拍打下方峭壁[span_142](start_span)[span_142](end_span)。"
+        },
+        {
+          "title": "海女小屋（Ama-goya）海鮮體驗",
+          "scope": "concierge-access",
+          "detail": "前往鄰近相差，與在地海女交流並品嚐炭烤貝類[span_143](start_span)[span_143](end_span)。"
+        }
+      ],
+      "insiderTip": "若偏好房內私密用餐可考慮尊榮套房，一般套房則於面海的 Dining Arashi 用餐（多設17:30或19:00場次）[span_144](start_span)[span_144](end_span)。"
+    },
+    "3": {
+      "monthName": "March",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "moderate",
+      "ratingReason": "5～14°C溫和晴朗的海岸春日，兼具海岬步道舒適度與季末伊勢龍蝦、真鯛旬味[span_145](start_span)[span_145](end_span)。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 14,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "溫和海風讓海岬林徑適合散步，Dining Arashi 亦以伊勢龍蝦與春旬真鯛搭配葡萄酒呈現懷石料理[span_146](start_span)[span_146](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "海岬步道與觀景台散步",
+          "scope": "on-property",
+          "detail": "沿著館內原生林徑前往臨崖太平洋觀景點[span_147](start_span)[span_147](end_span)。"
+        },
+        {
+          "title": "御木本真珠島文化行程",
+          "scope": "nearby-cultural",
+          "detail": "走訪鳥羽養殖珍珠發源地，觀賞傳統白衣海女示範[span_148](start_span)[span_148](end_span)。"
+        }
+      ],
+      "insiderTip": "可利用自鳥羽站提供的免費接駁車（約25分鐘），若希望減少房內階梯可洽詢無障礙設計套房[span_149](start_span)[span_149](end_span)。"
+    },
+    "4": {
+      "monthName": "April",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～19°C溫和春日帶來伊勢志摩櫻花，並迎來伊勢龍蝦季最後一個月[span_150](start_span)[span_150](end_span)。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 19,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "cherry-blossom",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "四月上旬伊勢宮川與鳥羽城山公園櫻花綻放，並可把握四月三十日伊勢龍蝦季結束前的最後幾週[span_151](start_span)[span_151](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末伊勢龍蝦與春季懷石料理",
+          "scope": "on-property",
+          "detail": "五月一日夏季禁漁期展開前，把握品嚐甘甜伊勢龍蝦的機會[span_152](start_span)[span_152](end_span)。"
+        },
+        {
+          "title": "伊勢神宮與托福橫丁賞櫻散步",
+          "scope": "concierge-access",
+          "detail": "結合參拜行程、江戶老街與現做赤福餅[span_153](start_span)[span_153](end_span)。"
+        }
+      ],
+      "insiderTip": "若以伊勢龍蝦為重點請於四月三十日前造訪，若有飲食忌口請於訂房時一併告知[span_154](start_span)[span_154](end_span)。"
+    },
+    "5": {
+      "monthName": "May",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "moderate",
+      "ratingReason": "15～23°C溫暖清爽的海岸春日，在黃金週後迎來伊勢志摩野生鮑魚季與翠綠海岬[span_155](start_span)[span_155](end_span)。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 23,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "shoulder-sweet-spot",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "伊勢龍蝦進入夏季繁殖期休養之際，珍貴的野生伊勢志摩鮑魚與蠑螺成為餐桌焦點，海岬林木亦一片翠綠[span_156](start_span)[span_156](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季野生伊勢志摩鮑魚懷石",
+          "scope": "on-property",
+          "detail": "於 Dining Arashi 搭配清爽白酒，品味蒸煮與奶油煎炙的野生鮑魚[span_157](start_span)[span_157](end_span)。"
+        },
+        {
+          "title": "60分鐘預約制療癒浴池時光",
+          "scope": "on-property",
+          "detail": "預約獨立設計的療癒浴池，於午後俯瞰海景放鬆[span_158](start_span)[span_158](end_span)。"
+        }
+      ],
+      "insiderTip": "五月黃金週後海岬氛圍清幽，亦適合泳池套房天氣[span_159](start_span)[span_159](end_span)。"
+    },
+    "6": {
+      "monthName": "June",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "low",
+      "ratingReason": "19～26°C梅雨帶來陣雨與海霧，日出視野較受限[span_160](start_span)[span_160](end_span)。",
+      "weather": {
+        "tempMinC": 19,
+        "tempMaxC": 26,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "monsoon-risk",
+        "onsen-season",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "雨霧輕籠原生林海岬，營造沉靜氛圍，野生夏季鮑魚與岩牡蠣則於 Dining Arashi 登場[span_161](start_span)[span_161](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "雨日私人溫泉與桑拿靜休",
+          "scope": "on-property",
+          "detail": "若入住豪華套房或泳池套房，可於六月雨勢中享受私人桑拿與有頂露台泡湯[span_162](start_span)[span_162](end_span)。"
+        },
+        {
+          "title": "鳥羽水族館室內行程",
+          "scope": "nearby-cultural",
+          "detail": "往北車程約25分鐘，於室內欣賞日本唯一飼育儒艮的水族館[span_163](start_span)[span_163](end_span)。"
+        }
+      ],
+      "insiderTip": "六月平日訂房較為從容，適合以泡湯與美饌為主的安靜行程[span_164](start_span)[span_164](end_span)。"
+    },
+    "7": {
+      "monthName": "July",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "23～30°C高溫潮濕讓泡湯較暖，但有鳥羽港祭煙火與夏季鮑魚[span_165](start_span)[span_165](end_span)。",
+      "weather": {
+        "tempMinC": 23,
+        "tempMaxC": 30,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "festivals",
+        "extreme-heat",
+        "monsoon-risk"
+      ],
+      "seasonalHighlights": "七月下旬鳥羽港祭於灣區施放數千發煙火，野生伊勢志摩鮑魚與岩牡蠣亦處於產季[span_166](start_span)[span_166](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "泳池套房私人加溫泳池與海景露台",
+          "scope": "on-property",
+          "detail": "於約168平方公尺泳池套房中，享有私人泳池、桑拿與露天溫泉[span_167](start_span)[span_167](end_span)。"
+        },
+        {
+          "title": "鳥羽港祭煙火行程",
+          "scope": "concierge-access",
+          "detail": "七月下旬前往鳥羽港，欣賞映照海面的夏夜煙火[span_168](start_span)[span_168](end_span)。"
+        }
+      ],
+      "insiderTip": "海岬步道建議安排於上午9:00前，晚間則可在夏夜微風中享受露台浴池[span_169](start_span)[span_169](end_span)。"
+    },
+    "8": {
+      "monthName": "August",
+      "propertyStatus": "open",
+      "visitRating": 1,
+      "crowdLevel": "high",
+      "ratingReason": "24～31°C暑氣與颱風風險較高，適合以空調海景套房、私人泳池與晚間海風為主[span_170](start_span)[span_170](end_span)。",
+      "weather": {
+        "tempMinC": 24,
+        "tempMaxC": 31,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "extreme-heat",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "夏季鮑魚、真鯛與松阪牛點亮 Dining Arashi，少光害的太平洋海岬晴夜亦可仰望星空[span_171](start_span)[span_171](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "深夜海岸泡湯與觀星",
+          "scope": "on-property",
+          "detail": "於套房戶外浴池中伴隨太平洋浪聲與星空放鬆[span_172](start_span)[span_172](end_span)。"
+        },
+        {
+          "title": "夏季鮑魚與冰涼白酒佐餐",
+          "scope": "on-property",
+          "detail": "於 Dining Arashi 品味冰涼伊勢志摩生魚片與白酒[span_173](start_span)[span_173](end_span)。"
+        }
+      ],
+      "insiderTip": "八月下旬若遇太平洋颱風可能帶來較大浪湧與風勢，建議保留行程彈性[span_174](start_span)[span_174](end_span)。"
+    },
+    "9": {
+      "monthName": "September",
+      "propertyStatus": "open",
+      "visitRating": 2,
+      "crowdLevel": "low",
+      "ratingReason": "21～27°C溫暖海日偶有颱風陣雨，隨晚間轉涼與龍蝦季將至而渐趨舒適[span_175](start_span)[span_175](end_span)。",
+      "weather": {
+        "tempMinC": 21,
+        "tempMaxC": 27,
+        "rainLevel": "high"
+      },
+      "tags": [
+        "culinary-peak",
+        "monsoon-risk",
+        "shoulder-sweet-spot"
+      ],
+      "seasonalHighlights": "野生夏季鮑魚進入尾聲，松阪牛與三重秋收食材亦陸續登場，暑假人潮漸退[span_176](start_span)[span_176](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "季末野生鮑魚懷石料理",
+          "scope": "on-property",
+          "detail": "把握伊勢志摩夏季鮑魚產季尾聲[span_177](start_span)[span_177](end_span)。"
+        },
+        {
+          "title": "石神先生（神明神社）林間參拜",
+          "scope": "nearby-cultural",
+          "detail": "造訪鄰近相差深受海女信仰敬重的林間神社[span_178](start_span)[span_178](end_span)。"
+        }
+      ],
+      "insiderTip": "若以伊勢龍蝦為主要目標可安排十月一日以後，九月則較為安靜且適合鮑魚愛好者[span_179](start_span)[span_179](end_span)。"
+    },
+    "10": {
+      "monthName": "October",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "15～22°C清爽舒適的海岸秋日，迎來十月一日伊勢龍蝦開季[span_180](start_span)[span_180](end_span)。",
+      "weather": {
+        "tempMinC": 15,
+        "tempMaxC": 22,
+        "rainLevel": "moderate"
+      },
+      "tags": [
+        "culinary-peak",
+        "onsen-season",
+        "wildlife-nature"
+      ],
+      "seasonalHighlights": "伊勢志摩代表性伊勢龍蝦於十月一日開季，十月中旬伊勢神宮亦舉行神嘗祭，海面日出亦渐趨清澈[span_181](start_span)[span_181](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "開季伊勢龍蝦懷石料理",
+          "scope": "on-property",
+          "detail": "於 Dining Arashi 品嚐生食、炭烤與燉煮等多重風味的三重伊勢龍蝦[span_182](start_span)[span_182](end_span)。"
+        },
+        {
+          "title": "伊勢神宮神嘗祭秋收祭典",
+          "scope": "concierge-access",
+          "detail": "十月中旬前往伊勢神宮，見證神道重要年度稻作感謝祭典[span_183](start_span)[span_183](end_span)。"
+        }
+      ],
+      "insiderTip": "伊勢龍蝦開季吸引眾多饕客造訪鳥羽，十月住宿建議提前4至5個月預訂[span_184](start_span)[span_184](end_span)。"
+    },
+    "11": {
+      "monthName": "November",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "10～17°C涼爽晴朗的海岸秋日，帶來清晰海面日出、伊勢神宮紅葉與伊勢龍蝦盛期[span_185](start_span)[span_185](end_span)。",
+      "weather": {
+        "tempMinC": 10,
+        "tempMaxC": 17,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "autumn-foliage",
+        "culinary-peak",
+        "onsen-season"
+      ],
+      "seasonalHighlights": "十一月中旬至下旬伊勢神宮五十鈴川畔紅葉綻放，伊勢龍蝦、鳥羽牡蠣與松阪牛亦處於美味時節[span_186](start_span)[span_186](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "伊勢神宮五十鈴川紅葉參訪",
+          "scope": "concierge-access",
+          "detail": "欣賞火紅楓葉倒映於神聖淨水川流，再回到靜謐海岬[span_187](start_span)[span_187](end_span)。"
+        },
+        {
+          "title": "十一月海岬散步與日落泡湯",
+          "scope": "on-property",
+          "detail": "於約14°C清爽空氣中走訪原生林徑後，浸入熱氣龍之巢泉湯[span_188](start_span)[span_188](end_span)。"
+        }
+      ],
+      "insiderTip": "若想自高處飽覽無遮蔽太平洋日出，可優先挑選高樓層海景套房或休憩套房[span_189](start_span)[span_189](end_span)。"
+    },
+    "12": {
+      "monthName": "December",
+      "propertyStatus": "open",
+      "visitRating": 3,
+      "crowdLevel": "high",
+      "ratingReason": "5～12°C乾爽清爽的初冬，結合冬日海面日出、伊勢龍蝦與牡蠣盛宴及熱氣海岬浴池[span_190](start_span)[span_190](end_span)。",
+      "weather": {
+        "tempMinC": 5,
+        "tempMaxC": 12,
+        "rainLevel": "low"
+      },
+      "tags": [
+        "onsen-season",
+        "culinary-peak",
+        "wellness-retreat"
+      ],
+      "seasonalHighlights": "十二月海平線清澈，觀景台與私人露天風呂皆適合欣賞冬日日出，並搭配鳥羽牡蠣與伊勢龍蝦佳餚[span_191](start_span)[span_191](end_span)。",
+      "oneTimeEvents": [],
+      "topActivities": [
+        {
+          "title": "歲末伊勢龍蝦與松阪牛盛宴",
+          "scope": "on-property",
+          "detail": "搭配精選葡萄酒，以三重冬旬海陸美饌歡慶佳節[span_192](start_span)[span_192](end_span)。"
+        },
+        {
+          "title": "冬至太平洋日出泡湯",
+          "scope": "on-property",
+          "detail": "於套房私人浴池中，看著冬日朝陽躍出海平線[span_193](start_span)[span_193](end_span)。"
+        }
+      ],
+      "insiderTip": "十二月下旬與跨年檔期（尤其元旦初日出）建議提前6個月以上預訂[span_194](start_span)[span_194](end_span)。"
+    }
+  }
+}
