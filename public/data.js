@@ -20,9 +20,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys atop Otemachi Tower with sweeping Imperial Palace garden views and a 30-meter indoor infinity pool.",
     "website": "https://www.aman.com/hotels/aman-tokyo",
-    "nameZh": "\u6771\u4eac\u5b89\u7e35 (Aman Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u5319\u6b8a\u69ae\uff0c\u9ad8\u8e1e\u5927\u624b\u753a\u5927\u5ec8\u4e4b\u5dd4\uff0c\u5750\u64c1\u7687\u5c45\u5fa1\u82d1\u58ef\u9e97\u5168\u666f\u8207 30 \u516c\u5c3a\u5ba4\u5167\u7121\u908a\u969b\u5929\u969b\u6cf3\u6c60\u3002"
+    "nameZh": "東京安縵 (Aman Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林二星鑰匙殊榮，高踞大手町大廈之巔，坐擁皇居御苑壯麗全景與 30 公尺室內無邊際天際泳池。"
   },
   {
     "id": 2,
@@ -46,9 +46,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys on the former Imperial Hotel site",
     "website": "https://en.palacehoteltokyo.com/",
-    "nameZh": "\u6771\u4eac\u7687\u5bae\u9152\u5e97 (Palace Hotel Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u6b8a\u69ae\uff0c\u5ea7\u843d\u65bc\u6614\u65e5\u5e1d\u570b\u98ef\u5e97\u539f\u5740"
+    "nameZh": "東京皇宮酒店 (Palace Hotel Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林三星鑰殊榮，座落於昔日帝國飯店原址"
   },
   {
     "id": 3,
@@ -72,9 +72,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Iconic Shinjuku skyscraper hotel made famous by Lost in Translation",
     "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-tokyo/tyoph",
-    "nameZh": "\u6771\u4eac\u67cf\u6085\u9152\u5e97 (Park Hyatt Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u56e0\u96fb\u5f71\u300a\u611b\u60c5\u4e0d\u7528\u7ffb\u8b6f\u300b\u8072\u540d\u5927\u566a\u7684\u65b0\u5bbf\u6307\u6a19\u6027\u9ad8\u7a7a\u5962\u83ef\u9152\u5e97"
+    "nameZh": "東京柏悅酒店 (Park Hyatt Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "因電影《愛情不用翻譯》聲名大噪的新宿指標性高空奢華酒店"
   },
   {
     "id": 4,
@@ -93,13 +93,13 @@ var asiaLuxuryProperties = [
       "amex-fhr"
     ],
     "michelinKeys": 3,
-    "openYear": 2022,
+    "openYear": 2023,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for Italian luxury meets Japanese precision with rooftop spa",
     "website": "https://www.bulgarihotels.com/en_US/tokyo",
-    "nameZh": "\u6771\u4eac\u5bf6\u683c\u9e97\u9152\u5e97 (Bvlgari Hotel Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u80af\u5b9a\uff0c\u5b8c\u7f8e\u878d\u5408\u7fa9\u5f0f\u5962\u83ef\u7f8e\u5b78\u8207\u65e5\u5f0f\u6975\u81f4\u5de5\u85dd\uff0c\u4e26\u8a2d\u6709\u9ad8\u7a7a\u6c34\u7642\u4e2d\u5fc3"
+    "nameZh": "東京寶格麗酒店 (Bvlgari Hotel Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林三星鑰肯定，完美融合義式奢華美學與日式極致工藝，並設有高空水療中心"
   },
   {
     "id": 5,
@@ -123,9 +123,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys overlooking the Imperial Palace gardens with serene suites",
     "website": "https://www.fourseasons.com/otemachi",
-    "nameZh": "\u6771\u4eac\u5927\u624b\u753a\u56db\u5b63\u9152\u5e97 (Four Seasons Hotel Tokyo at Otemachi)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\uff0c\u5750\u64c1\u7687\u5c45\u5fa1\u82d1\u975c\u8b10\u666f\u81f4\u8207\u96c5\u81f4\u5957\u623f"
+    "nameZh": "東京大手町四季酒店 (Four Seasons Hotel Tokyo at Otemachi)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林三星鑰，坐擁皇居御苑靜謐景致與雅致套房"
   },
   {
     "id": 6,
@@ -148,9 +148,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Hibiya with Kengo Kuma's wooden lattice facade",
     "website": "https://www.tokyuhotels.co.jp/en/global/capitol-h/index.html",
-    "nameZh": "\u6771\u6025\u51f1\u5f7c\u5fb7\u5927\u98ef\u5e97 (The Capitol Hotel Tokyu)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u4f4d\u65bc\u65e5\u6bd4\u8c37\uff0c\u4ee5\u9688\u7814\u543e\u6253\u9020\u7684\u6728\u8cea\u683c\u67f5\u5916\u89c0\u805e\u540d"
+    "nameZh": "東急凱彼德大飯店 (The Capitol Hotel Tokyu)",
+    "cityZh": "東京",
+    "highlightZh": "榮獲米其林二星鑰，位於日比谷，以隈研吾打造的木質格柵外觀聞名"
   },
   {
     "id": 7,
@@ -170,12 +170,12 @@ var asiaLuxuryProperties = [
     ],
     "michelinKeys": 0,
     "openYear": 2016,
-    "privateOnsen": true,
+    "privateOnsen": false,
     "highlight": "Urban onsen ryokan rising 34 stories above Otemachi with natural hot spring baths on the top floor and tatami-floored suites.",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyatokyo/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u6771\u4eac (Hoshinoya Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u4f47\u7acb\u65bc\u5927\u624b\u753a\u768434\u5c64\u6a13\u90fd\u6703\u6eab\u6cc9\u65c5\u9928\uff0c\u9802\u6a13\u8a2d\u6709\u5929\u7136\u6eab\u6cc9\u6d74\u6c60\uff0c\u5168\u9928\u63a1\u69bb\u69bb\u7c73\u5957\u623f\u8a2d\u8a08"
+    "nameZh": "虹夕諾雅 東京 (Hoshinoya Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "佇立於大手町的34層樓都會溫泉旅館，頂樓設有天然溫泉浴池，全館採榻榻米套房設計"
   },
   {
     "id": 8,
@@ -199,9 +199,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Top nine floors of Roppongi Hills Mori Tower with panoramic Tokyo skyline views and impeccable service.",
     "website": "https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/overview/",
-    "nameZh": "\u6771\u4eac\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u76e4\u8e1e\u516d\u672c\u6728\u65b0\u57ce\u68ee\u5927\u5ec8\u9802\u90e8\u4e5d\u500b\u6a13\u5c64\uff0c\u5750\u64c1\u6771\u4eac\u5168\u666f\u5929\u969b\u7dda\u8207\u7121\u53ef\u6311\u5254\u7684\u5c0a\u69ae\u670d\u52d9"
+    "nameZh": "東京麗思卡爾頓酒店 (The Ritz-Carlton Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "盤踞六本木新城森大廈頂部九個樓層，坐擁東京全景天際線與無可挑剔的尊榮服務"
   },
   {
     "id": 9,
@@ -225,9 +225,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Boutique-hotel concept on the 51st-52nd floors of Toranomon Hills with unobstructed views of Mt. Fuji and Tokyo Tower.",
     "website": "https://www.hyatt.com/en-US/hotel/japan/andaz-tokyo-toranomon-hills/tyota",
-    "nameZh": "\u6771\u4eac\u864e\u4e4b\u9580\u4e4b\u4e18\u5b89\u9054\u4ed5\u9152\u5e97 (Andaz Tokyo Toranomon Hills)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u4f4d\u65bc\u864e\u4e4b\u9580\u4e4b\u4e1851\u81f352\u6a13\u7684\u7cbe\u54c1\u98a8\u683c\u9152\u5e97\uff0c\u98fd\u89bd\u5bcc\u58eb\u5c71\u8207\u6771\u4eac\u9435\u5854\u7121\u906e\u853d\u58ef\u9e97\u666f\u81f4"
+    "nameZh": "東京虎之門之丘安達仕酒店 (Andaz Tokyo Toranomon Hills)",
+    "cityZh": "東京",
+    "highlightZh": "位於虎之門之丘51至52樓的精品風格酒店，飽覽富士山與東京鐵塔無遮蔽壯麗景致"
   },
   {
     "id": 10,
@@ -251,9 +251,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Timeless luxury opposite the Imperial Palace with Peter Marino-designed interiors",
     "website": "https://www.peninsula.com/en/tokyo",
-    "nameZh": "\u6771\u4eac\u534a\u5cf6\u9152\u5e97 (The Peninsula Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u8207\u7687\u5c45\u9694\u8857\u76f8\u671b\u7684\u7d93\u5178\u5962\u83ef\u6bbf\u5802\uff0c\u7531\u5927\u5e2b Peter Marino \u64cd\u5200\u5ba4\u5167\u7a7a\u9593\u8a2d\u8a08"
+    "nameZh": "東京半島酒店 (The Peninsula Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "與皇居隔街相望的經典奢華殿堂，由大師 Peter Marino 操刀室內空間設計"
   },
   {
     "id": 11,
@@ -277,8 +277,8 @@ var asiaLuxuryProperties = [
     "highlight": "Two MICHELIN Keys in Azabudai Hills",
     "website": "https://www.janu.com/janu-tokyo/",
     "nameZh": "JANU Tokyo",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u5ea7\u843d\u65bc\u9ebb\u5e03\u53f0\u4e4b\u4e18\uff0c\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u80af\u5b9a"
+    "cityZh": "東京",
+    "highlightZh": "座落於麻布台之丘，榮獲米其林二星鑰肯定"
   },
   {
     "id": 12,
@@ -300,9 +300,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Minimalist design hotel by Ian Schrager and Jean-Michel Gathy with a serene spa",
     "website": "https://www.marriott.com/en-us/hotels/tyoet-the-tokyo-edition-toranomon/overview/",
-    "nameZh": "\u6771\u4eac\u827e\u8fea\u905c\u9152\u5e97 (The Tokyo EDITION)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u7531 Ian Schrager \u8207 Jean-Michel Gathy \u806f\u624b\u6253\u9020\u7684\u6975\u7c21\u8a2d\u8a08\u9152\u5e97\uff0c\u4e26\u8a2d\u6709\u975c\u8b10\u6c34\u7642\u4e2d\u5fc3"
+    "nameZh": "東京艾迪遜酒店 (The Tokyo EDITION)",
+    "cityZh": "東京",
+    "highlightZh": "由 Ian Schrager 與 Jean-Michel Gathy 聯手打造的極簡設計酒店，並設有靜謐水療中心"
   },
   {
     "id": 13,
@@ -324,9 +324,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Top two floors of Nihonbashi Mitsui Tower with Sky Lounge views",
     "website": "https://www.mandarinoriental.com/tokyo",
-    "nameZh": "\u6771\u4eac\u6587\u83ef\u6771\u65b9\u9152\u5e97 (Mandarin Oriental, Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u4f4d\u5c45\u65e5\u672c\u6a4b\u4e09\u4e95\u5927\u5ec8\u9802\u7aef\u6a13\u5c64\uff0c\u5750\u64c1\u9ad8\u7a7a\u9152\u5eca\u7684\u7d55\u7f8e\u57ce\u5e02\u8996\u91ce"
+    "nameZh": "東京文華東方酒店 (Mandarin Oriental, Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "位居日本橋三井大廈頂端樓層，坐擁高空酒廊的絕美城市視野"
   },
   {
     "id": 14,
@@ -350,9 +350,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Rebuilt in 2019 after a 140-year legacy",
     "website": "https://theokuratokyo.jp/en/",
-    "nameZh": "\u6771\u4eac\u5927\u5009\u98ef\u5e97 (The Okura Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u627f\u8972140\u5e74\u50b3\u5947\u5e95\u860a\uff0c\u65bc2019\u5e74\u83ef\u9e97\u91cd\u5efa\u65b0\u751f"
+    "nameZh": "東京大倉飯店 (The Okura Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "承襲140年傳奇底蘊，於2019年華麗重建新生"
   },
   {
     "id": 15,
@@ -372,13 +372,13 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 1,
-    "openYear": 2020,
+    "openYear": 2009,
     "privateOnsen": false,
     "highlight": "Perched above the Imperial Palace with panoramic city views",
     "website": "https://www.shangri-la.com/tokyo",
-    "nameZh": "\u6771\u4eac\u9999\u683c\u91cc\u62c9\u9152\u5e97 (Shangri-La Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u9ad8\u5c45\u7687\u5c45\u4e4b\u7554\uff0c\u76e1\u89bd\u6771\u4eac\u5168\u666f\u90fd\u6703\u98a8\u5149"
+    "nameZh": "東京香格里拉酒店 (Shangri-La Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "高居皇居之畔，盡覽東京全景都會風光"
   },
   {
     "id": 16,
@@ -402,9 +402,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Contemporary high-rise with sweeping Tokyo Bay and skyline views",
     "website": "https://www.fairmont.com/tokyo",
-    "nameZh": "\u6771\u4eac\u8cbb\u723e\u8499\u9152\u5e97 (Fairmont Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u7576\u4ee3\u9ad8\u6a13\u5c64\u5962\u83ef\u9152\u5e97\uff0c\u5750\u64c1\u6771\u4eac\u7063\u8207\u57ce\u5e02\u5929\u969b\u7dda\u7684\u958b\u95ca\u666f\u81f4"
+    "nameZh": "東京費爾蒙酒店 (Fairmont Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "當代高樓層奢華酒店，坐擁東京灣與城市天際線的開闊景致"
   },
   {
     "id": 17,
@@ -428,9 +428,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Modern luxury in Kabukicho",
     "website": "https://www.bellustartokyo.jp/",
-    "nameZh": "\u6771\u4eac\u6cdb\u592a\u5e73\u6d0b\u9a6a\u661f\u9152\u5e97 (Bellustar Tokyo, a Pan Pacific Hotel)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u96b1\u8eab\u65bc\u6b4c\u821e\u4f0e\u753a\u7684\u6469\u767b\u5962\u83ef\u9ad8\u7a7a\u79d8\u5883"
+    "nameZh": "東京泛太平洋驪星酒店 (Bellustar Tokyo, a Pan Pacific Hotel)",
+    "cityZh": "東京",
+    "highlightZh": "隱身於歌舞伎町的摩登奢華高空秘境"
   },
   {
     "id": 18,
@@ -453,9 +453,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Roppongi Hills flagship with six dining venues",
     "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-tokyo/tyogh",
-    "nameZh": "\u6771\u4eac\u541b\u6085\u9152\u5e97 (Grand Hyatt Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u516d\u672c\u6728\u65b0\u57ce\u65d7\u8266\u7d1a\u9152\u5e97\uff0c\u532f\u805a\u516d\u9593\u98a8\u683c\u7368\u5177\u7684\u9802\u7d1a\u9910\u5ef3"
+    "nameZh": "東京君悅酒店 (Grand Hyatt Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "六本木新城旗艦級酒店，匯聚六間風格獨具的頂級餐廳"
   },
   {
     "id": 19,
@@ -474,13 +474,13 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 1,
-    "openYear": 2022,
+    "openYear": 2026,
     "privateOnsen": false,
-    "highlight": "Sustainability-focused luxury in Shibuya with living walls",
+    "highlight": "Sustainability-focused luxury in Akasaka with living green walls and biophilic design.",
     "website": "https://www.1hotels.com/tokyo",
-    "nameZh": "\u6771\u4eac\u58f9\u9152\u5e97 (1 Hotel Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u4f4d\u65bc\u6f80\u8c37\u3001\u4e3b\u6253\u6c38\u7e8c\u7406\u5ff5\u7684\u5962\u83ef\u9152\u5e97\uff0c\u4ee5\u81ea\u7136\u690d\u751f\u7246\u71df\u9020\u90fd\u6703\u7da0\u6d32\u6c1b\u570d"
+    "nameZh": "東京壹酒店 (1 Hotel Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "座落東京赤坂、主打永續理念的奢華酒店，以自然植生牆與親生物設計營造都會綠洲氛圍"
   },
   {
     "id": 20,
@@ -503,9 +503,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Luxury Collection property on the 32nd-36th floors with sky lobby Imperial Palace views",
     "website": "https://www.marriott.com/en-us/hotels/tyolc-the-prince-gallery-tokyo-kioicho-a-luxury-collection-hotel/overview/",
-    "nameZh": "\u6771\u4eac\u7d00\u5c3e\u4e95\u753a\u738b\u5b50\u756b\u5eca\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97 (The Prince Gallery Tokyo Kioicho)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u5ea7\u843d\u65bc32\u81f336\u6a13\u7684\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97\uff0c\u9ad8\u7a7a\u5927\u5ef3\u53ef\u4fef\u77b0\u7687\u5c45\u58ef\u95ca\u666f\u81f4"
+    "nameZh": "東京紀尾井町王子畫廊豪華精選酒店 (The Prince Gallery Tokyo Kioicho)",
+    "cityZh": "東京",
+    "highlightZh": "座落於32至36樓的豪華精選酒店，高空大廳可俯瞰皇居壯闊景致"
   },
   {
     "id": 21,
@@ -524,13 +524,13 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 1,
-    "openYear": 1990,
+    "openYear": 2025,
     "privateOnsen": false,
-    "highlight": "Distinguished Marriott flagship in Akasaka with spacious rooms",
+    "highlight": "Distinguished Marriott luxury flagship in Takanawa Gateway with serene contemporary rooms.",
     "website": "https://www.marriott.com/hotels/travel/tyojw-jw-marriott-hotel-tokyo",
-    "nameZh": "\u6771\u4eacJW\u842c\u8c6a\u9152\u5e97 (JW Marriott Hotel Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u4f4d\u65bc\u8d64\u5742\u7684\u842c\u8c6a\u5c0a\u69ae\u65d7\u8266\u9152\u5e97\uff0c\u4ee5\u5bec\u655e\u96c5\u81f4\u7684\u5ba2\u623f\u7a7a\u9593\u8457\u7a31"
+    "nameZh": "東京JW萬豪酒店 (JW Marriott Hotel Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "座落高輪 Gateway City 的萬豪尊榮旗艦酒店，以靜謐寬敞的當代客房空間著稱"
   },
   {
     "id": 22,
@@ -552,9 +552,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Shiodome waterfront hotel with panoramic Tokyo Bay views",
     "website": "https://www.hilton.com/en/hotels/tyocici-conrad-tokyo",
-    "nameZh": "\u6771\u4eac\u5eb7\u840a\u5fb7\u9152\u5e97 (Conrad Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u5ea7\u843d\u65bc\u6c50\u7559\u6c34\u5cb8\uff0c\u76e1\u89bd\u6771\u4eac\u7063\u7121\u57a0\u6d77\u666f"
+    "nameZh": "東京康萊德酒店 (Conrad Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "座落於汐留水岸，盡覽東京灣無垠海景"
   },
   {
     "id": 23,
@@ -575,11 +575,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": 2020,
     "privateOnsen": false,
-    "highlight": "Exclusive wing within the legendary New Otani complex with 4",
+    "highlight": "Exclusive 87-room hotel-within-a-hotel atop Hotel New Otani Tokyo overlooking a 400-year-old 10-acre Japanese garden.",
     "website": "https://www.newotani.co.jp",
-    "nameZh": "\u6771\u4eac\u65b0\u5927\u8c37\u98ef\u5e97 \u79aa (Hotel New Otani Tokyo Executive House Zen)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u5ea7\u843d\u65bc\u50b3\u5947\u65b0\u5927\u8c37\u98ef\u5e97\u5712\u5340\u5167\u7684\u5c0a\u69ae\u5c08\u5c6c\u9928\u5225"
+    "nameZh": "東京新大谷飯店 禪 (Hotel New Otani Tokyo Executive House Zen)",
+    "cityZh": "東京",
+    "highlightZh": "座落傳奇東京新大谷飯店高樓層的 87 間尊榮館中館，俯瞰擁有 400 年歷史的十英畝江戶日式庭園"
   },
   {
     "id": 24,
@@ -602,9 +602,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Contemporary hotel at Shinagawa Station with sleek rooms",
     "website": "https://www.intercontinental-strings.jp/en",
-    "nameZh": "\u6771\u4eac\u65af\u7279\u6797\u6d32\u969b\u9152\u5e97 (The Strings by InterContinental Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u76f4\u901a\u54c1\u5ddd\u7ad9\u7684\u7576\u4ee3\u8cea\u611f\u9152\u5e97\uff0c\u6253\u9020\u4fd0\u843d\u6d17\u934a\u7684\u5ba2\u623f\u7a7a\u9593"
+    "nameZh": "東京斯特林洲際酒店 (The Strings by InterContinental Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "直通品川站的當代質感酒店，打造俐落洗鍊的客房空間"
   },
   {
     "id": 25,
@@ -627,9 +627,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Boutique IHG property in Shinjuku with pet-friendly rooms",
     "website": "https://www.ihg.com/kimpton/hotels/tokyo",
-    "nameZh": "\u6771\u4eac\u65b0\u5bbf\u91d1\u666e\u9813\u9152\u5e97 (Kimpton Shinjuku Tokyo)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u4f4d\u65bc\u65b0\u5bbf\u7684\u6d32\u969b\u96c6\u5718\u7cbe\u54c1\u8a2d\u8a08\u9152\u5e97\uff0c\u63d0\u4f9b\u8cbc\u5fc3\u5bf5\u7269\u53cb\u5584\u5ba2\u623f"
+    "nameZh": "東京新宿金普頓酒店 (Kimpton Shinjuku Tokyo)",
+    "cityZh": "東京",
+    "highlightZh": "位於新宿的洲際集團精品設計酒店，提供貼心寵物友善客房"
   },
   {
     "id": 28,
@@ -652,9 +652,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys nestled in the Arashiyama foothills with private gardens",
     "website": "https://www.aman.com/resorts/aman-kyoto",
-    "nameZh": "\u4eac\u90fd\u5b89\u7e35 (Aman Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u96b1\u8eab\u65bc\u5d50\u5c71\u5c71\u9e93\u4e26\u64c1\u6709\u79c1\u4eba\u5ead\u5712"
+    "nameZh": "京都安縵 (Aman Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林二星鑰，隱身於嵐山山麓並擁有私人庭園"
   },
   {
     "id": 29,
@@ -676,9 +676,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys on the former Mitsui family residence site with restored machiya aesthetics and private gardens.",
     "website": "https://www.hotelthemitsui.com/",
-    "nameZh": "\u4eac\u90fd\u4e09\u4e95\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97 (Hotel The Mitsui Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\uff0c\u5750\u843d\u65bc\u4e09\u4e95\u5bb6\u65cf\u820a\u5b85\u539f\u5740\uff0c\u878d\u5408\u4fee\u5fa9\u753a\u5bb6\u7f8e\u5b78\u8207\u79c1\u4eba\u5ead\u5712\u3002"
+    "nameZh": "京都三井豪華精選酒店 (Hotel The Mitsui Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林三星鑰，坐落於三井家族舊宅原址，融合修復町家美學與私人庭園。"
   },
   {
     "id": 30,
@@ -699,12 +699,12 @@ var asiaLuxuryProperties = [
     ],
     "michelinKeys": 1,
     "openYear": 2019,
-    "privateOnsen": true,
-    "highlight": "Two MICHELIN Keys perched on a Higashiyama hillside with rooftop onsen and panoramic views of Yasaka Pagoda.",
+    "privateOnsen": false,
+    "highlight": "One MICHELIN Key perched on a Higashiyama hillside with a serene Japanese bathhouse and panoramic views of Yasaka Pagoda.",
     "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-kyoto/tyopk",
-    "nameZh": "\u4eac\u90fd\u67cf\u6085\u9152\u5e97 (Park Hyatt Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u5ea7\u843d\u65bc\u6771\u5c71\u5c71\u5761\uff0c\u8a2d\u6709\u5c4b\u9802\u6eab\u6cc9\u4e26\u53ef\u98fd\u89bd\u516b\u5742\u5854\u5168\u666f\u3002"
+    "nameZh": "京都柏悅酒店 (Park Hyatt Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林一星鑰，座落於東山山坡，設有靜謐日式浴場並可飽覽八坂塔全景。"
   },
   {
     "id": 31,
@@ -726,9 +726,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Hilton's LXR brand in Kyoto with forest-inspired design",
     "website": "https://www.hilton.com/en/hotels/rokukl-roku-kyoto",
-    "nameZh": "\u4eac\u90fd ROKU \u9152\u5e97 (ROKU KYOTO, LXR Hotels & Resorts)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u5e0c\u723e\u9813\u65d7\u4e0b LXR \u54c1\u724c\u4eac\u90fd\u64da\u9ede\uff0c\u4ee5\u68ee\u6797\u70ba\u9748\u611f\u6253\u9020\u5efa\u7bc9\u8a2d\u8a08"
+    "nameZh": "京都 ROKU 酒店 (ROKU KYOTO, LXR Hotels & Resorts)",
+    "cityZh": "京都",
+    "highlightZh": "希爾頓旗下 LXR 品牌京都據點，以森林為靈感打造建築設計"
   },
   {
     "id": 32,
@@ -751,9 +751,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "IHG's luxury wellness brand in Kyoto with sustainability-focused design",
     "website": "https://www.sixsenses.com/kyoto",
-    "nameZh": "\u4eac\u90fd\u516d\u5584\u9152\u5e97 (Six Senses Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u6d32\u969b\u9152\u5e97\u96c6\u5718\u65d7\u4e0b\u4eac\u90fd\u5962\u83ef\u990a\u751f\u54c1\u724c\uff0c\u4e3b\u6253\u6c38\u7e8c\u74b0\u4fdd\u8a2d\u8a08\u7406\u5ff5"
+    "nameZh": "京都六善酒店 (Six Senses Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "洲際酒店集團旗下京都奢華養生品牌，主打永續環保設計理念"
   },
   {
     "id": 33,
@@ -777,9 +777,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Kamo River-side property channeling Heian-era elegance with a rooftop terrace",
     "website": "https://www.ritzcarlton.com/en/hotels/ukyrz-the-ritz-carlton-kyoto/overview/",
-    "nameZh": "\u4eac\u90fd\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton, Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u5750\u843d\u65bc\u9d28\u5ddd\u7554\uff0c\u9ad4\u73fe\u5e73\u5b89\u6642\u4ee3\u512a\u96c5\u98a8\u97fb\u4e26\u8a2d\u6709\u5c4b\u9802\u9732\u53f0"
+    "nameZh": "京都麗思卡爾頓酒店 (The Ritz-Carlton, Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "坐落於鴨川畔，體現平安時代優雅風韻並設有屋頂露台"
   },
   {
     "id": 34,
@@ -800,11 +800,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": 2017,
     "privateOnsen": false,
-    "highlight": "Set within a 4",
+    "highlight": "One MICHELIN Key set around Shakusuien, an 800-year-old Heian-era pond garden in Kyoto's historic Higashiyama district.",
     "website": "https://www.fourseasons.com/kyoto",
-    "nameZh": "\u4eac\u90fd\u56db\u5b63\u9152\u5e97 (Four Seasons Hotel Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u5750\u843d\u65bc\u4e00\u5ea74"
+    "nameZh": "京都四季酒店 (Four Seasons Hotel Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林一星鑰，環繞擁有 800 年歷史的平安時代池泉庭園「積翠園」而建，盡顯京都東山雅韻。"
   },
   {
     "id": 35,
@@ -828,9 +828,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Hillside retreat beside Kiyomizu-dera with bamboo forest setting",
     "website": "https://www.banyantree.com/japan/kyoto",
-    "nameZh": "\u4eac\u90fd\u6771\u5c71\u6085\u6995\u838a (Banyan Tree Higashiyama Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u6bd7\u9130\u6e05\u6c34\u5bfa\u7684\u5c71\u5761\u975c\u8b10\u5ea6\u5047\u52dd\u5730\uff0c\u74b0\u7e5e\u65bc\u7fe0\u7da0\u7af9\u6797\u4e4b\u4e2d"
+    "nameZh": "京都東山悅榕莊 (Banyan Tree Higashiyama Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "毗鄰清水寺的山坡靜謐度假勝地，環繞於翠綠竹林之中"
   },
   {
     "id": 36,
@@ -852,9 +852,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys on a quiet Gion lane near Yasaka Shrine with just 19 rooms",
     "website": "https://www.theshinmonzen.com/",
-    "nameZh": "\u4eac\u90fd\u65b0\u9580\u524d\u9152\u5e97 (The Shinmonzen)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u96b1\u8eab\u65bc\u516b\u5742\u795e\u793e\u65c1\u7684\u7947\u5712\u975c\u5df7\uff0c\u50c5\u8a2d 19 \u9593\u5ba2\u623f"
+    "nameZh": "京都新門前酒店 (The Shinmonzen)",
+    "cityZh": "京都",
+    "highlightZh": "榮獲米其林二星鑰，隱身於八坂神社旁的祇園靜巷，僅設 19 間客房"
   },
   {
     "id": 37,
@@ -877,9 +877,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Accessible only by private boat along the Hozu River in Arashiyama with riverside villas",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakyoto/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u4eac\u90fd (Hoshinoya Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u50c5\u80fd\u642d\u4e58\u79c1\u4eba\u904a\u8239\u6cbf\u5d50\u5c71\u4fdd\u6d25\u5ddd\u62b5\u9054\u7684\u6cb3\u7554\u5225\u5885\u5ea6\u5047\u6751"
+    "nameZh": "虹夕諾雅 京都 (Hoshinoya Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "僅能搭乘私人遊船沿嵐山保津川抵達的河畔別墅度假村"
   },
   {
     "id": 38,
@@ -899,12 +899,12 @@ var asiaLuxuryProperties = [
     ],
     "michelinKeys": 1,
     "openYear": 2011,
-    "privateOnsen": false,
+    "privateOnsen": true,
     "highlight": "Riverside Luxury Collection resort in Arashiyama with private river-facing onsen baths",
     "website": "https://www.marriott.com/hotels/travel/tyolc-suiran",
-    "nameZh": "\u4eac\u90fd\u5d50\u5c71\u7fe0\u5d50\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97 (Suiran, a Luxury Collection Hotel, Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u4f4d\u65bc\u5d50\u5c71\u6cb3\u7554\u7684\u8c6a\u83ef\u7cbe\u9078\u5ea6\u5047\u9152\u5e97\uff0c\u8a2d\u6709\u9762\u5411\u6eaa\u8c37\u7684\u79c1\u4eba\u6eab\u6cc9\u6d74\u6c60"
+    "nameZh": "京都嵐山翠嵐豪華精選酒店 (Suiran, a Luxury Collection Hotel, Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "位於嵐山河畔的豪華精選度假酒店，設有面向溪谷的私人溫泉浴池"
   },
   {
     "id": 39,
@@ -928,9 +928,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Creative boutique hotel in downtown Kyoto with rooftop bar",
     "website": "https://www.acehotel.com/kyoto",
-    "nameZh": "\u4eac\u90fd Ace \u9152\u5e97 (Ace Hotel Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u4f4d\u65bc\u4eac\u90fd\u5e02\u4e2d\u5fc3\u7684\u5275\u610f\u7cbe\u54c1\u9152\u5e97\uff0c\u8a2d\u6709\u5c4b\u9802\u9152\u5427"
+    "nameZh": "京都 Ace 酒店 (Ace Hotel Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "位於京都市中心的創意精品酒店，設有屋頂酒吧"
   },
   {
     "id": 40,
@@ -954,9 +954,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Boutique hotel steps from Nijo Castle with design rooms inspired by Kyoto merchant houses and curated local art.",
     "website": "https://www.garrya.com/en/destinations/kyoto",
-    "nameZh": "\u4eac\u90fd\u4e8c\u689d\u57ce\u6085\u67f3\u9152\u5e97 (Garrya Nijo Castle Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u8ddd\u96e2\u4e8c\u689d\u57ce\u50c5\u5e7e\u6b65\u4e4b\u9059\u7684\u7cbe\u54c1\u9152\u5e97\uff0c\u5ba2\u623f\u8a2d\u8a08\u9748\u611f\u6e90\u81ea\u4eac\u90fd\u753a\u5bb6\u4e26\u7cbe\u9078\u5728\u5730\u85dd\u8853\u54c1\u3002"
+    "nameZh": "京都二條城悅柳酒店 (Garrya Nijo Castle Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "距離二條城僅幾步之遙的精品酒店，客房設計靈感源自京都町家並精選在地藝術品。"
   },
   {
     "id": 42,
@@ -979,9 +979,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Boutique luxury ryokan in central Kyoto with rooftop onsen city views",
     "website": "https://sowaka.com/",
-    "nameZh": "\u4eac\u90fd\u8607\u548c\u5361\u9152\u5e97 (Sowaka)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u4f4d\u65bc\u4eac\u90fd\u5e02\u4e2d\u5fc3\u7684\u5962\u83ef\u7cbe\u54c1\u65c5\u9928\uff0c\u8a2d\u6709\u53ef\u4fef\u77b0\u5e02\u666f\u7684\u5c4b\u9802\u6eab\u6cc9"
+    "nameZh": "京都蘇和卡酒店 (Sowaka)",
+    "cityZh": "京都",
+    "highlightZh": "位於京都市中心的奢華精品旅館，設有可俯瞰市景的屋頂溫泉"
   },
   {
     "id": 44,
@@ -1004,9 +1004,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Historic Kyoto hotel with refined Western-style rooms",
     "website": "https://www.imperialhotel.co.jp/kyoto/",
-    "nameZh": "\u4eac\u90fd\u5e1d\u570b\u98ef\u5e97 (Imperial Hotel, Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u6b77\u53f2\u60a0\u4e45\u7684\u4eac\u90fd\u540d\u9580\u9152\u5e97\uff0c\u63d0\u4f9b\u5178\u96c5\u7cbe\u7dfb\u7684\u897f\u5f0f\u5ba2\u623f"
+    "nameZh": "京都帝國飯店 (Imperial Hotel, Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "歷史悠久的京都名門酒店，提供典雅精緻的西式客房"
   },
   {
     "id": 48,
@@ -1025,13 +1025,13 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 1,
-    "openYear": 2023,
+    "openYear": 2017,
     "privateOnsen": false,
-    "highlight": "Floors 38-45 of Grand Front Tower with panoramic city views",
+    "highlight": "Floors 33–40 of Nakanoshima Festival Tower West with sweeping 360-degree Osaka skyline views.",
     "website": "https://www.hilton.com/en/hotels/osakcn-conrad-osaka",
-    "nameZh": "\u5927\u962a\u5eb7\u840a\u5fb7\u9152\u5e97 (Conrad Osaka)",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u4f4d\u65bc Grand Front \u5927\u5ec838\u81f345\u6a13\uff0c\u5750\u64c1\u5927\u962a360\u5ea6\u9ad8\u7a7a\u5168\u666f"
+    "nameZh": "大阪康萊德酒店 (Conrad Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "盤踞中之島節慶大廈西棟 33 至 40 樓，坐擁大阪 360 度高空全景視野"
   },
   {
     "id": 49,
@@ -1054,9 +1054,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Umeda landmark with refined rooms",
     "website": "https://www.ritzcarlton.com/en/hotels/osarz-the-ritz-carlton-osaka/overview/",
-    "nameZh": "\u5927\u962a\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton, Osaka)",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u6885\u7530\u6838\u5fc3\u5340\u7684\u7d93\u5178\u5730\u6a19\u9152\u5e97\uff0c\u4ee5\u5178\u96c5\u7d30\u81a9\u7684\u5ba2\u623f\u8457\u7a31"
+    "nameZh": "大阪麗思卡爾頓酒店 (The Ritz-Carlton, Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "梅田核心區的經典地標酒店，以典雅細膩的客房著稱"
   },
   {
     "id": 50,
@@ -1080,9 +1080,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Trendsetting Namba property with bold design",
     "website": "https://www.marriott.com/en-us/hotels/osaow-w-osaka/overview/",
-    "nameZh": "\u5927\u962aW\u9152\u5e97 (W Osaka)",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u5f15\u9818\u6f6e\u6d41\u7684\u96e3\u6ce2\u8a2d\u8a08\u9152\u5e97\uff0c\u4ee5\u5927\u81bd\u524d\u885b\u7684\u7a7a\u9593\u7f8e\u5b78\u9a5a\u8c54\u65c5\u4eba"
+    "nameZh": "大阪W酒店 (W Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "引領潮流的難波設計酒店，以大膽前衛的空間美學驚豔旅人"
   },
   {
     "id": 51,
@@ -1104,9 +1104,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Opulent Umekita district hotel with grand proportions",
     "website": "https://www.hilton.com/en/hotels/osawa-waldorf-astoria-osaka",
-    "nameZh": "\u5927\u962a\u83ef\u723e\u9053\u592b\u9152\u5e97 (Waldorf Astoria Osaka)",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u5ea7\u843d\u65bc\u6885\u5317\u7279\u5340\u7684\u83ef\u8cb4\u9152\u5e97\uff0c\u5c55\u73fe\u6062\u5f18\u5927\u5668\u7684\u7a7a\u9593\u5c3a\u5ea6"
+    "nameZh": "大阪華爾道夫酒店 (Waldorf Astoria Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "座落於梅北特區的華貴酒店，展現恢弘大器的空間尺度"
   },
   {
     "id": 52,
@@ -1128,9 +1128,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Butler-serviced luxury in Chuo-ku with the iconic St. Regis ritual",
     "website": "https://www.marriott.com/hotels/travel/osaks-the-st-regis-osaka",
-    "nameZh": "\u5927\u962a\u745e\u5409\u9152\u5e97 (The St. Regis Osaka)",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u4f4d\u65bc\u4e2d\u592e\u5340\u7684\u5c0a\u69ae\u7ba1\u5bb6\u670d\u52d9\u9152\u5e97\uff0c\u5b8c\u7f8e\u6f14\u7e79\u745e\u5409\u54c1\u724c\u7d93\u5178\u5100\u5f0f"
+    "nameZh": "大阪瑞吉酒店 (The St. Regis Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "位於中央區的尊榮管家服務酒店，完美演繹瑞吉品牌經典儀式"
   },
   {
     "id": 53,
@@ -1154,9 +1154,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Modern luxury tower in Dojima with expansive river-view suites",
     "website": "https://www.fourseasons.com/osaka",
-    "nameZh": "\u5927\u962a\u56db\u5b63\u9152\u5e97 (Four Seasons Hotel Osaka)",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u4f47\u7acb\u65bc\u5802\u5cf6\u7684\u73fe\u4ee3\u5962\u83ef\u9ad8\u6a13\u9152\u5e97\uff0c\u6253\u9020\u958b\u95ca\u7684\u6cb3\u666f\u5957\u623f"
+    "nameZh": "大阪四季酒店 (Four Seasons Hotel Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "佇立於堂島的現代奢華高樓酒店，打造開闊的河景套房"
   },
   {
     "id": 54,
@@ -1180,9 +1180,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Umeda landmark with panoramic upper-floor views",
     "website": "https://www.ihg.com/intercontinental/hotels/osaka",
-    "nameZh": "\u5927\u962a\u6d32\u969b\u98ef\u5e97 (InterContinental Osaka)",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u6885\u7530\u6307\u6a19\u6027\u5962\u83ef\u9152\u5e97\uff0c\u5750\u64c1\u9ad8\u6a13\u5c64\u5168\u666f\u57ce\u5e02\u98a8\u5149"
+    "nameZh": "大阪洲際飯店 (InterContinental Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "梅田指標性奢華酒店，坐擁高樓層全景城市風光"
   },
   {
     "id": 55,
@@ -1205,13 +1205,13 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Boutique Osaka hotel with contemporary design",
     "website": "https://patinahotels.com/osaka/",
-    "nameZh": "\u5927\u962a\u67cf\u5178\u9152\u5e97 (Patina Osaka)",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u878d\u5408\u7576\u4ee3\u7f8e\u5b78\u8a2d\u8a08\u7684\u5927\u962a\u7cbe\u54c1\u5962\u83ef\u9152\u5e97"
+    "nameZh": "大阪柏典酒店 (Patina Osaka)",
+    "cityZh": "大阪",
+    "highlightZh": "融合當代美學設計的大阪精品奢華酒店"
   },
   {
     "id": 57,
-    "name": "Hyatt Regency Osaka",
+    "name": "Grand Prince Hotel Osaka Bay",
     "city": "Osaka",
     "region": "japan-osaka",
     "country": "Japan",
@@ -1219,7 +1219,7 @@ var asiaLuxuryProperties = [
     "lat": 34.635,
     "lng": 135.418,
     "chains": [
-      "world-of-hyatt"
+      "independent"
     ],
     "programs": [
       "amex-fhr"
@@ -1227,11 +1227,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 1996,
     "privateOnsen": false,
-    "highlight": "Waterfront hotel near Osaka Port with bay-view rooms and access to the cosmopolitan Tempozan area.",
-    "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-regency-osaka/osare",
-    "nameZh": "\u5927\u962a\u51f1\u6085\u9152\u5e97\uff08\u73fe\u70ba\u5927\u962a\u7063\u683c\u862d\u738b\u5b50\u5927\u98ef\u5e97\uff09 (Hyatt Regency Osaka (now Grand Prince Hotel Osaka Bay))",
-    "cityZh": "\u5927\u962a",
-    "highlightZh": "\u9130\u8fd1\u5927\u962a\u6e2f\u7684\u6c34\u5cb8\u9152\u5e97\uff0c\u64c1\u6709\u8ff7\u4eba\u6d77\u7063\u666f\u89c0\u5ba2\u623f\uff0c\u4e26\u53ef\u8f15\u9b06\u66a2\u904a\u5145\u6eff\u90fd\u6703\u98a8\u60c5\u7684\u5929\u4fdd\u5c71\u5730\u5340"
+    "highlight": "Waterfront hotel near Osaka Port (formerly Hyatt Regency Osaka) with bay-view rooms and easy access to Tempozan.",
+    "website": "https://www.princehotels.com/osakabay/",
+    "nameZh": "大阪灣格蘭王子大飯店 (Grand Prince Hotel Osaka Bay)",
+    "cityZh": "大阪",
+    "highlightZh": "鄰近大阪港的水岸酒店（原大阪凱悅酒店），擁有迷人海灣景觀客房，並可輕鬆暢遊天保山與大阪灣區"
   },
   {
     "id": 59,
@@ -1253,9 +1253,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key ski-in/ski-out luxury lodge at the base of Mt. Yotei with private hot spring villas and butler service.",
     "website": "https://www.ritzcarlton.com/en/hotels/ctsrz-higashiyama-niseko-village-a-ritz-carlton-reserve/overview/",
-    "nameZh": "\u6771\u5c71\u4e8c\u4e16\u53e4\u9e97\u601d\u5361\u723e\u9813\u96b1\u4e16\u9152\u5e97 (Higashiyama Niseko Village, a Ritz-Carlton Reserve)",
-    "cityZh": "\u4e8c\u4e16\u53e4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u5ea7\u843d\u65bc\u7f8a\u8e44\u5c71\u8173\u4e0b\u7684\u9802\u7d1a\u6ed1\u96ea\u5ea6\u5047\u6751\uff0c\u53ef\u76f4\u9054\u96ea\u9053\u4e26\u4eab\u6709\u79c1\u4eba\u6eab\u6cc9\u5225\u5885\u8207\u5c08\u5c6c\u7ba1\u5bb6\u670d\u52d9"
+    "nameZh": "東山二世古麗思卡爾頓隱世酒店 (Higashiyama Niseko Village, a Ritz-Carlton Reserve)",
+    "cityZh": "二世古",
+    "highlightZh": "榮獲米其林一星鑰，座落於羊蹄山腳下的頂級滑雪度假村，可直達雪道並享有私人溫泉別墅與專屬管家服務"
   },
   {
     "id": 60,
@@ -1279,9 +1279,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key sloped alpine architecture with direct ski access",
     "website": "https://www.hyatt.com/en-US/hotel/japan/park-hyatt-niseko-hanazono",
-    "nameZh": "\u4e8c\u4e16\u53e4\u82b1\u5712\u67cf\u6085\u9152\u5e97 (Park Hyatt Niseko Hanazono)",
-    "cityZh": "\u4e8c\u4e16\u53e4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u4ee5\u9806\u61c9\u5c71\u52e2\u7684\u9ad8\u5c71\u5efa\u7bc9\u7f8e\u5b78\u6253\u9020\uff0c\u4e26\u53ef\u76f4\u901a\u96ea\u9053"
+    "nameZh": "二世古花園柏悅酒店 (Park Hyatt Niseko Hanazono)",
+    "cityZh": "二世古",
+    "highlightZh": "榮獲米其林一星鑰，以順應山勢的高山建築美學打造，並可直通雪道"
   },
   {
     "id": 61,
@@ -1303,9 +1303,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Central Sapporo hotel with panoramic city views",
     "website": "https://www.ihg.com/intercontinental/hotels/jp/sapporo/sphjc/",
-    "nameZh": "\u672d\u5e4c\u6d32\u969b\u9152\u5e97 (InterContinental Sapporo)",
-    "cityZh": "\u672d\u5e4c",
-    "highlightZh": "\u4f4d\u65bc\u672d\u5e4c\u5e02\u4e2d\u5fc3\u7684\u90fd\u6703\u5962\u83ef\u9152\u5e97\uff0c\u76e1\u89bd\u5168\u666f\u57ce\u5e02\u666f\u81f4"
+    "nameZh": "札幌洲際酒店 (InterContinental Sapporo)",
+    "cityZh": "札幌",
+    "highlightZh": "位於札幌市中心的都會奢華酒店，盡覽全景城市景致"
   },
   {
     "id": 62,
@@ -1325,21 +1325,21 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2008,
     "privateOnsen": false,
-    "highlight": "One MICHELIN Key alpine lodge with ski-in/ski-out access",
+    "highlight": "All-suite alpine mountain resort in central Hokkaido with ski-in/ski-out access and private in-room saunas.",
     "website": "https://hoshinoresorts.com/en/hotels/risonare-tomamu/",
-    "nameZh": "\u661f\u91ce\u96c6\u5718 RISONARE Tomamu (Hoshino Resorts RISONARE Tomamu)",
-    "cityZh": "\u5360\u51a0",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u9ad8\u5c71\u5ea6\u5047\u9152\u5e97\uff0c\u4eab\u6709\u6ed1\u9032\u6ed1\u51fa\u7684\u7d55\u4f73\u96ea\u9053\u4fbf\u5229\u6027"
+    "nameZh": "星野集團 RISONARE Tomamu (Hoshino Resorts RISONARE Tomamu)",
+    "cityZh": "占冠",
+    "highlightZh": "座落北海道道央的全套房高山度假酒店，享有滑進滑出的絕佳雪道便利性與房內私人桑拿"
   },
   {
     "id": 63,
     "name": "Zaborin",
-    "city": "Noboribetsu",
+    "city": "Niseko",
     "region": "japan-hokkaido",
     "country": "Japan",
     "type": "ryokan",
-    "lat": 42.483,
-    "lng": 141.177,
+    "lat": 42.884,
+    "lng": 140.732,
     "chains": [
       "independent"
     ],
@@ -1349,17 +1349,17 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": 2015,
     "privateOnsen": true,
-    "highlight": "Two MICHELIN Keys in Noboribetsu's Jigokudani valley with riverside open-air baths",
+    "highlight": "Two MICHELIN Keys hidden in Niseko's Hanazono birch woods with 15 private villas, each featuring indoor and outdoor natural onsen baths.",
     "website": "https://www.zaborin.com/",
-    "nameZh": "\u5750\u5fd8\u6797 (Zaborin)",
-    "cityZh": "\u4e8c\u4e16\u53e4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u96b1\u8eab\u65bc\u767b\u5225\u5730\u7344\u8c37\u5c71\u8c37\u9593\uff0c\u5750\u64c1\u6eaa\u7554\u9732\u5929\u98a8\u5442"
+    "nameZh": "坐忘林 (Zaborin)",
+    "cityZh": "二世古",
+    "highlightZh": "榮獲米其林二星鑰，隱身於二世古花園白樺林間，15 棟獨棟別墅皆設有室內與露天天然源泉風呂"
   },
   {
     "id": 64,
     "name": "Nishimuraya Honkan",
     "city": "Kinosaki",
-    "region": "japan-hokkaido",
+    "region": "japan-other",
     "country": "Japan",
     "type": "ryokan",
     "lat": 35.62534,
@@ -1371,13 +1371,13 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 2,
-    "openYear": 1300,
+    "openYear": 1854,
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys in Kinosaki Onsen",
     "website": "https://www.nishimuraya.jp/",
-    "nameZh": "\u897f\u6751\u5c4b\u672c\u9928 (Nishimuraya Honkan)",
-    "cityZh": "\u57ce\u5d0e",
-    "highlightZh": "\u5ea7\u843d\u65bc\u57ce\u5d0e\u6eab\u6cc9\u7684\u767e\u5e74\u540d\u5bbf\uff0c\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u80af\u5b9a"
+    "nameZh": "西村屋本館 (Nishimuraya Honkan)",
+    "cityZh": "城崎",
+    "highlightZh": "座落於城崎溫泉的百年名宿，榮獲米其林二星鑰肯定"
   },
   {
     "id": 65,
@@ -1400,9 +1400,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Three MICHELIN Keys former imperial retreat with 33 rooms and private open-air onsen baths fed by natural hot springs.",
     "website": "https://www.gorakadan.com/en/",
-    "nameZh": "\u5f37\u7f85\u82b1\u58c7 (Gora Kadan)",
-    "cityZh": "\u7bb1\u6839",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u7684\u6614\u65e5\u7687\u5ba4\u5225\u90b8\uff0c\u50c5\u8a2d33\u9593\u5ba2\u623f\uff0c\u7686\u914d\u5099\u5f15\u5165\u5929\u7136\u6e67\u6cc9\u7684\u79c1\u4eba\u9732\u5929\u98a8\u5442"
+    "nameZh": "強羅花壇 (Gora Kadan)",
+    "cityZh": "箱根",
+    "highlightZh": "榮獲米其林三星鑰的昔日皇室別邸，僅設33間客房，皆配備引入天然湧泉的私人露天風呂"
   },
   {
     "id": 66,
@@ -1425,9 +1425,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Elegant Hakone ryokan with mountain-view onsen baths",
     "website": "https://houoh.jp/",
-    "nameZh": "ESPACIO \u7bb1\u6839\u8fce\u8cd3\u9928\u9e9f\u9cf3\u9f9c\u9f8d (ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu)",
-    "cityZh": "\u7bb1\u6839",
-    "highlightZh": "\u5178\u96c5\u6975\u81f4\u7684\u7bb1\u6839\u6eab\u6cc9\u65c5\u9928\uff0c\u5750\u64c1\u58ef\u9e97\u5c71\u666f\u9732\u5929\u6d74\u6c60"
+    "nameZh": "ESPACIO 箱根迎賓館麟鳳龜龍 (ESPACIO The Hakone Geihinkan Rin-Poh-Ki-Ryu)",
+    "cityZh": "箱根",
+    "highlightZh": "典雅極致的箱根溫泉旅館，坐擁壯麗山景露天浴池"
   },
   {
     "id": 67,
@@ -1449,9 +1449,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "One MICHELIN Key ryokan in Hakone's Gora district with intimate rooms",
     "website": "https://gora-karaku.orixhotelsandresorts.com/",
-    "nameZh": "\u7bb1\u6839\u5f37\u7f85\u4f73\u4e45 (Hakone Gora Karaku)",
-    "cityZh": "\u7bb1\u6839",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u4f4d\u65bc\u7bb1\u6839\u5f37\u7f85\u5730\u5340\uff0c\u6253\u9020\u79c1\u5bc6\u975c\u8b10\u7684\u5ba2\u623f\u7a7a\u9593"
+    "nameZh": "箱根強羅佳久 (Hakone Gora Karaku)",
+    "cityZh": "箱根",
+    "highlightZh": "榮獲米其林一星鑰，位於箱根強羅地區，打造私密靜謐的客房空間"
   },
   {
     "id": 68,
@@ -1473,9 +1473,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "One MICHELIN Key ryokan with modern onsen luxury",
     "website": "https://www.fufuhakone.jp/",
-    "nameZh": "\u99a5\u5e9c \u7bb1\u6839 (Fufu Hakone)",
-    "cityZh": "\u7bb1\u6839",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u4ee5\u7576\u4ee3\u8a9e\u5f59\u8a6e\u91cb\u5962\u83ef\u6eab\u6cc9\u9ad4\u9a57\u7684\u7bb1\u6839\u540d\u5bbf"
+    "nameZh": "馥府 箱根 (Fufu Hakone)",
+    "cityZh": "箱根",
+    "highlightZh": "榮獲米其林一星鑰，以當代語彙詮釋奢華溫泉體驗的箱根名宿"
   },
   {
     "id": 69,
@@ -1497,14 +1497,14 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "One MICHELIN Key resort in Hakone's Sengokuhara highlands with pampas grass gardens",
     "website": "https://global.hiramatsuhotels.com/sengokuhara/",
-    "nameZh": "\u5e73\u677e\u9152\u5e97\u53ca\u5ea6\u5047\u6751 \u4ed9\u77f3\u539f (The Hiramatsu Hotels & Resorts Sengokuhara)",
-    "cityZh": "\u7bb1\u6839",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u5ea7\u843d\u65bc\u7bb1\u6839\u4ed9\u77f3\u539f\u9ad8\u539f\uff0c\u5750\u64c1\u8ff7\u4eba\u7684\u8292\u8349\u5ead\u5712\u666f\u81f4"
+    "nameZh": "平松酒店及度假村 仙石原 (The Hiramatsu Hotels & Resorts Sengokuhara)",
+    "cityZh": "箱根",
+    "highlightZh": "榮獲米其林一星鑰，座落於箱根仙石原高原，坐擁迷人的芒草庭園景致"
   },
   {
     "id": 70,
     "name": "Hoshinoya Fuji",
-    "city": "Fuji",
+    "city": "Fujikawaguchiko",
     "region": "japan-hakone",
     "country": "Japan",
     "type": "ryokan",
@@ -1518,12 +1518,12 @@ var asiaLuxuryProperties = [
     ],
     "michelinKeys": 0,
     "openYear": 2017,
-    "privateOnsen": true,
-    "highlight": "One MICHELIN Key clifftop lodge at Mt. Fuji's base with glass-domed cabins",
+    "privateOnsen": false,
+    "highlight": "Japan's premier hillside luxury glamping resort overlooking Lake Kawaguchi with framed views of Mount Fuji.",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyafuji/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u5bcc\u58eb (Hoshinoya Fuji)",
-    "cityZh": "\u5bcc\u58eb\u6cb3\u53e3\u6e56",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u5ea7\u843d\u5bcc\u58eb\u5c71\u9e93\u9ad8\u5730\uff0c\u64c1\u6709\u666f\u89c0\u73bb\u7483\u5c0f\u5c4b\u8207\u5c71\u6797\u5962\u83ef\u9732\u71df\u9ad4\u9a57"
+    "nameZh": "虹夕諾雅 富士 (Hoshinoya Fuji)",
+    "cityZh": "富士河口湖",
+    "highlightZh": "日本首座頂級山林奢華露營度假村，座落河口湖畔山坡，房內即可框景欣賞壯麗富士山"
   },
   {
     "id": 71,
@@ -1545,9 +1545,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Ultra-exclusive 17-room ryokan on the Izu Peninsula coast with private infinity onsen pools and dedicated butler service.",
     "website": "https://asaba.jp/",
-    "nameZh": "\u6dfa\u7fbd\u6a13 (Asaba)",
-    "cityZh": "\u4f0a\u8c46",
-    "highlightZh": "\u4f0a\u8c46\u534a\u5cf6\u6975\u81f4\u96b1\u5962\u7684 17 \u9593\u5ba2\u623f\u540d\u5bbf\uff0c\u5750\u64c1\u79c1\u4eba\u7121\u908a\u969b\u6eab\u6cc9\u6d74\u6c60\u8207\u5c08\u5c6c\u7ba1\u5bb6\u6b3e\u5f85"
+    "nameZh": "淺羽樓 (Asaba)",
+    "cityZh": "伊豆",
+    "highlightZh": "伊豆半島極致隱奢的 17 間客房名宿，坐擁私人無邊際溫泉浴池與專屬管家款待"
   },
   {
     "id": 72,
@@ -1570,9 +1570,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys overlooking Lake Kawaguchiko with Mt. Fuji backdrop",
     "website": "https://www.fufukawaguchiko.jp/",
-    "nameZh": "\u99a5\u5e9c \u6cb3\u53e3\u6e56 (Fufu Kawaguchiko)",
-    "cityZh": "\u5bcc\u58eb\u6cb3\u53e3\u6e56",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u4fef\u77b0\u6cb3\u53e3\u6e56\u7cbc\u7cbc\u6c34\u8272\u4e26\u4ee5\u5bcc\u58eb\u5c71\u58ef\u9e97\u5c71\u666f\u70ba\u80cc\u666f"
+    "nameZh": "馥府 河口湖 (Fufu Kawaguchiko)",
+    "cityZh": "富士河口湖",
+    "highlightZh": "榮獲米其林二星鑰，俯瞰河口湖粼粼水色並以富士山壯麗山景為背景"
   },
   {
     "id": 74,
@@ -1595,8 +1595,8 @@ var asiaLuxuryProperties = [
     "highlight": "One MICHELIN Key clifftop ryokan on the Izu Peninsula with infinity onsen pools overlooking the Pacific and design-forward suites.",
     "website": "https://www.arcanaresorts.com/",
     "nameZh": "Arcana Izu (Arcana Izu)",
-    "cityZh": "\u4f0a\u8c46",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u4f0a\u8c46\u534a\u5cf6\u8a2d\u8a08\u6eab\u6cc9\u65c5\u9928\uff0c\u64c1\u6709\u773a\u671b\u592a\u5e73\u6d0b\u7684\u7121\u908a\u969b\u6e6f\u6c60\u8207\u7576\u4ee3\u7f8e\u5b78\u5957\u623f"
+    "cityZh": "伊豆",
+    "highlightZh": "榮獲米其林一星鑰的伊豆半島設計溫泉旅館，擁有眺望太平洋的無邊際湯池與當代美學套房"
   },
   {
     "id": 77,
@@ -1619,9 +1619,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys bringing Hawaiian luxury to Okinawa with oceanfront rooms and the 'House Befitting Heaven' philosophy.",
     "website": "https://www.okinawa.halekulani.com/en/",
-    "nameZh": "\u6c96\u7e69\u6d77\u9e97\u5ba2\u862d\u5c3c\u5ea6\u5047\u6751 (Halekulani Okinawa)",
-    "cityZh": "\u6069\u7d0d",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u5c07\u590f\u5a01\u5937\u300c\u5929\u570b\u4e4b\u90b8\u300d\u5962\u83ef\u6b3e\u5f85\u54f2\u5b78\u5f15\u5165\u6c96\u7e69\uff0c\u5168\u9928\u7686\u4eab\u7d55\u7f8e\u6d77\u666f"
+    "nameZh": "沖繩海麗客蘭尼度假村 (Halekulani Okinawa)",
+    "cityZh": "恩納",
+    "highlightZh": "榮獲米其林二星鑰，將夏威夷「天國之邸」奢華款待哲學引入沖繩，全館皆享絕美海景"
   },
   {
     "id": 78,
@@ -1644,9 +1644,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Opened March 2025 on an untouched peninsula with overwater villas",
     "website": "https://www.rosewoodhotels.com/miyakojima",
-    "nameZh": "\u5bae\u53e4\u5cf6\u7470\u9e97\u9152\u5e97 (Rosewood Miyakojima)",
-    "cityZh": "\u5bae\u53e4\u5cf6",
-    "highlightZh": "2025 \u5e74 3 \u6708\u65bc\u5bae\u53e4\u5cf6\u79d8\u5883\u534a\u5cf6\u63ed\u5e55\uff0c\u5448\u737b\u98fd\u89bd\u851a\u85cd\u6d77\u666f\u7684\u7368\u7acb\u5962\u83ef\u5225\u5885"
+    "nameZh": "宮古島瑰麗酒店 (Rosewood Miyakojima)",
+    "cityZh": "宮古島",
+    "highlightZh": "2025 年 3 月於宮古島秘境半島揭幕，呈獻飽覽蔚藍海景的獨立奢華別墅"
   },
   {
     "id": 79,
@@ -1668,9 +1668,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Luxury Collection resort on Irabu Island with overwater bungalows",
     "website": "https://www.marriott.com/en-us/hotels/okalc-iraph-sui-a-luxury-collection-hotel-miyako-okinawa/overview/",
-    "nameZh": "\u4f0a\u826f\u90e8\u5cf6\u7fe0\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97 (IRAPH SUI)",
-    "cityZh": "\u5bae\u53e4\u5cf6",
-    "highlightZh": "\u5ea7\u843d\u4f0a\u826f\u90e8\u5cf6\u7684\u8c6a\u83ef\u7cbe\u9078\u5ea6\u5047\u9152\u5e97\uff0c\u4ee5\u81e8\u6d77\u5225\u5885\u8207\u7409\u7403\u6e5b\u85cd\u6d77\u666f\u805e\u540d"
+    "nameZh": "伊良部島翠豪華精選酒店 (IRAPH SUI)",
+    "cityZh": "宮古島",
+    "highlightZh": "座落伊良部島的豪華精選度假酒店，以臨海別墅與琉球湛藍海景聞名"
   },
   {
     "id": 80,
@@ -1691,11 +1691,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": 2020,
     "privateOnsen": false,
-    "highlight": "Tropical resort on Zanpa Misaki cape with two lagoons",
+    "highlight": "Hilltop luxury sanctuary in Nago overlooking Kise Country Club and Nago Bay with serene lagoons and Okinawan hospitality.",
     "website": "https://www.ritzcarlton.com/en/hotels/okarz-the-ritz-carlton-okinawa/overview/",
-    "nameZh": "\u6c96\u7e69\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton Okinawa)",
-    "cityZh": "\u6c96\u7e69",
-    "highlightZh": "\u5ea7\u843d\u6c96\u7e69\u71b1\u5e36\u5cac\u89d2\u9ad8\u5730\uff0c\u5750\u64c1\u96d9\u91cd\u6f5f\u6e56\u6c34\u666f\u8207\u7d93\u5178\u9e97\u601d\u5361\u723e\u9813\u5962\u83ef\u5ea6\u5047\u9ad4\u9a57"
+    "nameZh": "沖繩麗思卡爾頓酒店 (The Ritz-Carlton Okinawa)",
+    "cityZh": "沖繩",
+    "highlightZh": "座落沖繩名護山丘高地，俯瞰喜瀨鄉村俱樂部與名護灣海景，展現靜謐潟湖水景與經典麗思卡爾頓款待"
   },
   {
     "id": 81,
@@ -1718,9 +1718,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Oceanfront resort on Cape Zanpa with cliff-edge infinity pools",
     "website": "https://www.fourseasons.com/okinawa",
-    "nameZh": "\u6c96\u7e69\u56db\u5b63\u9152\u5e97 (Four Seasons Resort Okinawa)",
-    "cityZh": "\u6069\u7d0d",
-    "highlightZh": "\u5ea7\u843d\u6b98\u6ce2\u5cac\u6d77\u5cb8\u7dda\u7684\u6d77\u6ff1\u5962\u83ef\u5ea6\u5047\u6751\uff0c\u4ee5\u61f8\u5d16\u908a\u7121\u908a\u969b\u6cf3\u6c60\u4fef\u77b0\u6771\u6d77\u666f\u81f4"
+    "nameZh": "沖繩四季酒店 (Four Seasons Resort Okinawa)",
+    "cityZh": "恩納",
+    "highlightZh": "座落殘波岬海岸線的海濱奢華度假村，以懸崖邊無邊際泳池俯瞰東海景致"
   },
   {
     "id": 82,
@@ -1740,11 +1740,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": 2021,
     "privateOnsen": false,
-    "highlight": "Two MICHELIN Keys boutique ryokan on Ishigaki Island with private infinity onsen pools overlooking the coral reef.",
+    "highlight": "Two MICHELIN Keys boutique villa sanctuary on Ishigaki Island with private spring-fed infinity pools overlooking the coral reef.",
     "website": "https://jusandi.com/",
-    "nameZh": "\u55ac\u73ca\u8482\u79c1\u4eba\u5225\u5885 (Jusandi)",
-    "cityZh": "\u77f3\u57a3\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u77f3\u57a3\u5cf6\u7cbe\u54c1\u5225\u5885\uff0c\u5728\u79c1\u4eba\u7121\u908a\u969b\u6cf3\u6c60\u8207\u975c\u8b10\u6797\u9593\u773a\u671b\u73ca\u745a\u7901\u6d77\u8272"
+    "nameZh": "喬珊蒂私人別墅 (Jusandi)",
+    "cityZh": "石垣島",
+    "highlightZh": "榮獲米其林二星鑰的石垣島精品別墅，在私人無邊際泳池與靜謐林間眺望珊瑚礁海色"
   },
   {
     "id": 83,
@@ -1766,9 +1766,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "One MICHELIN Key beachfront island retreat in the Yaeyama archipelago with coral-stone bungalows and turquoise water access.",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyataketomi/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u7af9\u5bcc\u5cf6 (Hoshino Resorts Hoshinoya Taketomi Island)",
-    "cityZh": "\u7af9\u5bcc",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u516b\u91cd\u5c71\u7fa4\u5cf6\u79d8\u5883\u5ea6\u5047\u6751\uff0c\u4ee5\u50b3\u7d71\u73ca\u745a\u77f3\u7d05\u74e6\u805a\u843d\u8207\u6f84\u6f88\u851a\u85cd\u6d77\u57df\u8457\u7a31"
+    "nameZh": "虹夕諾雅 竹富島 (Hoshino Resorts Hoshinoya Taketomi Island)",
+    "cityZh": "竹富",
+    "highlightZh": "榮獲米其林一星鑰的八重山群島秘境度假村，以傳統珊瑚石紅瓦聚落與澄澈蔚藍海域著稱"
   },
   {
     "id": 84,
@@ -1790,9 +1790,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Resort on Ishigaki's western coast with infinity pools facing the East China Sea and coral reef activities.",
     "website": "https://www.ihg.com/intercontinental/hotels/jp/ishigaki/ishiic/",
-    "nameZh": "ANA\u77f3\u57a3\u5cf6\u6d32\u969b\u6e21\u5047\u9152\u5e97 (ANA InterContinental Ishigaki Resort)",
-    "cityZh": "\u77f3\u57a3\u5cf6",
-    "highlightZh": "\u5ea7\u843d\u77f3\u57a3\u5cf6\u6d77\u5cb8\u7684\u6ff1\u6d77\u5ea6\u5047\u9152\u5e97\uff0c\u8a2d\u6709\u9762\u5411\u6771\u6d77\u7684\u7121\u908a\u969b\u6cf3\u6c60\u8207\u8c50\u5bcc\u73ca\u745a\u7901\u6d77\u57df\u9ad4\u9a57"
+    "nameZh": "ANA石垣島洲際渡假酒店 (ANA InterContinental Ishigaki Resort)",
+    "cityZh": "石垣島",
+    "highlightZh": "座落石垣島海岸的濱海度假酒店，設有面向東海的無邊際泳池與豐富珊瑚礁海域體驗"
   },
   {
     "id": 85,
@@ -1814,9 +1814,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Clifftop Okinawa resort with infinity pools overlooking the East China Sea",
     "website": "https://www.ihg.com/intercontinental/hotels/okinawa",
-    "nameZh": "ANA\u6d32\u969b\u842c\u5ea7\u6d77\u7058\u5ea6\u5047\u9152\u5e97 (ANA InterContinental Manza Beach Resort)",
-    "cityZh": "\u6069\u7d0d",
-    "highlightZh": "\u76e4\u8e1e\u6c96\u7e69\u842c\u5ea7\u6bdb\u6d77\u5cb8\u5cac\u89d2\uff0c\u64c1\u6709\u4fef\u77b0\u6771\u6d77\u6e5b\u85cd\u6d77\u666f\u7684\u7121\u908a\u969b\u6cf3\u6c60"
+    "nameZh": "ANA洲際萬座海灘度假酒店 (ANA InterContinental Manza Beach Resort)",
+    "cityZh": "恩納",
+    "highlightZh": "座落沖繩萬座海灘半島岬角，擁有俯瞰東海湛藍海景的無邊際泳池"
   },
   {
     "id": 87,
@@ -1839,9 +1839,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key clifftop onsen resort overlooking Beppu's volcanic landscape with 12 types of natural hot spring baths.",
     "website": "https://www.ihg.com/intercontinental/hotels/beppu",
-    "nameZh": "\u5225\u5e9c\u5168\u65e5\u7a7a\u6d32\u969b\u5ea6\u5047\u9152\u5e97 (ANA InterContinental Beppu Resort & Spa)",
-    "cityZh": "\u5225\u5e9c",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u96c4\u8e1e\u61f8\u5d16\u4e4b\u5dd4\u4fef\u77b0\u5225\u5e9c\u706b\u5c71\u5730\u8c8c\uff0c\u64c1\u6709 12 \u7a2e\u5929\u7136\u6eab\u6cc9\u6d74\u6c60\u3002"
+    "nameZh": "別府全日空洲際度假酒店 (ANA InterContinental Beppu Resort & Spa)",
+    "cityZh": "別府",
+    "highlightZh": "榮獲米其林一星鑰，雄踞懸崖之巔俯瞰別府火山地貌，擁有 12 種天然溫泉浴池。"
   },
   {
     "id": 88,
@@ -1864,9 +1864,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Hakata Bay with Fukuoka Tower views",
     "website": "https://www.ritzcarlton.com/en/hotels/fukrz-the-ritz-carlton-fukuoka/overview/",
-    "nameZh": "\u798f\u5ca1\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton Fukuoka)",
-    "cityZh": "\u798f\u5ca1",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u5750\u64c1\u535a\u591a\u7063\u666f\u81f4\u4e26\u53ef\u9060\u773a\u798f\u5ca1\u5854"
+    "nameZh": "福岡麗思卡爾頓酒店 (The Ritz-Carlton Fukuoka)",
+    "cityZh": "福岡",
+    "highlightZh": "榮獲米其林一星鑰，坐擁博多灣景致並可遠眺福岡塔"
   },
   {
     "id": 89,
@@ -1888,9 +1888,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Canal City Hakata complex with direct mall access",
     "website": "https://www.hyatt.com/en-US/hotel/japan/grand-hyatt-fukuoka/fukgh",
-    "nameZh": "\u798f\u5ca1\u541b\u6085\u9152\u5e97 (Grand Hyatt Fukuoka)",
-    "cityZh": "\u798f\u5ca1",
-    "highlightZh": "\u8207\u535a\u591a\u904b\u6cb3\u57ce\u7121\u7e2b\u76f8\u9023\uff0c\u76f4\u901a\u5927\u578b\u8cfc\u7269\u5546\u5834"
+    "nameZh": "福岡君悅酒店 (Grand Hyatt Fukuoka)",
+    "cityZh": "福岡",
+    "highlightZh": "與博多運河城無縫相連，直通大型購物商場"
   },
   {
     "id": 90,
@@ -1912,9 +1912,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys in Yufuin's art village with contemporary onsen suites",
     "website": "https://www.enowa.jp/",
-    "nameZh": "\u7531\u5e03\u9662 ENOWA (ENOWA Yufu)",
-    "cityZh": "\u7531\u5e03\u9662",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u96b1\u8eab\u65bc\u7531\u5e03\u9662\u85dd\u8853\u805a\u843d\u4e26\u8a2d\u6709\u7576\u4ee3\u6eab\u6cc9\u5957\u623f"
+    "nameZh": "由布院 ENOWA (ENOWA Yufu)",
+    "cityZh": "由布院",
+    "highlightZh": "榮獲米其林二星鑰，隱身於由布院藝術聚落並設有當代溫泉套房"
   },
   {
     "id": 91,
@@ -1936,9 +1936,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys historic Yufuin inn dating to 1896 with wood-paneled interiors and natural onsen flowing from the source.",
     "website": "https://www.kamenoi.jp/",
-    "nameZh": "\u9f9c\u4e4b\u4e95\u5225\u838a (Kamenoi Besso)",
-    "cityZh": "\u7531\u5e03\u9662",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u59cb\u5efa\u65bc 1896 \u5e74\u7684\u7531\u5e03\u9662\u50b3\u5947\u540d\u5bbf\uff0c\u64c1\u6709\u6eab\u6f64\u539f\u6728\u7a7a\u9593\u8207\u6e90\u6cc9\u639b\u6d41\u5929\u7136\u6eab\u6cc9\u3002"
+    "nameZh": "龜之井別莊 (Kamenoi Besso)",
+    "cityZh": "由布院",
+    "highlightZh": "榮獲米其林二星鑰，始建於 1896 年的由布院傳奇名宿，擁有溫潤原木空間與源泉掛流天然溫泉。"
   },
   {
     "id": 93,
@@ -1960,9 +1960,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "One MICHELIN Key remote island retreat in the Goto Archipelago with beachfront bungalows and slow-paced island living.",
     "website": "https://goto.by-onko-chishin.com/",
-    "nameZh": "\u4e94\u5cf6 \u6eab\u6545\u77e5\u65b0 Retreat ray (Goto Retreat ray by Onko Chishin)",
-    "cityZh": "\u4e94\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\uff0c\u5ea7\u843d\u65bc\u4e94\u5cf6\u5217\u5cf6\u7684\u907a\u4e16\u96e2\u5cf6\u79d8\u5883\uff0c\u8a2d\u6709\u6d77\u6ff1\u7368\u68df\u7a7a\u9593\u4e26\u6f14\u7e79\u6162\u6d3b\u6d77\u5cf6\u751f\u6d3b\u3002"
+    "nameZh": "五島 溫故知新 Retreat ray (Goto Retreat ray by Onko Chishin)",
+    "cityZh": "五島",
+    "highlightZh": "榮獲米其林一星鑰，座落於五島列島的遺世離島秘境，設有海濱獨棟空間並演繹慢活海島生活。"
   },
   {
     "id": 94,
@@ -1985,9 +1985,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Three MICHELIN Keys overlooking Ago Bay in Ise-Shima with private onsen suites and pearl farming excursions.",
     "website": "https://www.aman.com/resorts/amanemu",
-    "nameZh": "\u5b89\u7e35\u4f0a\u6c90 (Amanemu)",
-    "cityZh": "\u5fd7\u6469",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u6b8a\u69ae\uff0c\u4fef\u77b0\u4f0a\u52e2\u5fd7\u6469\u82f1\u865e\u7063\uff0c\u63d0\u4f9b\u79c1\u4eba\u6eab\u6cc9\u5957\u623f\u8207\u5728\u5730\u73cd\u73e0\u990a\u6b96\u6587\u5316\u9ad4\u9a57"
+    "nameZh": "安縵伊沐 (Amanemu)",
+    "cityZh": "志摩",
+    "highlightZh": "榮獲米其林三星鑰殊榮，俯瞰伊勢志摩英虞灣，提供私人溫泉套房與在地珍珠養殖文化體驗"
   },
   {
     "id": 95,
@@ -2011,9 +2011,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys at Nikko National Park's entrance with private hot spring baths and kaiseki near Toshogu Shrine.",
     "website": "https://www.ritzcarlton.com/en/hotels/tyonz-the-ritz-carlton-nikko/overview/",
-    "nameZh": "\u65e5\u5149\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton Nikko)",
-    "cityZh": "\u65e5\u5149",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u5ea7\u843d\u65e5\u5149\u570b\u7acb\u516c\u5712\u5165\u53e3\uff0c\u6bd7\u9130\u6771\u7167\u5bae\u4e26\u4eab\u6709\u5929\u7136\u6eab\u6cc9\u8207\u61f7\u77f3\u7f8e\u994c"
+    "nameZh": "日光麗思卡爾頓酒店 (The Ritz-Carlton Nikko)",
+    "cityZh": "日光",
+    "highlightZh": "榮獲米其林二星鑰，座落日光國立公園入口，毗鄰東照宮並享有天然溫泉與懷石美饌"
   },
   {
     "id": 96,
@@ -2035,9 +2035,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys in the Nikko highlands with forest-immersed onsen baths and seasonal kaiseki using Tochigi produce.",
     "website": "https://www.fufunikko.jp/",
-    "nameZh": "\u99a5\u5e9c \u65e5\u5149 (Fufu Nikko)",
-    "cityZh": "\u65e5\u5149",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u96b1\u8eab\u65e5\u5149\u9ad8\u539f\u6797\u9593\uff0c\u7d50\u5408\u68ee\u5883\u79c1\u6e6f\u8207\u56b4\u9078\u6803\u6728\u6642\u4ee4\u98df\u6750\u7684\u61f7\u77f3\u6599\u7406"
+    "nameZh": "馥府 日光 (Fufu Nikko)",
+    "cityZh": "日光",
+    "highlightZh": "榮獲米其林二星鑰，隱身日光高原林間，結合森境私湯與嚴選栃木時令食材的懷石料理"
   },
   {
     "id": 97,
@@ -2060,9 +2060,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Modern luxury hotel near Nara Park with Todai-ji Temple views and access to Japan's first permanent capital's ancient temples.",
     "website": "https://www.marriott.com/en-us/hotels/osajw-jw-marriott-hotel-nara/overview/",
-    "nameZh": "\u5948\u826fJW\u842c\u8c6a\u9152\u5e97 (JW Marriott Hotel Nara)",
-    "cityZh": "\u5948\u826f",
-    "highlightZh": "\u6bd7\u9130\u5948\u826f\u516c\u5712\u7684\u7576\u4ee3\u5962\u83ef\u9152\u5e97\uff0c\u9060\u773a\u6771\u5927\u5bfa\u4e26\u8f15\u9b06\u63a2\u8a2a\u65e5\u672c\u53e4\u90fd\u5343\u5e74\u5bfa\u793e\u6587\u5316"
+    "nameZh": "奈良JW萬豪酒店 (JW Marriott Hotel Nara)",
+    "cityZh": "奈良",
+    "highlightZh": "毗鄰奈良公園的當代奢華酒店，遠眺東大寺並輕鬆探訪日本古都千年寺社文化"
   },
   {
     "id": 99,
@@ -2085,9 +2085,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key ski resort in Tohoku's Appi Kogen with powder-snow access",
     "website": "https://www.ihg.com/intercontinental/hotels/jp/hachimantai/appic/",
-    "nameZh": "\u5b89\u6bd4\u9ad8\u539f\u5168\u65e5\u7a7a\u6d32\u969b\u5ea6\u5047\u9152\u5e97 (ANA InterContinental Appi Kogen Resort)",
-    "cityZh": "\u516b\u5e61\u5e73",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6771\u5317\u5b89\u6bd4\u9ad8\u539f\u6ed1\u96ea\u5ea6\u5047\u9152\u5e97\uff0c\u5750\u64c1\u9802\u7d1a\u7c89\u96ea\u6ed1\u9053\u8207\u5c71\u5cb3\u56db\u5b63\u666f\u81f4"
+    "nameZh": "安比高原全日空洲際度假酒店 (ANA InterContinental Appi Kogen Resort)",
+    "cityZh": "八幡平",
+    "highlightZh": "榮獲米其林一星鑰的東北安比高原滑雪度假酒店，坐擁頂級粉雪滑道與山岳四季景致"
   },
   {
     "id": 100,
@@ -2109,9 +2109,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Nagoya luxury hotel with panoramic city views",
     "website": "https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/",
-    "nameZh": "\u540d\u53e4\u5c4b\u5eb7\u840a\u5fb7\u9152\u5e97 (Conrad Nagoya)",
-    "cityZh": "\u540d\u53e4\u5c4b",
-    "highlightZh": "\u5ea7\u843d\u540d\u53e4\u5c4b\u6838\u5fc3\u5730\u6bb5\u7684\u73fe\u4ee3\u5962\u83ef\u9152\u5e97\uff0c\u76e1\u89bd\u958b\u95ca\u90fd\u6703\u5929\u969b\u7dda\u5168\u666f"
+    "nameZh": "名古屋康萊德酒店 (Conrad Nagoya)",
+    "cityZh": "名古屋",
+    "highlightZh": "座落名古屋核心地段的現代奢華酒店，盡覽開闊都會天際線全景"
   },
   {
     "id": 101,
@@ -2133,9 +2133,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Nagoya hotel near Nagoya Castle with contemporary rooms and easy access to the historic fortress and city attractions.",
     "website": "https://www.espacio.world/",
-    "nameZh": "ESPACIO \u540d\u53e4\u5c4b\u57ce (Espacio Nagoya Castle)",
-    "cityZh": "\u540d\u53e4\u5c4b",
-    "highlightZh": "\u7dca\u9130\u540d\u53e4\u5c4b\u57ce\u7684\u9802\u7d1a\u8a2d\u8a08\u9152\u5e97\uff0c\u4ee5\u7576\u4ee3\u96c5\u81f4\u5ba2\u623f\u8207\u7d55\u4f73\u6b77\u53f2\u5730\u6a19\u666f\u89c0\u8457\u7a31"
+    "nameZh": "ESPACIO 名古屋城 (Espacio Nagoya Castle)",
+    "cityZh": "名古屋",
+    "highlightZh": "緊鄰名古屋城的頂級設計酒店，以當代雅致客房與絕佳歷史地標景觀著稱"
   },
   {
     "id": 102,
@@ -2157,9 +2157,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "One MICHELIN Key onsen ryokan overlooking Sagami Bay in Atami with ocean-view baths and storied onsen tradition.",
     "website": "https://izusan-karaku.orixhotelsandresorts.com/",
-    "nameZh": "\u71b1\u6d77\u30fb\u4f0a\u8c46\u5c71 \u4f73\u3089\u4e45 (Atami Izusan Karaku)",
-    "cityZh": "\u71b1\u6d77",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u71b1\u6d77\u6eab\u6cc9\u65c5\u9928\uff0c\u4fef\u77b0\u76f8\u6a21\u7063\u6d77\u666f\u4e26\u627f\u8972\u5343\u5e74\u540d\u6e6f\u50b3\u7d71"
+    "nameZh": "熱海・伊豆山 佳ら久 (Atami Izusan Karaku)",
+    "cityZh": "熱海",
+    "highlightZh": "榮獲米其林一星鑰的熱海溫泉旅館，俯瞰相模灣海景並承襲千年名湯傳統"
   },
   {
     "id": 103,
@@ -2179,11 +2179,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2020,
     "privateOnsen": true,
-    "highlight": "Luxury onsen resort at Mt. Fuji's foot overlooking Suruga Bay with infinity baths and tea-themed dining.",
+    "highlight": "Luxury onsen resort at Mt. Fuji's foot overlooking Lake Kawaguchi with open-air infinity baths and seasonal dining.",
     "website": "https://kukuna.jp/",
     "nameZh": "THE KUKUNA",
-    "cityZh": "\u5bcc\u58eb\u6cb3\u53e3\u6e56",
-    "highlightZh": "\u5ea7\u843d\u5bcc\u58eb\u5c71\u9e93\u7684\u5962\u83ef\u6eab\u6cc9\u5ea6\u5047\u98ef\u5e97\uff0c\u4ee5\u7121\u908a\u969b\u9732\u5929\u98a8\u5442\u8207\u8336\u97fb\u9910\u98f2\u7f8e\u5b78\u805e\u540d"
+    "cityZh": "富士河口湖",
+    "highlightZh": "座落富士山麓的奢華溫泉度假飯店，以無邊際露天風呂與茶韻餐飲美學聞名"
   },
   {
     "id": 104,
@@ -2205,9 +2205,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys on Miyajima Island near Itsukushima Shrine with private onsen torii gate views and Setouchi seafood kaiseki.",
     "website": "https://www.sekitei.to/en/",
-    "nameZh": "\u5ead\u5712\u4e4b\u5bbf \u77f3\u4ead (Sekitei)",
-    "cityZh": "\u5eff\u65e5\u5e02",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\uff0c\u9130\u8fd1\u5bae\u5cf6\u56b4\u5cf6\u795e\u793e\uff0c\u4eab\u6709\u6d77\u666f\u6eab\u6cc9\u8207\u7028\u6236\u5167\u6d77\u65ec\u5473\u6d77\u9bae\u61f7\u77f3\u6599\u7406"
+    "nameZh": "庭園之宿 石亭 (Sekitei)",
+    "cityZh": "廿日市",
+    "highlightZh": "榮獲米其林二星鑰，鄰近宮島嚴島神社，享有海景溫泉與瀨戶內海旬味海鮮懷石料理"
   },
   {
     "id": 105,
@@ -2229,9 +2229,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Two MICHELIN Keys art hotel on Naoshima Island where rooms double as exhibition spaces within Tadao Ando's architecture.",
     "website": "https://benesse-artsite.jp/stay/",
-    "nameZh": "\u500d\u6a02\u751f\u4e4b\u5bb6 (Benesse House)",
-    "cityZh": "\u76f4\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u76f4\u5cf6\u85dd\u8853\u65c5\u5bbf\uff0c\u5165\u4f4f\u5b89\u85e4\u5fe0\u96c4\u6e05\u6c34\u6a21\u5efa\u7bc9\u4e4b\u4e2d\uff0c\u8207\u7576\u4ee3\u85dd\u8853\u5171\u7720"
+    "nameZh": "倍樂生之家 (Benesse House)",
+    "cityZh": "直島",
+    "highlightZh": "榮獲米其林二星鑰的直島藝術旅宿，入住安藤忠雄清水模建築之中，與當代藝術共眠"
   },
   {
     "id": 106,
@@ -2255,8 +2255,8 @@ var asiaLuxuryProperties = [
     "highlight": "Setouchi island ryokan with Seto Inland Sea views",
     "website": "https://www.azumisetoda.com/",
     "nameZh": "Azumi Setoda",
-    "cityZh": "\u7028\u6236\u7530",
-    "highlightZh": "\u5ea7\u843d\u7028\u6236\u5167\u6d77\u751f\u53e3\u5cf6\u7684\u73fe\u4ee3\u65e5\u5f0f\u65c5\u5bbf\uff0c\u611f\u53d7\u975c\u8b10\u6d77\u5cf6\u6162\u65c5\u8207\u53e4\u5b85\u65b0\u751f\u7f8e\u5b78"
+    "cityZh": "瀨戶田",
+    "highlightZh": "座落瀨戶內海生口島的現代日式旅宿，感受靜謐海島慢旅與古宅新生美學"
   },
   {
     "id": 107,
@@ -2276,11 +2276,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": 2020,
     "privateOnsen": true,
-    "highlight": "One MICHELIN Key highland resort in Karuizawa with forest-immersed design",
+    "highlight": "Two MICHELIN Keys highland auberge in Karuizawa Miyota blending forest-immersed villas with refined gastronomy.",
     "website": "https://global.hiramatsuhotels.com/miyota/",
-    "nameZh": "THE HIRAMATSU \u8f15\u4e95\u6fa4 \u5fa1\u4ee3\u7530 (THE HIRAMATSU Karuizawa Miyota)",
-    "cityZh": "\u8f15\u4e95\u6fa4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u8f15\u4e95\u6fa4\u9ad8\u539f\u6cd5\u5f0f\u65c5\u5bbf\uff0c\u5c07\u68ee\u6797\u79d8\u5883\u7f8e\u5b78\u8207\u6975\u81f4\u661f\u7d1a\u9910\u98f2\u878d\u70ba\u4e00\u9ad4"
+    "nameZh": "THE HIRAMATSU 輕井澤 御代田 (THE HIRAMATSU Karuizawa Miyota)",
+    "cityZh": "輕井澤",
+    "highlightZh": "榮獲米其林二星鑰的輕井澤御代田高原法式旅宿，將森林秘境美學與極致星級餐飲融為一體"
   },
   {
     "id": 108,
@@ -2303,9 +2303,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Yokohama bayfront resort with Hawaiian-inspired luxury",
     "website": "https://thekahala.jp/yokohama/",
-    "nameZh": "\u6a6b\u6ff1\u5361\u54c8\u62c9\u5ea6\u5047\u98ef\u5e97 (The Kahala Hotel & Resort Yokohama)",
-    "cityZh": "\u6a6b\u6ff1",
-    "highlightZh": "\u5ea7\u843d\u6a6b\u6ff1\u6e2f\u7063\u6c34\u5cb8\u7684\u5962\u83ef\u5ea6\u5047\u9152\u5e97\uff0c\u5ef6\u7e8c\u590f\u5a01\u5937\u7d93\u5178\u540d\u9580\u512a\u96c5\u6b3e\u5f85\u98a8\u683c"
+    "nameZh": "橫濱卡哈拉度假飯店 (The Kahala Hotel & Resort Yokohama)",
+    "cityZh": "橫濱",
+    "highlightZh": "座落橫濱港灣水岸的奢華度假酒店，延續夏威夷經典名門優雅款待風格"
   },
   {
     "id": 109,
@@ -2317,7 +2317,7 @@ var asiaLuxuryProperties = [
     "lat": 35.36675,
     "lng": 138.9173,
     "chains": [
-      "independent"
+      "world-of-hyatt"
     ],
     "programs": [
       "amex-fhr",
@@ -2328,9 +2328,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Trackside hotel at Fuji Speedway with motorsport-themed suites",
     "website": "https://www.hyatt.com/unbound-collection/en-US/fswub-fuji-speedway-hotel",
-    "nameZh": "\u5bcc\u58eb\u8cfd\u9053\u9152\u5e97 (Fuji Speedway Hotel)",
-    "cityZh": "\u5bcc\u58eb",
-    "highlightZh": "\u7dca\u9130\u5bcc\u58eb\u570b\u969b\u8cfd\u8eca\u5834\u7684\u8cfd\u9053\u5962\u83ef\u9152\u5e97\uff0c\u4e3b\u6253\u8cfd\u8eca\u7f8e\u5b78\u5957\u623f\u8207\u5bcc\u58eb\u5c71\u58ef\u95ca\u8996\u91ce"
+    "nameZh": "富士賽道酒店 (Fuji Speedway Hotel)",
+    "cityZh": "富士",
+    "highlightZh": "緊鄰富士國際賽車場的賽道奢華酒店，主打賽車美學套房與富士山壯闊視野"
   },
   {
     "id": 110,
@@ -2353,9 +2353,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Marriott Autograph Collection property in Nagoya with contemporary design rooms and curated local experiences.",
     "website": "https://hotel-tiad.com/",
-    "nameZh": "TIAD \u50b2\u9014\u683c\u7cbe\u9078\u9152\u5e97 (TIAD Autograph Collection)",
-    "cityZh": "\u540d\u53e4\u5c4b",
-    "highlightZh": "\u540d\u53e4\u5c4b\u50b2\u9014\u683c\u7cbe\u9078\u9152\u5e97\uff0c\u4ee5\u7576\u4ee3\u90fd\u6703\u8a2d\u8a08\u5ba2\u623f\u8207\u7cbe\u9078\u5728\u5730\u6587\u5316\u9ad4\u9a57\u6253\u9020\u8cea\u611f\u4e0b\u69bb\u6642\u5149"
+    "nameZh": "TIAD 傲途格精選酒店 (TIAD Autograph Collection)",
+    "cityZh": "名古屋",
+    "highlightZh": "名古屋傲途格精選酒店，以當代都會設計客房與精選在地文化體驗打造質感下榻時光"
   },
   {
     "id": 111,
@@ -2376,11 +2376,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": 2017,
     "privateOnsen": false,
-    "highlight": "Two MICHELIN Keys atop Lotte World Tower on floors 76-100",
+    "highlight": "Two MICHELIN Keys atop Lotte World Tower on floors 76–101 with panoramic Seoul views and Michelin-starred dining.",
     "website": "https://www.lottehotel.com/seoul-signiel/en.html",
-    "nameZh": "\u9996\u723e\u559c\u683c\u5c3c\u723e\u9152\u5e97 (Signiel Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u9ad8\u7a7a\u5962\u83ef\u5dd4\u5cf0\uff0c\u76e4\u8e1e\u6a02\u5929\u4e16\u754c\u5854 76 \u81f3 101 \u6a13\uff0c\u532f\u805a STAY \u8207 Bicena \u661f\u7d1a\u7f8e\u994c"
+    "nameZh": "首爾喜格尼爾酒店 (Signiel Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林二星鑰的高空奢華巔峰，盤踞樂天世界塔 76 至 101 樓，匯聚 STAY 與 Bicena 星級美饌"
   },
   {
     "id": 112,
@@ -2400,13 +2400,13 @@ var asiaLuxuryProperties = [
       "chase-edit"
     ],
     "michelinKeys": 2,
-    "openYear": 2005,
+    "openYear": 2015,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in the heart of Seoul with palatial suites",
     "website": "https://www.fourseasons.com/seoul",
-    "nameZh": "\u9996\u723e\u56db\u5b63\u9152\u5e97 (Four Seasons Hotel Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u5149\u5316\u9580\u6838\u5fc3\u5962\u83ef\u6bbf\u5802\uff0c\u5750\u64c1\u5bae\u6bbf\u8996\u91ce\u3001\u7c73\u5176\u6797\u4e00\u661f\u8c6b\u5712\u7cb5\u83dc\u8207\u4e9e\u6d32\u540d\u9152\u5427 Charles H."
+    "nameZh": "首爾四季酒店 (Four Seasons Hotel Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林二星鑰的光化門核心奢華殿堂，坐擁宮殿視野、米其林一星豫園粵菜與亞洲名酒吧 Charles H."
   },
   {
     "id": 113,
@@ -2428,9 +2428,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Haeundae with ocean-view rooms",
     "website": "https://www.lottehotel.com/busan-signiel/en.html",
-    "nameZh": "\u91dc\u5c71\u559c\u683c\u5c3c\u723e\u9152\u5e97 (Signiel Busan)",
-    "cityZh": "\u91dc\u5c71",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u6d77\u96f2\u53f0 LCT \u5730\u6a19\u65c5\u5bbf\uff0c\u5750\u64c1\u58ef\u95ca\u6d77\u666f\u7121\u908a\u969b\u6046\u6eab\u6cf3\u6c60\u8207\u7c73\u5176\u6797\u5165\u9078\u671d\u862d\u4e2d\u9910\u5ef3"
+    "nameZh": "釜山喜格尼爾酒店 (Signiel Busan)",
+    "cityZh": "釜山",
+    "highlightZh": "榮獲米其林二星鑰的海雲台 LCT 地標旅宿，坐擁壯闊海景無邊際恆溫泳池與米其林入選朝蘭中餐廳"
   },
   {
     "id": 114,
@@ -2450,11 +2450,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": 2020,
     "privateOnsen": false,
-    "highlight": "One MICHELIN Key in Jamsil with contemporary design",
+    "highlight": "One MICHELIN Key contemporary landmark in Yeouido designed by Richard Rogers with panoramic Han River views.",
     "website": "https://fairmont-seoul.com/",
-    "nameZh": "\u9996\u723e\u8cbb\u723e\u8499\u5927\u4f7f\u9152\u5e97 (Fairmont Ambassador Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6c5d\u77e3\u5cf6\u7576\u4ee3\u5962\u83ef\u5730\u6a19\uff0c\u7531 Richard Rogers \u64cd\u5200\u5efa\u7bc9\uff0c\u5750\u64c1 29 \u6a13 Mariposa \u9732\u53f0\u9910\u9152\u9928"
+    "nameZh": "首爾費爾蒙大使酒店 (Fairmont Ambassador Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林一星鑰的汝矣島當代奢華地標，由 Richard Rogers 操刀建築，坐擁 29 樓 Mariposa 露台餐酒館"
   },
   {
     "id": 115,
@@ -2476,9 +2476,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Gangnam with contemporary Korean design",
     "website": "https://www.marriott.com/en-us/hotels/sellc-josun-palace-a-luxury-collection-hotel-seoul-gangnam/overview/",
-    "nameZh": "\u9996\u723e\u671d\u9bae\u5bae\u6bbf\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97 (Josun Palace)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6c5f\u5357\u5962\u83ef\u5bae\u6bbf\uff0c\u878d\u532f\u671d\u9bae\u7687\u5ba4\u5e95\u860a\u8207\u73fe\u4ee3\u85dd\u8853\uff0c\u4e26\u5750\u64c1\u661f\u7d1a\u9910\u5ef3 Eatanic Garden"
+    "nameZh": "首爾朝鮮宮殿豪華精選酒店 (Josun Palace)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林一星鑰的江南奢華宮殿，融匯朝鮮皇室底蘊與現代藝術，並坐擁星級餐廳 Eatanic Garden"
   },
   {
     "id": 116,
@@ -2501,9 +2501,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Jeju Island with volcanic landscape views",
     "website": "https://www.marriott.com/en-us/hotels/cjuju-jw-marriott-jeju-resort-and-spa/overview/",
-    "nameZh": "\u6fdf\u5ddeJW\u842c\u8c6a\u5ea6\u5047\u9152\u5e97 (JW Marriott Jeju Resort & Spa)",
-    "cityZh": "\u6fdf\u5dde",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u897f\u6b78\u6d66\u706b\u5c71\u61f8\u5d16\u5ea6\u5047\u6751\uff0c\u7531 Bill Bensley \u8a2d\u8a08\u4e26\u4ee5\u6d77\u5973\u7121\u83dc\u55ae\u6599\u7406 Yeoumul \u805e\u540d"
+    "nameZh": "濟州JW萬豪度假酒店 (JW Marriott Jeju Resort & Spa)",
+    "cityZh": "濟州",
+    "highlightZh": "榮獲米其林一星鑰的西歸浦火山懸崖度假村，由 Bill Bensley 設計並以海女無菜單料理 Yeoumul 聞名"
   },
   {
     "id": 117,
@@ -2525,9 +2525,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key art-themed resort near Incheon Airport with contemporary art installations",
     "website": "https://www.p-city.com/",
-    "nameZh": "\u767e\u6a02\u9054\u65af\u57ce\u85dd\u8853\u5929\u5802\u9152\u5e97 (Art Paradiso at Paradise City)",
-    "cityZh": "\u4ec1\u5ddd",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u4ec1\u5ddd\u5168\u5957\u623f\u6210\u4eba\u85dd\u8853\u7cbe\u54c1\u9152\u5e97\uff0c\u73cd\u85cf\u8349\u9593\u5f4c\u751f\u7b49\u5927\u5e2b\u4f5c\u54c1\u4e26\u76f4\u901a Cimer \u9802\u7d1a\u6c34\u7642"
+    "nameZh": "百樂達斯城藝術天堂酒店 (Art Paradiso at Paradise City)",
+    "cityZh": "仁川",
+    "highlightZh": "榮獲米其林一星鑰的仁川全套房成人藝術精品酒店，珍藏草間彌生等大師作品並直通 Cimer 頂級水療"
   },
   {
     "id": 118,
@@ -2550,9 +2550,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on a hillside overlooking Seoul's business district with traditional Korean hospitality and mountain views.",
     "website": "https://www.shillahotels.com/",
-    "nameZh": "\u9996\u723e\u65b0\u7f85\u9152\u5e97 (The Shilla Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u5357\u5c71\u5c71\u9e93\u97d3\u570b\u570b\u5bf6\u7d1a\u540d\u9580\uff0c\u4ee5\u7f85\u5bb4\u97d3\u98df\u3001Urban Island \u6eab\u6c34\u6cf3\u6c60\u8207\u6975\u81f4\u975c\u8b10\u6b3e\u5f85\u805e\u540d"
+    "nameZh": "首爾新羅酒店 (The Shilla Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "榮獲米其林一星鑰的南山山麓韓國國寶級名門，以羅宴韓食、Urban Island 溫水泳池與極致靜謐款待聞名"
   },
   {
     "id": 120,
@@ -2574,9 +2574,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Gangnam property with sleek contemporary rooms",
     "website": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-seoul/selph",
-    "nameZh": "\u9996\u723e\u67cf\u6085\u9152\u5e97 (Park Hyatt Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u5ea7\u843d\u6c5f\u5357\u4e09\u6210\u6d1e\u7684\u6975\u7c21\u8a2d\u8a08\u5962\u83ef\u9152\u5e97\uff0c\u4ee5 Super Potato \u7a7a\u9593\u7f8e\u5b78\u300124 \u6a13\u7121\u908a\u969b\u6cf3\u6c60\u8207 Timber House \u805e\u540d"
+    "nameZh": "首爾柏悅酒店 (Park Hyatt Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "座落江南三成洞的極簡設計奢華酒店，以 Super Potato 空間美學、24 樓無邊際泳池與 Timber House 聞名"
   },
   {
     "id": 121,
@@ -2598,9 +2598,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Iconic Seoul landmark connected to Lotte Department Store and City Hall with multiple dining options and shopping.",
     "website": "https://www.lottehotel.com/seoul",
-    "nameZh": "\u9996\u723e\u6a02\u5929\u9152\u5e97 (Lotte Hotel Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u5ea7\u843d\u660e\u6d1e\u8207\u4e59\u652f\u8def\u6838\u5fc3\u7684\u50b3\u5947\u4e94\u661f\u5730\u6a19\uff0c\u884c\u653f\u5854\u6a13\u7d50\u5408 Pierre Gagnaire \u6cd5\u9910\u3001\u7121\u7aae\u82b1\u97d3\u98df\u8207\u96ea\u82b1\u79c0\u82b3\u7642"
+    "nameZh": "首爾樂天酒店 (Lotte Hotel Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "座落明洞與乙支路核心的傳奇五星地標，行政塔樓結合 Pierre Gagnaire 法餐、無窮花韓食與雪花秀芳療"
   },
   {
     "id": 122,
@@ -2622,9 +2622,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Hillside hotel near Namsan Tower with panoramic city views",
     "website": "https://www.hyatt.com/en-US/hotel/south-korea/grand-hyatt-seoul/selgh",
-    "nameZh": "\u9996\u723e\u541b\u6085\u9152\u5e97 (Grand Hyatt Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u76e4\u8e1e\u5357\u5c71\u534a\u5c71\u8170\u7684\u50b3\u5947\u90fd\u6703\u6e21\u5047\u5730\u6a19\uff0c\u5750\u64c1\u6f22\u6c5f\u8207\u57ce\u5e02\u5168\u666f\u3001\u51ac\u5b63\u6236\u5916\u6d6a\u6f2b\u6ed1\u51b0\u5834\u8207\u591a\u5143\u661f\u7d1a\u9910\u98f2"
+    "nameZh": "首爾君悅酒店 (Grand Hyatt Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "盤踞南山半山腰的傳奇都會渡假地標，坐擁漢江與城市全景、冬季戶外浪漫滑冰場與多元星級餐飲"
   },
   {
     "id": 123,
@@ -2646,9 +2646,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Boutique Hyatt property in Gangnam with modern Korean design",
     "website": "https://www.hyatt.com/en-US/hotel/south-korea/andaz-seoul-gangnam",
-    "nameZh": "\u9996\u723e\u6c5f\u5357\u5b89\u9054\u4ed5\u9152\u5e97 (Andaz Seoul Gangnam)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u5ea7\u843d\u72ce\u9dd7\u4ead\u6642\u5c1a\u6838\u5fc3\u7684\u51f1\u6085\u8a2d\u8a08\u9152\u5e97\uff0c\u4ee5\u97d3\u570b\u50b3\u7d71\u8913\u59c6\u5e03\uff08Bojagi\uff09\u8272\u5f69\u7f8e\u5b78\u8207\u591a\u5143\u7576\u4ee3\u9910\u98f2\u8457\u7a31"
+    "nameZh": "首爾江南安達仕酒店 (Andaz Seoul Gangnam)",
+    "cityZh": "首爾",
+    "highlightZh": "座落狎鷗亭時尚核心的凱悅設計酒店，以韓國傳統包袱布（Bojagi）色彩美學與多元當代餐飲著稱"
   },
   {
     "id": 124,
@@ -2670,9 +2670,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Haeundae Beachfront property with floor-to-ceiling ocean views",
     "website": "https://www.hyatt.com/en-US/hotel/south-korea/park-hyatt-busan",
-    "nameZh": "\u91dc\u5c71\u67cf\u6085\u9152\u5e97 (Park Hyatt Busan)",
-    "cityZh": "\u91dc\u5c71",
-    "highlightZh": "\u5ea7\u843d\u6d77\u96f2\u53f0\u6d77\u6d0b\u57ce\u6c34\u5cb8\u7684\u6d41\u7dda\u73bb\u7483\u5efa\u7bc9\u5730\u6a19\uff0c\u5750\u64c1\u5ee3\u5b89\u5927\u6a4b\u7121\u906e\u853d\u843d\u5730\u6d77\u666f\u300132 \u6a13 Dining Room \u8207 Lumi \u6c34\u7642"
+    "nameZh": "釜山柏悅酒店 (Park Hyatt Busan)",
+    "cityZh": "釜山",
+    "highlightZh": "座落海雲台海洋城水岸的流線玻璃建築地標，坐擁廣安大橋無遮蔽落地海景、32 樓 Dining Room 與 Lumi 水療"
   },
   {
     "id": 125,
@@ -2684,7 +2684,7 @@ var asiaLuxuryProperties = [
     "lat": 37.56462,
     "lng": 126.97808,
     "chains": [
-      "independent"
+      "marriott-bonvoy"
     ],
     "programs": [
       "other-luxury"
@@ -2694,9 +2694,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Historic Seoul hotel near City Hall with classic elegance",
     "website": "https://www.marriott.com/en-us/hotels/selak-the-plaza-seoul-autograph-collection/overview/",
-    "nameZh": "\u9996\u723e\u5ee3\u5834\u9152\u5e97 (The Plaza Hotel Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u5ea7\u843d\u9996\u723e\u5e02\u5ef3\u5ee3\u5834\u5c0d\u9762\u7684\u7d93\u5178\u50b2\u9014\u683c\u7cbe\u9078\u540d\u5bbf\uff0c\u5750\u64c1\u5fb7\u58fd\u5bae\u8996\u91ce\u3001\u6843\u6e90\u4e2d\u9910\u5ef3\u8207\u512a\u96c5\u90fd\u6703\u5730\u6bb5"
+    "nameZh": "首爾廣場酒店 (The Plaza Hotel Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "座落首爾市廳廣場對面的經典傲途格精選酒店，坐擁德壽宮視野、桃源中餐廳與優雅都會地段"
   },
   {
     "id": 126,
@@ -2719,7 +2719,10 @@ var asiaLuxuryProperties = [
     "openYear": 1887,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this 1887 colonial landmark where the Singapore Sling was invented",
-    "website": "https://www.raffles.com/singapore"
+    "website": "https://www.raffles.com/singapore",
+    "nameZh": "新加坡萊佛士酒店 (Raffles Hotel Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林三星鑰的 1887 年殖民建築傳奇地標，亦是經典調酒新加坡司令的發源地"
   },
   {
     "id": 127,
@@ -2739,9 +2742,12 @@ var asiaLuxuryProperties = [
     ],
     "michelinKeys": 1,
     "openYear": 2008,
-    "privateOnsen": true,
+    "privateOnsen": false,
     "highlight": "One MICHELIN Key on Sentosa Island with colonial-era buildings",
-    "website": "https://www.capellahotels.com/singapore"
+    "website": "https://www.capellahotels.com/singapore",
+    "nameZh": "新加坡嘉佩樂酒店 (Capella Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰，座落聖淘沙島綠意山坡，融合殖民時期歷史建築與當代奢華度假美學"
   },
   {
     "id": 128,
@@ -2763,7 +2769,10 @@ var asiaLuxuryProperties = [
     "openYear": 1991,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Orchard Road with refined rooms",
-    "website": "https://www.fourseasons.com/singapore"
+    "website": "https://www.fourseasons.com/singapore",
+    "nameZh": "新加坡四季酒店 (Four Seasons Hotel Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰，座落烏節路林蔭靜謐地段，以優雅客房與細膩服務聞名"
   },
   {
     "id": 129,
@@ -2784,7 +2793,10 @@ var asiaLuxuryProperties = [
     "openYear": 1987,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Marina Bay with refined rooms",
-    "website": "https://www.mandarinoriental.com/singapore"
+    "website": "https://www.mandarinoriental.com/singapore",
+    "nameZh": "新加坡文華東方酒店 (Mandarin Oriental, Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰，矗立濱海灣畔，坐擁城市天際線全景與煥新當代客房"
   },
   {
     "id": 130,
@@ -2807,7 +2819,10 @@ var asiaLuxuryProperties = [
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key iconic integrated resort with the famous infinity pool on the 57th floor",
-    "website": "https://www.marinabaysands.com"
+    "website": "https://www.marinabaysands.com",
+    "nameZh": "濱海灣金沙酒店 (Marina Bay Sands)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰的指標性綜合度假勝地，以 57 樓舉世聞名的空中無邊際泳池著稱"
   },
   {
     "id": 131,
@@ -2829,7 +2844,10 @@ var asiaLuxuryProperties = [
     "openYear": 1987,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Marina Bay financial district with art-filled interiors",
-    "website": "https://www.ritzcarlton.com/en/hotels/sinrz-the-ritz-carlton-millenia-singapore/overview/"
+    "website": "https://www.ritzcarlton.com/en/hotels/sinrz-the-ritz-carlton-millenia-singapore/overview/",
+    "nameZh": "新加坡美年麗思卡爾頓酒店 (The Ritz-Carlton, Millenia Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰，座落濱海灣核心，以館藏豐富當代藝術與八角窗海灣景觀聞名"
   },
   {
     "id": 132,
@@ -2852,7 +2870,10 @@ var asiaLuxuryProperties = [
     "openYear": 2008,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Orchard Road with butler service",
-    "website": "https://www.marriott.com/en-us/hotels/sinxr-the-st-regis-singapore/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/sinxr-the-st-regis-singapore/overview/",
+    "nameZh": "新加坡瑞吉酒店 (St. Regis Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰，位於烏節路精華地段，提供經典瑞吉私人管家服務與藝術典藏"
   },
   {
     "id": 133,
@@ -2874,7 +2895,10 @@ var asiaLuxuryProperties = [
     "openYear": 2001,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in a restored 1928 neoclassical building at Marina Bay with grand suites and a rooftop pool.",
-    "website": "https://www.fullertonhotels.com/fullerton-hotel-singapore"
+    "website": "https://www.fullertonhotels.com/fullerton-hotel-singapore",
+    "nameZh": "新加坡富麗敦酒店 (The Fullerton Hotel Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰，由 1928 年新古典主義國家古蹟修復而成，坐擁濱海灣典雅套房與河畔泳池"
   },
   {
     "id": 134,
@@ -2896,7 +2920,10 @@ var asiaLuxuryProperties = [
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key boutique hotel in Orchard with contemporary design",
-    "website": "https://www.artyzen.com"
+    "website": "https://www.artyzen.com",
+    "nameZh": "新加坡雅辰酒店 (Artyzen Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰，座落烏節路一帶的當代生活風格精品酒店，融合海峽文化設計語彙"
   },
   {
     "id": 135,
@@ -2917,7 +2944,10 @@ var asiaLuxuryProperties = [
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Chinatown with heritage shophouse charm",
-    "website": "https://www.ihg.com/vignette/hotels/singapore"
+    "website": "https://www.ihg.com/vignette/hotels/singapore",
+    "nameZh": "新加坡達士敦傲途格精選酒店 (Duxton Reserve)",
+    "cityZh": "新加坡",
+    "highlightZh": "榮獲米其林一星鑰，隱身牛車水歷史店屋建築群，以戲劇張力十足的華麗設計著稱"
   },
   {
     "id": 136,
@@ -2940,9 +2970,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this 1876 riverside legend where Rudyard Kipling once resided",
     "website": "https://www.mandarinoriental.com/bangkok",
-    "nameZh": "\u66fc\u8c37\u6587\u83ef\u6771\u65b9\u9152\u5e97 (Mandarin Oriental, Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u7684 1876 \u5e74\u662d\u62ab\u8036\u6cb3\u50b3\u5947\u6bbf\u5802\uff0c\u4f5c\u5bb6\u5eca\u4e0b\u5348\u8336\u3001Le Normandie \u6cd5\u9910\u8207\u8de8\u6cb3\u82b3\u7642\u8209\u4e16\u805e\u540d"
+    "nameZh": "曼谷文華東方酒店 (Mandarin Oriental, Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林三星鑰的 1876 年昭披耶河傳奇殿堂，作家廊下午茶、Le Normandie 法餐與跨河芳療舉世聞名"
   },
   {
     "id": 137,
@@ -2965,9 +2995,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this Art Deco-inspired riverside retreat with private pool villas and bespoke cultural experiences.",
     "website": "https://www.thesiamhotel.com",
-    "nameZh": "\u66fc\u8c37\u66b9\u7f85\u9152\u5e97 (The Siam)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u7684\u675c\u559c\u5340\u6cb3\u7554 Art Deco \u50b3\u5947\u884c\u9928\uff0c\u7531 Bill Bensley \u64cd\u5200\u4e26\u64c1\u79c1\u4eba\u6cf3\u6c60\u5225\u5885\u3001\u6cf0\u62f3\u9928\u8207\u79c1\u85cf\u53e4\u8463"
+    "nameZh": "曼谷暹羅酒店 (The Siam)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林三星鑰的杜喜區河畔 Art Deco 傳奇行館，由 Bill Bensley 操刀並擁私人泳池別墅、泰拳館與私藏古董"
   },
   {
     "id": 138,
@@ -2991,9 +3021,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys on the Chao Phraya River with expansive river-view suites",
     "website": "https://www.fourseasons.com/bangkok",
-    "nameZh": "\u66fc\u8c37\u662d\u62ab\u8036\u6cb3\u56db\u5b63\u9152\u5e97 (Four Seasons Hotel Bangkok at Chao Phraya River)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u73fe\u4ee3\u6cb3\u7554\u90fd\u6703\u6e21\u5047\u6bbf\u5802\uff0c\u7531 Jean-Michel Gathy \u8a2d\u8a08\uff0c\u532f\u805a\u5fa1\u5ead\u9662\u7cb5\u83dc\u3001Riva del Fiume \u8207 BKK Social Club"
+    "nameZh": "曼谷昭披耶河四季酒店 (Four Seasons Hotel Bangkok at Chao Phraya River)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的現代河畔都會渡假殿堂，由 Jean-Michel Gathy 設計，匯聚御庭院粵菜、Riva del Fiume 與 BKK Social Club"
   },
   {
     "id": 139,
@@ -3016,9 +3046,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key on Rajapri Road with butler service",
     "website": "https://www.marriott.com/en-us/hotels/bkkxr-the-st-regis-bangkok/overview/",
-    "nameZh": "\u66fc\u8c37\u745e\u5409\u9152\u5e97 (The St. Regis Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u62c9\u67e5\u4e39\u5229\u8def\u7d93\u5178\u540d\u9580\uff0c\u4fef\u77b0\u7687\u5bb6\u66fc\u8c37\u9ad4\u80b2\u6703\u7da0\u5730\uff0c\u5750\u64c1 24 \u5c0f\u6642\u7ba1\u5bb6\u670d\u52d9\u8207\u7c73\u5176\u6797\u4e00\u661f IGNIV"
+    "nameZh": "曼谷瑞吉酒店 (The St. Regis Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的拉查丹利路經典名門，俯瞰皇家曼谷體育會綠地，坐擁 24 小時管家服務與米其林一星 IGNIV"
   },
   {
     "id": 140,
@@ -3042,9 +3072,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this 1988 Phuket beachfront resort that launched the Aman brand with private pool villas and Thai hospitality.",
     "website": "https://www.aman.com/resorts/amanpuri",
-    "nameZh": "\u5b89\u7e35\u749e\u745e (Amanpuri)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u7684 1988 \u5e74\u5b89\u7e35\u50b3\u5947\u5275\u59cb\u9996\u5e97\uff0c\u76e4\u8e1e\u6f58\u897f\u6d77\u7058\u6930\u6797\u5cac\u89d2\uff0c\u7531 Ed Tuttle \u64cd\u5200\u4e26\u64c1\u79c1\u4eba\u904a\u8247\u8266\u968a"
+    "nameZh": "安縵璞瑞 (Amanpuri)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林三星鑰的 1988 年安縵傳奇創始首店，盤踞潘西海灘椰林岬角，由 Ed Tuttle 操刀並擁私人遊艇艦隊"
   },
   {
     "id": 141,
@@ -3067,9 +3097,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this lush northern Thailand resort with teakwood villas",
     "website": "https://www.fourseasons.com/chiangmai",
-    "nameZh": "\u6e05\u9081\u56db\u5b63\u9152\u5e97 (Four Seasons Resort Chiang Mai)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u7684\u6e44\u6797\u7a3b\u7530\u68af\u7530\u50b3\u5947\u5ea6\u5047\u6751\uff0c\u4ee5\u862d\u7d0d\u67da\u6728\u4ead\u95a3\u3001\u8fb2\u8015\u6c34\u725b\u9ad4\u9a57\u8207\u5317\u6cf0\u706b\u70e4\u7f8e\u994c KHAO \u805e\u540d"
+    "nameZh": "清邁四季酒店 (Four Seasons Resort Chiang Mai)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林三星鑰的湄林稻田梯田傳奇度假村，以蘭納柚木亭閣、農耕水牛體驗與北泰火烤美饌 KHAO 聞名"
   },
   {
     "id": 142,
@@ -3091,9 +3121,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this Krabi beachfront reserve with private pool villas",
     "website": "https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/overview/",
-    "nameZh": "\u666e\u62c9\u7063\u9e97\u601d\u5361\u723e\u9813\u96b1\u4e16\u7cbe\u54c1\u5ea6\u5047\u9152\u5e97 (Phulay Bay)",
-    "cityZh": "\u5580\u6bd4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u7684\u5168\u7403\u9996\u5ea7\u9e97\u601d\u5361\u723e\u9813\u96b1\u4e16\u7cbe\u54c1\u5ea6\u5047\u6751\uff0c\u76f4\u9762\u5580\u6bd4\u77f3\u7070\u5ca9\u6d77\u5cf6\u5947\u666f\uff0c\u914d\u5099 24 \u5c0f\u6642\u79c1\u4eba\u7ba1\u5bb6\u8207\u9577\u5c3e\u8239\u63a2\u5cf6"
+    "nameZh": "普拉灣麗思卡爾頓隱世精品度假酒店 (Phulay Bay)",
+    "cityZh": "喀比",
+    "highlightZh": "榮獲米其林三星鑰的全球首座麗思卡爾頓隱世精品度假村，直面喀比石灰岩海島奇景，配備 24 小時私人管家與長尾船探島"
   },
   {
     "id": 143,
@@ -3115,9 +3145,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys for this Koh Samui cliff-top villa estate with private infinity pools and panoramic Gulf of Thailand views.",
     "website": "https://samujana.com/",
-    "nameZh": "\u8607\u7f8e\u5cf6\u85a9\u7a46\u5609\u7d0d\u5225\u5885 (Samujana Villas)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u7684\u8607\u7f8e\u5cf6\u61f8\u5d16\u79c1\u4eba\u8c6a\u5b85\u5225\u5885\u838a\u5712\uff0c\u7531 Gary Fell \u64cd\u5200\u5de8\u5e45\u7121\u908a\u969b\u6cf3\u6c60\uff0c\u914d\u5099\u79c1\u5eda\u3001\u96fb\u5f71\u9662\u8207\u5168\u666f\u6d77\u666f"
+    "nameZh": "蘇美島薩穆嘉納別墅 (Samujana Villas)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林三星鑰的蘇美島懸崖私人豪宅別墅莊園，由 Gary Fell 操刀巨幅無邊際泳池，配備私廚、電影院與全景海景"
   },
   {
     "id": 144,
@@ -3139,9 +3169,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Bangkok luxury hotel near BTS Ploen Chit with Thai contemporary design",
     "website": "https://www.anantara.com/en/siam-bangkok",
-    "nameZh": "\u66fc\u8c37\u66b9\u7f85\u5b89\u7d0d\u5854\u62c9\u9152\u5e97 (Anantara Siam Bangkok Hotel)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u5ea7\u843d\u62c9\u67e5\u4e39\u5229\u5927\u9053\u7684\u6cf0\u5f0f\u5bae\u5ef7\u7d93\u5178\u5962\u83ef\u9152\u5e97\uff0c\u4ee5\u624b\u7e6a\u7d72\u7da2\u58c1\u756b\u5927\u5ef3\u3001\u7fe0\u7da0\u9326\u9bc9\u4e2d\u5ead\u8207\u591a\u5143\u9802\u7d1a\u9910\u98f2\u8457\u7a31"
+    "nameZh": "曼谷暹羅安納塔拉酒店 (Anantara Siam Bangkok Hotel)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落拉查丹利大道的泰式宮廷經典奢華酒店，以手繪絲綢壁畫大廳、翠綠錦鯉中庭與多元頂級餐飲著稱"
   },
   {
     "id": 145,
@@ -3159,11 +3189,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2005,
     "privateOnsen": false,
-    "highlight": "Luxury Collection property in the diplomatic quarter with colonial-era architecture",
+    "highlight": "Luxury Collection landmark on Wireless Road built on the historic Kandhavas Palace site with Thai neo-colonial elegance.",
     "website": "https://www.marriott.com/en-us/hotels/bkklc-the-athenee-hotel-a-luxury-collection-hotel-bangkok/overview/",
-    "nameZh": "\u66fc\u8c37\u96c5\u5178\u5a1c\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97 (The Athenee Hotel)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u5ea7\u843d\u7121\u7dda\u96fb\u8def\u5916\u4ea4\u4f7f\u9928\u5340\u7684\u842c\u8c6a\u8c6a\u83ef\u7cbe\u9078\u7687\u5ba4\u5730\u6a19\uff0c\u5efa\u65bc\u6614\u65e5\u574e\u9054\u74e6\u5bae\u820a\u5740\uff0c\u878d\u5408\u6cf0\u5f0f\u65b0\u53e4\u5178\u7f8e\u5b78\u8207\u661f\u7d1a\u7f8e\u994c"
+    "nameZh": "曼谷雅典娜豪華精選酒店 (The Athenee Hotel)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落無線電路外交使館區的萬豪豪華精選皇室地標，建於昔日坎達瓦宮舊址，融合泰式新古典美學與星級美饌"
   },
   {
     "id": 146,
@@ -3183,11 +3213,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2010,
     "privateOnsen": false,
-    "highlight": "Boutique teakwood mansion in Chiang Mai's Old City with individually designed suites and quiet garden setting.",
+    "highlight": "Historic 1889 teakwood mansion in Chiang Mai's Wat Gate district along the east bank of the Ping River with 30 garden suites.",
     "website": "https://www.137pillars.com",
-    "nameZh": "\u6e05\u9081 137 \u67f1\u4e4b\u5bb6 (137 Pillars House)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u5ea7\u843d\u6e05\u9081\u6ff1\u6cb3\u6771\u5cb8\u7684 1889 \u5e74\u767e\u5e74\u6b96\u6c11\u67da\u6728\u53e4\u5b85\u540d\u5bbf\uff0c\u50c5\u8a2d 30 \u9593\u5ead\u5712\u5957\u623f\u4e26\u4ee5\u5de8\u5e45\u7da0\u7246\u6cf3\u6c60\u8207\u7d93\u5178\u5348\u8336\u805e\u540d"
+    "nameZh": "清邁 137 柱之家 (137 Pillars House)",
+    "cityZh": "清邁",
+    "highlightZh": "座落清邁濱河東岸的 1889 年百年殖民柚木古宅精品酒店，僅設 30 間庭園套房並以巨幅綠牆泳池與經典午茶聞名"
   },
   {
     "id": 147,
@@ -3207,11 +3237,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2019,
     "privateOnsen": false,
-    "highlight": "Boutique riverside hotel with spacious suites",
+    "highlight": "All-suite boutique sanctuary in Bangkok's Phrom Phong district crowned by an iconic 24-hour rooftop infinity pool.",
     "website": "https://www.137pillars.com/bangkok",
-    "nameZh": "\u66fc\u8c37 137 \u67f1\u5957\u623f\u9152\u5e97 (137 Pillars Suites Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u5ea7\u843d\u6f8e\u84ec\u8207\u901a\u7f85\u6838\u5fc3\u7684\u5168\u5957\u623f\u5962\u83ef\u884c\u9928\uff0c\u4ee5\u5168\u66fc\u8c37\u6700\u5177\u6307\u6a19\u6027\u7684 24 \u5c0f\u6642\u9802\u6a13\u7121\u908a\u969b\u6cf3\u6c60\u8207\u79c1\u4eba\u7ba1\u5bb6\u805e\u540d"
+    "nameZh": "曼谷 137 柱套房酒店 (137 Pillars Suites Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落澎蓬與通羅核心的全套房奢華行館，以全曼谷最具指標性的 24 小時頂樓無邊際泳池與私人管家聞名"
   },
   {
     "id": 148,
@@ -3233,9 +3263,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Design resort in Phuket's north with bird-nest pool villas",
     "website": "https://www.keemala.com",
-    "nameZh": "\u666e\u5409\u5cf6\u57fa\u99ac\u62c9\u5ea6\u5047\u6751 (Keemala)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u96b1\u8eab\u5361\u99ac\u62c9\u96e8\u6797\u5c71\u5761\u7684\u5947\u5e7b\u9ce5\u5de2\u6cf3\u6c60\u5225\u5885\u5ea6\u5047\u6751\uff0c\u4ee5\u6cf0\u570b\u56db\u5927\u9060\u53e4\u90e8\u843d\u795e\u8a71\u5efa\u7bc9\u3001\u6a39\u5c4b\u7f8e\u5b78\u8207\u6574\u9ad4\u990a\u751f\u7642\u7652\u8457\u7a31"
+    "nameZh": "普吉島基馬拉度假村 (Keemala)",
+    "cityZh": "普吉島",
+    "highlightZh": "隱身卡馬拉雨林山坡的奇幻鳥巢泳池別墅度假村，以虛構古普吉四大部落為靈感的建築美學與整體養生療癒著稱"
   },
   {
     "id": 149,
@@ -3257,7 +3287,10 @@ var asiaLuxuryProperties = [
     "openYear": 2016,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys perched on Uluwatu cliffs with private beach access",
-    "website": "https://www.bulgarihotels.com/bali"
+    "website": "https://www.bulgarihotels.com/bali",
+    "nameZh": "峇里島寶格麗度假村 (Bulgari Resort Bali)",
+    "cityZh": "烏魯瓦圖",
+    "highlightZh": "榮獲米其林二星鑰，雄踞烏魯瓦圖斷崖之巔，享有私人海灘通道與極致義式峇里工藝"
   },
   {
     "id": 150,
@@ -3280,7 +3313,10 @@ var asiaLuxuryProperties = [
     "openYear": 1998,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in the Ubud jungle valley with river-view villas",
-    "website": "https://www.fourseasons.com/sayan"
+    "website": "https://www.fourseasons.com/sayan",
+    "nameZh": "峇里島山妍四季度假酒店 (Four Seasons Resort Bali at Sayan)",
+    "cityZh": "烏布",
+    "highlightZh": "榮獲米其林二星鑰，隱身烏布阿詠河畔雨林峽谷，以懸浮蓮花池建築與河景別墅聞名"
   },
   {
     "id": 151,
@@ -3302,7 +3338,10 @@ var asiaLuxuryProperties = [
     "openYear": 1993,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys on Jimbaran Bay with beachfront villas",
-    "website": "https://www.fourseasons.com/jimbaranbay"
+    "website": "https://www.fourseasons.com/jimbaranbay",
+    "nameZh": "峇里島金巴蘭灣四季度假酒店 (Four Seasons Resort Bali at Jimbaran Bay)",
+    "cityZh": "金巴蘭",
+    "highlightZh": "榮獲米其林二星鑰，沿金巴蘭灣緩坡展開的傳統峇里聚落風格全別墅海濱度假村"
   },
   {
     "id": 152,
@@ -3322,9 +3361,12 @@ var asiaLuxuryProperties = [
     ],
     "michelinKeys": 2,
     "openYear": 2019,
-    "privateOnsen": true,
+    "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in the Campuhan Ridge valley with tented suites",
-    "website": "https://www.capellahotels.com/ubud"
+    "website": "https://www.capellahotels.com/ubud",
+    "nameZh": "烏布嘉佩樂度假村 (Capella Ubud)",
+    "cityZh": "烏布",
+    "highlightZh": "榮獲米其林二星鑰，藏身烏布雨林山谷，由 Bill Bensley 打造充滿探險詩意的奢華帳篷別墅"
   },
   {
     "id": 153,
@@ -3347,7 +3389,10 @@ var asiaLuxuryProperties = [
     "openYear": 2000,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys overlooking Borobudur Temple with Javanese-inspired suites",
-    "website": "https://www.aman.com/resorts/amanjiwo"
+    "website": "https://www.aman.com/resorts/amanjiwo",
+    "nameZh": "安縵齊和 (Amanjiwo)",
+    "cityZh": "婆羅浮屠",
+    "highlightZh": "榮獲米其林二星鑰，正對千年世界遺產婆羅浮屠佛塔，呈現莊嚴爪哇石造殿堂美學"
   },
   {
     "id": 154,
@@ -3369,7 +3414,10 @@ var asiaLuxuryProperties = [
     "openYear": 2000,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key beachfront resort with butler service",
-    "website": "https://www.marriott.com/en-us/hotels/dpsxr-the-st-regis-bali-resort/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/dpsxr-the-st-regis-bali-resort/overview/",
+    "nameZh": "峇里島瑞吉度假村 (St. Regis Bali Resort)",
+    "cityZh": "努沙杜瓦",
+    "highlightZh": "榮獲米其林一星鑰，座落努沙杜瓦純淨沙灘，提供經典私人管家服務與瀉湖泳池別墅"
   },
   {
     "id": 155,
@@ -3390,7 +3438,10 @@ var asiaLuxuryProperties = [
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key cliff-top resort with multiple pools",
-    "website": "https://www.kempinski.com/en/the-apurva-kempinski-bali"
+    "website": "https://www.kempinski.com/en/the-apurva-kempinski-bali",
+    "nameZh": "峇里島阿普爾瓦凱賓斯基酒店 (The Apurva Kempinski Bali)",
+    "cityZh": "努沙杜瓦",
+    "highlightZh": "榮獲米其林一星鑰，宛如露天劇場般層疊於努沙杜瓦懸崖之上的氣勢海景度假宮殿"
   },
   {
     "id": 156,
@@ -3411,7 +3462,10 @@ var asiaLuxuryProperties = [
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key Seminyak beachfront resort with spacious suites",
-    "website": "https://www.thelegianbali.com"
+    "website": "https://www.thelegianbali.com",
+    "nameZh": "峇里島勒吉安酒店 (The Legian Bali)",
+    "cityZh": "水明漾",
+    "highlightZh": "榮獲米其林一星鑰，矗立水明漾海灘的經典全套房海濱度假村，以三層無邊際泳池聞名"
   },
   {
     "id": 157,
@@ -3423,7 +3477,7 @@ var asiaLuxuryProperties = [
     "lat": -8.46162,
     "lng": 115.2405,
     "chains": [
-      "independent"
+      "world-of-hyatt"
     ],
     "programs": [
       "michelin-key"
@@ -3432,7 +3486,10 @@ var asiaLuxuryProperties = [
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key jungle resort with treehouse-style villas",
-    "website": "https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsau-alila-ubud"
+    "website": "https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsau-alila-ubud",
+    "nameZh": "烏布阿麗拉酒店 (Alila Ubud)",
+    "cityZh": "烏布",
+    "highlightZh": "榮獲米其林一星鑰，隱身阿詠河谷叢林樹梢間的靜謐山林度假村與懸空無邊際泳池"
   },
   {
     "id": 158,
@@ -3453,7 +3510,10 @@ var asiaLuxuryProperties = [
     "openYear": 2019,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key beachfront resort in Canggu with surf-in access",
-    "website": "https://www.comohotels.com/umacanggu"
+    "website": "https://www.comohotels.com/umacanggu",
+    "nameZh": "峇里島蒼古 COMO Uma 度假村 (COMO Uma Canggu)",
+    "cityZh": "蒼古",
+    "highlightZh": "榮獲米其林一星鑰，座落蒼古海灘衝浪浪點旁，融合當代海岸設計與 COMO 養生哲學"
   },
   {
     "id": 159,
@@ -3475,7 +3535,10 @@ var asiaLuxuryProperties = [
     "openYear": 2009,
     "privateOnsen": false,
     "highlight": "Trendsetting Seminyak resort with famous beachfront pool deck",
-    "website": "https://www.marriott.com/hotels/travel/dpswi-w-bali"
+    "website": "https://www.marriott.com/hotels/travel/dpswi-w-bali",
+    "nameZh": "峇里島水明漾 W 酒店 (W Bali - Seminyak)",
+    "cityZh": "水明漾",
+    "highlightZh": "水明漾潮流海濱度假地標，以梯田造型泳池露台與充滿活力的海灘派對氛圍著稱"
   },
   {
     "id": 160,
@@ -3496,7 +3559,10 @@ var asiaLuxuryProperties = [
     "openYear": 2008,
     "privateOnsen": false,
     "highlight": "Nusa Dua beachfront resort with multiple pools",
-    "website": "https://www.ritzcarlton.com/en/hotels/bali"
+    "website": "https://www.ritzcarlton.com/en/hotels/bali",
+    "nameZh": "峇里島麗思卡爾頓酒店 (The Ritz-Carlton Bali)",
+    "cityZh": "努沙杜瓦",
+    "highlightZh": "座落努沙杜瓦懸崖與海濱之間的全方位奢華度假村，坐擁遼闊印度洋景致與多座泳池"
   },
   {
     "id": 161,
@@ -3519,7 +3585,10 @@ var asiaLuxuryProperties = [
     "openYear": 2013,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Ninh Van Bay National Park with hilltop villas",
-    "website": "https://www.aman.com/resorts/amanoi"
+    "website": "https://www.aman.com/resorts/amanoi",
+    "nameZh": "安縵諾怡 (Amanoi)",
+    "cityZh": "寧雲灣",
+    "highlightZh": "榮獲米其林二星鑰，隱身主山國家公園與永希灣山海之間，以極致靜謐懸崖別墅聞名"
   },
   {
     "id": 162,
@@ -3538,10 +3607,13 @@ var asiaLuxuryProperties = [
       "amex-fhr"
     ],
     "michelinKeys": 2,
-    "openYear": 2019,
+    "openYear": 2006,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys near Hoi An's ancient town with beachfront villas",
-    "website": "https://www.fourseasons.com/hoian/"
+    "website": "https://www.fourseasons.com/hoian/",
+    "nameZh": "會安南海四季酒店 (Four Seasons Resort The Nam Hai, Hoi An)",
+    "cityZh": "會安",
+    "highlightZh": "榮獲米其林二星鑰，毗鄰會安古鎮與哈美海灘，坐擁綿長白沙灘與私密泳池別墅"
   },
   {
     "id": 163,
@@ -3563,7 +3635,10 @@ var asiaLuxuryProperties = [
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key beachfront resort with multiple pools",
-    "website": "https://www.marriott.com/en-us/hotels/dadmr-danang-marriott-resort-and-spa/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/dadmr-danang-marriott-resort-and-spa/overview/",
+    "nameZh": "峴港萬豪度假酒店及水療中心 (Danang Marriott Resort & Spa)",
+    "cityZh": "峴港",
+    "highlightZh": "榮獲米其林一星鑰，座落非努海灘畔的寬敞海濱度假村，設有多座海景泳池與水療中心"
   },
   {
     "id": 164,
@@ -3585,11 +3660,14 @@ var asiaLuxuryProperties = [
     "openYear": 2002,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in District 1 with colonial-era charm",
-    "website": "https://www.hyatt.com/en-US/hotel/vietnam/park-hyatt-saigon/saopg"
+    "website": "https://www.hyatt.com/en-US/hotel/vietnam/park-hyatt-saigon/saopg",
+    "nameZh": "西貢柏悅酒店 (Park Hyatt Saigon)",
+    "cityZh": "胡志明市",
+    "highlightZh": "榮獲米其林一星鑰，矗立胡志明市第一郡核心，展現優雅法式殖民宅邸風華與庭園泳池"
   },
   {
     "id": 165,
-    "name": "InterContinental Asia Ho Tram",
+    "name": "InterContinental Grand Ho Tram",
     "city": "Ba Ria",
     "region": "vietnam-baria",
     "country": "Vietnam",
@@ -3606,7 +3684,10 @@ var asiaLuxuryProperties = [
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key beachfront resort with multiple pools",
-    "website": "https://www.ihg.com/intercontinental/hotels/hotram"
+    "website": "https://www.ihg.com/intercontinental/hotels/hotram",
+    "nameZh": "胡川大洲際酒店 (InterContinental Grand Ho Tram)",
+    "cityZh": "巴地頭頓",
+    "highlightZh": "榮獲米其林一星鑰，座落越南南部海岸的綜合海濱度假酒店，附設多座泳池與高爾夫球場"
   },
   {
     "id": 166,
@@ -3627,7 +3708,10 @@ var asiaLuxuryProperties = [
     "openYear": 2015,
     "privateOnsen": false,
     "highlight": "Downtown skyscraper hotel with rooftop pool",
-    "website": "https://www.icsaigon.com/"
+    "website": "https://www.icsaigon.com/",
+    "nameZh": "西貢洲際酒店 (InterContinental Saigon)",
+    "cityZh": "胡志明市",
+    "highlightZh": "矗立胡志明市中心地段的都會高層酒店，坐擁便利地利與景觀泳池設施"
   },
   {
     "id": 167,
@@ -3649,7 +3733,10 @@ var asiaLuxuryProperties = [
     "openYear": 1993,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in a protected rainforest on Langkawi's northwest coast with beachfront villas and nature excursions.",
-    "website": "https://www.thedatai.com/"
+    "website": "https://www.thedatai.com/",
+    "nameZh": "蘭卡威達泰度假村 (The Datai Langkawi)",
+    "cityZh": "蘭卡威",
+    "highlightZh": "榮獲米其林二星鑰，藏身蘭卡威西北端千萬年原始熱帶雨林與純白海灣間的生態奢華傳奇"
   },
   {
     "id": 168,
@@ -3670,8 +3757,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": 2021,
     "privateOnsen": false,
-    "highlight": "One MICHELIN Key in the Exchange 106 tower with panoramic city views and serene spa.",
-    "website": "https://www.fourseasons.com/kuala-lumpur"
+    "highlight": "One MICHELIN Key in Four Seasons Place beside the Petronas Twin Towers with panoramic city views and a serene spa.",
+    "website": "https://www.fourseasons.com/kuala-lumpur",
+    "nameZh": "吉隆坡四季酒店 (Four Seasons Hotel Kuala Lumpur)",
+    "cityZh": "吉隆坡",
+    "highlightZh": "榮獲米其林一星鑰，座落雙子星塔旁的吉隆坡四季廣場，坐擁都會全景與靜謐水療"
   },
   {
     "id": 169,
@@ -3689,10 +3779,13 @@ var asiaLuxuryProperties = [
       "amex-fhr"
     ],
     "michelinKeys": 0,
-    "openYear": 2010,
+    "openYear": 2016,
     "privateOnsen": false,
     "highlight": "Butler-serviced luxury in the city center with spa",
-    "website": "https://www.marriott.com/en-us/hotels/kulxr-the-st-regis-kuala-lumpur/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/kulxr-the-st-regis-kuala-lumpur/overview/",
+    "nameZh": "吉隆坡瑞吉酒店 (The St. Regis Kuala Lumpur)",
+    "cityZh": "吉隆坡",
+    "highlightZh": "座落吉隆坡中環核心的私人管家奢華殿堂，以高挑典雅套房、私人藝術收藏與水療著稱"
   },
   {
     "id": 170,
@@ -3713,7 +3806,10 @@ var asiaLuxuryProperties = [
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "Trendy hotel near Bukit Bintang with rooftop pool",
-    "website": "https://www.marriott.com/hotels/travel/kulwi-w-kuala-lumpur"
+    "website": "https://www.marriott.com/hotels/travel/kulwi-w-kuala-lumpur",
+    "nameZh": "吉隆坡 W 酒店 (W Kuala Lumpur)",
+    "cityZh": "吉隆坡",
+    "highlightZh": "鄰近雙子星塔與武吉免登的潮流設計酒店，以直面雙塔的 WET Deck 泳池聞名"
   },
   {
     "id": 171,
@@ -3734,7 +3830,10 @@ var asiaLuxuryProperties = [
     "openYear": 2013,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Bonifacio Global City with refined rooms",
-    "website": "https://www.shangri-la.com/manila"
+    "website": "https://www.shangri-la.com/manila",
+    "nameZh": "馬尼拉堡香格里拉大酒店 (Shangri-La at the Fort)",
+    "cityZh": "馬尼拉",
+    "highlightZh": "榮獲米其林一星鑰，矗立博尼法喬環球城核心，兼具寬敞都會客房與頂級健身休閒設施"
   },
   {
     "id": 172,
@@ -3756,7 +3855,10 @@ var asiaLuxuryProperties = [
     "openYear": 1976,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key in Makati with classic luxury",
-    "website": "https://www.peninsula.com/manila"
+    "website": "https://www.peninsula.com/manila",
+    "nameZh": "馬尼拉半島酒店 (The Peninsula Manila)",
+    "cityZh": "馬尼拉",
+    "highlightZh": "榮獲米其林一星鑰，座落馬卡蒂金融核心的經典傳奇酒店，以宏偉大廳茶座聞名"
   },
   {
     "id": 173,
@@ -3777,7 +3879,10 @@ var asiaLuxuryProperties = [
     "openYear": 2014,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key private island resort in El Nido with beachfront villas",
-    "website": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido"
+    "website": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido",
+    "nameZh": "愛妮島潘古拉西安島度假村 (Pangulasian Island Resort)",
+    "cityZh": "愛妮島",
+    "highlightZh": "榮獲米其林一星鑰，座落巴拉望愛妮島私人生態海島，坐擁沙灘別墅與澄澈珊瑚礁海域"
   },
   {
     "id": 174,
@@ -3799,9 +3904,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "One MICHELIN Key historic Taipei hotel with refined rooms",
     "website": "https://www.grand-hotel.org/",
-    "nameZh": "\u5713\u5c71\u5927\u98ef\u5e97 (The Grand Hotel)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u53f0\u5317\u50b3\u5947\u5bae\u6bbf\u5730\u6a19\uff0c\u4ee5\u6731\u7d05\u7409\u7483\u74e6\u5efa\u7bc9\u3001\u767e\u5e74\u5bc6\u9053\u8207\u7d93\u5178\u6c5f\u6d59\u7cb5\u83dc\u805e\u540d"
+    "nameZh": "圓山大飯店 (The Grand Hotel)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林一星鑰的台北傳奇宮殿地標，以朱紅琉璃瓦建築、百年密道與經典江浙粵菜聞名"
   },
   {
     "id": 176,
@@ -3824,9 +3929,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Trendy Xinyi hotel with rooftop pool",
     "website": "https://www.marriott.com/en-us/hotels/tpewh-w-taipei/overview/",
-    "nameZh": "\u53f0\u5317W\u98ef\u5e97 (W Taipei)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u5ea7\u843d\u4fe1\u7fa9\u6838\u5fc3\u7684\u6f6e\u6d41\u5962\u83ef\u5730\u6a19\uff0c\u4ee5 WET \u9ad8\u7a7a\u6236\u5916\u6cf3\u6c60\u3001\u7d2b\u8c54\u4e2d\u9910\u5ef3\u8207\u53f0\u5317 101 \u7d55\u666f\u8457\u7a31"
+    "nameZh": "台北W飯店 (W Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "座落信義核心的潮流奢華地標，以 WET 高空戶外泳池、紫豔中餐廳與台北 101 絕景著稱"
   },
   {
     "id": 177,
@@ -3848,9 +3953,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Taipei luxury hotel near Songshou Park with multiple dining options",
     "website": "https://www.hyatt.com/en-US/hotel/taiwan/grand-hyatt-taipei/tpegh",
-    "nameZh": "\u53f0\u5317\u541b\u6085\u9152\u5e97 (Grand Hyatt Taipei)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u7dca\u9130\u53f0\u5317 101 \u8207\u677e\u58fd\u516c\u5712\u7684\u7d93\u5178\u4e94\u661f\u5730\u6a19\uff0c\u532f\u805a\u591a\u5143\u661f\u7d1a\u9910\u98f2\u3001\u6eab\u6c34\u6cf3\u6c60\u8207\u5f9e\u5bb9\u90fd\u6703\u98a8\u7bc4"
+    "nameZh": "台北君悅酒店 (Grand Hyatt Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "緊鄰台北 101 與松壽公園的經典五星地標，匯聚多元星級餐飲、溫水泳池與從容都會風範"
   },
   {
     "id": 178,
@@ -3872,7 +3977,10 @@ var asiaLuxuryProperties = [
     "openYear": 2002,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys near Angkor Wat with pavilion-style suites",
-    "website": "https://www.aman.com/resorts/amansara"
+    "website": "https://www.aman.com/resorts/amansara",
+    "nameZh": "安縵薩拉 (Amansara)",
+    "cityZh": "暹粒",
+    "highlightZh": "榮獲米其林二星鑰，鄰近吳哥窟古蹟，原為施亞努國王行宮改建的極簡庭院套房秘境"
   },
   {
     "id": 179,
@@ -3894,7 +4002,10 @@ var asiaLuxuryProperties = [
     "openYear": 1929,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key colonial landmark with refined rooms",
-    "website": "https://www.raffles.com/phnom-penh"
+    "website": "https://www.raffles.com/phnom-penh",
+    "nameZh": "金邊皇家萊佛士酒店 (Raffles Hotel Le Royal)",
+    "cityZh": "金邊",
+    "highlightZh": "榮獲米其林一星鑰，始建於 1929 年的法式殖民歷史地標，洋溢典雅高棉貴族風華"
   },
   {
     "id": 180,
@@ -3916,7 +4027,10 @@ var asiaLuxuryProperties = [
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys in a former French hospital building with colonial charm",
-    "website": "https://www.aman.com/resorts/amantaka"
+    "website": "https://www.aman.com/resorts/amantaka",
+    "nameZh": "安縵塔迦 (Amantaka)",
+    "cityZh": "龍坡邦",
+    "highlightZh": "榮獲米其林三星鑰，由法屬時期歷史建築改建而成，於世界遺產古城中靜享優雅法式殖民宅邸"
   },
   {
     "id": 181,
@@ -3940,9 +4054,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys on the Chao Phraya River with colonial-era architecture",
     "website": "https://www.capellahotels.com/bangkok",
-    "nameZh": "\u66fc\u8c37\u5609\u4f69\u6a02\u9152\u5e97 (Capella Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e09\u661f\u9470\u8207\u5168\u7403\u6700\u4f73\u9152\u5e97\u6b8a\u69ae\u7684\u662d\u62ab\u8036\u6cb3\u5168\u6cb3\u666f\u5962\u83ef\u6bbf\u5802\uff0c\u532f\u805a\u4e8c\u661f\u6cd5\u9910 C\u00f4te\u3001Phra Nakhon \u8207\u79c1\u4eba\u6cb3\u7554\u5225\u5885"
+    "nameZh": "曼谷嘉佩樂酒店 (Capella Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林三星鑰與全球最佳酒店殊榮的昭披耶河全河景奢華殿堂，匯聚二星法餐 Côte、Phra Nakhon 與私人河畔別墅"
   },
   {
     "id": 182,
@@ -3964,7 +4078,10 @@ var asiaLuxuryProperties = [
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "Three MICHELIN Keys in the Old Quarter with opulent interiors inspired by Hanoi's French colonial heritage and a dedicated butler service.",
-    "website": "https://www.capellahotels.com/hanoi"
+    "website": "https://www.capellahotels.com/hanoi",
+    "nameZh": "河內嘉佩樂酒店 (Capella Hanoi)",
+    "cityZh": "河內",
+    "highlightZh": "榮獲米其林三星鑰，座落河內舊城區歌劇院旁，以 1920 年代歌劇黃金時代為靈感的華麗精品行館"
   },
   {
     "id": 183,
@@ -3986,7 +4103,10 @@ var asiaLuxuryProperties = [
     "openYear": 1901,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys for this legendary 1901 colonial hotel where Charlie Chaplin and Graham Greene once stayed",
-    "website": "https://www.sofitel-legend-metropole-hanoi.com/"
+    "website": "https://www.sofitel-legend-metropole-hanoi.com/",
+    "nameZh": "河內索菲特傳奇大都市酒店 (Sofitel Legend Metropole Hanoi)",
+    "cityZh": "河內",
+    "highlightZh": "榮獲米其林二星鑰，始於 1901 年的法式殖民傳奇名店，曾迎來卓別林與格雷厄姆格林等名流"
   },
   {
     "id": 184,
@@ -4007,7 +4127,10 @@ var asiaLuxuryProperties = [
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in a forested cove with overwater bungalows",
-    "website": "https://ayalalandhospitality.com/en/el-nido"
+    "website": "https://ayalalandhospitality.com/en/el-nido",
+    "nameZh": "愛妮島拉根島度假村 (El Nido Resorts Lagen Island)",
+    "cityZh": "愛妮島",
+    "highlightZh": "榮獲米其林二星鑰，隱身原始森林與石灰岩峭壁環抱的靜謐海灣，設有水上屋與林間別墅"
   },
   {
     "id": 185,
@@ -4029,7 +4152,10 @@ var asiaLuxuryProperties = [
     "openYear": 2014,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Makati with butler service",
-    "website": "https://www.raffles.com/makati"
+    "website": "https://www.raffles.com/makati",
+    "nameZh": "馬卡蒂萊佛士酒店 (Raffles Makati)",
+    "cityZh": "馬尼拉",
+    "highlightZh": "榮獲米其林二星鑰，座落馬卡蒂核心的全套房奢華酒店，延續萊佛士標誌性管家款待"
   },
   {
     "id": 186,
@@ -4050,7 +4176,10 @@ var asiaLuxuryProperties = [
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key (new 2026) in Cebu's business district with contemporary rooms",
-    "website": "https://nustar.ph/"
+    "website": "https://nustar.ph/",
+    "nameZh": "宿霧 NUSTAR 酒店 (NUSTAR Hotel Cebu)",
+    "cityZh": "宿霧市",
+    "highlightZh": "榮獲米其林一星鑰，座落宿霧海濱綜合度假區核心，呈現當代奢華客房與海港景觀"
   },
   {
     "id": 187,
@@ -4071,7 +4200,10 @@ var asiaLuxuryProperties = [
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key (new 2026) at Newport World Resorts with Japanese-inspired luxury",
-    "website": "https://www.hotelokuramanila.com/"
+    "website": "https://www.hotelokuramanila.com/",
+    "nameZh": "馬尼拉大倉酒店 (Hotel Okura Manila at Newport World Resorts)",
+    "cityZh": "馬尼拉",
+    "highlightZh": "榮獲米其林一星鑰，位於新港世界度假村，將日式「款待之道」美學融入都會奢華旅宿"
   },
   {
     "id": 188,
@@ -4092,7 +4224,10 @@ var asiaLuxuryProperties = [
     "openYear": 2020,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key (new 2026) beachfront resort in Sipalay with pristine beaches",
-    "website": "https://www.manamiresort.com"
+    "website": "https://www.manamiresort.com",
+    "nameZh": "錫帕萊馬納米度假村 (Manami Resort)",
+    "cityZh": "錫帕萊",
+    "highlightZh": "榮獲米其林一星鑰，座落西內格羅斯省錫帕萊靜謐海灣，坐擁純淨沙灘與自然療癒環境"
   },
   {
     "id": 189,
@@ -4113,7 +4248,10 @@ var asiaLuxuryProperties = [
     "openYear": 1994,
     "privateOnsen": false,
     "highlight": "One MICHELIN Key beachfront resort on Mactan Island with multiple pools",
-    "website": "https://www.shangri-la.com/mactan"
+    "website": "https://www.shangri-la.com/mactan",
+    "nameZh": "宿霧麥克坦香格里拉度假酒店 (Shangri-La Mactan)",
+    "cityZh": "宿霧",
+    "highlightZh": "榮獲米其林一星鑰，座落麥克坦島海洋保護區畔，擁有私人白沙灘與豐富水上休閒設施"
   },
   {
     "id": 190,
@@ -4135,7 +4273,10 @@ var asiaLuxuryProperties = [
     "openYear": 2016,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys near Angkor Wat with contemporary Khmer-inspired design",
-    "website": "https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap"
+    "website": "https://www.hyatt.com/en-US/hotel/cambodia/park-hyatt-siem-reap",
+    "nameZh": "暹粒柏悅酒店 (Park Hyatt Siem Reap)",
+    "cityZh": "暹粒",
+    "highlightZh": "榮獲米其林二星鑰，鄰近吳哥窟與市中心，融合當代高棉工藝美學與靜謐中庭泳池"
   },
   {
     "id": 192,
@@ -4156,7 +4297,10 @@ var asiaLuxuryProperties = [
     "openYear": 2000,
     "privateOnsen": false,
     "highlight": "Kuala Lumpur luxury hotel near KLCC with spacious rooms",
-    "website": "https://www.marriott.com/en-us/hotels/kuldt-jw-marriott-hotel-kuala-lumpur/overview/"
+    "website": "https://www.marriott.com/en-us/hotels/kuldt-jw-marriott-hotel-kuala-lumpur/overview/",
+    "nameZh": "吉隆坡 JW 萬豪酒店 (JW Marriott Kuala Lumpur)",
+    "cityZh": "吉隆坡",
+    "highlightZh": "座落武吉免登星光大道核心的經典都會奢華酒店，毗鄰頂級購物商場與寬敞客房"
   },
   {
     "id": 193,
@@ -4176,8 +4320,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": 1990,
     "privateOnsen": false,
-    "highlight": "One MICHELIN Key tented camp in Sumbawa's interior with safari-style accommodations and wildlife excursions.",
-    "website": "https://www.aman.com/resorts/amanwana"
+    "highlight": "One MICHELIN Key luxury tented camp on Moyo Island off Sumbawa with marine sanctuary diving and jungle excursions.",
+    "website": "https://www.aman.com/resorts/amanwana",
+    "nameZh": "安縵瓦納 (Amanwana)",
+    "cityZh": "松巴哇",
+    "highlightZh": "榮獲米其林一星鑰，隱身松巴哇外海莫約島自然保護區的奢華帳篷營地，盡享潛水與原始叢林探險"
   },
   {
     "id": 194,
@@ -4189,7 +4336,7 @@ var asiaLuxuryProperties = [
     "lat": -8.49991,
     "lng": 115.53768,
     "chains": [
-      "independent"
+      "world-of-hyatt"
     ],
     "programs": [
       "other-luxury"
@@ -4198,7 +4345,10 @@ var asiaLuxuryProperties = [
     "openYear": 2010,
     "privateOnsen": false,
     "highlight": "East Bali retreat with rice paddy views",
-    "website": "https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsak-alila-manggis"
+    "website": "https://www.hyatt.com/alila-hotels-and-resorts/en-US/dpsak-alila-manggis",
+    "nameZh": "曼吉斯阿麗拉酒店 (Alila Manggis)",
+    "cityZh": "曼吉斯",
+    "highlightZh": "座落東峇里椰林與海岸之間的靜謐度假村，毗鄰梯田與傳統漁村風光"
   },
   {
     "id": 195,
@@ -4219,7 +4369,10 @@ var asiaLuxuryProperties = [
     "openYear": 2008,
     "privateOnsen": false,
     "highlight": "French-infused Bali resort with multiple pools",
-    "website": "https://all.accor.com/hotel/9078/index.en.shtml"
+    "website": "https://all.accor.com/hotel/9078/index.en.shtml",
+    "nameZh": "峇里島努沙杜瓦海灘索菲特度假村 (Sofitel Bali Nusa Dua Beach Resort)",
+    "cityZh": "努沙杜瓦",
+    "highlightZh": "座落努沙杜瓦沙灘的法式優雅海濱度假村，設有多座瀉湖泳池與寬敞庭園景觀"
   },
   {
     "id": 196,
@@ -4240,7 +4393,10 @@ var asiaLuxuryProperties = [
     "openYear": 2015,
     "privateOnsen": false,
     "highlight": "Nusa Dua resort with multiple pools",
-    "website": "https://www.themulia.com"
+    "website": "https://www.themulia.com",
+    "nameZh": "峇里島穆麗雅度假村 (The Mulia Bali)",
+    "cityZh": "努沙杜瓦",
+    "highlightZh": "座落努沙杜瓦海灘的大型奢華海濱度假村，以氣勢恢宏的多座無邊際海景泳池著稱"
   },
   {
     "id": 197,
@@ -4263,9 +4419,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Yokohama waterfront hotel at Pier 8 with bay views",
     "website": "https://www.ihg.com/intercontinental/hotels/jp/yokohama/yokpi/",
-    "nameZh": "\u6a6b\u6ff1\u6e2f\u672a\u4f868\u865f\u6d32\u969b\u9152\u5e97 (InterContinental Yokohama Pier 8)",
-    "cityZh": "\u6a6b\u6ff1",
-    "highlightZh": "\u5ea7\u843d\u6a6b\u6ff1\u65b0\u6e2f 8 \u865f\u78bc\u982d\u7684\u81e8\u6d77\u9152\u5e97\uff0c\u4e09\u9762\u74b0\u6d77\u76e1\u89bd\u6a6b\u6ff1\u6e2f\u7063\u8ff7\u4eba\u6c34\u8272"
+    "nameZh": "橫濱港未來8號洲際酒店 (InterContinental Yokohama Pier 8)",
+    "cityZh": "橫濱",
+    "highlightZh": "座落橫濱新港 8 號碼頭的臨海酒店，三面環海盡覽橫濱港灣迷人水色"
   },
   {
     "id": 199,
@@ -4283,11 +4439,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2005,
     "privateOnsen": true,
-    "highlight": "One MICHELIN Key highland ryokan in Karuizawa's forest with log-cabin suites",
+    "highlight": "Flagship highland ryokan tucked in Karuizawa's forested river valley with waterside pavilions and geothermal hot springs.",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyakaruizawa/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u8f15\u4e95\u6fa4 (Hoshinoya Karuizawa)",
-    "cityZh": "\u8f15\u4e95\u6fa4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u8f15\u4e95\u6fa4\u5c71\u8c37\u79d8\u5883\u6eab\u6cc9\u65c5\u9928\uff0c\u7368\u68df\u6c34\u5cb8\u6728\u5c4b\u96b1\u8eab\u975c\u8b10\u68ee\u5883\u4e4b\u4e2d"
+    "nameZh": "虹夕諾雅 輕井澤 (Hoshinoya Karuizawa)",
+    "cityZh": "輕井澤",
+    "highlightZh": "輕井澤山谷秘境溫泉旅館旗艦，獨棟水岸木屋隱身靜謐森境與天然溫泉之中"
   },
   {
     "id": 200,
@@ -4302,16 +4458,16 @@ var asiaLuxuryProperties = [
       "independent"
     ],
     "programs": [
-      "michelin-key"
+      "other-luxury"
     ],
     "michelinKeys": 0,
     "openYear": 2026,
-    "privateOnsen": true,
-    "highlight": "Opening June 2026 \u2014 Japan's first luxury hotel adapting a former prison",
+    "privateOnsen": false,
+    "highlight": "Opened June 2026 — Japan's first luxury hotel adapting the historic Meiji-era red-brick former Nara Prison.",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyanarakangoku/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u5948\u826f\u76e3\u7344 (Hoshinoya Nara Prison)",
-    "cityZh": "\u5948\u826f",
-    "highlightZh": "2026 \u5e74 6 \u6708\u76db\u5927\u958b\u5e55 \u2014 \u65e5\u672c\u9996\u5ea7\u7531\u767e\u5e74\u7d05\u78da\u820a\u76e3\u7344\u53e4\u8e5f\u6d3b\u5316\u6539\u9020\u7684\u5962\u83ef\u9152\u5e97"
+    "nameZh": "虹夕諾雅 奈良監獄 (Hoshinoya Nara Prison)",
+    "cityZh": "奈良",
+    "highlightZh": "2026 年 6 月盛大開幕 — 日本首座由百年明治紅磚舊奈良監獄古蹟活化改造的奢華酒店"
   },
   {
     "id": 201,
@@ -4326,21 +4482,21 @@ var asiaLuxuryProperties = [
       "independent"
     ],
     "programs": [
-      "michelin-key"
+      "other-luxury"
     ],
     "michelinKeys": 0,
-    "openYear": 2025,
-    "privateOnsen": true,
-    "highlight": "Ryokan in Asuka",
+    "openYear": 2027,
+    "privateOnsen": false,
+    "highlight": "Opening July 2027 — 35 single-story pavilion suites set around tiered rice-terrace landscapes in ancient Asuka Village, Nara.",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaasuka/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u98db\u9ce5 (Hoshinoya Asuka)",
-    "cityZh": "\u660e\u65e5\u9999",
-    "highlightZh": "\u5ea7\u843d\u65e5\u672c\u53e4\u6587\u5316\u767c\u6e90\u5730\u98db\u9ce5\u5730\u5340\u7684\u79d8\u5883\u65c5\u5bbf\uff0c\u6c89\u6d78\u5343\u5e74\u6b77\u53f2\u7530\u5712\u8a69\u610f"
+    "nameZh": "虹夕諾雅 飛鳥 (Hoshinoya Asuka)",
+    "cityZh": "明日香",
+    "highlightZh": "預計 2027 年 7 月開幕 — 座落奈良飛鳥村古都遺址，以梯田水景環繞 35 棟單層瓦頂別墅"
   },
   {
     "id": 202,
     "name": "Hoshinoya Okinawa",
-    "city": "Onna",
+    "city": "Yomitan",
     "region": "japan-okinawa",
     "country": "Japan",
     "type": "ryokan",
@@ -4355,13 +4511,13 @@ var asiaLuxuryProperties = [
       "chase-edit"
     ],
     "michelinKeys": 1,
-    "openYear": 2023,
-    "privateOnsen": true,
+    "openYear": 2020,
+    "privateOnsen": false,
     "highlight": "One MICHELIN Key cliff-top resort on Okinawa's Cape Zanpa with infinity pools overlooking the East China Sea",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaokinawa/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u6c96\u7e69 (Hoshinoya Okinawa)",
-    "cityZh": "\u6069\u7d0d",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6c96\u7e69\u6b98\u6ce2\u5cac\u6d77\u5cb8\u61f8\u5d16\u5ea6\u5047\u6751\uff0c\u5750\u64c1\u9762\u671d\u6771\u6d77\u7684\u7121\u908a\u969b\u6046\u6eab\u6cf3\u6c60"
+    "nameZh": "虹夕諾雅 沖繩 (Hoshinoya Okinawa)",
+    "cityZh": "讀谷村",
+    "highlightZh": "榮獲米其林一星鑰的沖繩殘波岬海岸懸崖度假村，坐擁面朝東海的無邊際恆溫泳池"
   },
   {
     "id": 203,
@@ -4379,13 +4535,13 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 1,
-    "openYear": 2015,
+    "openYear": 2019,
     "privateOnsen": true,
     "highlight": "One MICHELIN Key mountain resort in Guguan Valley with hot spring suites",
     "website": "https://hoshinoresorts.com/en/hotels/hoshinoyaguguan/",
-    "nameZh": "\u8679\u5915\u8afe\u96c5 \u8c37\u95dc (Hoshinoya Guguan)",
-    "cityZh": "\u53f0\u4e2d",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u8c37\u95dc\u5c71\u8c37\u9802\u7d1a\u6eab\u6cc9\u6e21\u5047\u6751\uff0c\u4ee5\u6c34\u4e4b\u5ead\u5712\u3001\u6a13\u4e2d\u6a13\u534a\u9732\u5929\u7f8e\u4eba\u6e6f\u8207\u53f0\u65e5\u6703\u5e2d\u805e\u540d"
+    "nameZh": "虹夕諾雅 谷關 (Hoshinoya Guguan)",
+    "cityZh": "台中",
+    "highlightZh": "榮獲米其林一星鑰的谷關山谷頂級溫泉度假村，以水之庭園、樓中樓半露天美人湯與台日會席聞名"
   },
   {
     "id": 204,
@@ -4405,9 +4561,12 @@ var asiaLuxuryProperties = [
     ],
     "michelinKeys": 1,
     "openYear": 2024,
-    "privateOnsen": true,
+    "privateOnsen": false,
     "highlight": "One MICHELIN Key jungle resort in Ubud with rice-terrace-view villas",
-    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyabali/"
+    "website": "https://hoshinoresorts.com/en/hotels/hoshinoyabali/",
+    "nameZh": "虹夕諾雅 峇里島 (Hoshinoya Bali)",
+    "cityZh": "烏布",
+    "highlightZh": "榮獲米其林一星鑰，融合日式美學與峇里傳統工藝的烏布雨林運河泳池別墅秘境"
   },
   {
     "id": 205,
@@ -4427,11 +4586,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2020,
     "privateOnsen": false,
-    "highlight": "Sophisticated Unbound Collection property in Azabudai Hills with curated art installations",
+    "highlight": "Sophisticated Unbound Collection property in Toranomon Hills with curated contemporary art installations.",
     "website": "https://www.hyatt.com/unbound-collection/en-US/tyoub-hotel-toranomon-hills",
-    "nameZh": "\u864e\u4e4b\u9580\u4e4b\u4e18\u51f1\u6085\u81fb\u9078\u9152\u5e97 (Hotel Toranomon Hills)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u5ea7\u843d\u864e\u4e4b\u9580\u4e4b\u4e18\u7684\u51f1\u6085\u81fb\u9078\u7cbe\u54c1\u9152\u5e97\uff0c\u878d\u5408\u7cbe\u9078\u7576\u4ee3\u85dd\u8853\u88dd\u7f6e\u8207\u90fd\u6703\u6469\u767b\u683c\u8abf"
+    "nameZh": "虎之門之丘凱悅臻選酒店 (Hotel Toranomon Hills)",
+    "cityZh": "東京",
+    "highlightZh": "座落虎之門之丘的凱悅臻選精品酒店，融合精選當代藝術裝置與都會摩登格調"
   },
   {
     "id": 206,
@@ -4453,9 +4612,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Modern Hyatt Centric in the heart of Ginza with contemporary rooms",
     "website": "https://www.hyatt.com/en-US/hotel/japan/hyatt-centric-ginza",
-    "nameZh": "\u6771\u4eac\u9280\u5ea7\u51f1\u6085\u5c1a\u8403\u9152\u5e97 (Hyatt Centric Ginza)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u5ea7\u843d\u9280\u5ea7\u6838\u5fc3\u5730\u6bb5\u7684\u6642\u5c1a\u6f6e\u6d41\u9152\u5e97\uff0c\u4ee5\u9bae\u660e\u8a2d\u8a08\u8a9e\u5f59\u8a6e\u91cb\u6771\u4eac\u90fd\u6703\u6d3b\u529b"
+    "nameZh": "東京銀座凱悅尚萃酒店 (Hyatt Centric Ginza)",
+    "cityZh": "東京",
+    "highlightZh": "座落銀座核心地段的時尚潮流酒店，以鮮明設計語彙詮釋東京都會活力"
   },
   {
     "id": 211,
@@ -4467,19 +4626,19 @@ var asiaLuxuryProperties = [
     "lat": 9.59127,
     "lng": 100.06772,
     "chains": [
-      "independent"
+      "ihg-one-rewards"
     ],
     "programs": [
       "amex-fhr"
     ],
     "michelinKeys": 0,
     "openYear": 2021,
-    "privateOnsen": true,
+    "privateOnsen": false,
     "highlight": "Clifftop wellness resort on Koh Samui with hilltop pavilions",
     "website": "https://www.sixsenses.com/samui",
-    "nameZh": "\u8607\u7f8e\u5cf6\u516d\u5584\u9152\u5e97 (Six Senses Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u5ea7\u843d\u8607\u7f8e\u5cf6\u6700\u5317\u7aef\u5cac\u89d2\u7684\u88f8\u8db3\u5962\u83ef\u5c71\u5761\u5225\u5885\u8056\u6bbf\uff0c\u4ee5 270 \u5ea6\u61f8\u5d16\u6d77\u666f\u9910\u5ef3 Dining on the Rocks \u8207\u81ea\u7136\u6c38\u7e8c\u54f2\u5b78\u805e\u540d"
+    "nameZh": "蘇美島六善酒店 (Six Senses Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "座落蘇美島最北端岬角的裸足奢華山坡別墅聖殿，以 270 度懸崖海景餐廳 Dining on the Rocks 與自然永續哲學聞名"
   },
   {
     "id": 212,
@@ -4491,19 +4650,19 @@ var asiaLuxuryProperties = [
     "lat": 8.11975,
     "lng": 98.62512,
     "chains": [
-      "independent"
+      "ihg-one-rewards"
     ],
     "programs": [
       "amex-fhr"
     ],
     "michelinKeys": 0,
     "openYear": 2010,
-    "privateOnsen": true,
+    "privateOnsen": false,
     "highlight": "Private island resort in Phang Nga Bay with hilltop pool villas",
     "website": "https://www.sixsenses.com/yaonoi",
-    "nameZh": "\u95a3\u9059\u5cf6\u516d\u5584\u9152\u5e97 (Six Senses Yao Noi)",
-    "cityZh": "\u6500\u7259\u7063",
-    "highlightZh": "\u5750\u843d\u6500\u7259\u7063\u79d8\u5883\u9577\u5cf6\u5c71\u5761\u7684\u9802\u7d1a\u6c38\u7e8c\u88f8\u8db3\u5962\u83ef\u5225\u5885\uff0c\u5168\u9928\u6728\u9020\u79c1\u4eba\u6cf3\u6c60\u5225\u5885\u5750\u64c1\u8209\u4e16\u805e\u540d\u7684\u5580\u65af\u7279\u77f3\u7070\u5ca9\u65e5\u51fa\u7d55\u666f"
+    "nameZh": "閣遙島六善酒店 (Six Senses Yao Noi)",
+    "cityZh": "攀牙灣",
+    "highlightZh": "坐落攀牙灣秘境長島山坡的頂級永續裸足奢華別墅，全館木造私人泳池別墅坐擁舉世聞名的喀斯特石灰岩日出絕景"
   },
   {
     "id": 213,
@@ -4515,7 +4674,7 @@ var asiaLuxuryProperties = [
     "lat": 8.70099,
     "lng": 106.63385,
     "chains": [
-      "independent"
+      "ihg-one-rewards"
     ],
     "programs": [
       "other-luxury"
@@ -4524,7 +4683,10 @@ var asiaLuxuryProperties = [
     "openYear": 2024,
     "privateOnsen": false,
     "highlight": "Eco-luxury resort on Con Dao Island with beachfront villas",
-    "website": "https://www.sixsenses.com/condao"
+    "website": "https://www.sixsenses.com/condao",
+    "nameZh": "崑崙島六善酒店 (Six Senses Con Dao)",
+    "cityZh": "崑崙島",
+    "highlightZh": "座落越南崑崙島國家公園純淨海灣的生態奢華度假村，全館採永續木造海濱泳池別墅"
   },
   {
     "id": 214,
@@ -4536,7 +4698,7 @@ var asiaLuxuryProperties = [
     "lat": 12.35588,
     "lng": 109.2765,
     "chains": [
-      "independent"
+      "ihg-one-rewards"
     ],
     "programs": [
       "amex-fhr"
@@ -4545,11 +4707,14 @@ var asiaLuxuryProperties = [
     "openYear": 2005,
     "privateOnsen": false,
     "highlight": "Hilltop wellness resort in Ninh Van Bay National Park with cliff-edge villas",
-    "website": "https://www.sixsenses.com/ninhvanbay"
+    "website": "https://www.sixsenses.com/ninhvanbay",
+    "nameZh": "寧雲灣六善酒店 (Six Senses Ninh Van Bay)",
+    "cityZh": "寧雲灣",
+    "highlightZh": "僅能乘船抵達的寧雲灣隱世養生度假村，設有懸崖海景、巨石與沙灘泳池別墅"
   },
   {
     "id": 215,
-    "name": "Six Senses Bali",
+    "name": "Six Senses Uluwatu, Bali",
     "city": "Uluwatu",
     "region": "indonesia-bali",
     "country": "Indonesia",
@@ -4557,16 +4722,19 @@ var asiaLuxuryProperties = [
     "lat": -8.84457,
     "lng": 115.12993,
     "chains": [
-      "independent"
+      "ihg-one-rewards"
     ],
     "programs": [
       "amex-fhr"
     ],
     "michelinKeys": 0,
     "openYear": 2024,
-    "privateOnsen": true,
+    "privateOnsen": false,
     "highlight": "Clifftop wellness resort at Uluwatu with ocean-view villas",
-    "website": "https://www.sixsenses.com/bali"
+    "website": "https://www.sixsenses.com/bali",
+    "nameZh": "峇里島烏魯瓦圖六善酒店 (Six Senses Uluwatu, Bali)",
+    "cityZh": "烏魯瓦圖",
+    "highlightZh": "雄踞烏魯瓦圖壯麗懸崖之上的全海景別墅養生度假村，坐擁印度洋日落絕景"
   },
   {
     "id": 216,
@@ -4578,16 +4746,19 @@ var asiaLuxuryProperties = [
     "lat": 10.50984,
     "lng": 103.56511,
     "chains": [
-      "independent"
+      "ihg-one-rewards"
     ],
     "programs": [
       "other-luxury"
     ],
     "michelinKeys": 0,
     "openYear": 2022,
-    "privateOnsen": true,
+    "privateOnsen": false,
     "highlight": "Private island resort off Cambodia's coast with beachfront villas",
-    "website": "https://www.sixsenses.com/krabeyisland"
+    "website": "https://www.sixsenses.com/krabeyisland",
+    "nameZh": "柬埔寨克拉貝島六善酒店 (Six Senses Krabey Island)",
+    "cityZh": "高龍群島",
+    "highlightZh": "獨享柬埔寨南岸私人熱帶島嶼的生態泳池別墅度假村，以全方位養生水療與永續理念著稱"
   },
   {
     "id": 217,
@@ -4599,7 +4770,7 @@ var asiaLuxuryProperties = [
     "lat": 27.42029,
     "lng": 89.66242,
     "chains": [
-      "independent"
+      "ihg-one-rewards"
     ],
     "programs": [
       "other-luxury"
@@ -4608,7 +4779,10 @@ var asiaLuxuryProperties = [
     "openYear": 2023,
     "privateOnsen": false,
     "highlight": "Five lodges across Bhutan's valleys with immersive cultural experiences",
-    "website": "https://www.sixsenses.com/bhutan"
+    "website": "https://www.sixsenses.com/bhutan",
+    "nameZh": "不丹六善酒店 (Six Senses Bhutan)",
+    "cityZh": "帕羅",
+    "highlightZh": "橫跨不丹五大山谷的五座主題奢華山居，串聯深度喜馬拉雅文化與靜謐自然旅程"
   },
   {
     "id": 219,
@@ -4627,13 +4801,13 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 1,
-    "openYear": 2019,
+    "openYear": 2002,
     "privateOnsen": false,
     "highlight": "Intimate luxury hotel in the Marunouchi business district with palatial suites",
     "website": "https://www.fourseasons.com/marunouchi",
-    "nameZh": "\u6771\u4eac\u4e38\u4e4b\u5167\u56db\u5b63\u9152\u5e97 (Four Seasons Hotel Tokyo at Marunouchi)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u96b1\u8eab\u6771\u4eac\u4e38\u4e4b\u5167\u6838\u5fc3\u7684\u7cbe\u54c1\u79c1\u5bc6\u56db\u5b63\u9152\u5e97\uff0c\u4ee5\u5bec\u655e\u5178\u96c5\u5957\u623f\u8207\u7d30\u81a9\u6b3e\u5f85\u8457\u7a31"
+    "nameZh": "東京丸之內四季酒店 (Four Seasons Hotel Tokyo at Marunouchi)",
+    "cityZh": "東京",
+    "highlightZh": "隱身東京丸之內核心的精品私密四季酒店，以寬敞典雅套房與細膩款待著稱"
   },
   {
     "id": 220,
@@ -4655,9 +4829,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Brand new (April 2025) luxury hotel directly connected to Tenjin Station on floors 18-19",
     "website": "https://onefukuokahotel.jp/en/",
-    "nameZh": "ONE FUKUOKA \u9152\u5e97 (ONE FUKUOKA HOTEL)",
-    "cityZh": "\u798f\u5ca1",
-    "highlightZh": "2025 \u5e74 4 \u6708\u5168\u65b0\u958b\u5e55\u7684\u5962\u83ef\u9152\u5e97\uff0c\u5ea7\u843d\u65bc 18 \u81f3 19 \u6a13\u4e26\u76f4\u901a\u5929\u795e\u7ad9"
+    "nameZh": "ONE FUKUOKA 酒店 (ONE FUKUOKA HOTEL)",
+    "cityZh": "福岡",
+    "highlightZh": "2025 年 4 月全新開幕的奢華酒店，座落於 18 至 19 樓並直通天神站"
   },
   {
     "id": 221,
@@ -4677,11 +4851,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2024,
     "privateOnsen": true,
-    "highlight": "Renovated July 2024",
+    "highlight": "Intimate luxury ryokan near Takachiho Gorge renovated in July 2024 with private villas and serene Miyazaki hospitality.",
     "website": "https://www.kamigakure.jp/",
-    "nameZh": "\u9ad8\u5343\u7a57 \u96e2\u308c\u4e4b\u5bbf \u795e\u96b1 (Takachiho Hanare no Yado Kamigakure)",
-    "cityZh": "\u9ad8\u5343\u7a57",
-    "highlightZh": "2024 \u5e74 7 \u6708\u5168\u65b0\u7ffb\u4fee"
+    "nameZh": "高千穗 離れ之宿 神隱 (Takachiho Hanare no Yado Kamigakure)",
+    "cityZh": "高千穗",
+    "highlightZh": "2024 年 7 月全新翻修的高千穗秘境獨棟別墅旅館，靜謐感受神話之鄉的幽深溪谷氣息"
   },
   {
     "id": 222,
@@ -4701,11 +4875,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2019,
     "privateOnsen": true,
-    "highlight": "Traditional Takachiho kaiseki ryokan with the 2019-built 'Bettei Kaminya' annex and the 100-tsubo independent 'Hanare Korogi no Sho\u0304'",
+    "highlight": "Traditional Takachiho kaiseki ryokan with the 2019-built 'Bettei Kaminya' annex and the 100-tsubo independent 'Hanare Korogi no Shō'",
     "website": "https://www.takachiho-shinsen.co.jp/",
-    "nameZh": "\u9ad8\u5343\u7a57 \u65c5\u9928 \u795e\u4ed9 (Ryokan Shinsen)",
-    "cityZh": "\u9ad8\u5343\u7a57",
-    "highlightZh": "\u9ad8\u5343\u7a57\u50b3\u7d71\u61f7\u77f3\u540d\u5bbf\uff0c\u64c1\u6709 2019 \u5e74\u843d\u6210\u7684\u300c\u5225\u90b8 \u795e\u5f4c\u300d\u8207\u4f54\u5730\u767e\u576a\u7684\u7368\u68df\u300c\u96e2\u308c \u795e\u5442\u6728\u4e4b\u838a\u300d"
+    "nameZh": "高千穗 旅館 神仙 (Ryokan Shinsen)",
+    "cityZh": "高千穗",
+    "highlightZh": "高千穗傳統懷石名宿，擁有 2019 年落成的「別邸 神彌」與佔地百坪的獨棟「離れ 神呂木之莊」"
   },
   {
     "id": 223,
@@ -4727,9 +4901,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Kyushu's 'Gora Kadan-level' ultra-luxury bamboo forest secret onsen",
     "website": "https://www.takefue.com/",
-    "nameZh": "\u7af9\u6953\u5eb5 (Takefue)",
-    "cityZh": "\u9ed1\u5ddd\u6eab\u6cc9",
-    "highlightZh": "\u4e5d\u5dde\u5ab2\u7f8e\u300c\u5f37\u7f85\u82b1\u58c7\u300d\u7b49\u7d1a\u7684\u8d85\u5962\u83ef\u7af9\u6797\u79d8\u5883\u6eab\u6cc9\u65c5\u9928"
+    "nameZh": "竹楓庵 (Takefue)",
+    "cityZh": "黑川溫泉",
+    "highlightZh": "九州媲美「強羅花壇」等級的超奢華竹林秘境溫泉旅館"
   },
   {
     "id": 224,
@@ -4751,9 +4925,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Perched on a private hilltop with only 8 detached villas",
     "website": "https://gekkoujyu.com/",
-    "nameZh": "\u9ed1\u5ddd\u6eab\u6cc9 \u6708\u5149\u6a39 (Gekkoju Kurokawa)",
-    "cityZh": "\u9ed1\u5ddd\u6eab\u6cc9",
-    "highlightZh": "\u96c4\u8e1e\u79c1\u5bc6\u5c71\u4e18\u4e4b\u5dd4\uff0c\u5168\u9928\u50c5\u8a2d 8 \u68df\u7368\u68df\u96e2\u9928"
+    "nameZh": "黑川溫泉 月光樹 (Gekkoju Kurokawa)",
+    "cityZh": "黑川溫泉",
+    "highlightZh": "雄踞私密山丘之巔，全館僅設 8 棟獨棟離館"
   },
   {
     "id": 225,
@@ -4775,9 +4949,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Brand new (April 2026) private villa-style inn facing Mt. Yufu",
     "website": "https://www.angel-hotels.com/agv-yufuin/",
-    "nameZh": "\u7531\u5e03\u9662\u5929\u4f7f\u683c\u862d\u5225\u5885 (Angel Gran Villa Yufuin)",
-    "cityZh": "\u7531\u5e03\u9662",
-    "highlightZh": "2026 \u5e74 4 \u6708\u5168\u65b0\u958b\u5e55\uff0c\u6b63\u5c0d\u7531\u5e03\u5cb3\u7684\u79c1\u5bc6\u7368\u68df\u5225\u5885\u5f0f\u65c5\u9928"
+    "nameZh": "由布院天使格蘭別墅 (Angel Gran Villa Yufuin)",
+    "cityZh": "由布院",
+    "highlightZh": "2026 年 4 月全新開幕，正對由布岳的私密獨棟別墅式旅館"
   },
   {
     "id": 226,
@@ -4799,9 +4973,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Classic Yufuin ryokan known for its artistic interiors",
     "website": "https://www.sansou-murata.com/",
-    "nameZh": "\u5c71\u838a \u7121\u91cf\u5854 (Sanso Murata)",
-    "cityZh": "\u7531\u5e03\u9662",
-    "highlightZh": "\u4ee5\u6975\u5177\u85dd\u8853\u5e95\u860a\u7684\u7a7a\u9593\u7f8e\u5b78\u805e\u540d\u7684\u7531\u5e03\u9662\u7d93\u5178\u540d\u5bbf"
+    "nameZh": "山莊 無量塔 (Sanso Murata)",
+    "cityZh": "由布院",
+    "highlightZh": "以極具藝術底蘊的空間美學聞名的由布院經典名宿"
   },
   {
     "id": 227,
@@ -4823,9 +4997,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Hoshino Resorts' KAI brand in Yufuin with curated local experiences",
     "website": "https://hoshinoresorts.com/en/hotels/kai-yufuin/",
-    "nameZh": "\u754c \u7531\u5e03\u9662 (KAI Yufuin)",
-    "cityZh": "\u7531\u5e03\u9662",
-    "highlightZh": "\u661f\u91ce\u96c6\u5718\u65d7\u4e0b\u300c\u754c\u300d\u54c1\u724c\u7531\u5e03\u9662\u64da\u9ede\uff0c\u63d0\u4f9b\u7cbe\u5fc3\u7b56\u5283\u7684\u5728\u5730\u6587\u5316\u9ad4\u9a57"
+    "nameZh": "界 由布院 (KAI Yufuin)",
+    "cityZh": "由布院",
+    "highlightZh": "星野集團旗下「界」品牌由布院據點，提供精心策劃的在地文化體驗"
   },
   {
     "id": 228,
@@ -4845,11 +5019,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 0,
     "openYear": 2027,
     "privateOnsen": true,
-    "highlight": "Opening February 2027 \u2014 1",
+    "highlight": "Opening February 2027 — Adults-only luxury ryokan in Minamitateishi, Beppu featuring expansive 120–200 sqm standalone villas with private onsen baths.",
     "website": "https://www.beppu-shinsen.jp/",
-    "nameZh": "\u5225\u5e9c \u795e\u4ed9 (Beppu Shinsen)",
-    "cityZh": "\u5225\u5e9c",
-    "highlightZh": "\u9810\u8a08 2027 \u5e74 2 \u6708\u958b\u5e55 \u2014 1"
+    "nameZh": "別府 神仙 (Beppu Shinsen)",
+    "cityZh": "別府",
+    "highlightZh": "預計 2027 年 2 月開幕 — 位於別府南立石的成人專屬頂級溫泉旅館，全館為 120 至 200 平方公尺附設私人風呂之獨棟別墅"
   },
   {
     "name": "Capella Taipei",
@@ -4871,9 +5045,9 @@ var asiaLuxuryProperties = [
     "highlight": "Two MICHELIN Keys in Songshan with contemporary design, dedicated butler service, and refined Chinese and Japanese dining.",
     "website": "https://www.capellahotels.com/taipei",
     "id": 230,
-    "nameZh": "\u53f0\u5317\u5609\u4f69\u6a02\u9152\u5e97 (Capella Taipei)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u6566\u5316\u5317\u8def\u90fd\u6703\u5962\u83ef\u5e9c\u90b8\uff0c\u7531 Andr\u00e9 Fu \u64cd\u5200\u8a2d\u8a08\u4e26\u532f\u805a\u6995\u5c45\u3001\u6c34\u6c5f\u8207 Ember 28 \u7f8e\u994c"
+    "nameZh": "台北嘉佩樂酒店 (Capella Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林二星鑰的敦化北路都會奢華府邸，由 André Fu 操刀設計並匯聚榕居、水江與 Ember 28 美饌"
   },
   {
     "id": 231,
@@ -4893,11 +5067,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": null,
     "privateOnsen": true,
-    "highlight": "Oyado Chikurintei \u2014 Michelin 2 Key hotel in Japan.",
+    "highlight": "Onyado Chikurintei — Two MICHELIN Keys heritage ryokan in Takeo Onsen framed by Mifuneyama gardens.",
     "website": "https://www.chikurintei.jp/",
-    "nameZh": "\u5fa1\u5bbf \u7af9\u6797\u4ead (Onyado Chikurintei)",
-    "cityZh": "\u6b66\u96c4",
-    "highlightZh": "\u5fa1\u5bbf \u7af9\u6797\u4ead \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e8c\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "御宿 竹林亭 (Onyado Chikurintei)",
+    "cityZh": "武雄",
+    "highlightZh": "御宿 竹林亭 — 日本米其林二星鑰酒店。"
   },
   {
     "id": 232,
@@ -4917,11 +5091,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": null,
     "privateOnsen": true,
-    "highlight": "Gora Kadan Fuji \u2014 Michelin 2 Key hotel in Japan.",
+    "highlight": "Gora Kadan Fuji — Michelin 2 Key hotel in Japan.",
     "website": "https://www.gorakadan.com/fuji/",
-    "nameZh": "\u5f37\u7f85\u82b1\u58c7 \u5bcc\u58eb (Gora Kadan Fuji)",
-    "cityZh": "\u5c0f\u5c71",
-    "highlightZh": "\u5f37\u7f85\u82b1\u58c7 \u5bcc\u58eb \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e8c\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "強羅花壇 富士 (Gora Kadan Fuji)",
+    "cityZh": "小山",
+    "highlightZh": "強羅花壇 富士 — 榮獲日本米其林二星鑰肯定的精品旅宿"
   },
   {
     "id": 233,
@@ -4941,11 +5115,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": null,
     "privateOnsen": true,
-    "highlight": "Capella Kyoto \u2014 Michelin 2 Key hotel in Japan.",
+    "highlight": "Capella Kyoto — Michelin 2 Key hotel in Japan.",
     "website": "https://capellahotels.com/jp/capella-kyoto",
-    "nameZh": "\u4eac\u90fd\u5609\u4f69\u6a02\u9152\u5e97 (Capella Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u4eac\u90fd\u5609\u4f69\u6a02\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e8c\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "京都嘉佩樂酒店 (Capella Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "京都嘉佩樂酒店 — 日本米其林二星鑰酒店。"
   },
   {
     "id": 234,
@@ -4965,11 +5139,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": null,
     "privateOnsen": true,
-    "highlight": "Yoan Nishitomiya \u2014 Michelin 2 Key hotel in Japan.",
+    "highlight": "Kanamean Nishitomiya — Two MICHELIN Keys intimate kaiseki ryokan in central Kyoto.",
     "website": "https://www.kanamean.co.jp/",
-    "nameZh": "\u8981\u5eb5\u897f\u5bcc\u5bb6 (Kanamean Nishitomiya)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u8981\u5eb5\u897f\u5bcc\u5bb6 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e8c\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "要庵西富家 (Kanamean Nishitomiya)",
+    "cityZh": "京都",
+    "highlightZh": "要庵西富家 — 日本米其林二星鑰酒店。"
   },
   {
     "id": 235,
@@ -4989,11 +5163,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Sansui Niseko \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Sansui Niseko — Michelin 1 Key hotel in Japan.",
     "website": "https://sansuiniseko.com/",
-    "nameZh": "\u5c71\u7fe0\u4e8c\u4e16\u53e4 (Sansui Niseko)",
-    "cityZh": "\u4e8c\u4e16\u53e4",
-    "highlightZh": "\u5c71\u7fe0\u4e8c\u4e16\u53e4 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "山翠二世古 (Sansui Niseko)",
+    "cityZh": "二世古",
+    "highlightZh": "山翠二世古 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 236,
@@ -5013,11 +5187,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "SHIGUCHI \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "SHIGUCHI — Michelin 1 Key hotel in Japan.",
     "website": "https://shiguchi.com/",
     "nameZh": "SHIGUCHI",
-    "cityZh": "\u4e8c\u4e16\u53e4",
-    "highlightZh": "SHIGUCHI \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "二世古",
+    "highlightZh": "SHIGUCHI — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 237,
@@ -5037,11 +5211,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "MUWA NISEKO \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "MUWA NISEKO — Michelin 1 Key hotel in Japan.",
     "website": "https://www.muwaniseko.com/",
     "nameZh": "MUWA NISEKO",
-    "cityZh": "\u4e8c\u4e16\u53e4",
-    "highlightZh": "MUWA NISEKO \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "二世古",
+    "highlightZh": "MUWA NISEKO — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 238,
@@ -5061,11 +5235,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Setsu Niseko \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Setsu Niseko — Michelin 1 Key hotel in Japan.",
     "website": "https://setsuniseko.com/",
-    "nameZh": "\u96ea\u4e8c\u4e16\u53e4 (Setsu Niseko)",
-    "cityZh": "\u4e8c\u4e16\u53e4",
-    "highlightZh": "\u96ea\u4e8c\u4e16\u53e4 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "雪二世古 (Setsu Niseko)",
+    "cityZh": "二世古",
+    "highlightZh": "雪二世古 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 239,
@@ -5085,11 +5259,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "OSTERIA SINCERITA \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "OSTERIA SINCERITA — Michelin 1 Key hotel in Japan.",
     "website": "https://osteria-sincerita.com/",
     "nameZh": "OSTERIA SINCERITA",
-    "cityZh": "\u5c71\u5f62",
-    "highlightZh": "OSTERIA SINCERITA \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "山形",
+    "highlightZh": "OSTERIA SINCERITA — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 240,
@@ -5109,11 +5283,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Yamagata-za Takinami \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Yamagata-za Takinami — Michelin 1 Key hotel in Japan.",
     "website": "https://yamagata-the-takinami.com/",
-    "nameZh": "\u5c71\u5f62\u5ea7 \u7027\u6ce2 (Yamagata-za Takinami)",
-    "cityZh": "\u5c71\u5f62",
-    "highlightZh": "\u5c71\u5f62\u5ea7 \u7027\u6ce2 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "山形座 瀧波 (Yamagata-za Takinami)",
+    "cityZh": "山形",
+    "highlightZh": "山形座 瀧波 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 241,
@@ -5133,11 +5307,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Kinugawa Keisui \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Kinugawa Keisui — Michelin 1 Key hotel in Japan.",
     "website": "https://www.resorthotels109.com/kinugawa-keisui/",
-    "nameZh": "\u9b3c\u6012\u5ddd\u6eaa\u7fe0 (Kinugawa Keisui)",
-    "cityZh": "\u9b3c\u6012\u5ddd\u6eab\u6cc9",
-    "highlightZh": "\u9b3c\u6012\u5ddd\u6eaa\u7fe0 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "鬼怒川溪翠 (Kinugawa Keisui)",
+    "cityZh": "鬼怒川溫泉",
+    "highlightZh": "鬼怒川溪翠 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 242,
@@ -5157,11 +5331,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Bettei Senjuan \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Bettei Senjuan — Michelin 1 Key hotel in Japan.",
     "website": "https://www.senjyuan.jp/",
-    "nameZh": "\u5225\u90b8 \u4ed9\u58fd\u5eb5 (Bettei Senjuan)",
-    "cityZh": "\u6c34\u4e0a",
-    "highlightZh": "\u5225\u90b8 \u4ed9\u58fd\u5eb5 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "別邸 仙壽庵 (Bettei Senjuan)",
+    "cityZh": "水上",
+    "highlightZh": "別邸 仙壽庵 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 243,
@@ -5181,11 +5355,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Auberge Tokito \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Auberge Tokito — Michelin 1 Key hotel in Japan.",
     "website": "https://www.aubergetokito.com/",
     "nameZh": "Auberge Tokito",
-    "cityZh": "\u7acb\u5ddd",
-    "highlightZh": "Auberge Tokito \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "立川",
+    "highlightZh": "Auberge Tokito — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 244,
@@ -5205,11 +5379,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "K5 \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "K5 — Michelin 1 Key hotel in Japan.",
     "website": "https://k5-tokyo.com/",
     "nameZh": "K5",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "K5 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "東京",
+    "highlightZh": "K5 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 245,
@@ -5229,11 +5403,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "The Aoyama Grand Hotel \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "The Aoyama Grand Hotel — Michelin 1 Key hotel in Japan.",
     "website": "https://aoyamagrand.com/",
-    "nameZh": "\u6771\u4eac\u9752\u5c71\u683c\u862d\u5fb7\u98ef\u5e97 (The Aoyama Grand Hotel)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u6771\u4eac\u9752\u5c71\u683c\u862d\u5fb7\u98ef\u5e97 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "東京青山格蘭德飯店 (The Aoyama Grand Hotel)",
+    "cityZh": "東京",
+    "highlightZh": "東京青山格蘭德飯店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 246,
@@ -5253,11 +5427,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "The Tokyo Station Hotel \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "The Tokyo Station Hotel — Michelin 1 Key hotel in Japan.",
     "website": "https://www.thetokyostationhotel.jp/",
-    "nameZh": "\u6771\u4eac\u8eca\u7ad9\u98ef\u5e97 (The Tokyo Station Hotel)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u6771\u4eac\u8eca\u7ad9\u98ef\u5e97 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "東京車站飯店 (The Tokyo Station Hotel)",
+    "cityZh": "東京",
+    "highlightZh": "東京車站飯店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 247,
@@ -5277,11 +5451,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "TRUNK(HOTEL) YOYOGI PARK \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "TRUNK(HOTEL) YOYOGI PARK — Michelin 1 Key hotel in Japan.",
     "website": "https://yoyogipark.trunk-hotel.com/",
     "nameZh": "TRUNK(HOTEL) YOYOGI PARK",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "TRUNK(HOTEL) YOYOGI PARK \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "東京",
+    "highlightZh": "TRUNK(HOTEL) YOYOGI PARK — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 249,
@@ -5301,11 +5475,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Satoyama Jujo \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Satoyama Jujo — Michelin 1 Key hotel in Japan.",
     "website": "https://en.satoyama-jujo.com/",
-    "nameZh": "\u91cc\u5c71\u5341\u5e16 (Satoyama Jujo)",
-    "cityZh": "\u5357\u9b5a\u6cbc",
-    "highlightZh": "\u91cc\u5c71\u5341\u5e16 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "里山十帖 (Satoyama Jujo)",
+    "cityZh": "南魚沼",
+    "highlightZh": "里山十帖 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 250,
@@ -5325,11 +5499,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Araya Totoan \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Araya Totoan — Michelin 1 Key hotel in Japan.",
     "website": "https://www.araya-totoan.com/en/",
-    "nameZh": "\u8352\u5c4b\u6ed4\u6ed4\u5eb5 (Araya Totoan)",
-    "cityZh": "\u52a0\u8cc0",
-    "highlightZh": "\u8352\u5c4b\u6ed4\u6ed4\u5eb5 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "荒屋滔滔庵 (Araya Totoan)",
+    "cityZh": "加賀",
+    "highlightZh": "荒屋滔滔庵 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 251,
@@ -5349,11 +5523,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Hitoshi Notojima \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Hitotsu Notojima — One MICHELIN Key serene coastal retreat on Noto Island.",
     "website": "https://hitotsu-notojima.com/",
-    "nameZh": "\u4e00\u80fd\u767b\u5cf6 (Hitotsu Notojima)",
-    "cityZh": "\u4e03\u5c3e",
-    "highlightZh": "\u4e00\u80fd\u767b\u5cf6 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "一能登島 (Hitotsu Notojima)",
+    "cityZh": "七尾",
+    "highlightZh": "一能登島 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 252,
@@ -5373,11 +5547,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Beniya Mukayu \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Beniya Mukayu — Michelin 1 Key hotel in Japan.",
     "website": "https://mukayu.com/",
-    "nameZh": "\u7d05\u5c4b\u7121\u4f55\u6709 (Beniya Mukayu)",
-    "cityZh": "\u52a0\u8cc0",
-    "highlightZh": "\u7d05\u5c4b\u7121\u4f55\u6709 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "紅屋無何有 (Beniya Mukayu)",
+    "cityZh": "加賀",
+    "highlightZh": "紅屋無何有 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 253,
@@ -5397,11 +5571,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Kofuyupo Beniya \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Beniya Kofuyuden — One MICHELIN Key historic hot spring ryokan in Awara Onsen.",
     "website": "https://awara.co.jp/en/",
-    "nameZh": "\u7d05\u5c4b \u53e4\u6953\u6e6f\u6bbf (Beniya Kofuyuden)",
-    "cityZh": "\u8606\u539f",
-    "highlightZh": "\u7d05\u5c4b \u53e4\u6953\u6e6f\u6bbf \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "紅屋 古楓湯殿 (Beniya Kofuyuden)",
+    "cityZh": "蘆原",
+    "highlightZh": "紅屋 古楓湯殿 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 254,
@@ -5421,11 +5595,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Shishi-Iwa House Karuizawa \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Shishi-Iwa House Karuizawa — Michelin 1 Key hotel in Japan.",
     "website": "https://www.shishiiwahouse.jp/",
-    "nameZh": "\u77f3\u5ca9\u4e4b\u5bb6\u65c5\u9928 (Shishi-Iwa House Karuizawa)",
-    "cityZh": "\u8f15\u4e95\u6fa4",
-    "highlightZh": "\u77f3\u5ca9\u4e4b\u5bb6\u65c5\u9928 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "石岩之家旅館 (Shishi-Iwa House Karuizawa)",
+    "cityZh": "輕井澤",
+    "highlightZh": "石岩之家旅館 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 255,
@@ -5445,11 +5619,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Shoraiso \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Shoraiso — Michelin 1 Key hotel in Japan.",
     "website": "https://shoraiso.com/",
-    "nameZh": "\u6e6f\u7530\u4e2d\u6eab\u6cc9\u6e05\u98a8\u838a (Shoraiso)",
-    "cityZh": "\u5c71\u4e4b\u5167",
-    "highlightZh": "\u6e6f\u7530\u4e2d\u6eab\u6cc9\u6e05\u98a8\u838a \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "湯田中溫泉清風莊 (Shoraiso)",
+    "cityZh": "山之內",
+    "highlightZh": "湯田中溫泉清風莊 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 256,
@@ -5469,11 +5643,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "BYAKU Narai \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "BYAKU Narai — Michelin 1 Key hotel in Japan.",
     "website": "https://byaku.site/",
     "nameZh": "BYAKU Narai",
-    "cityZh": "\u5948\u826f\u4e95",
-    "highlightZh": "BYAKU Narai \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "奈良井",
+    "highlightZh": "BYAKU Narai — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 257,
@@ -5493,11 +5667,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Fufu Karuizawa Yoko no Kaze \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Fufu Karuizawa Yoko no Kaze — Michelin 1 Key hotel in Japan.",
     "website": "https://www.fufukaruizawa.jp/",
-    "nameZh": "\u99a5\u5e9c \u8f15\u4e95\u6fa4\u967d\u5149\u4e4b\u98a8 (Fufu Karuizawa Yoko no Kaze)",
-    "cityZh": "\u8f15\u4e95\u6fa4",
-    "highlightZh": "\u99a5\u5e9c \u8f15\u4e95\u6fa4\u967d\u5149\u4e4b\u98a8 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "馥府 輕井澤陽光之風 (Fufu Karuizawa Yoko no Kaze)",
+    "cityZh": "輕井澤",
+    "highlightZh": "馥府 輕井澤陽光之風 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 258,
@@ -5517,11 +5691,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Fufu Kyu-Karuizawa Seiyo no Mori \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Fufu Kyu-Karuizawa Seiyo no Mori — Michelin 1 Key hotel in Japan.",
     "website": "https://www.fufukyukaruizawa.jp/",
-    "nameZh": "\u99a5\u5e9c \u820a\u8f15\u4e95\u6fa4\u975c\u990a\u4e4b\u68ee (Fufu Kyu-Karuizawa Seiyo no Mori)",
-    "cityZh": "\u8f15\u4e95\u6fa4",
-    "highlightZh": "\u99a5\u5e9c \u820a\u8f15\u4e95\u6fa4\u975c\u990a\u4e4b\u68ee \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "馥府 舊輕井澤靜養之森 (Fufu Kyu-Karuizawa Seiyo no Mori)",
+    "cityZh": "輕井澤",
+    "highlightZh": "馥府 舊輕井澤靜養之森 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 259,
@@ -5541,11 +5715,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Yamanosato \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Wanosato — One MICHELIN Key thatched-roof mountain ryokan along the Miyagawa River in Takayama.",
     "website": "https://www.wanosato.com/en/",
-    "nameZh": "\u98db\u9a52\u9ad8\u5c71\u502d\u4e43\u91cc (Wanosato)",
-    "cityZh": "\u9ad8\u5c71",
-    "highlightZh": "\u98db\u9a52\u9ad8\u5c71\u502d\u4e43\u91cc \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "飛驒高山倭乃里 (Wanosato)",
+    "cityZh": "高山",
+    "highlightZh": "飛驒高山倭乃里 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 260,
@@ -5565,11 +5739,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Numazu Club \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Numazu Club — Michelin 1 Key hotel in Japan.",
     "website": "https://numazu-club.com/",
-    "nameZh": "\u6cbc\u6d25\u4ff1\u6a02\u90e8 (Numazu Club)",
-    "cityZh": "\u6cbc\u6d25",
-    "highlightZh": "\u6cbc\u6d25\u4ff1\u6a02\u90e8 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "沼津俱樂部 (Numazu Club)",
+    "cityZh": "沼津",
+    "highlightZh": "沼津俱樂部 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 261,
@@ -5589,11 +5763,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Fugaku Gunjo \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Fugaku Gunjo — Michelin 1 Key hotel in Japan.",
     "website": "https://fugakugunjo.jp/",
-    "nameZh": "\u5bcc\u5cb3\u7fa4\u9752 (Fugaku Gunjo)",
-    "cityZh": "\u4f0a\u8c46",
-    "highlightZh": "\u5bcc\u5cb3\u7fa4\u9752 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "富岳群青 (Fugaku Gunjo)",
+    "cityZh": "伊豆",
+    "highlightZh": "富岳群青 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 262,
@@ -5613,11 +5787,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "The Tower Hotel Nagoya \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "The Tower Hotel Nagoya — Michelin 1 Key hotel in Japan.",
     "website": "https://thetowerhotel.jp/",
-    "nameZh": "\u540d\u53e4\u5c4b\u5854\u6a13\u9152\u5e97 (The Tower Hotel Nagoya)",
-    "cityZh": "\u540d\u53e4\u5c4b",
-    "highlightZh": "\u540d\u53e4\u5c4b\u5854\u6a13\u9152\u5e97 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "名古屋塔樓酒店 (The Tower Hotel Nagoya)",
+    "cityZh": "名古屋",
+    "highlightZh": "名古屋塔樓酒店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 263,
@@ -5637,11 +5811,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Oyado The Earth \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Oyado The Earth — Michelin 1 Key hotel in Japan.",
     "website": "https://www.the-earth.in/",
-    "nameZh": "\u5fa1\u5bbf The Earth (Oyado The Earth)",
-    "cityZh": "\u9ce5\u7fbd",
-    "highlightZh": "\u5fa1\u5bbf The Earth \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "御宿 The Earth (Oyado The Earth)",
+    "cityZh": "鳥羽",
+    "highlightZh": "御宿 The Earth — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 264,
@@ -5661,11 +5835,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "THE HIRAMATSU HOTELS & RESORTS Kashikojima \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "THE HIRAMATSU HOTELS & RESORTS Kashikojima — Michelin 1 Key hotel in Japan.",
     "website": "https://global.hiramatsuhotels.com/kashikojima/",
-    "nameZh": "\u5e73\u677e\u9152\u5e97\u53ca\u5ea6\u5047\u6751 \u8ce2\u5cf6 (THE HIRAMATSU HOTELS & RESORTS Kashikojima)",
-    "cityZh": "\u5fd7\u6469",
-    "highlightZh": "\u5e73\u677e\u9152\u5e97\u53ca\u5ea6\u5047\u6751 \u8ce2\u5cf6 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "平松酒店及度假村 賢島 (THE HIRAMATSU HOTELS & RESORTS Kashikojima)",
+    "cityZh": "志摩",
+    "highlightZh": "平松酒店及度假村 賢島 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 265,
@@ -5685,11 +5859,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Kifune Ugenta \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Kifune Ugenta — Michelin 1 Key hotel in Japan.",
     "website": "https://www.ugenta.co.jp/",
-    "nameZh": "\u8cb4\u8239\u53f3\u6e90\u592a (Kifune Ugenta)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u8cb4\u8239\u53f3\u6e90\u592a \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "貴船右源太 (Kifune Ugenta)",
+    "cityZh": "京都",
+    "highlightZh": "貴船右源太 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 266,
@@ -5709,11 +5883,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Genji Kyoto \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Genji Kyoto — Michelin 1 Key hotel in Japan.",
     "website": "https://www.genjikyoto.com/",
-    "nameZh": "\u4eac\u90fd\u6e90\u6c0f\u9152\u5e97 (Genji Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u4eac\u90fd\u6e90\u6c0f\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "京都源氏酒店 (Genji Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "京都源氏酒店 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 267,
@@ -5733,11 +5907,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "The Hotel Seiryu Kyoto Kiyomizu \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "The Hotel Seiryu Kyoto Kiyomizu — Michelin 1 Key hotel in Japan.",
     "website": "https://www.princehotels.com/seiryu-kiyomizu/",
-    "nameZh": "\u4eac\u90fd\u6e05\u6c34\u9752\u9f8d\u9152\u5e97 (The Hotel Seiryu Kyoto Kiyomizu)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u4eac\u90fd\u6e05\u6c34\u9752\u9f8d\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "京都清水青龍酒店 (The Hotel Seiryu Kyoto Kiyomizu)",
+    "cityZh": "京都",
+    "highlightZh": "京都清水青龍酒店 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 268,
@@ -5757,11 +5931,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Dusit Thani Kyoto \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Dusit Thani Kyoto — Michelin 1 Key hotel in Japan.",
     "website": "https://www.dusit.com/dusitthani-kyoto/",
-    "nameZh": "\u4eac\u90fd\u90fd\u559c\u5929\u9e97\u9152\u5e97 (Dusit Thani Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u4eac\u90fd\u90fd\u559c\u5929\u9e97\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "京都都喜天麗酒店 (Dusit Thani Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "京都都喜天麗酒店 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 269,
@@ -5781,11 +5955,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Hiiragiya \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Hiiragiya — Michelin 1 Key hotel in Japan.",
     "website": "https://www.hiiragiya.co.jp/en/",
-    "nameZh": "\u67ca\u5bb6\u65c5\u9928 (Hiiragiya)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u67ca\u5bb6\u65c5\u9928 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "柊家旅館 (Hiiragiya)",
+    "cityZh": "京都",
+    "highlightZh": "柊家旅館 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 270,
@@ -5805,11 +5979,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Fufu Kyoto \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Fufu Kyoto — Michelin 1 Key hotel in Japan.",
     "website": "https://www.fufukyoto.jp/",
-    "nameZh": "\u99a5\u5e9c \u4eac\u90fd (Fufu Kyoto)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u99a5\u5e9c \u4eac\u90fd \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "馥府 京都 (Fufu Kyoto)",
+    "cityZh": "京都",
+    "highlightZh": "馥府 京都 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 271,
@@ -5829,11 +6003,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Hotel The Celestine Kyoto Gion \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Hotel The Celestine Kyoto Gion — Michelin 1 Key hotel in Japan.",
     "website": "https://www.celestinehotels.jp/kyoto-gion/",
-    "nameZh": "\u4eac\u90fd\u7947\u5712\u585e\u840a\u65af\u5ef7\u9152\u5e97 (Hotel The Celestine Kyoto Gion)",
-    "cityZh": "\u4eac\u90fd",
-    "highlightZh": "\u4eac\u90fd\u7947\u5712\u585e\u840a\u65af\u5ef7\u9152\u5e97 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "京都祇園塞萊斯廷酒店 (Hotel The Celestine Kyoto Gion)",
+    "cityZh": "京都",
+    "highlightZh": "京都祇園塞萊斯廷酒店 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 273,
@@ -5853,11 +6027,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Fufu Nara \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Fufu Nara — Michelin 1 Key hotel in Japan.",
     "website": "https://www.fufunara.jp/",
-    "nameZh": "\u99a5\u5e9c \u5948\u826f (Fufu Nara)",
-    "cityZh": "\u5948\u826f",
-    "highlightZh": "\u99a5\u5e9c \u5948\u826f \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "馥府 奈良 (Fufu Nara)",
+    "cityZh": "奈良",
+    "highlightZh": "馥府 奈良 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 274,
@@ -5877,11 +6051,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Izumo Hotel The Cliff \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Izumo Hotel The Cliff — Michelin 1 Key hotel in Japan.",
     "website": "https://hotel-the-cliff.jp/",
-    "nameZh": "\u51fa\u96f2\u7d55\u58c1\u9152\u5e97 (Izumo Hotel The Cliff)",
-    "cityZh": "\u51fa\u96f2",
-    "highlightZh": "\u51fa\u96f2\u7d55\u58c1\u9152\u5e97 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "出雲絕壁酒店 (Izumo Hotel The Cliff)",
+    "cityZh": "出雲",
+    "highlightZh": "出雲絕壁酒店 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 275,
@@ -5901,11 +6075,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "SIMOSE ART GARDEN VILLA \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "SIMOSE ART GARDEN VILLA — Michelin 1 Key hotel in Japan.",
     "website": "https://artsimose.jp/",
     "nameZh": "SIMOSE ART GARDEN VILLA",
-    "cityZh": "\u5927\u7af9",
-    "highlightZh": "SIMOSE ART GARDEN VILLA \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "大竹",
+    "highlightZh": "SIMOSE ART GARDEN VILLA — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 276,
@@ -5925,11 +6099,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Ryokan Onomichi Nishiyama \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Ryokan Onomichi Nishiyama — Michelin 1 Key hotel in Japan.",
     "website": "https://o-nishiyama.co.jp/",
-    "nameZh": "\u5c3e\u9053\u897f\u5c71\u65c5\u9928 (Ryokan Onomichi Nishiyama)",
-    "cityZh": "\u5c3e\u9053",
-    "highlightZh": "\u5c3e\u9053\u897f\u5c71\u65c5\u9928 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "尾道西山旅館 (Ryokan Onomichi Nishiyama)",
+    "cityZh": "尾道",
+    "highlightZh": "尾道西山旅館 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 277,
@@ -5949,11 +6123,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Bettei Otozure \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Bettei Otozure — Michelin 1 Key hotel in Japan.",
     "website": "https://otozure.jp/",
-    "nameZh": "\u5225\u90b8 \u97f3\u4fe1 (Bettei Otozure)",
-    "cityZh": "\u9577\u9580",
-    "highlightZh": "\u5225\u90b8 \u97f3\u4fe1 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "別邸 音信 (Bettei Otozure)",
+    "cityZh": "長門",
+    "highlightZh": "別邸 音信 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 278,
@@ -5973,11 +6147,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Naoshima Ryokan Roka \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Naoshima Ryokan Roka — Michelin 1 Key hotel in Japan.",
     "website": "https://roka.voyage/en/",
-    "nameZh": "\u76f4\u5cf6\u65c5\u9928 \u308d\u971e (Naoshima Ryokan Roka)",
-    "cityZh": "\u76f4\u5cf6",
-    "highlightZh": "\u76f4\u5cf6\u65c5\u9928 \u308d\u971e \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "直島旅館 ろ霞 (Naoshima Ryokan Roka)",
+    "cityZh": "直島",
+    "highlightZh": "直島旅館 ろ霞 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 279,
@@ -5997,11 +6171,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Setouchi Retreat Aonagi by Onko Chishin \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Setouchi Retreat Aonagi by Onko Chishin — Michelin 1 Key hotel in Japan.",
     "website": "https://setouchi.by-onko-chishin.com/",
-    "nameZh": "\u7028\u6236\u5167\u84bc\u51ea\u9000\u907f\u9152\u5e97 (Setouchi Retreat Aonagi by Onko Chishin)",
-    "cityZh": "\u677e\u5c71",
-    "highlightZh": "\u7028\u6236\u5167\u84bc\u51ea\u9000\u907f\u9152\u5e97 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "瀨戶內青凪溫故知新酒店 (Setouchi Retreat Aonagi by Onko Chishin)",
+    "cityZh": "松山",
+    "highlightZh": "瀨戶內青凪溫故知新酒店 — 安藤忠雄操刀極簡清水模建築，榮獲日本米其林一星鑰肯定"
   },
   {
     "id": 281,
@@ -6021,11 +6195,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Ryotei Hansuiro \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Ryotei Hansuiro — Michelin 1 Key hotel in Japan.",
     "website": "https://hanzuiryo-unzen.jp/",
-    "nameZh": "\u65c5\u4ead \u534a\u6c34\u76e7 (Ryotei Hansuiro)",
-    "cityZh": "\u96f2\u4ed9",
-    "highlightZh": "\u65c5\u4ead \u534a\u6c34\u76e7 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "旅亭 半水盧 (Ryotei Hansuiro)",
+    "cityZh": "雲仙",
+    "highlightZh": "旅亭 半水盧 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 282,
@@ -6045,11 +6219,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "TAYUTA \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "TAYUTA — Michelin 1 Key hotel in Japan.",
     "website": "https://amakusa-tayuta.com/",
-    "nameZh": "\u5929\u8349 TAYUTA (TAYUTA)",
-    "cityZh": "\u4e0a\u5929\u8349",
-    "highlightZh": "\u5929\u8349 TAYUTA \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "天草 TAYUTA (TAYUTA)",
+    "cityZh": "上天草",
+    "highlightZh": "天草 TAYUTA — 日本米其林一星鑰酒店。"
   },
   {
     "id": 283,
@@ -6069,11 +6243,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Yufuin Tamanoyu \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Yufuin Tamanoyu — Michelin 1 Key hotel in Japan.",
     "website": "https://tamanoyu.co.jp/",
-    "nameZh": "\u7531\u5e03\u9662 \u7389\u4e4b\u6e6f (Yufuin Tamanoyu)",
-    "cityZh": "\u7531\u5e03\u9662",
-    "highlightZh": "\u7531\u5e03\u9662 \u7389\u4e4b\u6e6f \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "由布院 玉之湯 (Yufuin Tamanoyu)",
+    "cityZh": "由布院",
+    "highlightZh": "由布院 玉之湯 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 284,
@@ -6093,11 +6267,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "sankara hotel & spa Yakushima \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "sankara hotel & spa Yakushima — Michelin 1 Key hotel in Japan.",
     "website": "https://www.sankarahotel-spa.com/",
-    "nameZh": "\u5c4b\u4e45\u5cf6 sankara \u9152\u5e97\u53ca\u6c34\u7642\u4e2d\u5fc3 (sankara hotel & spa Yakushima)",
-    "cityZh": "\u5c4b\u4e45\u5cf6",
-    "highlightZh": "\u5c4b\u4e45\u5cf6 sankara \u9152\u5e97\u53ca\u6c34\u7642\u4e2d\u5fc3 \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "屋久島 sankara 酒店及水療中心 (sankara hotel & spa Yakushima)",
+    "cityZh": "屋久島",
+    "highlightZh": "屋久島 sankara 酒店及水療中心 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 285,
@@ -6117,11 +6291,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Myoken Ishiharaso \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Myoken Ishiharaso — Michelin 1 Key hotel in Japan.",
     "website": "https://www.m-ishiharaso.com/en/",
-    "nameZh": "\u5999\u898b\u77f3\u539f\u838a (Myoken Ishiharaso)",
-    "cityZh": "\u9727\u5cf6",
-    "highlightZh": "\u5999\u898b\u77f3\u539f\u838a \u2014 \u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u9152\u5e97\u3002"
+    "nameZh": "妙見石原莊 (Myoken Ishiharaso)",
+    "cityZh": "霧島",
+    "highlightZh": "妙見石原莊 — 日本米其林一星鑰酒店。"
   },
   {
     "id": 286,
@@ -6141,11 +6315,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "THE HIRAMATSU HOTELS & RESORTS Ginoza \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "THE HIRAMATSU HOTELS & RESORTS Ginoza — Michelin 1 Key hotel in Japan.",
     "website": "https://global.hiramatsuhotels.com/ginoza/",
-    "nameZh": "\u5e73\u677e\u9152\u5e97\u53ca\u5ea6\u5047\u6751 \u5b9c\u91ce\u5ea7 (THE HIRAMATSU HOTELS & RESORTS Ginoza)",
-    "cityZh": "\u5b9c\u91ce\u5ea7",
-    "highlightZh": "\u5e73\u677e\u9152\u5e97\u53ca\u5ea6\u5047\u6751 \u5b9c\u91ce\u5ea7 \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "平松酒店及度假村 宜野座 (THE HIRAMATSU HOTELS & RESORTS Ginoza)",
+    "cityZh": "宜野座",
+    "highlightZh": "平松酒店及度假村 宜野座 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 287,
@@ -6165,11 +6339,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "Hyakuna Garan \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "Hyakuna Garan — Michelin 1 Key hotel in Japan.",
     "website": "https://www.hyakunagaran.com/intl/",
-    "nameZh": "\u767e\u540d\u4f3d\u85cd (Hyakuna Garan)",
-    "cityZh": "\u5357\u57ce",
-    "highlightZh": "\u767e\u540d\u4f3d\u85cd \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "nameZh": "百名伽藍 (Hyakuna Garan)",
+    "cityZh": "南城",
+    "highlightZh": "百名伽藍 — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 288,
@@ -6189,11 +6363,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 1,
     "openYear": null,
     "privateOnsen": false,
-    "highlight": "One Suite The Grand \u2014 Michelin 1 Key hotel in Japan.",
+    "highlight": "One Suite The Grand — Michelin 1 Key hotel in Japan.",
     "website": "https://onesuite.thegrand.jp/",
     "nameZh": "One Suite THE GRAND (One Suite The Grand)",
-    "cityZh": "\u4eca\u6b78\u4ec1",
-    "highlightZh": "One Suite THE GRAND \u2014 \u69ae\u7372\u65e5\u672c\u7c73\u5176\u6797\u4e00\u661f\u9470\u80af\u5b9a\u7684\u7cbe\u54c1\u65c5\u5bbf"
+    "cityZh": "今歸仁",
+    "highlightZh": "One Suite THE GRAND — 榮獲日本米其林一星鑰肯定的精品旅宿"
   },
   {
     "id": 289,
@@ -6215,9 +6389,9 @@ var asiaLuxuryProperties = [
     "privateOnsen": true,
     "highlight": "Michelin 1 Key ryokan on the Izu Peninsula with ocean-view onsen suites and deeply personal hospitality.",
     "website": "https://www.ochiairo.co.jp/",
-    "nameZh": "\u843d\u5408\u6a13 \u6751\u4e0a (Ochiairo)",
-    "cityZh": "\u4f0a\u8c46",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u4f0a\u8c46\u534a\u5cf6\u6eab\u6cc9\u540d\u5bbf\uff0c\u5750\u64c1\u6d77\u666f\u6eab\u6cc9\u5957\u623f\u8207\u7121\u5fae\u4e0d\u81f3\u7684\u8cbc\u5fc3\u6b3e\u5f85"
+    "nameZh": "落合樓 村上 (Ochiairo)",
+    "cityZh": "伊豆",
+    "highlightZh": "榮獲米其林一星鑰的伊豆半島溫泉名宿，坐擁海景溫泉套房與無微不至的貼心款待"
   },
   {
     "name": "Four Seasons Resort Langkawi",
@@ -6240,7 +6414,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Malaysia's sole Two-MICHELIN-Key hotel; 91 Moorish-Malay beachfront villas set between a mile-long white-sand beach and UNESCO mangrove geopark.",
     "website": "https://www.fourseasons.com/langkawi/",
-    "id": 290
+    "id": 290,
+    "nameZh": "蘭卡威四季酒店 (Four Seasons Resort Langkawi)",
+    "cityZh": "蘭卡威",
+    "highlightZh": "馬來西亞唯一米其林二星鑰酒店，91 棟摩爾馬來風格海濱別墅座落綿長白沙灘與聯合國紅樹林地質公園之間"
   },
   {
     "name": "Cheong Fatt Tze - The Qing Suites",
@@ -6261,7 +6438,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "13 serene contemporary heritage suites in the restored 1904 annexe of Penang's iconic Blue Mansion.",
     "website": "https://www.cheongfatttzemansion.com/the-qing-suites/",
-    "id": 291
+    "id": 291,
+    "nameZh": "張弼士故居藍屋清套房 (Cheong Fatt Tze - The Qing Suites)",
+    "cityZh": "檳城喬治市",
+    "highlightZh": "位於檳城地標藍屋 1904 年修復附樓內的 13 間靜謐當代古蹟套房"
   },
   {
     "name": "Else Kuala Lumpur",
@@ -6282,7 +6462,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Design-forward 49-room boutique retreat housed in the restored 1930s Art Deco Lee Rubber Building.",
     "website": "https://www.elseretreats.com/",
-    "id": 292
+    "id": 292,
+    "nameZh": "吉隆坡 Else 精品酒店 (Else Kuala Lumpur)",
+    "cityZh": "吉隆坡",
+    "highlightZh": "進駐 1930 年代裝飾藝術風格李氏橡膠大廈的 49 間設計感精品旅宿"
   },
   {
     "name": "Mandarin Oriental, Desaru Coast",
@@ -6303,7 +6486,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Kerry Hill's final coastal masterpiece; 44 rainforest-and-oceanfront suites rebranded under Mandarin Oriental in Jan 2026.",
     "website": "https://www.mandarinoriental.com/en/desaru-coast/kota-tinggi",
-    "id": 293
+    "id": 293,
+    "nameZh": "迪沙魯海岸文華東方酒店 (Mandarin Oriental, Desaru Coast)",
+    "cityZh": "柔佛迪沙魯海岸",
+    "highlightZh": "建築大師 Kerry Hill 海岸絕響之作，44 間雨林海濱套房於 2026 年 1 月起由文華東方品牌接手營運"
   },
   {
     "name": "Park Hyatt Kuala Lumpur",
@@ -6325,7 +6511,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Sky-high 252-room sanctuary occupying the upper floors of Asia Pacific's tallest skyscraper (Merdeka 118).",
     "website": "https://www.hyatt.com/park-hyatt/en-US/kulph-park-hyatt-kuala-lumpur",
-    "id": 294
+    "id": 294,
+    "nameZh": "吉隆坡柏悅酒店 (Park Hyatt Kuala Lumpur)",
+    "cityZh": "吉隆坡",
+    "highlightZh": "盤踞亞太最高摩天大樓「默迪卡 118」頂層高空的 252 間雲端奢華聖殿"
   },
   {
     "name": "Soori Penang",
@@ -6346,7 +6535,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Opened Jan 2026; Leading Hotels of the World intimate heritage-shophouse sanctuary in the UNESCO core of George Town.",
     "website": "https://sooripenang.com/",
-    "id": 295
+    "id": 295,
+    "nameZh": "檳城 Soori 精品酒店 (Soori Penang)",
+    "cityZh": "檳城喬治市",
+    "highlightZh": "2026 年 1 月全新開幕，座落喬治市世界遺產核心的立鼎世（LHW）私密古蹟店屋精品行館"
   },
   {
     "name": "The RuMa Hotel and Residences",
@@ -6367,7 +6559,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Contemporary 'hostmanship' luxury hotel blending colonial Malay heritage motifs with ATAS dining.",
     "website": "https://theruma.com/",
-    "id": 296
+    "id": 296,
+    "nameZh": "吉隆坡如瑪酒店及服務式公寓 (The RuMa Hotel and Residences)",
+    "cityZh": "吉隆坡",
+    "highlightZh": "以當代「款待美學」融合馬來殖民工藝語彙與 ATAS 創意料理的都會精品奢華酒店"
   },
   {
     "name": "Anantara Desaru Coast Resort & Villas",
@@ -6388,7 +6583,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Tranquil Malay-inspired beachfront resort along the South China Sea featuring lagoon pool villas.",
     "website": "https://www.anantara.com/en/desaru-coast",
-    "id": 297
+    "id": 297,
+    "nameZh": "迪沙魯海岸安納塔拉度假村 (Anantara Desaru Coast Resort & Villas)",
+    "cityZh": "柔佛迪沙魯海岸",
+    "highlightZh": "座落南中國海畔的馬來傳統風格海濱度假村，設有私密瀉湖泳池別墅"
   },
   {
     "name": "The St. Regis Langkawi",
@@ -6409,7 +6607,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "All-suite and overwater-villa beachfront sanctuary set in a sheltered cove with sunset dining at Kayuputi.",
     "website": "https://www.marriott.com/en-us/hotels/lgkxr-the-st-regis-langkawi/overview/",
-    "id": 298
+    "id": 298,
+    "nameZh": "蘭卡威瑞吉酒店 (The St. Regis Langkawi)",
+    "cityZh": "蘭卡威",
+    "highlightZh": "座落靜謐海灣的全套房與水上別墅度假聖殿，以 Kayuputi 海上落日餐廳聞名"
   },
   {
     "name": "Waldorf Astoria Kuala Lumpur",
@@ -6430,7 +6631,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Opened Oct 2026; Malaysia's first Waldorf Astoria featuring 268 all-suite keys and dining by Jean-Georges.",
     "website": "https://www.hilton.com/en/hotels/kulwawa-waldorf-astoria-kuala-lumpur/",
-    "id": 299
+    "id": 299,
+    "nameZh": "吉隆坡華爾道夫酒店 (Waldorf Astoria Kuala Lumpur)",
+    "cityZh": "吉隆坡",
+    "highlightZh": "2026 年 10 月盛大開幕，馬來西亞首間華爾道夫全套房酒店，擁有 268 間套房與 Jean-Georges 星級餐飲"
   },
   {
     "name": "METT Singapore",
@@ -6451,7 +6655,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Sunset Hospitality's Asia-Pacific flagship occupying the restored historic Fort Canning colonial building.",
     "website": "https://www.metthotelsandresorts.com/singapore/",
-    "id": 300
+    "id": 300,
+    "nameZh": "新加坡 METT 酒店 (METT Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "進駐福康寧公園修復歷史殖民建築的 Sunset Hospitality 亞太旗艦生活風格酒店"
   },
   {
     "name": "PARKROYAL COLLECTION Pickering, Singapore",
@@ -6472,7 +6679,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "WOHA-designed 'hotel-in-a-garden' architectural icon draped in 15,000 sqm of cascading sky gardens.",
     "website": "https://www.panpacific.com/en/hotels-and-resorts/pr-collection-pickering.html",
-    "id": 301
+    "id": 301,
+    "nameZh": "新加坡皮克林賓樂雅臻選酒店 (PARKROYAL COLLECTION Pickering, Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "由 WOHA 打造的「花園中的酒店」建築地標，披覆逾 15,000 平方公尺層疊空中花園"
   },
   {
     "name": "Raffles Sentosa Singapore",
@@ -6493,7 +6703,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Singapore's first all-villa luxury resort; 62 tropical pool villas set amid century-old ficus trees.",
     "website": "https://www.raffles.com/sentosa/",
-    "id": 302
+    "id": 302,
+    "nameZh": "新加坡聖淘沙萊佛士酒店 (Raffles Sentosa Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "新加坡首座全別墅奢華度假村，62 棟熱帶泳池別墅掩映於百年榕樹林蔭之間"
   },
   {
     "name": "The Fullerton Bay Hotel Singapore",
@@ -6515,7 +6728,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Sleek 100-room waterfront boutique hotel built directly over Marina Bay with Andre Fu interiors.",
     "website": "https://www.fullertonhotels.com/fullerton-bay-hotel-singapore",
-    "id": 303
+    "id": 303,
+    "nameZh": "新加坡富麗敦海灣酒店 (The Fullerton Bay Hotel Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "直接建於濱海灣水面之上的 100 間摩登水岸精品酒店，由名師傅厚民操刀室內設計"
   },
   {
     "name": "The Singapore EDITION",
@@ -6537,7 +6753,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Southeast Asia's first EDITION; 204-room minimalist luxury sanctuary featuring a dramatic spiral staircase.",
     "website": "https://www.editionhotels.com/singapore/",
-    "id": 304
+    "id": 304,
+    "nameZh": "新加坡艾迪遜酒店 (The Singapore EDITION)",
+    "cityZh": "新加坡",
+    "highlightZh": "東南亞首間 EDITION 品牌酒店，204 間極簡奢華客房並以氣勢雕塑感旋轉樓梯著稱"
   },
   {
     "name": "COMO Metropolitan Singapore",
@@ -6559,7 +6778,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "COMO's home-turf debut; 156-room wellness-driven tower featuring COMO Shambhala and Cote Korean Steakhouse.",
     "website": "https://www.comohotels.com/singapore/como-metropolitan-singapore",
-    "id": 305
+    "id": 305,
+    "nameZh": "新加坡 COMO 大都會酒店 (COMO Metropolitan Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "COMO 集團主場旗艦首作，156 間客房結合 COMO Shambhala 養生空間與 Cote 韓式牛排館"
   },
   {
     "name": "Conrad Singapore Marina Bay",
@@ -6580,7 +6802,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Spacious 512-room luxury business and leisure landmark in Millenia Walk known for its art collection.",
     "website": "https://www.hilton.com/en/hotels/sincici-conrad-centennial-singapore/",
-    "id": 306
+    "id": 306,
+    "nameZh": "新加坡濱海灣康萊德酒店 (Conrad Singapore Marina Bay)",
+    "cityZh": "新加坡",
+    "highlightZh": "座落美年徑的 512 間寬敞商務與休閒奢華地標，以逾三千件當代藝術收藏著稱"
   },
   {
     "name": "InterContinental Singapore Robertson Quay",
@@ -6601,7 +6826,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Sleek 225-studio riverside luxury hotel along the Singapore River featuring Wolfgang's Steakhouse.",
     "website": "https://robertsonquay.intercontinental.com/",
-    "id": 307
+    "id": 307,
+    "nameZh": "新加坡羅伯遜碼頭洲際酒店 (InterContinental Singapore Robertson Quay)",
+    "cityZh": "新加坡",
+    "highlightZh": "沿新加坡河畔而建的 225 間摩登河岸精品酒店，館內進駐經典 Wolfgang's Steakhouse"
   },
   {
     "name": "Mandai Rainforest Resort by Banyan Tree",
@@ -6622,7 +6850,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "338-room biophilic eco-luxury resort nestled inside the Mandai Wildlife Reserve.",
     "website": "https://www.banyantree.com/singapore/mandai-rainforest-resort-by-banyan-tree",
-    "id": 308
+    "id": 308,
+    "nameZh": "新加坡萬態雨林悅榕度假村 (Mandai Rainforest Resort by Banyan Tree)",
+    "cityZh": "新加坡",
+    "highlightZh": "座落萬態野生動物世界園區內的 338 間親生物生態奢華度假村"
   },
   {
     "name": "Mondrian Singapore Duxton",
@@ -6643,7 +6874,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Art-driven 302-room lifestyle hotel perched above historic Chinatown shophouses.",
     "website": "https://mondrianhotels.com/singapore-duxton/",
-    "id": 309
+    "id": 309,
+    "nameZh": "新加坡達士敦蒙德里安酒店 (Mondrian Singapore Duxton)",
+    "cityZh": "新加坡",
+    "highlightZh": "矗立歷史牛車水店屋群上方的 302 間藝術潮流生活風格酒店"
   },
   {
     "name": "Shangri-La Singapore",
@@ -6664,7 +6898,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "The original Shangri-La flagship set within 15 acres of lush tropical gardens.",
     "website": "https://www.shangri-la.com/singapore/shangrila/",
-    "id": 310
+    "id": 310,
+    "nameZh": "新加坡香格里拉大酒店 (Shangri-La Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "香格里拉品牌全球創始旗艦，隱身於 15 英畝蔥鬱熱帶花園之中的經典奢華傳奇"
   },
   {
     "name": "The Capitol Kempinski Hotel Singapore",
@@ -6685,7 +6922,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "155-room heritage luxury hotel housed in the restored neoclassical Capitol Building.",
     "website": "https://www.kempinski.com/en/the-capitol-singapore",
-    "id": 311
+    "id": 311,
+    "nameZh": "新加坡首都凱賓斯基酒店 (The Capitol Kempinski Hotel Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "進駐修復新古典主義首都大廈與史丹福大廈的 155 間古蹟奢華精品酒店"
   },
   {
     "name": "The Laurus, a Luxury Collection Resort, Singapore",
@@ -6706,7 +6946,10 @@ var asiaLuxuryProperties = [
     "privateOnsen": false,
     "highlight": "Singapore's first Luxury Collection property; an all-suite 183-key tropical forest sanctuary.",
     "website": "https://www.marriott.com/en-us/hotels/sinsl-the-laurus-a-luxury-collection-resort-singapore/overview/",
-    "id": 312
+    "id": 312,
+    "nameZh": "新加坡聖淘沙名勝世界勞倫斯豪華精選度假酒店 (The Laurus, a Luxury Collection Resort, Singapore)",
+    "cityZh": "新加坡",
+    "highlightZh": "新加坡首間萬豪豪華精選度假酒店，擁有 183 間掩映熱帶林蔭的全套房秘境"
   },
   {
     "name": "YOUONEJAE",
@@ -6728,9 +6971,9 @@ var asiaLuxuryProperties = [
     "highlight": "Newly awarded 1-Key sanctuary in historic Suanbo Hot Springs; 16 contemporary Korean-inn suites each with a private garden and natural hot spring bath.",
     "website": "https://www.youonejae.com/eng/main/_index.html",
     "id": 313,
-    "nameZh": "\u67f3\u6e90\u9f4b (YOUONEJAE)",
-    "cityZh": "\u5fe0\u5dde",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6c34\u5b89\u5821\u9802\u7d1a\u97d3\u5f0f\u6eab\u6cc9\u65c5\u5bbf\uff0c\u5168\u9928\u50c5 16 \u9593\u9644\u79c1\u4eba\u5ead\u5712\u8207 53\u00b0C \u5929\u7136\u540d\u6e6f\u5957\u623f\u4e26\u542b\u7f8e\u5584\u5168\u5305\u7f8e\u994c"
+    "nameZh": "柳源齋 (YOUONEJAE)",
+    "cityZh": "忠州",
+    "highlightZh": "榮獲米其林一星鑰的水安堡頂級韓式溫泉旅宿，全館僅 16 間附私人庭園與 53°C 天然名湯套房並含美善全包美饌"
   },
   {
     "name": "Conrad Seoul",
@@ -6752,9 +6995,9 @@ var asiaLuxuryProperties = [
     "highlight": "Sleek 434-room luxury skyscraper anchored in Yeouido's IFC complex with panoramic Han River views.",
     "website": "https://www.hilton.com/en/hotels/selcici-conrad-seoul/",
     "id": 314,
-    "nameZh": "\u9996\u723e\u5eb7\u840a\u5fb7\u9152\u5e97 (Conrad Seoul)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u5ea7\u843d\u6c5d\u77e3\u5cf6 IFC \u91d1\u878d\u6838\u5fc3\u7684 434 \u9593\u623f\u73fe\u4ee3\u6469\u5929\u5962\u83ef\u9152\u5e97\uff0c\u5750\u64c1\u58ef\u95ca\u6f22\u6c5f\u5168\u666f\u300137 Grill & Bar \u8207 Vertigo \u9732\u53f0"
+    "nameZh": "首爾康萊德酒店 (Conrad Seoul)",
+    "cityZh": "首爾",
+    "highlightZh": "座落汝矣島 IFC 金融核心的 434 間房現代摩天奢華酒店，坐擁壯闊漢江全景、37 Grill & Bar 與 Vertigo 露台"
   },
   {
     "name": "Grand InterContinental Seoul Parnas",
@@ -6777,9 +7020,9 @@ var asiaLuxuryProperties = [
     "highlight": "Grand 550-room luxury business and leisure flagship directly connected to COEX Mall.",
     "website": "https://seoul.intercontinental.com/",
     "id": 315,
-    "nameZh": "\u9996\u723e\u5e15\u7d0d\u65af\u6d32\u969b\u5927\u9152\u5e97 (Grand InterContinental Seoul Parnas)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u76f4\u901a\u6c5f\u5357 COEX \u5546\u5834\u8207\u661f\u7a7a\u5716\u66f8\u9928\u7684\u50b3\u5947\u4e94\u661f\u65d7\u8266\uff0c\u4ee5\u5bec\u655e\u5178\u96c5\u5ba2\u623f\u3001\u7bb1\u6839\u65e5\u6599\u3001\u5473\u6a13\u4e2d\u9910\u8207\u9802\u7d1a\u884c\u653f\u9152\u5eca\u805e\u540d"
+    "nameZh": "首爾帕納斯洲際大酒店 (Grand InterContinental Seoul Parnas)",
+    "cityZh": "首爾",
+    "highlightZh": "直通江南 COEX 商場與星空圖書館的傳奇五星旗艦，以寬敞典雅客房、箱根日料、味樓中餐與頂級行政酒廊聞名"
   },
   {
     "name": "Mondrian Seoul Itaewon",
@@ -6801,9 +7044,9 @@ var asiaLuxuryProperties = [
     "highlight": "Bold, art-forward lifestyle boutique hotel in Itaewon featuring a rooftop bar and outdoor pool club.",
     "website": "https://mondrianhotels.com/seoul-itaewon/",
     "id": 316,
-    "nameZh": "\u9996\u723e\u68a8\u6cf0\u9662\u8499\u5fb7\u91cc\u5b89\u9152\u5e97 (Mondrian Seoul Itaewon)",
-    "cityZh": "\u9996\u723e",
-    "highlightZh": "\u5ea7\u843d\u68a8\u6cf0\u9662\u8207\u9f8d\u5c71\u6838\u5fc3\u7684\u524d\u885b\u85dd\u8853\u6f6e\u6d41\u9152\u5e97\uff0c\u4ee5\u5730\u4e2d\u6d77\u9910\u5ef3 Cleo\u3001Altitude \u6cf3\u6c60\u4ff1\u6a02\u90e8\u8207 Privilege \u9ad8\u7a7a\u9152\u5427\u8457\u7a31"
+    "nameZh": "首爾梨泰院蒙德里安酒店 (Mondrian Seoul Itaewon)",
+    "cityZh": "首爾",
+    "highlightZh": "座落梨泰院與龍山核心的前衛藝術潮流酒店，以地中海餐廳 Cleo、Altitude 泳池俱樂部與 Privilege 高空酒吧著稱"
   },
   {
     "name": "Paradise Hotel Busan",
@@ -6825,9 +7068,9 @@ var asiaLuxuryProperties = [
     "highlight": "Beloved beachfront resort directly on Haeundae Beach, famous for its ocean-view Cimer outdoor hot spring spa.",
     "website": "https://www.busanparadisehotel.co.kr/front?language=EN",
     "id": 317,
-    "nameZh": "\u91dc\u5c71\u767e\u6a02\u9054\u65af\u9152\u5e97 (Paradise Hotel Busan)",
-    "cityZh": "\u91dc\u5c71",
-    "highlightZh": "\u5ea7\u843d\u6d77\u96f2\u53f0\u6c99\u7058\u6b63\u524d\u65b9\u7684\u7d93\u5178\u6ff1\u6d77\u5ea6\u5047\u50b3\u5947\uff0c\u4ee5\u56db\u5b63\u7686\u5b9c\u7684 Cimer \u6236\u5916\u6d77\u666f\u6eab\u6cc9\u6c34\u7642\u8207\u591a\u5143\u661f\u7d1a\u9910\u98f2\u805e\u540d"
+    "nameZh": "釜山百樂達斯酒店 (Paradise Hotel Busan)",
+    "cityZh": "釜山",
+    "highlightZh": "座落海雲台沙灘正前方的經典濱海度假傳奇，以四季皆宜的 Cimer 戶外海景溫泉水療與多元星級餐飲聞名"
   },
   {
     "name": "Aman Nai Lert Bangkok",
@@ -6850,9 +7093,9 @@ var asiaLuxuryProperties = [
     "highlight": "52-suite urban sanctuary by Jean-Michel Gathy set inside the 7-acre heritage Nai Lert Park.",
     "website": "https://www.aman.com/hotels/aman-nai-lert-bangkok",
     "id": 318,
-    "nameZh": "\u66fc\u8c37\u5948\u6a02\u7279\u5b89\u7e35 (Aman Nai Lert Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u7121\u7dda\u96fb\u8def\u4e03\u82f1\u755d\u767e\u5e74\u7da0\u6d32\u96b1\u5962\u884c\u9928\uff0c\u7531 Jean-Michel Gathy \u8a2d\u8a08\u4e26\u532f\u805a Arva \u8207 Sesui \u65e5\u6599"
+    "nameZh": "曼谷奈樂特安縵 (Aman Nai Lert Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的無線電路七英畝百年綠洲隱奢行館，由 Jean-Michel Gathy 設計並匯聚 Arva 與 Sesui 日料"
   },
   {
     "name": "Anantara Golden Triangle Elephant Camp & Resort",
@@ -6875,9 +7118,9 @@ var asiaLuxuryProperties = [
     "highlight": "Ridge-top luxury jungle resort overlooking Thailand, Laos, and Myanmar, famed for its ethical elephant camp.",
     "website": "https://www.anantara.com/en/golden-triangle-chiang-rai",
     "id": 319,
-    "nameZh": "\u6e05\u840a\u91d1\u4e09\u89d2\u8c61\u5712\u5b89\u7d0d\u5854\u62c9\u5ea6\u5047\u6751 (Anantara Golden Triangle Elephant Camp & Resort)",
-    "cityZh": "\u6e05\u840a",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u91d1\u4e09\u89d2\u5c71\u810a\u53e2\u6797\u5ea6\u5047\u6751\uff0c\u4fef\u77b0\u6cf0\u5bee\u7dec\u4e09\u570b\u4ea4\u754c\uff0c\u4ee5\u4eba\u9053\u5927\u8c61\u4fdd\u80b2\u71df\u8207\u900f\u660e\u53e2\u6797\u6ce1\u6ce1\u5c4b\u805e\u540d"
+    "nameZh": "清萊金三角象園安納塔拉度假村 (Anantara Golden Triangle Elephant Camp & Resort)",
+    "cityZh": "清萊",
+    "highlightZh": "榮獲米其林二星鑰的金三角山脊叢林度假村，俯瞰泰寮緬三國交界，以人道大象保育營與透明叢林泡泡屋聞名"
   },
   {
     "name": "Banyan Tree Krabi",
@@ -6901,9 +7144,9 @@ var asiaLuxuryProperties = [
     "highlight": "72 all-pool-suite and villa beachfront resort backed by Naga Crest Mountain.",
     "website": "https://www.banyantree.com/thailand/krabi",
     "id": 320,
-    "nameZh": "\u5580\u6bd4\u6085\u6995\u838a (Banyan Tree Krabi)",
-    "cityZh": "\u5580\u6bd4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u5854\u5361\u514b\u767d\u6c99\u7058\u5168\u6cf3\u6c60\u5957\u623f\u5225\u5885\u5ea6\u5047\u6751\uff0c\u80cc\u501a\u90a3\u4f3d\u5cf0\u96e8\u6797\u4e26\u4ee5\u7368\u7279\u9ce5\u5de2\u6d77\u666f\u9910\u5ef3 Bird's Nest \u805e\u540d"
+    "nameZh": "喀比悅榕莊 (Banyan Tree Krabi)",
+    "cityZh": "喀比",
+    "highlightZh": "榮獲米其林二星鑰的塔卡克白沙灘全泳池套房別墅度假村，背倚那伽峰雨林並以獨特鳥巢海景餐廳 Bird's Nest 聞名"
   },
   {
     "name": "Banyan Tree Samui",
@@ -6927,9 +7170,9 @@ var asiaLuxuryProperties = [
     "highlight": "Cascading hillside all-pool-villa sanctuary overlooking private Lamai Bay.",
     "website": "https://www.banyantree.com/thailand/samui",
     "id": 321,
-    "nameZh": "\u8607\u7f8e\u5cf6\u6085\u6995\u838a (Banyan Tree Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u62c9\u9081\u79c1\u5bc6\u6d77\u7063\u5c71\u5761\u5168\u6cf3\u6c60\u5225\u5885\u8056\u6bbf\uff0c\u5750\u64c1\u968e\u68af\u6d77\u666f\u6cf3\u6c60\u3001Saffron \u61f8\u5d16\u6cf0\u83dc\u8207\u7368\u4e00\u7121\u4e8c\u96e8\u6797\u6c34\u7642"
+    "nameZh": "蘇美島悅榕莊 (Banyan Tree Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林二星鑰的拉邁私密海灣山坡全泳池別墅聖殿，坐擁階梯海景泳池、Saffron 懸崖泰菜與獨一無二雨林水療"
   },
   {
     "name": "Dusit Thani Bangkok",
@@ -6952,9 +7195,9 @@ var asiaLuxuryProperties = [
     "highlight": "Reimagined Thai luxury icon overlooking Lumphini Park with Andre Fu interiors.",
     "website": "https://www.dusit.com/dusitthani-bangkok/",
     "id": 322,
-    "nameZh": "\u66fc\u8c37\u90fd\u559c\u5929\u9e97\u9152\u5e97 (Dusit Thani Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u50b3\u5947\u6cf0\u5f0f\u5962\u83ef\u91cd\u751f\u4e4b\u4f5c\uff0c\u7531 Andr\u00e9 Fu \u64cd\u5200\u8a2d\u8a08\uff0c\u5168\u9928\u5750\u64c1\u502b\u62ab\u5c3c\u516c\u5712\u5168\u666f\u8207\u661f\u7d1a\u9910\u5ef3 Cannubi"
+    "nameZh": "曼谷都喜天麗酒店 (Dusit Thani Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的傳奇泰式奢華重生之作，由 André Fu 操刀設計，全館坐擁倫披尼公園全景與星級餐廳 Cannubi"
   },
   {
     "name": "Four Seasons Resort Koh Samui",
@@ -6978,9 +7221,9 @@ var asiaLuxuryProperties = [
     "highlight": "Bill Bensley-designed tropical hillside paradise of 60 pool villas.",
     "website": "https://www.fourseasons.com/kohsamui/",
     "id": 323,
-    "nameZh": "\u8607\u7f8e\u5cf6\u56db\u5b63\u9152\u5e97 (Four Seasons Resort Koh Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u897f\u5317\u6930\u6797\u5c71\u5761\u50b3\u5947\u5ea6\u5047\u6751\uff0c\u7531 Bill Bensley \u8a2d\u8a08 60 \u68df\u5168\u6cf3\u6c60\u5225\u5885\uff0c\u4ee5\u300a\u767d\u84ee\u82b1\u5927\u98ef\u5e97\u300b\u53d6\u666f\u8207 KOH \u6cf0\u83dc\u805e\u540d"
+    "nameZh": "蘇美島四季酒店 (Four Seasons Resort Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林二星鑰的西北椰林山坡傳奇度假村，由 Bill Bensley 設計 60 棟全泳池別墅，以《白蓮花大飯店》取景與 KOH 泰菜聞名"
   },
   {
     "name": "Iniala Beach House",
@@ -7002,9 +7245,9 @@ var asiaLuxuryProperties = [
     "highlight": "Avant-garde beachfront masterpiece crafted by 10 world-renowned designers.",
     "website": "https://www.iniala.com/iniala-beach-house",
     "id": 324,
-    "nameZh": "\u4f0a\u5c3c\u4e9e\u62c9\u6d77\u6ff1\u5225\u5885\u9152\u5e97 (Iniala Beach House)",
-    "cityZh": "\u6500\u7259",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u7d0d\u6cf0\u6d77\u7058\u524d\u885b\u85dd\u8853\u6d77\u6ff1\u5225\u5885\u6bbf\u5802\uff0c\u7531\u5341\u4f4d\u570b\u969b\u5efa\u7bc9\u8a2d\u8a08\u5927\u5e2b\u806f\u624b\u96d5\u7422\u4e26\u5750\u64c1\u4e00\u661f\u9910\u5ef3 Aulis Phuket"
+    "nameZh": "伊尼亞拉海濱別墅酒店 (Iniala Beach House)",
+    "cityZh": "攀牙",
+    "highlightZh": "榮獲米其林二星鑰的納泰海灘前衛藝術海濱別墅殿堂，由十位國際建築設計大師聯手雕琢並坐擁一星餐廳 Aulis Phuket"
   },
   {
     "name": "InterContinental Phuket Resort",
@@ -7026,9 +7269,9 @@ var asiaLuxuryProperties = [
     "highlight": "Heaven-and-earth themed beachfront and hillside luxury resort housing 1-star Thai restaurant Hom.",
     "website": "https://phuket.intercontinental.com/",
     "id": 325,
-    "nameZh": "\u666e\u5409\u5cf6\u6d32\u969b\u5ea6\u5047\u9152\u5e97 (InterContinental Phuket Resort)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u5361\u99ac\u62c9\u5929\u6d77\u96d9\u5883\u8a2d\u8a08\u5ea6\u5047\u6751\uff0c\u5750\u64c1\u7c73\u5176\u6797\u4e00\u661f\u767c\u9175\u7f8e\u5b78\u9910\u5ef3 Hom\u3001\u7d14\u767d\u5929\u5802\u4ead\u95a3\u6c34\u7642\u8207\u96d9\u9762\u6d77\u7063\u666f\u89c0"
+    "nameZh": "普吉島洲際度假酒店 (InterContinental Phuket Resort)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林二星鑰的卡馬拉天海雙境設計度假村，坐擁米其林一星發酵美學餐廳 Hom、純白天堂亭閣水療與雙面海灣景觀"
   },
   {
     "name": "Park Hyatt Bangkok",
@@ -7052,9 +7295,9 @@ var asiaLuxuryProperties = [
     "highlight": "Sculptural luxury tower atop Central Embassy featuring a 40-meter saltwater infinity pool.",
     "website": "https://www.hyatt.com/park-hyatt/en-US/bkkph-park-hyatt-bangkok",
     "id": 326,
-    "nameZh": "\u66fc\u8c37\u67cf\u6085\u9152\u5e97 (Park Hyatt Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u96d5\u5851\u611f\u9ad8\u7a7a\u5962\u83ef\u5730\u6a19\uff0c\u76e4\u8e1e\u4e2d\u592e\u5927\u4f7f\u9928\u4e4b\u5dd4\uff0c\u4ee5 40 \u516c\u5c3a\u9e7d\u6c34\u7121\u908a\u969b\u6cf3\u6c60\u8207 Penthouse Bar \u805e\u540d"
+    "nameZh": "曼谷柏悅酒店 (Park Hyatt Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的雕塑感高空奢華地標，盤踞中央大使館之巔，以 40 公尺鹽水無邊際泳池與 Penthouse Bar 聞名"
   },
   {
     "name": "Pimalai Resort & Spa",
@@ -7076,9 +7319,9 @@ var asiaLuxuryProperties = [
     "highlight": "100-acre tropical hillside and beachfront luxury sanctuary overlooking pristine Ba Kan Tiang Bay.",
     "website": "https://www.pimalai.com/",
     "id": 327,
-    "nameZh": "\u862d\u5854\u5cf6\u78a7\u746a\u840a\u5ea6\u5047\u6751 (Pimalai Resort & Spa)",
-    "cityZh": "\u862d\u5854\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u862d\u5854\u5cf6\u767e\u82f1\u755d\u71b1\u5e36\u79d8\u5883\u5ea6\u5047\u6751\uff0c\u4fef\u77b0\u7d55\u7f8e\u5df4\u574e\u5929\u6d77\u7063\uff0c\u7d50\u5408\u7d14\u6de8\u767d\u6c99\u7058\u3001\u5c71\u5761\u7121\u908a\u969b\u6cf3\u6c60\u8207\u7d55\u4f73\u6f5b\u6c34"
+    "nameZh": "蘭塔島碧瑪萊度假村 (Pimalai Resort & Spa)",
+    "cityZh": "蘭塔島",
+    "highlightZh": "榮獲米其林二星鑰的蘭塔島百英畝熱帶秘境度假村，俯瞰絕美巴坎天海灣，結合純淨白沙灘、山坡無邊際泳池與絕佳潛水"
   },
   {
     "name": "Rachamankha",
@@ -7100,9 +7343,9 @@ var asiaLuxuryProperties = [
     "highlight": "Relais & Chateaux architectural gem inspired by 11th-century Lanna temple courtyards.",
     "website": "https://www.rachamankha.com/",
     "id": 328,
-    "nameZh": "\u6e05\u9081\u62c9\u67e5\u66fc\u5361\u9152\u5e97 (Rachamankha)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u53e4\u57ce\u5167\u7f85\u840a\u590f\u6735\u5efa\u7bc9\u7470\u5bf6\uff0c\u4ee5 11 \u4e16\u7d00\u862d\u7d0d\u4f5b\u5bfa\u5ead\u9662\u70ba\u9748\u611f\uff0c\u975c\u8b10\u5178\u96c5\u5982\u6771\u65b9\u7f8e\u8853\u9928"
+    "nameZh": "清邁拉查曼卡酒店 (Rachamankha)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林二星鑰的古城內羅萊夏朵建築瑰寶，以 11 世紀蘭納佛寺庭院為靈感，靜謐典雅如東方美術館"
   },
   {
     "name": "Rosewood Bangkok",
@@ -7125,9 +7368,9 @@ var asiaLuxuryProperties = [
     "highlight": "158-room architectural landmark shaped like the traditional Thai 'wai' greeting.",
     "website": "https://www.rosewoodhotels.com/en/bangkok",
     "id": 329,
-    "nameZh": "\u66fc\u8c37\u7470\u9e97\u9152\u5e97 (Rosewood Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u6cf0\u5f0f\u5408\u5341\u79ae\u5efa\u7bc9\u5730\u6a19\uff0c\u76f4\u901a\u5954\u96c6\u7a7a\u9435\u7ad9\uff0c\u532f\u805a\u5357\u8c9d\u4e2d\u9910\u5ef3\u3001Lennon's \u9ed1\u81a0\u9152\u5427\u8207 Sense \u6c34\u7642"
+    "nameZh": "曼谷瑰麗酒店 (Rosewood Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的泰式合十禮建築地標，直通奔集空鐵站，匯聚南貝中餐廳、Lennon's 黑膠酒吧與 Sense 水療"
   },
   {
     "name": "Rosewood Phuket",
@@ -7150,9 +7393,9 @@ var asiaLuxuryProperties = [
     "highlight": "71-pavilion eco-conscious beachfront hideaway tucked into secluded Emerald Bay.",
     "website": "https://www.rosewoodhotels.com/en/phuket",
     "id": 330,
-    "nameZh": "\u666e\u5409\u5cf6\u7470\u9e97\u9152\u5e97 (Rosewood Phuket)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u7fe1\u7fe0\u7063\u6c38\u7e8c\u6d77\u6ff1\u79d8\u5883\uff0c71 \u9593\u5168\u6cf3\u6c60\u4ead\u95a3\u5225\u5885\u96b1\u8eab\u767e\u5e74\u96e8\u6797\uff0c\u532f\u805a Ta Khai \u6f01\u6751\u6cf0\u83dc\u8207 Asaya \u990a\u751f\u4e2d\u5fc3"
+    "nameZh": "普吉島瑰麗酒店 (Rosewood Phuket)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林二星鑰的翡翠灣永續海濱秘境，71 間全泳池亭閣別墅隱身百年雨林，匯聚 Ta Khai 漁村泰菜與 Asaya 養生中心"
   },
   {
     "name": "The Sarojin",
@@ -7174,9 +7417,9 @@ var asiaLuxuryProperties = [
     "highlight": "Intimate 56-residence boutique beachfront sanctuary famed for private jungle waterfall dinners.",
     "website": "https://www.sarojin.com/",
     "id": 331,
-    "nameZh": "\u85a9\u7f85\u6649\u9152\u5e97 (The Sarojin)",
-    "cityZh": "\u6500\u7259",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u62f7\u53fb\u6d6a\u6f2b\u6d77\u6ff1\u79c1\u5bc6\u884c\u9928\uff0c\u50c5\u8a2d 56 \u9593\u5bd3\u6240\u4e26\u4ee5\u4e16\u754c\u805e\u540d\u7684\u53e2\u6797\u7011\u5e03\u71ed\u5149\u665a\u5bb4\u8207\u5168\u5929\u9999\u6ab3\u65e9\u9910\u805e\u540d"
+    "nameZh": "薩羅晉酒店 (The Sarojin)",
+    "cityZh": "攀牙",
+    "highlightZh": "榮獲米其林二星鑰的拷叻浪漫海濱私密行館，僅設 56 間寓所並以世界聞名的叢林瀑布燭光晚宴與全天香檳早餐聞名"
   },
   {
     "name": "The Sukhothai Bangkok",
@@ -7199,9 +7442,9 @@ var asiaLuxuryProperties = [
     "highlight": "Timeless low-rise courtyard sanctuary set amid six acres of lotus ponds and gardens.",
     "website": "https://www.sukhothai.com/bangkok/en",
     "id": 332,
-    "nameZh": "\u66fc\u8c37\u7d20\u53ef\u6cf0\u9152\u5e97 (The Sukhothai Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u6c99\u541e\u5340\u516d\u82f1\u755d\u84ee\u82b1\u6c60\u4f4e\u5c64\u5efa\u7bc9\u50b3\u5947\uff0c\u4ee5\u50b3\u5947\u6cf0\u83dc Celadon\u3001La Scala \u7fa9\u9910\u8207\u7d93\u5178\u5de7\u514b\u529b\u4e0b\u5348\u8336\u805e\u540d"
+    "nameZh": "曼谷素可泰酒店 (The Sukhothai Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林二星鑰的沙吞區六英畝蓮花池低層建築傳奇，以傳奇泰菜 Celadon、La Scala 義餐與經典巧克力下午茶聞名"
   },
   {
     "name": "Trisara",
@@ -7224,9 +7467,9 @@ var asiaLuxuryProperties = [
     "highlight": "Ultra-private all-pool-villa hillside sanctuary housing Thailand's first green-star fine-dining restaurant PRU.",
     "website": "https://trisara.com/",
     "id": 333,
-    "nameZh": "\u666e\u5409\u5cf6\u7279\u745e\u85a9\u62c9\u5ea6\u5047\u6751 (Trisara)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e8c\u661f\u9470\u7684\u897f\u5317\u5cb8\u5168\u6cf3\u6c60\u6d77\u666f\u5225\u5885\u8056\u6bbf\uff0c\u5750\u64c1\u5168\u6cf0\u570b\u9996\u5bb6\u7c73\u5176\u6797\u7da0\u661f\u517c\u4e00\u661f\u9910\u5ef3 PRU \u8207\u79c1\u5bc6\u6d77\u7063\u6c99\u7058"
+    "nameZh": "普吉島特瑞薩拉度假村 (Trisara)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林二星鑰的西北岸全泳池海景別墅聖殿，坐擁全泰國首家米其林綠星兼一星餐廳 PRU 與私密海灣沙灘"
   },
   {
     "name": "GAJOEN (Myoken Onsen)",
@@ -7248,9 +7491,9 @@ var asiaLuxuryProperties = [
     "highlight": "Celebrated thatched-roof countryside ryokan beside the Amori River with organic farm dining.",
     "website": "https://gajoen.jp/",
     "id": 334,
-    "nameZh": "\u5fd8\u4e4b\u91cc \u96c5\u6558\u82d1 (GAJOEN (Myoken Onsen))",
-    "cityZh": "\u9727\u5cf6",
-    "highlightZh": "\u4eab\u8b7d\u76db\u540d\u7684\u5929\u964d\u5ddd\u7554\u8305\u8349\u5c4b\u9109\u571f\u65c5\u9928\uff0c\u4e3b\u6253\u81ea\u6709\u6709\u6a5f\u8fb2\u5712\u6599\u7406\u3002"
+    "nameZh": "忘之里 雅敘苑 (GAJOEN (Myoken Onsen))",
+    "cityZh": "霧島",
+    "highlightZh": "享譽盛名的天降川畔茅草屋鄉土旅館，主打自有有機農園料理。"
   },
   {
     "name": "AZUMA FARM Koiwai",
@@ -7273,8 +7516,8 @@ var asiaLuxuryProperties = [
     "website": "https://azumafarms.com/",
     "id": 335,
     "nameZh": "AZUMA FARM Koiwai",
-    "cityZh": "\u96eb\u77f3",
-    "highlightZh": "\u5ea7\u843d\u65bc\u98a8\u666f\u5982\u756b\u7684\u5c0f\u5ca9\u4e95\u9ad8\u539f\uff0c\u5168\u65b0\u6253\u9020\u7684\u7530\u5712\u5962\u83ef\u838a\u5712\u65c5\u5bbf"
+    "cityZh": "雫石",
+    "highlightZh": "座落於風景如畫的小岩井高原，全新打造的田園奢華莊園旅宿"
   },
   {
     "name": "Casa CABaN HAYAMA",
@@ -7297,8 +7540,8 @@ var asiaLuxuryProperties = [
     "website": "https://casacaban-hayama.com/",
     "id": 336,
     "nameZh": "Casa CABaN HAYAMA",
-    "cityZh": "\u8449\u5c71",
-    "highlightZh": "\u7531 Tomorrowland \u65d7\u4e0b\u54c1\u724c CABaN \u64cd\u5200\uff0c\u6cbf\u76f8\u6a21\u7063\u800c\u5efa\u7684\u5168\u65b0\u6d77\u5cb8\u8a2d\u8a08\u79d8\u5883"
+    "cityZh": "葉山",
+    "highlightZh": "由 Tomorrowland 旗下品牌 CABaN 操刀，沿相模灣而建的全新海岸設計秘境"
   },
   {
     "name": "FUFU Tokyo Ginza",
@@ -7320,9 +7563,9 @@ var asiaLuxuryProperties = [
     "highlight": "Urban Japanese luxury ryokan-resort set in historic Ginza-itchome.",
     "website": "https://www.fufutokyo.jp/",
     "id": 337,
-    "nameZh": "\u99a5\u5e9c \u6771\u4eac \u9280\u5ea7 (FUFU Tokyo Ginza)",
-    "cityZh": "\u6771\u4eac",
-    "highlightZh": "\u96b1\u8eab\u65bc\u6b77\u53f2\u60a0\u4e45\u7684\u9280\u5ea7\u4e00\u4e01\u76ee\uff0c\u5728\u7e41\u83ef\u90fd\u6703\u4e2d\u6f14\u7e79\u6975\u81f4\u65e5\u5f0f\u5962\u83ef\u6eab\u6cc9\u5ea6\u5047\u9ad4\u9a57"
+    "nameZh": "馥府 東京 銀座 (FUFU Tokyo Ginza)",
+    "cityZh": "東京",
+    "highlightZh": "隱身於歷史悠久的銀座一丁目，在繁華都會中演繹極致日式奢華溫泉度假體驗"
   },
   {
     "name": "Hacienda Vison Hotel",
@@ -7345,8 +7588,8 @@ var asiaLuxuryProperties = [
     "website": "https://vison-hotels.com",
     "id": 338,
     "nameZh": "Hacienda Vison Hotel",
-    "cityZh": "\u591a\u6c23",
-    "highlightZh": "\u5ea7\u843d\u65bc\u4e09\u91cd\u7e23 VISON \u7f8e\u98df\u5ea6\u5047\u5712\u5340\u5167\uff0c\u50c5\u8a2d6\u9593\u5ba2\u623f\u7684\u524d\u885b\u8a2d\u8a08\u7cbe\u54c1\u9152\u5e97"
+    "cityZh": "多氣",
+    "highlightZh": "座落於三重縣 VISON 美食度假園區內，僅設6間客房的前衛設計精品酒店"
   },
   {
     "name": "Hotel Biaclyn Hakodate",
@@ -7368,9 +7611,9 @@ var asiaLuxuryProperties = [
     "highlight": "New boutique luxury stay in historic port city Hakodate.",
     "website": "https://www.biaclyn.com/",
     "id": 339,
-    "nameZh": "\u51fd\u9928\u767d\u6797\u9152\u5e97 (Hotel Biaclyn Hakodate)",
-    "cityZh": "\u51fd\u9928",
-    "highlightZh": "\u5ea7\u843d\u65bc\u6b77\u53f2\u540d\u6e2f\u51fd\u9928\u7684\u5168\u65b0\u7cbe\u54c1\u5962\u83ef\u65c5\u5bbf"
+    "nameZh": "函館白林酒店 (Hotel Biaclyn Hakodate)",
+    "cityZh": "函館",
+    "highlightZh": "座落於歷史名港函館的全新精品奢華旅宿"
   },
   {
     "name": "JIVANA Miyakojima",
@@ -7392,9 +7635,9 @@ var asiaLuxuryProperties = [
     "highlight": "Newly awarded boutique luxury retreat on Miyakojima Island.",
     "website": "https://www.jivana-miyako.com/",
     "id": 340,
-    "nameZh": "JIVANA \u5bae\u53e4\u5cf6 (JIVANA Miyakojima)",
-    "cityZh": "\u5bae\u53e4\u5cf6",
-    "highlightZh": "\u6700\u65b0\u7372\u734e\u80af\u5b9a\u7684\u5bae\u53e4\u5cf6\u7cbe\u54c1\u5962\u83ef\u5ea6\u5047\u79d8\u5883"
+    "nameZh": "JIVANA 宮古島 (JIVANA Miyakojima)",
+    "cityZh": "宮古島",
+    "highlightZh": "最新獲獎肯定的宮古島精品奢華度假秘境"
   },
   {
     "name": "Tobira Onsen Myojinkan",
@@ -7414,11 +7657,11 @@ var asiaLuxuryProperties = [
     "openYear": 1931,
     "privateOnsen": true,
     "highlight": "Relais & Chateaux mountain valley ryokan deep in Yatsugatake-Chushin Kogen Quasi-National Park.",
-    "website": "https://tobira-group.com",
+    "website": "https://tobira-onsen-myojinkan.com/",
     "id": 341,
-    "nameZh": "\u6249\u6eab\u6cc9\u660e\u795e\u9928 (Tobira Onsen Myojinkan)",
-    "cityZh": "\u677e\u672c",
-    "highlightZh": "\u6df1\u85cf\u65bc\u516b\u5cb3\u4e2d\u4fe1\u9ad8\u539f\u570b\u5b9a\u516c\u5712\u6eaa\u8c37\u9593\u7684\u7f85\u840a\u590f\u6735\uff08Relais & Ch\u00e2teaux\uff09\u9802\u7d1a\u6eab\u6cc9\u65c5\u9928"
+    "nameZh": "扉溫泉明神館 (Tobira Onsen Myojinkan)",
+    "cityZh": "松本",
+    "highlightZh": "深藏於八岳中信高原國定公園溪谷間的羅萊夏朵（Relais & Châteaux）頂級溫泉旅館"
   },
   {
     "name": "Tsuruko",
@@ -7440,9 +7683,9 @@ var asiaLuxuryProperties = [
     "highlight": "Intimate 4-room luxury hotel with open-air baths and a restaurant led by a former Mizai/Aman Kyoto chef.",
     "website": "https://www.tsuruko.net/",
     "id": 342,
-    "nameZh": "\u9db4\u5e78 (Tsuruko)",
-    "cityZh": "\u91d1\u6fa4",
-    "highlightZh": "\u50c5\u8a2d4\u9593\u5ba2\u623f\u7684\u6975\u81f4\u79c1\u5bc6\u5962\u83ef\u9152\u5e97\uff0c\u914d\u5099\u9732\u5929\u98a8\u5442\uff0c\u4e26\u7531\u524d\u300c\u672a\u5728\u300d\u53ca\u5b89\u7e35\u4eac\u90fd\u4e3b\u5eda\u638c\u6753\u7f8e\u994c"
+    "nameZh": "鶴幸 (Tsuruko)",
+    "cityZh": "金澤",
+    "highlightZh": "僅設4間客房的極致私密奢華酒店，配備露天風呂，並由前「未在」及安縵京都主廚掌杓美饌"
   },
   {
     "name": "SHISUI, a Luxury Collection Hotel, Nara",
@@ -7464,9 +7707,9 @@ var asiaLuxuryProperties = [
     "highlight": "Kengo Kuma-designed 43-room boutique luxury hotel incorporating the former Nara Governor's residence.",
     "website": "https://www.marriott.com/en-us/hotels/osanl-shisui-a-luxury-collection-hotel-nara/overview/",
     "id": 343,
-    "nameZh": "\u7d2b\u7fe0\u8c6a\u83ef\u7cbe\u9078\u9152\u5e97 \u5948\u826f (SHISUI, a Luxury Collection Hotel, Nara)",
-    "cityZh": "\u5948\u826f",
-    "highlightZh": "\u7531\u5efa\u7bc9\u5927\u5e2b\u9688\u7814\u543e\u64cd\u5200\u3001\u878d\u5408\u6614\u65e5\u5948\u826f\u7e23\u77e5\u4e8b\u516c\u820d\u768443\u9593\u5ba2\u623f\u7cbe\u54c1\u5962\u83ef\u9152\u5e97"
+    "nameZh": "紫翠豪華精選酒店 奈良 (SHISUI, a Luxury Collection Hotel, Nara)",
+    "cityZh": "奈良",
+    "highlightZh": "由建築大師隈研吾操刀、融合昔日奈良縣知事公舍的43間客房精品奢華酒店"
   },
   {
     "name": "InterContinental Kaohsiung",
@@ -7489,9 +7732,9 @@ var asiaLuxuryProperties = [
     "highlight": "Coastal-inspired luxury high-rise in Kaohsiung's Asia New Bay Area.",
     "website": "https://ickaohsiung.com/en/",
     "id": 344,
-    "nameZh": "\u9ad8\u96c4\u6d32\u969b\u9152\u5e97 (InterContinental Kaohsiung)",
-    "cityZh": "\u9ad8\u96c4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u4e9e\u6d32\u65b0\u7063\u5340\u6d77\u6d0b\u7f8e\u5b78\u5730\u6a19\uff0c\u4ee5\u6e5b\u9732\u4e2d\u9910\u5ef3\u3001Hawker \u5357\u6d0b\u6599\u7406\u8207\u9ad8\u7a7a\u6e2f\u666f\u8457\u7a31"
+    "nameZh": "高雄洲際酒店 (InterContinental Kaohsiung)",
+    "cityZh": "高雄",
+    "highlightZh": "榮獲米其林一星鑰的亞洲新灣區海洋美學地標，以湛露中餐廳、Hawker 南洋料理與高空港景著稱"
   },
   {
     "name": "Kimpton Da An Taipei",
@@ -7513,9 +7756,9 @@ var asiaLuxuryProperties = [
     "highlight": "Neri&Hu-designed boutique urban sanctuary in Taipei's fashionable Da'an district.",
     "website": "https://www.ihg.com/kimptonhotels/hotels/us/en/taipei/tpeka/hoteldetail",
     "id": 345,
-    "nameZh": "\u91d1\u666e\u9813\u5927\u5b89\u9152\u5e97 (Kimpton Da An Taipei)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u5927\u5b89\u5340\u975c\u8b10\u7cbe\u54c1\u5bd3\u6240\uff0c\u7531\u5982\u6069\u8a2d\u8a08\u64cd\u5200\u4e26\u4ee5 12 \u6a13 The Tavernist \u5275\u610f\u6599\u7406\u805e\u540d"
+    "nameZh": "金普頓大安酒店 (Kimpton Da An Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林一星鑰的大安區靜謐精品寓所，由如恩設計操刀並以 12 樓 The Tavernist 創意料理聞名"
   },
   {
     "name": "Mandarin Oriental, Taipei",
@@ -7538,9 +7781,9 @@ var asiaLuxuryProperties = [
     "highlight": "European-classical grand luxury hotel in Songshan celebrated for its spacious suites and Michelin-starred Cantonese restaurant Ya Ge.",
     "website": "https://www.mandarinoriental.com/en/taipei/songshan",
     "id": 346,
-    "nameZh": "\u53f0\u5317\u6587\u83ef\u6771\u65b9\u9152\u5e97 (Mandarin Oriental, Taipei)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6566\u5316\u5317\u8def\u6b50\u5f0f\u53e4\u5178\u5962\u83ef\u6bbf\u5802\uff0c\u4ee5\u5bec\u655e\u5957\u623f\u3001\u7c73\u5176\u6797\u4e00\u661f\u96c5\u95a3\u7cb5\u83dc\u8207\u9802\u7d1a\u82b3\u7642\u8457\u7a31"
+    "nameZh": "台北文華東方酒店 (Mandarin Oriental, Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林一星鑰的敦化北路歐式古典奢華殿堂，以寬敞套房、米其林一星雅閣粵菜與頂級芳療著稱"
   },
   {
     "name": "The Lalu, Sun Moon Lake",
@@ -7563,9 +7806,9 @@ var asiaLuxuryProperties = [
     "highlight": "Kerry Hill-designed minimalist lakeside icon perched on the Lalu Peninsula overlooking Sun Moon Lake.",
     "website": "https://www.thelalu.com.tw/en/",
     "id": 347,
-    "nameZh": "\u65e5\u6708\u6f6d\u6db5\u78a7\u6a13 (The Lalu, Sun Moon Lake)",
-    "cityZh": "\u5357\u6295",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u65e5\u6708\u6f6d\u5efa\u7bc9\u50b3\u5947\uff0c\u7531 Kerry Hill \u64cd\u5200\u8a2d\u8a08\uff0c\u76e4\u8e1e\u6db5\u78a7\u534a\u5cf6\u5750\u64c1\u6975\u81f4\u7121\u908a\u969b\u6e56\u666f"
+    "nameZh": "日月潭涵碧樓 (The Lalu, Sun Moon Lake)",
+    "cityZh": "南投",
+    "highlightZh": "榮獲米其林一星鑰的日月潭建築傳奇，由 Kerry Hill 操刀設計，盤踞涵碧半島坐擁極致無邊際湖景"
   },
   {
     "name": "The One Nanyuan",
@@ -7587,9 +7830,9 @@ var asiaLuxuryProperties = [
     "highlight": "27-hectare mountainside cultural retreat combining Jiangnan gardens and Minnan cypress architecture.",
     "website": "https://nanyuan.theonestyle.com/",
     "id": 348,
-    "nameZh": "The One \u5357\u5712\u4eba\u6587\u5ba2\u68e7 (The One Nanyuan)",
-    "cityZh": "\u65b0\u7af9",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684 27 \u516c\u9803\u5c71\u6797\u6587\u4eba\u838a\u5712\uff0c\u7531\u6f22\u5bf6\u5fb7\u5927\u5e2b\u878d\u532f\u6c5f\u5357\u5712\u6797\u8207\u95a9\u5357\u6a9c\u6728\u5efa\u7bc9\u7f8e\u5b78\u6253\u9020"
+    "nameZh": "The One 南園人文客棧 (The One Nanyuan)",
+    "cityZh": "新竹",
+    "highlightZh": "榮獲米其林一星鑰的 27 公頃山林文人莊園，由漢寶德大師融匯江南園林與閩南檜木建築美學打造"
   },
   {
     "name": "Villa 32",
@@ -7611,9 +7854,9 @@ var asiaLuxuryProperties = [
     "highlight": "Ultra-exclusive 5-room Relais & Chateaux hot spring retreat framed by old trees and Beitou's Hell Valley.",
     "website": "https://www.villa32.com/en/",
     "id": 349,
-    "nameZh": "\u4e09\u4e8c\u884c\u9928 (Villa 32)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u5317\u6295\u4e94\u623f\u6975\u81f4\u96b1\u5962\u6eab\u6cc9\u884c\u9928\uff0c\u7dca\u9130\u5730\u71b1\u8c37\u4e26\u7d50\u5408\u767d\u78fa\u9752\u78fa\u540d\u6e6f\u8207\u7fa9\u5f0f\u661f\u7d1a\u9910\u98f2"
+    "nameZh": "三二行館 (Villa 32)",
+    "cityZh": "台北",
+    "highlightZh": "榮獲米其林一星鑰的北投五房極致隱奢溫泉行館，緊鄰地熱谷並結合白磺青磺名湯與義式星級餐飲"
   },
   {
     "name": "Gloria Manor",
@@ -7635,9 +7878,9 @@ var asiaLuxuryProperties = [
     "highlight": "Design Hotels sanctuary inside Kenting National Park, converted from a former presidential guesthouse.",
     "website": "https://www.gloriamanor.com/en/",
     "id": 350,
-    "nameZh": "\u83ef\u6cf0\u745e\u82d1 (Gloria Manor)",
-    "cityZh": "\u5c4f\u6771",
-    "highlightZh": "\u5ea7\u843d\u58be\u4e01\u570b\u5bb6\u516c\u5712\u5167\u7684 Design Hotels \u79d8\u5883\u884c\u9928\uff0c\u7531\u6614\u65e5\u8523\u516c\u884c\u9928\u86fb\u8b8a\u800c\u6210\uff0c\u7368\u64c1\u5927\u5c16\u5c71\u7fe0\u7da0\u8207\u7121\u908a\u969b\u6cf3\u6c60"
+    "nameZh": "華泰瑞苑 (Gloria Manor)",
+    "cityZh": "屏東",
+    "highlightZh": "座落墾丁國家公園內的 Design Hotels 秘境行館，由昔日蔣公行館蛻變而成，獨擁大尖山翠綠與無邊際泳池"
   },
   {
     "name": "Hotel Proverbs Taipei",
@@ -7660,9 +7903,9 @@ var asiaLuxuryProperties = [
     "highlight": "42-room Design Hotels boutique property by Ray Chen featuring copper-and-oak interiors and Asia's 50 Best bar East End.",
     "website": "https://www.hotel-proverbs.com/en/",
     "id": 351,
-    "nameZh": "\u8ce6\u6a02\u65c5\u5c45 (Hotel Proverbs Taipei)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u5ea7\u843d\u53f0\u5317\u6771\u5340\u5927\u5b89\u8def\u7684 42 \u9593\u623f\u8a2d\u8a08\u65c5\u5bbf\uff0c\u7531\u9673\u745e\u61b2\u64cd\u5200\u7d05\u9285\u6a61\u6728\u7f8e\u5b78\u4e26\u64c1\u6709\u4e9e\u6d32 50 \u6700\u4f73\u9152\u5427 East End"
+    "nameZh": "賦樂旅居 (Hotel Proverbs Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "座落台北東區大安路的 42 間房設計旅宿，由陳瑞憲操刀紅銅橡木美學並擁有亞洲 50 最佳酒吧 East End"
   },
   {
     "name": "Regent Taipei",
@@ -7684,9 +7927,9 @@ var asiaLuxuryProperties = [
     "highlight": "Iconic flagship luxury hotel in Zhongshan famed for its Wellspring Spa and extensive fine-dining portfolio.",
     "website": "https://www.regenttaiwan.com/",
     "id": 352,
-    "nameZh": "\u53f0\u5317\u6676\u83ef\u9152\u5e97 (Regent Taipei)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u5ea7\u843d\u4e2d\u5c71\u5317\u8def\u7cbe\u54c1\u5546\u5708\u7684\u50b3\u5947\u4e94\u661f\u65d7\u8266\uff0c\u4ee5\u6c90\u862d SPA\u3001\u6676\u83ef\u8ed2\u7cb5\u83dc\u8207\u5168\u65b9\u4f4d\u661f\u7d1a\u9910\u98f2\u7248\u5716\u805e\u540d"
+    "nameZh": "台北晶華酒店 (Regent Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "座落中山北路精品商圈的傳奇五星旗艦，以沐蘭 SPA、晶華軒粵菜與全方位星級餐飲版圖聞名"
   },
   {
     "name": "Shangri-La Far Eastern, Taipei",
@@ -7708,9 +7951,9 @@ var asiaLuxuryProperties = [
     "highlight": "Song Dynasty-inspired 43-story luxury tower boasting Taipei's highest rooftop heated pool.",
     "website": "https://www.shangri-la.com/taipei/fareasternplazashangrila/",
     "id": 353,
-    "nameZh": "\u53f0\u5317\u9060\u6771\u9999\u683c\u91cc\u62c9 (Shangri-La Far Eastern, Taipei)",
-    "cityZh": "\u53f0\u5317",
-    "highlightZh": "\u5ea7\u843d\u6566\u5316\u5357\u8def\u6797\u852d\u5927\u9053\u7684 43 \u5c64\u5b8b\u4ee3\u7f8e\u5b78\u5962\u83ef\u5730\u6a19\uff0c\u5750\u64c1\u5168\u53f0\u5317\u6700\u9ad8\u9802\u6a13\u6eab\u6c34\u6cf3\u6c60\u8207\u53f0\u5317 101 \u7d55\u666f"
+    "nameZh": "台北遠東香格里拉 (Shangri-La Far Eastern, Taipei)",
+    "cityZh": "台北",
+    "highlightZh": "座落敦化南路林蔭大道的 43 層宋代美學奢華地標，坐擁全台北最高頂樓溫水泳池與台北 101 絕景"
   },
   {
     "name": "THE AMNIS, a Luxury Collection Hotel, Kaohsiung",
@@ -7732,9 +7975,9 @@ var asiaLuxuryProperties = [
     "highlight": "Art-centric, all-suite luxury sanctuary in Qianzhen District featuring kinetic art installations.",
     "website": "https://www.theamnistlc.com/en",
     "id": 354,
-    "nameZh": "\u9ad8\u96c4\u7136\u4e00\u9152\u5e97 (THE AMNIS, a Luxury Collection Hotel, Kaohsiung)",
-    "cityZh": "\u9ad8\u96c4",
-    "highlightZh": "\u5ea7\u843d\u9ad8\u96c4\u524d\u93ae\u4e9e\u6d32\u65b0\u7063\u5340\u7684\u842c\u8c6a\u8c6a\u83ef\u7cbe\u9078\u5168\u5957\u623f\u85dd\u8853\u884c\u9928\uff0c\u4ee5\u52d5\u614b\u96d5\u5851\u3001Ukai-tei \u9435\u677f\u71d2\u8207\u737a\u796d\u9152\u5427\u805e\u540d"
+    "nameZh": "高雄然一酒店 (THE AMNIS, a Luxury Collection Hotel, Kaohsiung)",
+    "cityZh": "高雄",
+    "highlightZh": "座落高雄前鎮亞洲新灣區的萬豪豪華精選全套房藝術行館，以動態雕塑、Ukai-tei 鐵板燒與獺祭酒吧聞名"
   },
   {
     "name": "Aleenta Hua Hin - Pranburi Resort & Spa",
@@ -7756,9 +7999,9 @@ var asiaLuxuryProperties = [
     "highlight": "Original barefoot-luxury boutique resort featuring 25 unique suites steps from Pak Nam Pran Beach.",
     "website": "https://www.aleenta.com/huahin/",
     "id": 355,
-    "nameZh": "\u83ef\u6b23\u73ed\u5e03\u91cc\u827e\u7433\u5854\u5ea6\u5047\u6751 (Aleenta Hua Hin - Pranburi Resort & Spa)",
-    "cityZh": "\u83ef\u6b23",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u73ed\u5e03\u91cc\u975c\u8b10\u6c99\u7058\u539f\u5275\u8d64\u8173\u5962\u83ef\u79d8\u5883\uff0c\u50c5\u8a2d 25 \u9593\u98a8\u683c\u5957\u623f\u8207\u5225\u5885\uff0c\u4e3b\u6253\u6c38\u7e8c\u6162\u65c5\u8207 Ayurah \u6c34\u7642"
+    "nameZh": "華欣班布里艾琳塔度假村 (Aleenta Hua Hin - Pranburi Resort & Spa)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的班布里靜謐沙灘原創赤腳奢華秘境，僅設 25 間風格套房與別墅，主打永續慢旅與 Ayurah 水療"
   },
   {
     "name": "Aleenta Phuket - Phang Nga Resort & Spa",
@@ -7780,9 +8023,9 @@ var asiaLuxuryProperties = [
     "highlight": "All-suite, all-private-pool beachfront wellness sanctuary on quiet Natai Beach.",
     "website": "https://www.aleenta.com/phuket/",
     "id": 356,
-    "nameZh": "\u666e\u5409\u6500\u7259\u827e\u7433\u5854\u5ea6\u5047\u6751 (Aleenta Phuket - Phang Nga Resort & Spa)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u7d0d\u6cf0\u6d77\u7058\u5168\u6cf3\u6c60\u6d77\u6ff1\u990a\u751f\u5ea6\u5047\u6751\uff0c\u4e3b\u6253\u96f6\u5851\u81a0\u6c38\u7e8c\u7f8e\u5b78\u3001Ayurah \u6c34\u7642\u8207\u5be7\u975c\u843d\u65e5\u6c99\u7058"
+    "nameZh": "普吉攀牙艾琳塔度假村 (Aleenta Phuket - Phang Nga Resort & Spa)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的納泰海灘全泳池海濱養生度假村，主打零塑膠永續美學、Ayurah 水療與寧靜落日沙灘"
   },
   {
     "name": "Aleenta Retreat Chiang Mai",
@@ -7804,9 +8047,9 @@ var asiaLuxuryProperties = [
     "highlight": "44-room holistic wellness retreat crafted from recovered golden teakwood at the foot of Doi Suthep.",
     "website": "https://www.aleenta.com/chiang-mai/",
     "id": 357,
-    "nameZh": "\u6e05\u9081\u827e\u7433\u5854\u990a\u751f\u975c\u4fee\u5ea6\u5047\u6751 (Aleenta Retreat Chiang Mai)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u7d20\u5e16\u5c71\u9e93\u5168\u67da\u6728\u990a\u751f\u975c\u4fee\u5ea6\u5047\u6751\uff0c\u4ee5\u518d\u751f\u53e4\u9ec3\u91d1\u67da\u6728\u5efa\u7bc9\u3001Ayurah \u6c34\u7642\u8207\u6574\u9ad4\u8eab\u5fc3\u7642\u7a0b\u805e\u540d"
+    "nameZh": "清邁艾琳塔養生靜修度假村 (Aleenta Retreat Chiang Mai)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的素帖山麓全柚木養生靜修度假村，以再生古黃金柚木建築、Ayurah 水療與整體身心療程聞名"
   },
   {
     "name": "Anantara Hua Hin Resort",
@@ -7828,9 +8071,9 @@ var asiaLuxuryProperties = [
     "highlight": "The first-ever Anantara resort; Bill Bensley-designed Thai-village beachfront sanctuary with lotus lagoons.",
     "website": "https://www.anantara.com/en/hua-hin",
     "id": 358,
-    "nameZh": "\u83ef\u6b23\u5b89\u7d0d\u5854\u62c9\u5ea6\u5047\u6751 (Anantara Hua Hin Resort)",
-    "cityZh": "\u83ef\u6b23",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u5168\u7403\u9996\u5bb6\u5b89\u7d0d\u5854\u62c9\u54c1\u724c\u767c\u6e90\u5730\uff0c\u7531 Bill Bensley \u4ee5\u50b3\u7d71\u6cf0\u5f0f\u6751\u843d\u3001\u84ee\u82b1\u7009\u6e56\u8207\u71b1\u5e36\u5ead\u5712\u7cbe\u96d5\u800c\u6210"
+    "nameZh": "華欣安納塔拉度假村 (Anantara Hua Hin Resort)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的全球首家安納塔拉品牌發源地，由 Bill Bensley 以傳統泰式村落、蓮花瀉湖與熱帶庭園精雕而成"
   },
   {
     "name": "Anantara Lawana Koh Samui Resort",
@@ -7852,9 +8095,9 @@ var asiaLuxuryProperties = [
     "highlight": "Sino-Thai heritage-inspired beachfront resort home to Tree Tops Signature Dining.",
     "website": "https://www.anantara.com/en/lawana-koh-samui",
     "id": 359,
-    "nameZh": "\u8607\u7f8e\u5cf6\u62c9\u74e6\u5a1c\u5b89\u7d0d\u5854\u62c9\u5ea6\u5047\u6751 (Anantara Lawana Koh Samui Resort)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u4e2d\u6cf0\u61f7\u820a\u98a8\u683c\u6d77\u6ff1\u5ea6\u5047\u6751\uff0c\u5750\u843d\u67e5\u6c76\u5317\u7aef\u975c\u8b10\u6c99\u7058\u4e26\u4ee5\u767e\u5e74\u5927\u6a39\u6a39\u5c4b\u9910\u5ef3 Tree Tops \u805e\u540d"
+    "nameZh": "蘇美島拉瓦娜安納塔拉度假村 (Anantara Lawana Koh Samui Resort)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的中泰懷舊風格海濱度假村，坐落查汶北端靜謐沙灘並以百年大樹樹屋餐廳 Tree Tops 聞名"
   },
   {
     "name": "Anantara Rasananda Koh Phangan Villas",
@@ -7876,9 +8119,9 @@ var asiaLuxuryProperties = [
     "highlight": "Barefoot-luxury 64-villa beachfront sanctuary tucked into a secluded bay on Koh Phangan.",
     "website": "https://www.anantara.com/en/rasananda-koh-phangan",
     "id": 360,
-    "nameZh": "\u5e15\u5cb8\u5cf6\u62c9\u85a9\u5357\u9054\u5b89\u7d0d\u5854\u62c9\u5225\u5885\u5ea6\u5047\u6751 (Anantara Rasananda Koh Phangan Villas)",
-    "cityZh": "\u5e15\u5cb8\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u5e15\u5cb8\u5cf6\u901a\u5948\u6f58\u8afe\u4f0a\u79d8\u5883\u6d77\u7063 64 \u68df\u5168\u6cf3\u6c60\u5225\u5885\uff0c\u9060\u96e2\u55a7\u56c2\u4e26\u4ee5\u8239\u884c\u767b\u5cf6\u3001\u6c99\u7058\u7f8e\u994c\u8207\u8d64\u8173\u5962\u83ef\u8457\u7a31"
+    "nameZh": "帕岸島拉薩南達安納塔拉別墅度假村 (Anantara Rasananda Koh Phangan Villas)",
+    "cityZh": "帕岸島",
+    "highlightZh": "榮獲米其林一星鑰的帕岸島通奈潘諾伊秘境海灣 64 棟全泳池別墅，遠離喧囂並以船行登島、沙灘美饌與赤腳奢華著稱"
   },
   {
     "name": "Andara Resort & Villas",
@@ -7900,9 +8143,9 @@ var asiaLuxuryProperties = [
     "highlight": "Spacious hillside luxury suites and multi-bedroom pool villas overlooking Kamala Bay.",
     "website": "https://www.andaraphuket.com/",
     "id": 361,
-    "nameZh": "\u666e\u5409\u5cf6\u5b89\u9054\u62c9\u5ea6\u5047\u6751\u53ca\u5225\u5885 (Andara Resort & Villas)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u5361\u99ac\u62c9\u5c71\u5761\u5962\u83ef\u5168\u5957\u623f\u8207\u591a\u623f\u5225\u5885\u838a\u5712\uff0c\u4fef\u77b0\u5b89\u9054\u66fc\u6d77\u7063\u4e26\u4ee5 SILK \u6cf0\u83dc\u8207\u79c1\u4eba\u904a\u8247\u805e\u540d"
+    "nameZh": "普吉島安達拉度假村及別墅 (Andara Resort & Villas)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的卡馬拉山坡奢華全套房與多房別墅莊園，俯瞰安達曼海灣並以 SILK 泰菜與私人遊艇聞名"
   },
   {
     "name": "Andaz One Bangkok",
@@ -7924,9 +8167,9 @@ var asiaLuxuryProperties = [
     "highlight": "Contemporary design-led luxury hotel within One Bangkok with floor-to-ceiling Lumphini Park views.",
     "website": "https://www.hyatt.com/andaz/en-US/bkkaz-andaz-one-bangkok",
     "id": 362,
-    "nameZh": "\u66fc\u8c37 One Bangkok \u5b89\u9054\u4ed5\u9152\u5e97 (Andaz One Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684 One Bangkok \u8a2d\u8a08\u5962\u83ef\u9152\u5e97\uff0c\u843d\u5730\u7a97\u76f4\u9762\u502b\u62ab\u5c3c\u516c\u5712\u7da0\u6d77\uff0c\u532f\u805a J\u01d0ng \u4e2d\u9910\u8207 23 \u6a13 Piscari \u9732\u53f0"
+    "nameZh": "曼谷 One Bangkok 安達仕酒店 (Andaz One Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的 One Bangkok 設計奢華酒店，落地窗直面倫披尼公園綠海，匯聚 Jǐng 中餐與 23 樓 Piscari 露台"
   },
   {
     "name": "Andaz Pattaya Jomtien Beach",
@@ -7948,9 +8191,9 @@ var asiaLuxuryProperties = [
     "highlight": "Lush beachfront resort set on a heritage estate of ancient rain trees along quiet Tawanron Beach.",
     "website": "https://www.hyatt.com/andaz/en-US/utpaz-andaz-pattaya-jomtien-beach",
     "id": 363,
-    "nameZh": "\u82ad\u9054\u96c5\u55ac\u6728\u63d0\u6069\u6d77\u7058\u5b89\u9054\u4ed5\u9152\u5e97 (Andaz Pattaya Jomtien Beach)",
-    "cityZh": "\u82ad\u9054\u96c5",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u767e\u5e74\u96e8\u6a39\u53e4\u838a\u5712\u6d77\u6ff1\u5ea6\u5047\u6751\uff0c\u5ea7\u843d\u975c\u8b10\u9054\u5a49\u502b\u6d77\u7058\uff0c\u4ee5\u7576\u4ee3\u6cf0\u5f0f\u6728\u69cb\u7f8e\u5b78\u3001\u516d\u5927\u9910\u5ef3\u8207\u6eab\u6f64\u6b3e\u5f85\u805e\u540d"
+    "nameZh": "芭達雅喬木提恩海灘安達仕酒店 (Andaz Pattaya Jomtien Beach)",
+    "cityZh": "芭達雅",
+    "highlightZh": "榮獲米其林一星鑰的百年雨樹古莊園海濱度假村，座落靜謐達婉倫海灘，以當代泰式木構美學、六大餐廳與溫潤款待聞名"
   },
   {
     "name": "Cape Fahn Hotel, Koh Samui",
@@ -7972,9 +8215,9 @@ var asiaLuxuryProperties = [
     "highlight": "Small Luxury Hotels private-island all-pool-villa resort just off Choeng Mon Beach.",
     "website": "https://www.capefahnhotel.com/",
     "id": 364,
-    "nameZh": "\u8607\u7f8e\u5cf6\u6d77\u89d2\u6cd5\u6069\u79c1\u4eba\u5cf6\u5dbc\u9152\u5e97 (Cape Fahn Hotel, Koh Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u66fe\u8499\u6d77\u7058\u5c0d\u5cb8\u79c1\u4eba\u7368\u7acb\u5c0f\u5cf6\u5168\u6cf3\u6c60\u5225\u5885\u5ea6\u5047\u6751\uff0c\u96b8\u5c6c SLH \u4e26\u4ee5\u661f\u7d1a\u4e3b\u5eda\u5357\u6cf0\u9910\u5ef3 Long Dtai \u805e\u540d"
+    "nameZh": "蘇美島海角法恩私人島嶼酒店 (Cape Fahn Hotel, Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的曾蒙海灘對岸私人獨立小島全泳池別墅度假村，隸屬 SLH 並以星級主廚南泰餐廳 Long Dtai 聞名"
   },
   {
     "name": "Chakrabongse Villas",
@@ -7996,9 +8239,9 @@ var asiaLuxuryProperties = [
     "highlight": "Intimate royal-heritage riverside boutique hideaway built by Prince Chakrabongse facing Wat Arun.",
     "website": "https://www.chakrabongsevillas.com/",
     "id": 365,
-    "nameZh": "\u66fc\u8c37\u67e5\u514b\u6d1b\u90a6\u745f\u5225\u5885\u9152\u5e97 (Chakrabongse Villas)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u662d\u62ab\u8036\u6cb3\u7687\u5ba4\u53e4\u5b85\u79d8\u5883\uff0c\u7531\u62c9\u746a\u4e94\u4e16\u738b\u5b50\u59cb\u5efa\u65bc 1908 \u5e74\uff0c\u50c5\u8a2d\u4e03\u623f\u4e26\u6b63\u5c0d\u912d\u738b\u5edf\u7d55\u666f"
+    "nameZh": "曼谷查克洛邦瑟別墅酒店 (Chakrabongse Villas)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的昭披耶河皇室古宅秘境，由拉瑪五世王子始建於 1908 年，僅設七房並正對鄭王廟絕景"
   },
   {
     "name": "Chiva-Som Hua Hin",
@@ -8020,9 +8263,9 @@ var asiaLuxuryProperties = [
     "highlight": "World-renowned pioneering beachfront destination wellness sanctuary offering bespoke holistic health retreats.",
     "website": "https://www.chivasom.com/",
     "id": 366,
-    "nameZh": "\u83ef\u6b23\u5947\u74e6\u980c\u990a\u751f\u5ea6\u5047\u6751 (Chiva-Som Hua Hin)",
-    "cityZh": "\u83ef\u6b23",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u5168\u7403\u9802\u7d1a\u6574\u5408\u5065\u5eb7\u990a\u751f\u8056\u6bbf\u5148\u9a45\uff0c\u5ea7\u843d\u83ef\u6b23\u6d77\u6ff1\u82b1\u5712\uff0c\u63d0\u4f9b\u91cf\u8eab\u8a02\u88fd\u5168\u65b9\u4f4d\u8eab\u5fc3\u9748\u7642\u7652\u975c\u4fee\u8a08\u756b"
+    "nameZh": "華欣奇瓦頌養生度假村 (Chiva-Som Hua Hin)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的全球頂級整合健康養生聖殿先驅，座落華欣海濱花園，提供量身訂製全方位身心靈療癒靜修計畫"
   },
   {
     "name": "COMO Metropolitan Bangkok",
@@ -8044,9 +8287,9 @@ var asiaLuxuryProperties = [
     "highlight": "Minimalist urban wellness hotel housing COMO Shambhala Urban Escape and 1-star Thai restaurant Nahm.",
     "website": "https://www.comohotels.com/thailand/como-metropolitan-bangkok",
     "id": 367,
-    "nameZh": "\u66fc\u8c37\u5927\u90fd\u6703 COMO \u9152\u5e97 (COMO Metropolitan Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6c99\u541e\u6975\u7c21\u90fd\u6703\u990a\u751f\u540d\u5bbf\uff0c\u7d50\u5408 COMO Shambhala \u9802\u5c16\u6c34\u7642\u8207\u7c73\u5176\u6797\u4e00\u661f\u6cf0\u83dc\u540d\u5e97 Nahm"
+    "nameZh": "曼谷大都會 COMO 酒店 (COMO Metropolitan Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的沙吞極簡都會養生名宿，結合 COMO Shambhala 頂尖水療與米其林一星泰菜名店 Nahm"
   },
   {
     "name": "COMO Point Yamu",
@@ -8068,9 +8311,9 @@ var asiaLuxuryProperties = [
     "highlight": "Paola Navone-designed contemporary luxury resort on the tip of Cape Yamu overlooking Phang Nga Bay.",
     "website": "https://www.comohotels.com/thailand/como-point-yamu",
     "id": 368,
-    "nameZh": "\u666e\u5409\u5cf6\u96c5\u59c6\u89d2 COMO \u9152\u5e97 (COMO Point Yamu)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u96c5\u59c6\u89d2\u534a\u5cf6\u8a2d\u8a08\u5ea6\u5047\u6751\uff0c\u7531\u7fa9\u5927\u5229\u5927\u5e2b Paola Navone \u4ee5\u85cd\u767d\u7f8e\u5b78\u64cd\u5200\uff0c\u5750\u64c1 360 \u5ea6\u6500\u7259\u7063\u7d55\u666f"
+    "nameZh": "普吉島雅姆角 COMO 酒店 (COMO Point Yamu)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的雅姆角半島設計度假村，由義大利大師 Paola Navone 以藍白美學操刀，坐擁 360 度攀牙灣絕景"
   },
   {
     "name": "Devasom Hua Hin Resort",
@@ -8092,14 +8335,14 @@ var asiaLuxuryProperties = [
     "highlight": "Intimate 24-room Victorian-Thai seaside heritage boutique resort inspired by Hua Hin's 1920s royal summer villas.",
     "website": "https://www.devasom.com/huahin/",
     "id": 369,
-    "nameZh": "\u83ef\u6b23\u5fb7\u74e6\u980c\u5ea6\u5047\u6751 (Devasom Hua Hin Resort)",
-    "cityZh": "\u83ef\u6b23",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684 24 \u623f\u7dad\u591a\u5229\u4e9e\u6cf0\u5f0f\u7687\u5ba4\u590f\u5bae\u7cbe\u54c1\u884c\u9928\uff0c\u91cd\u73fe 1920 \u5e74\u4ee3\u83ef\u6b23\u53e4\u5178\u6d77\u6ff1\u98a8\u83ef\u4e26\u5750\u64c1\u79c1\u5bc6\u6d77\u666f\u967d\u53f0"
+    "nameZh": "華欣德瓦頌度假村 (Devasom Hua Hin Resort)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的 24 房維多利亞泰式皇室夏宮精品行館，重現 1920 年代華欣古典海濱風華並坐擁私密海景陽台"
   },
   {
     "name": "Devasom Khao Lak Beach Resort & Villas",
     "city": "Khao Lak",
-    "region": "thailand-krabi",
+    "region": "thailand-phangnga",
     "country": "Thailand",
     "type": "resort",
     "lat": 8.66543,
@@ -8116,9 +8359,9 @@ var asiaLuxuryProperties = [
     "highlight": "69-key lagoon-and-beachfront sanctuary inspired by ancient southern Thai architecture.",
     "website": "https://www.devasom.com/khaolak/",
     "id": 370,
-    "nameZh": "\u62f7\u53fb\u5fb7\u74e6\u980c\u6d77\u7058\u5ea6\u5047\u6751 (Devasom Khao Lak Beach Resort & Villas)",
-    "cityZh": "\u62f7\u53fb",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u62f7\u53fb\u7009\u6e56\u6d77\u7058\u4ea4\u6703\u79d8\u5883\uff0c\u91cd\u73fe\u53e4\u5357\u6cf0\u6587\u660e\u5efa\u7bc9\u7f8e\u5b78\uff0c\u5750\u64c1 Takola \u5fc5\u6bd4\u767b\u63a8\u85a6\u6cf0\u83dc\u8207\u7d55\u7f8e\u5915\u967d\u6c99\u7058"
+    "nameZh": "拷叻德瓦頌海灘度假村 (Devasom Khao Lak Beach Resort & Villas)",
+    "cityZh": "拷叻",
+    "highlightZh": "榮獲米其林一星鑰的拷叻瀉湖海灘交會秘境，重現古南泰文明建築美學，坐擁 Takola 必比登推薦泰菜與絕美夕陽沙灘"
   },
   {
     "name": "Garrya Tongsai Bay Samui",
@@ -8140,9 +8383,9 @@ var asiaLuxuryProperties = [
     "highlight": "Pioneering eco-friendly bayfront sanctuary reimagined as a minimalist wellness resort.",
     "website": "https://www.garrya.com/en/destinations/samui",
     "id": 371,
-    "nameZh": "\u8607\u7f8e\u5cf6\u901a\u8cfd\u7063\u6085\u67f3\u5ea6\u5047\u6751 (Garrya Tongsai Bay Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u8607\u7f8e\u5cf6\u751f\u614b\u4fdd\u80b2\u5148\u9a45\u6d77\u7063\u5ea6\u5047\u6751\uff0c\u5ea7\u843d 28 \u82f1\u755d\u96f6\u958b\u767c\u79c1\u4eba\u6d77\u7063\uff0c\u4e3b\u6253\u6975\u7c21\u990a\u751f\u8207\u6d77\u666f\u6cf3\u6c60\u5957\u623f"
+    "nameZh": "蘇美島通賽灣悅柳度假村 (Garrya Tongsai Bay Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的蘇美島生態保育先驅海灣度假村，座落 28 英畝零開發私人海灣，主打極簡養生與海景泳池套房"
   },
   {
     "name": "InterContinental Khao Yai Resort",
@@ -8164,9 +8407,9 @@ var asiaLuxuryProperties = [
     "highlight": "Bill Bensley's whimsical rail-heritage luxury resort featuring upcycled vintage train-carriage suites.",
     "website": "https://khaoyai.intercontinental.com/",
     "id": 372,
-    "nameZh": "\u8003\u827e\u6d32\u969b\u5ea6\u5047\u9152\u5e97 (InterContinental Khao Yai Resort)",
-    "cityZh": "\u8003\u827e",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684 Bill Bensley \u5fa9\u53e4\u9435\u9053\u50b3\u5947\u5ea6\u5047\u6751\uff0c\u4ee5 19 \u4e16\u7d00\u9435\u8def\u9ec3\u91d1\u5e74\u4ee3\u70ba\u984c\uff0c\u6253\u9020\u767e\u5e74\u706b\u8eca\u8eca\u5ec2\u5957\u623f\u8207\u8eca\u5ec2\u6c34\u7642"
+    "nameZh": "考艾洲際度假酒店 (InterContinental Khao Yai Resort)",
+    "cityZh": "考艾",
+    "highlightZh": "榮獲米其林一星鑰的 Bill Bensley 復古鐵道傳奇度假村，以 19 世紀鐵路黃金年代為題，打造百年火車車廂套房與車廂水療"
   },
   {
     "name": "Irene Pool Villa Resort, Koh Lipe",
@@ -8188,9 +8431,9 @@ var asiaLuxuryProperties = [
     "highlight": "16-villa beachfront sanctuary directly on Sunrise Beach overlooking the turquoise Tarutao Marine Park.",
     "website": "https://www.ireneresort.com/",
     "id": 373,
-    "nameZh": "\u9e97\u8c9d\u5cf6\u827e\u7433\u6cf3\u6c60\u5225\u5885\u5ea6\u5047\u6751 (Irene Pool Villa Resort, Koh Lipe)",
-    "cityZh": "\u9e97\u8c9d\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u9e97\u8c9d\u5cf6\u65e5\u51fa\u6d77\u7058 16 \u68df\u5168\u6cf3\u6c60\u6d77\u6ff1\u5225\u5885\uff0c\u76f4\u9762\u9054\u9b6f\u5cf6\u6d77\u6d0b\u570b\u5bb6\u516c\u5712\u5982\u99ac\u723e\u5730\u592b\u822c\u7684\u73bb\u7483\u6e5b\u85cd\u6d77\u57df"
+    "nameZh": "麗貝島艾琳泳池別墅度假村 (Irene Pool Villa Resort, Koh Lipe)",
+    "cityZh": "麗貝島",
+    "highlightZh": "榮獲米其林一星鑰的麗貝島日出海灘 16 棟全泳池海濱別墅，直面達魯島海洋國家公園如馬爾地夫般的玻璃湛藍海域"
   },
   {
     "name": "Kerem Luxury Beachfront Villas",
@@ -8212,9 +8455,9 @@ var asiaLuxuryProperties = [
     "highlight": "Intimate collection of ultra-sleek contemporary beachfront pool villas on Samui's quiet north coast.",
     "website": "https://www.keremvillas.com/",
     "id": 374,
-    "nameZh": "\u8607\u7f8e\u5cf6\u51f1\u96f7\u59c6\u5962\u83ef\u6d77\u6ff1\u5225\u5885 (Kerem Luxury Beachfront Villas)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u8607\u7f8e\u5cf6\u5317\u5cb8\u7576\u4ee3\u6975\u7c21\u5168\u6d77\u6ff1\u6cf3\u6c60\u5225\u5885\uff0c\u50c5\u8a2d\u6975\u5c11\u6578\u7368\u68df\u76f4\u901a\u6c99\u7058\u5225\u5885\uff0c\u5750\u64c1\u5e15\u5cb8\u5cf6\u7d55\u7f8e\u6d77\u666f"
+    "nameZh": "蘇美島凱雷姆奢華海濱別墅 (Kerem Luxury Beachfront Villas)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的蘇美島北岸當代極簡全海濱泳池別墅，僅設極少數獨棟直通沙灘別墅，坐擁帕岸島絕美海景"
   },
   {
     "name": "Kimpton Kitalay Samui",
@@ -8238,9 +8481,9 @@ var asiaLuxuryProperties = [
     "highlight": "Playful, village-inspired beachfront luxury resort with a massive lagoon pool and pet-friendly spirit.",
     "website": "https://www.kimptonkitalaysamui.com/",
     "id": 375,
-    "nameZh": "\u8607\u7f8e\u5cf6\u91d1\u666e\u9813\u57fa\u5854\u857e\u5ea6\u5047\u9152\u5e97 (Kimpton Kitalay Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u66fe\u8499\u6d77\u7058\u6f01\u6751\u98a8\u60c5\u5962\u83ef\u5ea6\u5047\u6751\uff0c\u4ee5\u5de8\u578b\u6cf3\u6c60\u7009\u6e56\u3001\u5bf5\u7269\u53cb\u5584\u7cbe\u795e\u3001FishHouse \u6d77\u9bae\u8207\u793e\u4ea4\u6642\u5149\u805e\u540d"
+    "nameZh": "蘇美島金普頓基塔蕾度假酒店 (Kimpton Kitalay Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的曾蒙海灘漁村風情奢華度假村，以巨型泳池瀉湖、寵物友善精神、FishHouse 海鮮與社交時光聞名"
   },
   {
     "name": "Kimpton Maa-Lai Bangkok",
@@ -8264,9 +8507,9 @@ var asiaLuxuryProperties = [
     "highlight": "Pet-friendly, design-forward lifestyle luxury hotel in Sindhorn Village with lush gardens and Bar.Yard rooftop.",
     "website": "https://www.kimptonmaalaibangkok.com/",
     "id": 376,
-    "nameZh": "\u66fc\u8c37\u73ab\u862d\u91d1\u666e\u9813\u9152\u5e97 (Kimpton Maa-Lai Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u8f9b\u5fb7\u970d\u6069\u7da0\u610f\u751f\u6d3b\u8a2d\u8a08\u9152\u5e97\uff0c\u4ee5\u5bf5\u7269\u53cb\u5584\u5ead\u5712\u300140 \u6a13 Bar.Yard \u6d3e\u5c0d\u9732\u53f0\u8207 Ms.Jigger \u805e\u540d"
+    "nameZh": "曼谷玫蘭金普頓酒店 (Kimpton Maa-Lai Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的辛德霍恩綠意生活設計酒店，以寵物友善庭園、40 樓 Bar.Yard 派對露台與 Ms.Jigger 聞名"
   },
   {
     "name": "Maison Mystique Khao Yai",
@@ -8288,9 +8531,9 @@ var asiaLuxuryProperties = [
     "highlight": "Striking white European-style boutique hotel offering a cinematic, storybook-inspired escape in Khao Yai.",
     "website": "https://maisonmystique.com/",
     "id": 377,
-    "nameZh": "\u8003\u827e\u79d8\u5883\u7f8e\u5bbf (Maison Mystique Khao Yai)",
-    "cityZh": "\u8003\u827e",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u8003\u827e\u7d14\u767d\u6b50\u98a8\u5947\u5e7b\u7cbe\u54c1\u9152\u5e97\uff0c\u5b9b\u5982\u5357\u6cd5\u838a\u5712\u9047\u898b\u7ae5\u8a71\u5287\u5834\uff0c\u5750\u64c1\u96d5\u5851\u82b1\u5712\u8207\u6c89\u6d78\u5f0f\u85dd\u8853\u7a7a\u9593"
+    "nameZh": "考艾秘境美宿 (Maison Mystique Khao Yai)",
+    "cityZh": "考艾",
+    "highlightZh": "榮獲米其林一星鑰的考艾純白歐風奇幻精品酒店，宛如南法莊園遇見童話劇場，坐擁雕塑花園與沉浸式藝術空間"
   },
   {
     "name": "MASON Pattaya",
@@ -8312,9 +8555,9 @@ var asiaLuxuryProperties = [
     "highlight": "35-villa ultra-modern concrete-and-granite hillside luxury pool-villa resort designed by VaSLab.",
     "website": "https://www.masonpattaya.com/",
     "id": 378,
-    "nameZh": "\u82ad\u9054\u96c5\u7f8e\u68ee\u8a2d\u8a08\u6cf3\u6c60\u5225\u5885\u9152\u5e97 (MASON Pattaya)",
-    "cityZh": "\u82ad\u9054\u96c5",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u7d0d\u55ac\u6728\u63d0\u6069 35 \u68df\u6975\u7c21\u82b1\u5d17\u5ca9\u6e05\u6c34\u6a21\u61f8\u5d16\u6cf3\u6c60\u5225\u5885\uff0c\u7531 VaSLab \u8a2d\u8a08\u4e26\u4ee5\u7d55\u7f8e\u7121\u908a\u969b\u843d\u65e5\u6cf3\u6c60\u805e\u540d"
+    "nameZh": "芭達雅美森設計泳池別墅酒店 (MASON Pattaya)",
+    "cityZh": "芭達雅",
+    "highlightZh": "榮獲米其林一星鑰的納喬木提恩 35 棟極簡花崗岩清水模懸崖泳池別墅，由 VaSLab 設計並以絕美無邊際落日泳池聞名"
   },
   {
     "name": "Onsen at Moncham",
@@ -8336,9 +8579,9 @@ var asiaLuxuryProperties = [
     "highlight": "Japanese-inspired mountain ryokan-resort high in the misty hills of Moncham with mineral thermal baths.",
     "website": "https://www.onsenmoncham.com/",
     "id": 379,
-    "nameZh": "\u8499\u67e5\u6eab\u6cc9\u65c5\u9928 (Onsen at Moncham)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6e05\u9081\u8499\u67e5\u9ad8\u5c71\u65e5\u5f0f\u6eab\u6cc9\u65c5\u5bbf\uff0c\u6d77\u62d4\u903e\u5343\u516c\u5c3a\u5750\u64c1\u7d42\u5e74\u6dbc\u723d\u5c71\u9727\u3001\u5929\u7136\u7926\u7269\u6e6f\u6cc9\u8207\u61f7\u77f3\u6599\u7406"
+    "nameZh": "蒙查溫泉旅館 (Onsen at Moncham)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的清邁蒙查高山日式溫泉旅宿，海拔逾千公尺坐擁終年涼爽山霧、天然礦物湯泉與懷石料理"
   },
   {
     "name": "Oriental Residence Bangkok",
@@ -8360,9 +8603,9 @@ var asiaLuxuryProperties = [
     "highlight": "Elegant French-inspired residential-style luxury hotel tucked along tree-lined Wireless Road.",
     "website": "https://www.oriental-residence.com/",
     "id": 380,
-    "nameZh": "\u66fc\u8c37\u6771\u65b9\u516c\u5bd3\u9152\u5e97 (Oriental Residence Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u7121\u7dda\u96fb\u8def\u6cd5\u5f0f\u53e4\u5178\u975c\u5962\u5bd3\u6240\uff0c\u4ee5\u5178\u96c5\u5168\u5957\u623f\u683c\u5c40\u3001Caf\u00e9 Claire \u6cd5\u5f0f\u5348\u8336\u8207\u7da0\u852d\u6cf3\u6c60\u8457\u7a31"
+    "nameZh": "曼谷東方公寓酒店 (Oriental Residence Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的無線電路法式古典靜奢寓所，以典雅全套房格局、Café Claire 法式午茶與綠蔭泳池著稱"
   },
   {
     "name": "Raya Heritage",
@@ -8384,9 +8627,9 @@ var asiaLuxuryProperties = [
     "highlight": "38-suite riverside sanctuary celebrating northern Thai Lanna craft, woven textiles, and slow living.",
     "website": "https://www.rayaheritage.com/",
     "id": 381,
-    "nameZh": "\u6e05\u9081\u745e\u96c5\u53e4\u8de1\u9152\u5e97 (Raya Heritage)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6ff1\u6cb3\u7554 38 \u5957\u623f\u975c\u5962\u884c\u9928\uff0c\u6975\u81f4\u81f4\u656c\u6cf0\u5317\u862d\u7d0d\u7e54\u54c1\u5de5\u85dd\u3001\u6162\u6d3b\u7f8e\u5b78\u8207 Khu Khao \u5275\u610f\u6cf0\u5317\u6599\u7406"
+    "nameZh": "清邁瑞雅古蹟酒店 (Raya Heritage)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的濱河畔 38 套房靜奢行館，極致致敬泰北蘭納織品工藝、慢活美學與 Khu Khao 創意泰北料理"
   },
   {
     "name": "Rayavadee",
@@ -8409,9 +8652,9 @@ var asiaLuxuryProperties = [
     "highlight": "Boat-access luxury pavilion resort set among towering limestone cliffs and three beaches, home to The Grotto.",
     "website": "https://www.rayavadee.com/",
     "id": 382,
-    "nameZh": "\u5580\u6bd4\u745e\u4e9e\u7dad\u5fb7\u5ea6\u5047\u6751 (Rayavadee)",
-    "cityZh": "\u5580\u6bd4",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u840a\u5229\u534a\u5cf6\u8239\u884c\u79d8\u5883\u5ea6\u5047\u6751\uff0c\u74b0\u62b1\u4e09\u5ea7\u7d55\u7f8e\u6c99\u7058\u8207\u767e\u7c73\u77f3\u7070\u5ca9\u7d55\u58c1\uff0c\u4e26\u64c1\u6709\u8209\u4e16\u805e\u540d\u7684\u5ca9\u6d1e\u9910\u5ef3 The Grotto"
+    "nameZh": "喀比瑞亞維德度假村 (Rayavadee)",
+    "cityZh": "喀比",
+    "highlightZh": "榮獲米其林一星鑰的萊利半島船行秘境度假村，環抱三座絕美沙灘與百米石灰岩絕壁，並擁有舉世聞名的岩洞餐廳 The Grotto"
   },
   {
     "name": "SALA Samui Choengmon Beach Resort",
@@ -8433,9 +8676,9 @@ var asiaLuxuryProperties = [
     "highlight": "Timeless Thai-style beachfront boutique resort featuring private garden pool villas.",
     "website": "https://www.salahospitality.com/samui-choengmon/",
     "id": 383,
-    "nameZh": "\u8607\u7f8e\u5cf6\u85a9\u62c9\u66fe\u8499\u6d77\u7058\u5ea6\u5047\u6751 (SALA Samui Choengmon Beach Resort)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u66fe\u8499\u6d77\u7058\u7d93\u5178\u7d14\u767d\u6cf0\u5f0f\u6d77\u6ff1\u7cbe\u54c1\u5ea6\u5047\u6751\uff0c\u4ee5\u9ad8\u96b1\u79c1\u82b1\u5712\u6cf3\u6c60\u5225\u5885\u3001\u6236\u5916\u9732\u5929\u6d74\u5ba4\u8207\u6d6a\u6f2b\u6c99\u7058\u665a\u5bb4\u805e\u540d"
+    "nameZh": "蘇美島薩拉曾蒙海灘度假村 (SALA Samui Choengmon Beach Resort)",
+    "cityZh": "蘇美島",
+    "highlightZh": "榮獲米其林一星鑰的曾蒙海灘經典純白泰式海濱精品度假村，以高隱私花園泳池別墅、戶外露天浴室與浪漫沙灘晚宴聞名"
   },
   {
     "name": "Sela Chiangmai",
@@ -8457,9 +8700,9 @@ var asiaLuxuryProperties = [
     "highlight": "Boutique luxury retreat blending colonial elegance with Lanna architectural roots in serene Hang Dong.",
     "website": "https://selachiangmai.com/",
     "id": 384,
-    "nameZh": "\u6e05\u9081\u585e\u62c9\u9152\u5e97 (Sela Chiangmai)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u676d\u6771\u5340\u975c\u8b10\u6b96\u6c11\u862d\u7d0d\u7f8e\u5b78\u7cbe\u54c1\u884c\u9928\uff0c\u878d\u5408\u512a\u96c5\u62f1\u5eca\u5efa\u7bc9\u3001\u975c\u8b10\u5ead\u5712\u6cf3\u6c60\u8207\u79c1\u5bc6\u6162\u65c5\u6c1b\u570d"
+    "nameZh": "清邁塞拉酒店 (Sela Chiangmai)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的杭東區靜謐殖民蘭納美學精品行館，融合優雅拱廊建築、靜謐庭園泳池與私密慢旅氛圍"
   },
   {
     "name": "Siri Sala Private Thai Villa",
@@ -8481,9 +8724,9 @@ var asiaLuxuryProperties = [
     "highlight": "Exclusive-use restored traditional Thai teakwood riverside villa set along the historic Bangkok Noi canal.",
     "website": "https://www.sirisala.com/",
     "id": 385,
-    "nameZh": "\u897f\u9e97\u85a9\u62c9\u79c1\u4eba\u5225\u5885 (Siri Sala Private Thai Villa)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u66fc\u8c37\u8afe\u4f0a\u767e\u5e74\u904b\u6cb3\u7368\u68df\u67da\u6728\u53e4\u5b85\uff0c\u5168\u68df\u5305\u68df\u5236\u4e26\u914d\u5099\u79c1\u5eda\u3001\u7ba1\u5bb6\u8207\u9577\u5c3e\u8239\u78bc\u982d"
+    "nameZh": "西麗薩拉私人別墅 (Siri Sala Private Thai Villa)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的曼谷諾伊百年運河獨棟柚木古宅，全棟包棟制並配備私廚、管家與長尾船碼頭"
   },
   {
     "name": "Tamarind Village",
@@ -8505,9 +8748,9 @@ var asiaLuxuryProperties = [
     "highlight": "Intimate courtyard boutique hotel built around a 200-year-old tamarind tree in the heart of Chiang Mai.",
     "website": "https://www.tamarindvillage.com/",
     "id": 386,
-    "nameZh": "\u6e05\u9081\u7f85\u671b\u9109\u6751\u9152\u5e97 (Tamarind Village)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u6e05\u9081\u53e4\u57ce\u5fc3\u81df\u767e\u5e74\u7f85\u671b\u5b50\u6a39\u5ead\u5712\u65c5\u5bbf\uff0c\u4ee5\u767d\u7246\u74e6\u9802\u862d\u7d0d\u6c11\u5c45\u7f8e\u5b78\u8207\u8c50\u5bcc\u5728\u5730\u6587\u5316\u5c0e\u89bd\u805e\u540d"
+    "nameZh": "清邁羅望鄉村酒店 (Tamarind Village)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的清邁古城心臟百年羅望子樹庭園旅宿，以白牆瓦頂蘭納民居美學與豐富在地文化導覽聞名"
   },
   {
     "name": "The Nai Harn Phuket",
@@ -8529,9 +8772,9 @@ var asiaLuxuryProperties = [
     "highlight": "Cascading cliffside luxury resort overlooking Phuket's most scenic southern bay and Promthep Cape.",
     "website": "https://www.thenaiharn.com/",
     "id": 387,
-    "nameZh": "\u666e\u5409\u5cf6\u5948\u6db5\u9152\u5e97 (The Nai Harn Phuket)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u666e\u5409\u6700\u7f8e\u5357\u5cb8\u61f8\u5d16\u5730\u6a19\uff0c\u968e\u68af\u5f0f\u6d77\u666f\u967d\u53f0\u76f4\u9762\u5948\u6db5\u6d77\u7063\u8207\u795e\u4ed9\u534a\u5cf6\uff0c\u4e26\u4ee5 Reflections \u5929\u53f0\u9152\u5427\u805e\u540d"
+    "nameZh": "普吉島奈涵酒店 (The Nai Harn Phuket)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的普吉最美南岸懸崖地標，階梯式海景陽台直面奈涵海灣與神仙半島，並以 Reflections 天台酒吧聞名"
   },
   {
     "name": "The Okura Prestige Bangkok",
@@ -8553,9 +8796,9 @@ var asiaLuxuryProperties = [
     "highlight": "Japanese omotenashi luxury tower famed for its cantilevered 25th-floor infinity pool and 1-star Elements.",
     "website": "https://www.okurabangkok.com/",
     "id": 388,
-    "nameZh": "\u66fc\u8c37\u5927\u5009\u65b0\u9824\u9152\u5e97 (The Okura Prestige Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u65e5\u5f0f\u6b3e\u5f85\u9ad8\u7a7a\u5730\u6a19\uff0c\u76f4\u901a\u5954\u96c6\u7a7a\u9435\u7ad9\uff0c\u4ee5 25 \u6a13\u61f8\u81c2\u7121\u908a\u969b\u6cf3\u6c60\u8207\u7c73\u5176\u6797\u4e00\u661f Elements \u805e\u540d"
+    "nameZh": "曼谷大倉新頤酒店 (The Okura Prestige Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的日式款待高空地標，直通奔集空鐵站，以 25 樓懸臂無邊際泳池與米其林一星 Elements 聞名"
   },
   {
     "name": "The Pavilions, Phuket",
@@ -8577,9 +8820,9 @@ var asiaLuxuryProperties = [
     "highlight": "Romantic hilltop all-villa and suite hideaway near Layan Beach famous for its 360-degree Bar.",
     "website": "https://www.pavilionshotels.com/phuket/",
     "id": 389,
-    "nameZh": "\u666e\u5409\u5cf6\u5e15\u7dad\u6797\u9152\u5e97 (The Pavilions, Phuket)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u62c9\u63da\u5c71\u9802\u6d6a\u6f2b\u5168\u6cf3\u6c60\u5225\u5885\u79d8\u5883\uff0c\u4ee5\u6a19\u8a8c\u6027 360\u00b0 \u9ad8\u7a7a\u843d\u65e5\u9152\u5427\u3001Firefly \u9910\u9152\u8207\u6975\u81f4\u96b1\u79c1\u805e\u540d"
+    "nameZh": "普吉島帕維林酒店 (The Pavilions, Phuket)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的拉揚山頂浪漫全泳池別墅秘境，以標誌性 360° 高空落日酒吧、Firefly 餐酒與極致隱私聞名"
   },
   {
     "name": "The Peninsula Bangkok",
@@ -8603,9 +8846,9 @@ var asiaLuxuryProperties = [
     "highlight": "Classic W-shaped west-bank riverside landmark ensuring Chao Phraya views from every room.",
     "website": "https://www.peninsula.com/en/bangkok/",
     "id": 390,
-    "nameZh": "\u66fc\u8c37\u534a\u5cf6\u9152\u5e97 (The Peninsula Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u662d\u62ab\u8036\u6cb3\u897f\u5cb8 W \u578b\u5efa\u7bc9\u50b3\u5947\uff0c\u78ba\u4fdd\u6bcf\u9593\u5ba2\u623f\u7686\u4eab\u58ef\u95ca\u6cb3\u666f\uff0c\u4e26\u4ee5\u7da0\u8247\u6e21\u8239\u8207\u6cb3\u7554\u6cf0\u83dc\u805e\u540d"
+    "nameZh": "曼谷半島酒店 (The Peninsula Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的昭披耶河西岸 W 型建築傳奇，確保每間客房皆享壯闊河景，並以綠艇渡船與河畔泰菜聞名"
   },
   {
     "name": "The Racha",
@@ -8627,9 +8870,9 @@ var asiaLuxuryProperties = [
     "highlight": "Minimalist white-sand island resort on Koh Racha Yai reached by private speedboat from Chalong Bay.",
     "website": "https://www.theracha.com/",
     "id": 391,
-    "nameZh": "\u62c9\u67e5\u5cf6\u5ea6\u5047\u6751 (The Racha)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u7687\u5e1d\u5cf6\u7d14\u767d\u6975\u7c21\u96e2\u5cf6\u5ea6\u5047\u6751\uff0c\u5f9e\u67e5\u9f8d\u7063\u4e58\u5c08\u5c6c\u5feb\u8247 35 \u5206\u9418\u5373\u9054\uff0c\u7368\u64c1\u5df4\u6258\u6d77\u7063\u73bb\u7483\u767d\u6c99\u8207\u6d6e\u6f5b\u5929\u5802"
+    "nameZh": "拉查島度假村 (The Racha)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的皇帝島純白極簡離島度假村，從查龍灣乘專屬快艇 35 分鐘即達，獨擁巴托海灣玻璃白沙與浮潛天堂"
   },
   {
     "name": "The Retreat Koh Chang",
@@ -8651,9 +8894,9 @@ var asiaLuxuryProperties = [
     "highlight": "Adults-only (14+) 38-key MICHELIN Key & SLH cove sanctuary beside Kai Bae Beach, known for reclaimed-teak duplex pool villas, Ocean Terrace all-morning breakfast, and Zojima Gulf seafood.",
     "website": "https://www.theretreatkohchang.com/",
     "id": 392,
-    "nameZh": "\u8c61\u5cf6\u975c\u5c45\u98ef\u5e97 (The Retreat Koh Chang)",
-    "cityZh": "\u8c61\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u8207 SLH \u80af\u5b9a\u7684\u8c61\u5cf6 38 \u9593\u623f\u6210\u4eba\u9650\u5b9a\uff0814 \u6b72\u4ee5\u4e0a\uff09\u5ca9\u7063\u79d8\u5883\uff0c\u4ee5\u8001\u67da\u6728\u96d9\u5c64\u6cf3\u6c60\u5225\u5885\u3001The Ocean Terrace \u6668\u9593\u6d77\u666f\u55ae\u9ede\u65e9\u9910\u8207 Zojima \u65e5\u4e9e\u6d77\u5473\u805e\u540d"
+    "nameZh": "象島靜居飯店 (The Retreat Koh Chang)",
+    "cityZh": "象島",
+    "highlightZh": "榮獲米其林一星鑰與 SLH 肯定的象島 38 間房成人限定（14 歲以上）岩灣秘境，以老柚木雙層泳池別墅、The Ocean Terrace 晨間海景單點早餐與 Zojima 日亞海味聞名"
   },
   {
     "name": "The Ritz-Carlton, Bangkok",
@@ -8676,9 +8919,9 @@ var asiaLuxuryProperties = [
     "highlight": "260-room luxury flagship inside One Bangkok overlooking Lumphini Park with Duet by David Toutain.",
     "website": "https://www.ritzcarlton.com/en/hotels/bkkrb-the-ritz-carlton-bangkok/overview/",
     "id": 393,
-    "nameZh": "\u66fc\u8c37\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton, Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684 One Bangkok \u9802\u7d1a\u65d7\u8266\uff0c\u4fef\u77b0\u502b\u62ab\u5c3c\u516c\u5712\u7da0\u6d32\uff0c\u5750\u64c1\u6cd5\u9910 Duet by David Toutain \u8207\u5bec\u95ca\u82b1\u5712\u9732\u53f0"
+    "nameZh": "曼谷麗思卡爾頓酒店 (The Ritz-Carlton, Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "榮獲米其林一星鑰的 One Bangkok 頂級旗艦，俯瞰倫披尼公園綠洲，坐擁法餐 Duet by David Toutain 與寬闊花園露台"
   },
   {
     "name": "The Slate",
@@ -8700,9 +8943,9 @@ var asiaLuxuryProperties = [
     "highlight": "Bill Bensley's industrial-chic tin-mining-inspired beachfront design resort next to Sirinat National Park.",
     "website": "https://www.theslatephuket.com/",
     "id": 394,
-    "nameZh": "\u666e\u5409\u5cf6\u65af\u840a\u7279\u8a2d\u8a08\u5ea6\u5047\u6751 (The Slate)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u5948\u63da\u6d77\u7058 Bill Bensley \u5de5\u696d\u932b\u7926\u8a2d\u8a08\u50b3\u5947\uff0c\u6bd7\u9130\u570b\u5bb6\u516c\u5712\uff0c\u4ee5\u5947\u5e7b Coqoon \u9ce5\u5de2\u6c34\u7642\u8207\u9ed1\u8591\u6c34\u4e0a\u9910\u5ef3\u805e\u540d"
+    "nameZh": "普吉島斯萊特設計度假村 (The Slate)",
+    "cityZh": "普吉島",
+    "highlightZh": "榮獲米其林一星鑰的奈揚海灘 Bill Bensley 工業錫礦設計傳奇，毗鄰國家公園，以奇幻 Coqoon 鳥巢水療與黑薑水上餐廳聞名"
   },
   {
     "name": "V Villas Hua Hin - MGallery",
@@ -8724,9 +8967,9 @@ var asiaLuxuryProperties = [
     "highlight": "Ultra-private 28-pool-villa beachfront sanctuary with 24-hour butler service and sunken dining.",
     "website": "https://www.vvillashuahin.com/",
     "id": 395,
-    "nameZh": "\u83ef\u6b23 V \u5225\u5885\u7f8e\u61ac\u95a3\u7cbe\u9078\u9152\u5e97 (V Villas Hua Hin - MGallery)",
-    "cityZh": "\u83ef\u6b23",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u83ef\u6b23 28 \u68df\u5168\u6cf3\u6c60\u6d77\u6ff1\u5225\u5885\u8056\u6bbf\uff0c\u914d\u5099 24 \u5c0f\u6642\u79c1\u4eba\u7ba1\u5bb6\u8207\u6a19\u8a8c\u6027\u6c34\u666f\u4e0b\u6c89\u5f0f\u6c99\u7058\u9910\u5ef3 Villazzo"
+    "nameZh": "華欣 V 別墅美憬閣精選酒店 (V Villas Hua Hin - MGallery)",
+    "cityZh": "華欣",
+    "highlightZh": "榮獲米其林一星鑰的華欣 28 棟全泳池海濱別墅聖殿，配備 24 小時私人管家與標誌性水景下沉式沙灘餐廳 Villazzo"
   },
   {
     "name": "Villa Mahabhirom",
@@ -8748,9 +8991,9 @@ var asiaLuxuryProperties = [
     "highlight": "14 authentic antique Thai teakwood houses relocated and curated with fine art and antiques.",
     "website": "https://www.villamahabhirom.com/",
     "id": 396,
-    "nameZh": "\u6e05\u9081\u746a\u54c8\u6bd4\u9686\u5225\u5885\u9152\u5e97 (Villa Mahabhirom)",
-    "cityZh": "\u6e05\u9081",
-    "highlightZh": "\u69ae\u7372\u7c73\u5176\u6797\u4e00\u661f\u9470\u7684\u7d20\u5e16\u5c71\u8173 14 \u68df\u767e\u5e74\u53e4\u8463\u67da\u6728\u9ad8\u8173\u5c4b\u79c1\u85cf\u884c\u9928\uff0c\u878d\u5408\u6cf0\u570b\u50b3\u7d71\u5efa\u7bc9\u907a\u7522\u8207\u6975\u81f4\u85dd\u8853\u54c1\u5473"
+    "nameZh": "清邁瑪哈比隆別墅酒店 (Villa Mahabhirom)",
+    "cityZh": "清邁",
+    "highlightZh": "榮獲米其林一星鑰的素帖山腳 14 棟百年古董柚木高腳屋私藏行館，融合泰國傳統建築遺產與極致藝術品味"
   },
   {
     "name": "Banyan Tree Phuket",
@@ -8773,9 +9016,9 @@ var asiaLuxuryProperties = [
     "highlight": "The original Banyan Tree flagship resort featuring private pool villas wrapped around a tranquil lagoon.",
     "website": "https://www.banyantree.com/thailand/phuket",
     "id": 397,
-    "nameZh": "\u666e\u5409\u5cf6\u6085\u6995\u838a (Banyan Tree Phuket)",
-    "cityZh": "\u666e\u5409\u5cf6",
-    "highlightZh": "\u5168\u7403\u6085\u6995\u838a\u54c1\u724c\u5275\u59cb\u767c\u6e90\u5730\uff0c\u5ea7\u843d\u90a6\u6fe4\u6d77\u7058\u6a02\u53e4\u6d6a\u7009\u6e56\u7554\uff0c\u4ee5\u7d93\u5178\u96d9\u6cf3\u6c60\u96b1\u79c1\u5225\u5885\u3001Saffron \u6cf0\u83dc\u8207\u50b3\u5947\u6085\u6995\u82b3\u7642\u805e\u540d"
+    "nameZh": "普吉島悅榕莊 (Banyan Tree Phuket)",
+    "cityZh": "普吉島",
+    "highlightZh": "全球悅榕莊品牌創始發源地，座落邦濤海灘樂古浪瀉湖畔，以經典雙泳池隱私別墅、Saffron 泰菜與傳奇悅榕芳療聞名"
   },
   {
     "name": "Conrad Koh Samui",
@@ -8797,9 +9040,9 @@ var asiaLuxuryProperties = [
     "highlight": "Dramatic sunset-facing all-pool-villa hillside resort overlooking the Five Islands.",
     "website": "https://www.hilton.com/en/hotels/usmksci-conrad-koh-samui/",
     "id": 398,
-    "nameZh": "\u8607\u7f8e\u5cf6\u5eb7\u840a\u5fb7\u9152\u5e97 (Conrad Koh Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u76e4\u8e1e\u8607\u7f8e\u5cf6\u897f\u5357\u89d2\u61f8\u5d16\u7684\u5168\u6d77\u666f\u79c1\u4eba\u6cf3\u6c60\u5225\u5885\u8056\u6bbf\uff0c\u5750\u64c1\u5168\u5cf6\u6700\u58ef\u95ca\u7684\u4e94\u5cf6\uff08Five Islands\uff09\u843d\u65e5\u5168\u666f\u8207 Jahn \u9ad8\u7a7a\u6cf0\u83dc"
+    "nameZh": "蘇美島康萊德酒店 (Conrad Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "盤踞蘇美島西南角懸崖的全海景私人泳池別墅聖殿，坐擁全島最壯闊的五島（Five Islands）落日全景與 Jahn 高空泰菜"
   },
   {
     "name": "Four Seasons Tented Camp Golden Triangle",
@@ -8821,9 +9064,9 @@ var asiaLuxuryProperties = [
     "highlight": "All-inclusive 15-tent luxury bamboo-jungle glamping expedition reachable only by longtail boat.",
     "website": "https://www.fourseasons.com/goldentriangle/",
     "id": 399,
-    "nameZh": "\u6e05\u840a\u91d1\u4e09\u89d2\u56db\u5b63\u5e33\u7bf7\u71df\u5730 (Four Seasons Tented Camp Golden Triangle)",
-    "cityZh": "\u6e05\u840a",
-    "highlightZh": "\u50c5\u8a2d 15 \u5ea7\u5962\u83ef\u7af9\u6797\u5e33\u7bf7\u7684\u50b3\u5947\u5168\u5305\u5f0f\u53e2\u6797\u63a2\u96aa\u71df\u5730\uff0c\u50c5\u80fd\u4e58\u9577\u5c3e\u8239\u62b5\u9054\uff0c\u7d50\u5408\u5927\u8c61\u540c\u884c\u3001\u624b\u9318\u9285\u6d74\u7f38\u8207\u7dec\u5bee\u5c71\u8c37\u7d55\u666f"
+    "nameZh": "清萊金三角四季帳篷營地 (Four Seasons Tented Camp Golden Triangle)",
+    "cityZh": "清萊",
+    "highlightZh": "僅設 15 座奢華竹林帳篷的傳奇全包式叢林探險營地，僅能乘長尾船抵達，結合大象同行、手錘銅浴缸與緬寮山谷絕景"
   },
   {
     "name": "Siam Kempinski Hotel Bangkok",
@@ -8845,9 +9088,9 @@ var asiaLuxuryProperties = [
     "highlight": "Resort-style urban oasis directly behind Siam Paragon with sprawling saltwater lagoon pools and 1-star Sra Bua.",
     "website": "https://www.kempinski.com/en/siam-hotel",
     "id": 400,
-    "nameZh": "\u66fc\u8c37\u66b9\u7f85\u51f1\u8cd3\u65af\u57fa\u9152\u5e97 (Siam Kempinski Hotel Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u7dca\u9130\u66b9\u7f85\u767e\u9e97\u5bae\u7684\u90fd\u6703\u6e21\u5047\u578b\u4e94\u661f\u5bae\u6bbf\uff0c\u5750\u64c1\u5ee3\u95ca\u71b1\u5e36\u9e7d\u6c34\u7009\u6e56\u6cf3\u6c60\u3001\u6cf3\u6c60\u76f4\u901a\u5ba2\u623f\u8207\u7c73\u5176\u6797\u4e00\u661f Sra Bua \u6cf0\u83dc"
+    "nameZh": "曼谷暹羅凱賓斯基酒店 (Siam Kempinski Hotel Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "緊鄰暹羅百麗宮的都會渡假型五星宮殿，坐擁廣闊熱帶鹽水瀉湖泳池、泳池直通客房與米其林一星 Sra Bua 泰菜"
   },
   {
     "name": "Sindhorn Kempinski Hotel Bangkok",
@@ -8870,9 +9113,9 @@ var asiaLuxuryProperties = [
     "highlight": "Biophilic wellness-centric luxury sanctuary with ultra-spacious rooms and a 4,000 sqm thermal spa.",
     "website": "https://www.kempinski.com/en/sindhorn-hotel",
     "id": 401,
-    "nameZh": "\u66fc\u8c37\u8f9b\u5fb7\u970d\u6069\u51f1\u8cd3\u65af\u57fa\u9152\u5e97 (Sindhorn Kempinski Hotel Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u5ea7\u843d\u6717\u96d9\u8def\u7da0\u610f\u82b1\u5712\u7684\u751f\u7269\u89aa\u548c\u990a\u751f\u5962\u83ef\u6bbf\u5802\uff0c\u5168\u9928 66 \u5e73\u65b9\u7c73\u8d77\u8d85\u5927\u5ba2\u623f\u4e26\u64c1\u6709\u56db\u5343\u5e73\u65b9\u7c73\u9802\u7d1a\u71b1\u7642\u6c34\u7642\u4e2d\u5fc3"
+    "nameZh": "曼谷辛德霍恩凱賓斯基酒店 (Sindhorn Kempinski Hotel Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落朗雙路綠意花園的生物親和養生奢華殿堂，全館 66 平方米起超大客房並擁有四千平方米頂級熱療水療中心"
   },
   {
     "name": "The Ritz-Carlton, Koh Samui",
@@ -8895,9 +9138,9 @@ var asiaLuxuryProperties = [
     "highlight": "58-acre former coconut-plantation luxury resort featuring a unique swim reef and Spa Village.",
     "website": "https://www.ritzcarlton.com/en/hotels/usmrz-the-ritz-carlton-koh-samui/overview/",
     "id": 402,
-    "nameZh": "\u8607\u7f8e\u5cf6\u9e97\u601d\u5361\u723e\u9813\u9152\u5e97 (The Ritz-Carlton, Koh Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u5ea7\u843d 58 \u82f1\u755d\u6614\u65e5\u6930\u5b50\u838a\u5712\u7684\u6771\u5317\u5cac\u89d2\u5962\u83ef\u5ea6\u5047\u6751\uff0c\u64c1\u6709\u6771\u5357\u4e9e\u7368\u4e00\u7121\u4e8c\u7684\u6d77\u6c34\u6d6e\u6f5b\u6e38\u6cf3\u7901\u3001Spa Village \u8207\u6cf0\u62f3\u64c2\u53f0"
+    "nameZh": "蘇美島麗思卡爾頓酒店 (The Ritz-Carlton, Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "座落 58 英畝昔日椰子莊園的東北岬角奢華度假村，擁有東南亞獨一無二的海水浮潛游泳礁、Spa Village 與泰拳擂台"
   },
   {
     "name": "Vana Belle, a Luxury Collection Resort, Koh Samui",
@@ -8920,9 +9163,9 @@ var asiaLuxuryProperties = [
     "highlight": "All-suite and pool-villa beachfront sanctuary tucked into secluded Chaweng Noi Cove.",
     "website": "https://www.marriott.com/en-us/hotels/usmvl-vana-belle-a-luxury-collection-resort-koh-samui/overview/",
     "id": 403,
-    "nameZh": "\u8607\u7f8e\u5cf6\u74e6\u7d0d\u8c9d\u723e\u8c6a\u83ef\u7cbe\u9078\u5ea6\u5047\u9152\u5e97 (Vana Belle, a Luxury Collection Resort, Koh Samui)",
-    "cityZh": "\u8607\u7f8e\u5cf6",
-    "highlightZh": "\u5ea7\u843d\u67e5\u6c76\u8afe\u4f0a\u79c1\u5bc6\u6d77\u7063\u7684\u5168\u6cf3\u6c60\u5957\u623f\u8207\u5225\u5885\u5962\u83ef\u79d8\u5883\uff0c\u4ee5\u7c89\u767d\u7d30\u6c99\u3001Kiree \u6cf0\u5f0f\u7f8e\u994c\u8207\u842c\u8c6a\u8c6a\u83ef\u7cbe\u9078\u7ba1\u5bb6\u6b3e\u5f85\u805e\u540d"
+    "nameZh": "蘇美島瓦納貝爾豪華精選度假酒店 (Vana Belle, a Luxury Collection Resort, Koh Samui)",
+    "cityZh": "蘇美島",
+    "highlightZh": "座落查汶諾伊私密海灣的全泳池套房與別墅奢華秘境，以粉白細沙、Kiree 泰式美饌與萬豪豪華精選管家款待聞名"
   },
   {
     "name": "Waldorf Astoria Bangkok",
@@ -8944,8 +9187,8 @@ var asiaLuxuryProperties = [
     "highlight": "Andre Fu-designed luxury tower featuring the bronze-accented Peacock Alley and Loft rooftop bar.",
     "website": "https://www.hilton.com/en/hotels/bkkwawa-waldorf-astoria-bangkok/",
     "id": 404,
-    "nameZh": "\u66fc\u8c37\u83ef\u723e\u9053\u592b\u9152\u5e97 (Waldorf Astoria Bangkok)",
-    "cityZh": "\u66fc\u8c37",
-    "highlightZh": "\u5ea7\u843d\u62c9\u67e5\u4e39\u5229\u5927\u9053\u7684\u73fe\u4ee3\u5962\u83ef\u9ad8\u7a7a\u5730\u6a19\uff0c\u7531 Andr\u00e9 Fu \u64cd\u5200\u8a2d\u8a08\uff0c\u4ee5\u9752\u9285\u5b54\u96c0\u5eca\u3001Bull & Bear \u725b\u6392\u9928\u8207 Loft \u9152\u5427\u805e\u540d"
+    "nameZh": "曼谷華爾道夫酒店 (Waldorf Astoria Bangkok)",
+    "cityZh": "曼谷",
+    "highlightZh": "座落拉查丹利大道的現代奢華高空地標，由 André Fu 操刀設計，以青銅孔雀廊、Bull & Bear 牛排館與 Loft 酒吧聞名"
   }
 ];

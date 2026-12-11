@@ -94,7 +94,7 @@
       "insiderTip": "建議於黃昏時分預約可私人租用的貸切風呂，在房內懷石晚餐前享受私密泡湯。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -126,7 +126,7 @@
       "insiderTip": "文化之旅演出夜需提前透過 OMAKASE 預約，建議二月初留意官方公告以鎖定演出日住宿。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -158,7 +158,7 @@
       "insiderTip": "四月住宿建議提前6個月預訂，若想從較高角度俯瞰能劇舞台可考慮二樓客房（如萩或淺蔥）。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -187,10 +187,10 @@
           "detail": "走訪鄰近天城歷史悠久的湧泉山葵田，感受世界農業遺產風貌。"
         }
       ],
-      "insiderTip": "建議避開五月一日至六日黃金週，改選五月中旬至下旬平日以享從容節奏。"
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週，改選五月中旬至下旬平日以享從容節奏。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -222,7 +222,7 @@
       "insiderTip": "若追求純粹的旅館靜謐與較彈性的訂房機會，六月是不錯的時機。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -254,7 +254,7 @@
       "insiderTip": "若希望在溫暖夏夜擁有寬敞私人露台與室內外動線，可考慮「天鼓之間」等房型。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "high",
@@ -286,7 +286,7 @@
       "insiderTip": "建議自東京站搭乘「踊子號」特急直達修善寺站（約2小時10分鐘），以避開夏季海岸公路車潮。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -318,7 +318,7 @@
       "insiderTip": "九月請留意颱風預報並保留行程彈性，豪雨可能使伊豆鐵路路線暫停。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -350,11 +350,11 @@
       "insiderTip": "十月是重視秋旬美饌且希望避開十一月賞楓人潮的旅人首選。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
-      "ratingReason": "8～16°C乾爽秋日讓修善寺紅葉绚爛盛開，火紅與金黃秋色映襯能劇舞台。",
+      "ratingReason": "8～16°C乾爽秋日讓修善寺紅葉絢爛盛開，火紅與金黃秋色映襯能劇舞台。",
       "weather": {
         "tempMinC": 8,
         "tempMaxC": 16,
@@ -382,7 +382,7 @@
       "insiderTip": "修善寺紅葉較京都與東京晚開，十一月下旬檔期建議於開放預訂時（提前6個月）即行搶訂。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",

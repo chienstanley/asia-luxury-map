@@ -70,7 +70,7 @@
       "insiderTip": "預訂2027年行程前，請先向四季酒店確認最新開幕與試營運時程。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "limited",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -115,7 +115,7 @@
       "insiderTip": "安排冬日旅遊前請先確認2027年開幕狀態，若已營運可優先挑選較避風的海岸別墅。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "limited",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -154,7 +154,7 @@
       "insiderTip": "出發前請查閱四季酒店2027年最新開幕公告，新開幕初期常搭配專屬禮遇方案。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -186,7 +186,7 @@
       "insiderTip": "預訂不可退改機票前請先確認2027年確切開幕日；四月是恩納極佳的春季海灘時段。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -218,7 +218,7 @@
       "insiderTip": "若追求較乾燥的春季海灘天氣，建議鎖定五月初（避開五月一日至五日黃金週）。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -250,7 +250,7 @@
       "insiderTip": "六月下旬兼具夏季海水清澈度與較七、八月平穩的住房率。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -282,7 +282,7 @@
       "insiderTip": "盛夏高溫期間，附設遮蔭戶外空間與私人 plunge 泳池的別墅會更為舒適。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -321,7 +321,7 @@
       "insiderTip": "八月建議購買可彈性調整的機票與旅遊不便險，颱風有時會使那霸機場航班暫停24至48小時。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -353,7 +353,7 @@
       "insiderTip": "九月建議依據出發前五天的颱風預報保有行程調整彈性。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -385,7 +385,7 @@
       "insiderTip": "度假村於2027年開幕後，十月是結合溫暖下海與舒適海濱度假的亮眼月份。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "low",
@@ -417,7 +417,7 @@
       "insiderTip": "十一月中旬兼具乾爽氣候、平穩海況與寧靜度假氛圍。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "closed",
       "visitRating": 1,
       "crowdLevel": "low",

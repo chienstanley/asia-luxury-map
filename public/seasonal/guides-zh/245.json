@@ -62,7 +62,7 @@
       "insiderTip": "客房內迷你吧每日補充精釀啤酒、葡萄酒與點心，並請留意頂樓酒吧 The Top. 至四月才重啟。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -94,11 +94,11 @@
       "insiderTip": "二月 Aoyama SUSHI KANESAKA 板前席位與 THE BELCOMO 週末早午餐預約相對較彈性。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",
-      "ratingReason": "6～14°C溫和春氣（適中降雨）讓鄰近青山靈園櫻花隧道於三月下旬绽放，惟頂樓酒吧 The Top. 至四月才重啟。",
+      "ratingReason": "6～14°C溫和春氣（適中降雨）讓鄰近青山靈園櫻花隧道於三月下旬綻放，惟頂樓酒吧 The Top. 至四月才重啟。",
       "weather": {
         "tempMinC": 6,
         "tempMaxC": 14,
@@ -133,7 +133,7 @@
       "insiderTip": "若以體驗20樓頂樓酒吧 The Top. 為主要期待，建議將春季行程安排在四月而非三月。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -172,7 +172,7 @@
       "insiderTip": "全館僅設42間客房，頂樓酒吧重啟後四月訂房相當熱門，建議提前4至6個月預訂。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -211,7 +211,7 @@
       "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的頂樓座位與精品店氛圍。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -250,7 +250,7 @@
       "insiderTip": "六月訂房較為從容，若偏好較寬敞空間可留意約61平方公尺的青山套房（Aoyama Suite）。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -289,7 +289,7 @@
       "insiderTip": "步行約3分鐘可至外苑前站（銀座線），往返銀座或澀谷皆便利。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -328,7 +328,7 @@
       "insiderTip": "若以神宮外苑花火大會為目標，青山周邊住宿需求高，建議提前數月預約。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -367,7 +367,7 @@
       "insiderTip": "九月頂樓酒吧視天候而定，四樓 THE BELCOMO 室內酒廊飲品選擇豐富。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -406,10 +406,10 @@
       "insiderTip": "十月為青山時尚與設計旅遊旺季，建議提前3至4個月預訂。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
-      "crowdLevel": "high",
+      "crowdLevel": "peak",
       "ratingReason": "10～17°C乾爽晴朗的秋日（低降雨）讓距此約3分鐘步程的明治神宮外苑銀杏大道染上金黃，並迎來 The Top. 當季最後一個月。",
       "weather": {
         "tempMinC": 10,
@@ -445,7 +445,7 @@
       "insiderTip": "十一月中旬至下旬是本館熱門賞楓時段，建議提前5至6個月預訂。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",

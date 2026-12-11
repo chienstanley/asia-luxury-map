@@ -62,7 +62,7 @@
       "insiderTip": "本館維持傳統大浴場與溪畔露天風呂模式（客房不設私人溫泉），冬季建議搭乘免費接駁車往返 JR 高山站，避免山區結冰道路自駕。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -99,7 +99,7 @@
       "insiderTip": "全館僅設8間客房（本館茅草屋4間與溪畔別墅4間），冬日週末建議提前6個月以上預約。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -131,7 +131,7 @@
       "insiderTip": "三月山區仍可能有晚冬降雪，請備妥防水靴履，若租車請確認雪胎配備。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -168,7 +168,7 @@
       "insiderTip": "四月十四日至十五日住宿建議提前6至9個月預訂，若遇大雨屋台可能暫停巡行，可改至屋台會館參觀。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -200,7 +200,7 @@
       "insiderTip": "建議避開五月初黃金週假期人潮，改選五月中旬至下旬以享靜謐山谷氛圍。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -232,7 +232,7 @@
       "insiderTip": "六月適合安靜、自給自足的旅館度假，老街散步請備妥防水鞋履。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -264,7 +264,7 @@
       "insiderTip": "夏季晚間請隨手關緊拉門與紗門，避免溪畔昆蟲飛入木造別墅。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",
@@ -296,7 +296,7 @@
       "insiderTip": "建議避開八月中旬盂蘭盆節車流高峰，並可優先挑選獨立溪畔別墅以享較高私密性。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -328,7 +328,7 @@
       "insiderTip": "九月下旬位於暑假人潮與十月祭典紅葉高峰之間，節奏較為從容。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -365,7 +365,7 @@
       "insiderTip": "十月九日至十日住宿建議提前6至9個月預訂，祭典觀賞多為立席，機關人偶演出建議提早卡位。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -397,7 +397,7 @@
       "insiderTip": "山谷紅葉建議鎖定十一月一日至十八日，另請留意上高地於十一月十五日後進入冬季封閉。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

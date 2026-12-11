@@ -62,7 +62,7 @@
       "insiderTip": "K5 餐飲陣容自2025年起煥新為 CAFE DANCE、MARUYAMA、AKAI BAR 與 B，晚餐建議提前預約 MARUYAMA。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -94,7 +94,7 @@
       "insiderTip": "若偏好挑高空間、獨立浴缸與黑膠唱片收藏，可留意頂樓約80平方公尺的 K5 Loft。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -133,7 +133,7 @@
       "insiderTip": "全館僅設20間客房，三月下旬至四月上旬賞櫻檔期建議提前4個月預訂。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -172,7 +172,7 @@
       "insiderTip": "步行約3分鐘可至茅場町站，約5分鐘可至日本橋站，搭地鐵往返銀座、六本木與淺草皆便利。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -187,7 +187,7 @@
         "art-design",
         "culinary-peak"
       ],
-      "seasonalHighlights": "溫和五月晚間讓兜町自然酒酒吧、精釀啤酒吧與運河步道充满活力。",
+      "seasonalHighlights": "溫和五月晚間讓兜町自然酒酒吧、精釀啤酒吧與運河步道充滿活力。",
       "oneTimeEvents": [
         {
           "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
@@ -211,7 +211,7 @@
       "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的咖啡晨光與 MARUYAMA 訂位。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -250,7 +250,7 @@
       "insiderTip": "六月訂房較為從容，是爭取 K5 Loft 或小型套房的好時機。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -289,7 +289,7 @@
       "insiderTip": "七月前往周邊烘焙坊建議安排於9:30前，避開正午高溫。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -328,7 +328,7 @@
       "insiderTip": "八月正午往返銀座或東京站（車程約5分鐘）建議搭乘計程車。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -367,7 +367,7 @@
       "insiderTip": "九月若需自鄰近東京站（步行約10分鐘）搭乘新幹線，請留意颱風交通公告。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -406,7 +406,7 @@
       "insiderTip": "全館僅設20間客房，十月住宿建議提前3至4個月預訂。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -445,7 +445,7 @@
       "insiderTip": "若偏好較佳自然採光，可留意高樓層 K5 客房或小型套房。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",

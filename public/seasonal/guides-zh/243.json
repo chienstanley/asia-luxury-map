@@ -22,7 +22,7 @@
     8,
     9
   ],
-  "annualOverview": "坐落於立川距西國立站僅約一分鐘步程的靜謐林木莊園，榮獲兩度米其林鑰肯定的奢華旅宿 Auberge Tokito，將僅設四間的私人湯屋套房（Shukubo）與 Shokubo 職人日式料理及 Sabo 茶室文化相融。其沉靜庭園節奏在鄰近國營昭和紀念公園的春櫻與金秋銀杏時節最盛，清冽冬日則讓私人湯屋泡湯更顯惬意（註：每週二、週三公休）。",
+  "annualOverview": "坐落於立川距西國立站僅約一分鐘步程的靜謐林木莊園，榮獲兩度米其林鑰肯定的奢華旅宿 Auberge Tokito，將僅設四間的私人湯屋套房（Shukubo）與 Shokubo 職人日式料理及 Sabo 茶室文化相融。其沉靜庭園節奏在鄰近國營昭和紀念公園的春櫻與金秋銀杏時節最盛，清冽冬日則讓私人湯屋泡湯更顯愜意（註：每週二、週三公休）。",
   "months": {
     "1": {
       "monthName": "一月",
@@ -101,7 +101,7 @@
       "insiderTip": "可自新宿搭乘 JR 中央線快速列車至立川（約25分鐘），再轉乘約5分鐘計程車抵達。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -133,7 +133,7 @@
       "insiderTip": "若想體驗完整的12道式季節料理進展，建議預約 Shokubo 板前席位（多自18:00或19:00開始）。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -165,7 +165,7 @@
       "insiderTip": "四月適逢東京西側花季，全館僅四間套房相當熱門，建議提前3至4個月預訂。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -194,10 +194,10 @@
           "detail": "品嚐日本當季首批新茶，搭配手工和菓子。"
         }
       ],
-      "insiderTip": "建議避開五月一日至六日黃金週，改選五月中旬至下旬平日以享從容的庭園節奏。"
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週，改選五月中旬至下旬平日以享從容的庭園節奏。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -229,7 +229,7 @@
       "insiderTip": "六月訂房較為從容，週末套房的預約彈性較春秋兩季更高。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -261,7 +261,7 @@
       "insiderTip": "七月下旬立川花火大會週六周邊道路與鐵道人潮較多，建議提早安排行程。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -293,7 +293,7 @@
       "insiderTip": "辦理入住時間多自14:00開始，可先於空調套房內從容休息再迎接晚餐。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -325,7 +325,7 @@
       "insiderTip": "九月出行前請留意颱風預報，豪雨可能使 JR 中央線短暫調整班次。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -357,7 +357,7 @@
       "insiderTip": "十月兼具清爽的私人湯屋晚間氣溫、花海景致，且人潮較十一月紅葉高峰從容。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -389,7 +389,7 @@
       "insiderTip": "十一月中旬至下旬住宿建議提前3至4個月預訂，造訪昭和紀念公園銀杏大道可留意9:30開園時段以避開人潮。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

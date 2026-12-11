@@ -156,7 +156,7 @@
       "insiderTip": "三月下旬與四月客房建議提前4至5個月預訂，距強羅站僅步行約3分鐘使訂房相當熱門。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -200,7 +200,7 @@
       "insiderTip": "四月二十九日至五月五日黃金週期間，強羅纜車與空中纜車排隊人潮較多，建議避開。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -244,7 +244,7 @@
       "insiderTip": "建議選擇五月六日至下旬入住，可享最佳露台天候與順暢的大涌谷交通。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -288,7 +288,7 @@
       "insiderTip": "六月平日房價較為平穩，且無需自駕即可輕鬆搭乘紫陽花電車。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "high",
@@ -332,7 +332,7 @@
       "insiderTip": "七、八月傍晚請將陽台門窗關緊，以免山林昆蟲飛入室內。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "peak",
@@ -376,7 +376,7 @@
       "insiderTip": "八月十六日東翼山景客房與「戶村」窗邊座位建議提前半年以上預訂。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -420,7 +420,7 @@
       "insiderTip": "建議選擇九月最後十天造訪，颱風風險較低、東翼房型更容易預訂且房價較平穩。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -464,7 +464,7 @@
       "insiderTip": "十月週末建議提前4至5個月預訂，並可優先預約「睦月」或「戶村」首輪晚餐時段。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -508,7 +508,7 @@
       "insiderTip": "十一月中旬建議提前6個月以上預訂，且搭乘電車比自駕更能避開國道1號賞楓車潮。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

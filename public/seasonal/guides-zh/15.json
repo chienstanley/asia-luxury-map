@@ -62,11 +62,11 @@
       "insiderTip": "若希望享有36至37樓豪華閣酒廊禮遇（含下午茶、晚間香檳與東京灣及皇居景致），可留意豪華閣客房。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
-      "ratingReason": "3～11°C寒冷乾燥的天空维持清晰富士山能見度、銀杏水晶吊燈下草莓下午茶與從容住宿。",
+      "ratingReason": "3～11°C寒冷乾燥的天空維持清晰富士山能見度、銀杏水晶吊燈下草莓下午茶與從容住宿。",
       "weather": {
         "tempMinC": 3,
         "tempMaxC": 11,
@@ -94,7 +94,7 @@
       "insiderTip": "冬季若想欣賞東京站與富士山方向視野，可留意皇居景觀客房。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -133,7 +133,7 @@
       "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂，自東京站搭新幹線往返京都亦便利。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -172,7 +172,7 @@
       "insiderTip": "新幹線月台迎賓服務建議至少提前48小時提供車次、車廂與座位號碼預約。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -211,7 +211,7 @@
       "insiderTip": "建議避開五月初黃金週東京站人潮高峰，改選五月中旬至下旬平日。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -250,7 +250,7 @@
       "insiderTip": "六月豪華閣客房與尊榮套房訂房較為從容。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -289,7 +289,7 @@
       "insiderTip": "早餐時段可留意新鮮哈密瓜汁等飲品選項。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -328,7 +328,7 @@
       "insiderTip": "八月若遇颱風可能影響東京站新幹線班次，建議提前48小時留意公告。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -367,7 +367,7 @@
       "insiderTip": "九月遇颱風外圍雲系時，新幹線發車時間請保留彈性。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -406,7 +406,7 @@
       "insiderTip": "十月為東京站周邊旅遊旺季，建議提前3至4個月預訂。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -445,7 +445,7 @@
       "insiderTip": "十一月若想欣賞東京站與富士山方向夕照，可留意高樓層朝西客房。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",

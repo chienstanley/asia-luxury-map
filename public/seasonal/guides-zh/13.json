@@ -62,11 +62,11 @@
       "insiderTip": "本館未設游泳池，37樓水療中心以高空活力池、桑拿與護理療程為主。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
-      "ratingReason": "3～11°C寒冷乾燥的天空维持清晰富士山能見度，38樓 The Pizza Bar 與 Sushi Shin by Miyakawa 訂位亦較從容。",
+      "ratingReason": "3～11°C寒冷乾燥的天空維持清晰富士山能見度，38樓 The Pizza Bar 與 Sushi Shin by Miyakawa 訂位亦較從容。",
       "weather": {
         "tempMinC": 3,
         "tempMaxC": 11,
@@ -94,7 +94,7 @@
       "insiderTip": "The Pizza Bar on 38th 與 Tapas Molecular Bar 席位有限，建議提前60天左右請禮賓部協助預約。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -133,7 +133,7 @@
       "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂，若想眺望皇居與富士山可留意朝西客房。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -172,7 +172,7 @@
       "insiderTip": "地下通道直通三越前站（銀座線與半藏門線），前往東京各地相當便利。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -211,7 +211,7 @@
       "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的餐飲與水療時段。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -250,7 +250,7 @@
       "insiderTip": "六月訂房較為從容，38樓 The Pizza Bar 板前席位預約相對較彈性。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -289,7 +289,7 @@
       "insiderTip": "七月正午可利用三越前站地下通道前往銀座與東京站，減少戶外日曬。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -328,7 +328,7 @@
       "insiderTip": "若偏好較寬敞的轉角休憩空間與景觀浴缸，可留意文華尊榮客房（Mandarin Grand Room）。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -367,7 +367,7 @@
       "insiderTip": "九月若計畫自鄰近東京站搭乘新幹線，請留意颱風交通公告。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -406,7 +406,7 @@
       "insiderTip": "十月為東京旅遊旺季，建議提前3至4個月預訂。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -445,7 +445,7 @@
       "insiderTip": "十一月若想欣賞夕陽勾勒的富士山輪廓，可留意朝西客房。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",

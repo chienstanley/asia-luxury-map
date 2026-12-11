@@ -69,7 +69,7 @@
       "insiderTip": "北岸叢林位置較為清幽且計程車較少，建議於新石垣機場（車程約20分鐘）租車自駕。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -101,7 +101,7 @@
       "insiderTip": "建議於下午3:00至6:00間辦理入住，趁白天熟悉通往私人海灘的林間小徑。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -133,7 +133,7 @@
       "insiderTip": "全館僅設五棟別墅，三月下旬春假檔期建議至少提前4個月預約。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -165,7 +165,7 @@
       "insiderTip": "行經天然珊瑚沙灘時建議攜帶海洋友善防曬品與溯溪鞋或水上鞋履。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -194,10 +194,10 @@
           "detail": "距別墅車程約5分鐘往東，於平靜紅樹林水道划行。"
         }
       ],
-      "insiderTip": "建議避開五月一日至六日黃金週機票高峰，改選五月中旬以享清幽叢林隱私。"
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週機票高峰，改選五月中旬以享清幽叢林隱私。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -229,7 +229,7 @@
       "insiderTip": "六月下旬兼具晴朗海況與當季熱帶果物，且較七月暑假人潮從容。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -261,7 +261,7 @@
       "insiderTip": "傍晚行走林間海灘小徑請備妥防蚊液，入夜後並請關緊別墅滑門。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -293,7 +293,7 @@
       "insiderTip": "八月回程建議預留一天緩衝，以因應颱風可能造成的航班暫停。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -325,7 +325,7 @@
       "insiderTip": "出發前五天請密切關注颱風路徑，並保留租車與機票彈性。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -357,7 +357,7 @@
       "insiderTip": "十月兼具溫暖下海游泳、鬼蝠魟行程與舒適的白天島嶼探索條件。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "low",
@@ -389,7 +389,7 @@
       "insiderTip": "十一月中旬兼具乾爽天氣、適合正午下水的溫暖海溫與清幽住房率。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

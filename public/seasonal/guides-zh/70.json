@@ -79,7 +79,7 @@
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "low",
-      "ratingReason": "-5～6°C清冽晴空维持優異的富士山視野，並搭配週末冬季煙火與清幽林徑。",
+      "ratingReason": "-5～6°C清冽晴空維持優異的富士山視野，並搭配週末冬季煙火與清幽林徑。",
       "weather": {
         "tempMinC": -5,
         "tempMaxC": 6,
@@ -119,7 +119,7 @@
       "insiderTip": "確認小屋後請盡快透過線上系統預約餐飲與體驗，熱門冬季時段常提前數週額滿。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -158,7 +158,7 @@
       "insiderTip": "建議上午6:30前起床，自客房床畔捕捉午後雲霧升起前最清晰的富士山景致。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "peak",
@@ -190,7 +190,7 @@
       "insiderTip": "四月週末建議自新宿搭乘 JR 富士回遊列車而非高速巴士，以避開高速公路嚴重塞車。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -222,7 +222,7 @@
       "insiderTip": "建議避開四月二十九日至五月五日黃金週河口湖塞車高峰，改選五月中旬至下旬平日入住。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -237,7 +237,7 @@
         "wildlife-nature",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "六月下旬鄰近大石公園迎來河口湖香草祭，紫花薰衣草於湖畔飘香；另請留意空中伸展於六月十日至七月二十日暫停。",
+      "seasonalHighlights": "六月下旬鄰近大石公園迎來河口湖香草祭，紫花薰衣草於湖畔飄香；另請留意空中伸展於六月十日至七月二十日暫停。",
       "oneTimeEvents": [],
       "topActivities": [
         {
@@ -254,7 +254,7 @@
       "insiderTip": "若遇雨勢取消露台用餐，涮涮鍋與壽喜燒亦可改於小屋內從容享用。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "high",
@@ -286,7 +286,7 @@
       "insiderTip": "七月富士山午後多雲，建議將重心放於林間放空，且七月一日至九月十日五合目健行需留意旺季加價。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -318,7 +318,7 @@
       "insiderTip": "八月週末建議提早預約小屋，晚間前往雲端露台請備妥防蚊用品。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -350,7 +350,7 @@
       "insiderTip": "出發前請留意颱風預報，豪雨時戶外雲端露台活動可能改至室內或取消。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",
@@ -382,7 +382,7 @@
       "insiderTip": "若想俯瞰河口湖與秋林線，可優先挑選位置較高的客房。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -414,7 +414,7 @@
       "insiderTip": "十一月週末建議提前6個月預訂，並可於上午7:00造訪紅葉迴廊避開遊覽車人潮。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",

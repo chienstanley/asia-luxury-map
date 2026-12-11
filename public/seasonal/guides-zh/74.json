@@ -22,7 +22,7 @@
     8,
     9
   ],
-  "annualOverview": "隱身於湯島狩野川畔林間的16間套房美食旅宿，Arcana Izu 將每間套房的私人露天風呂與以伊豆山海食材打造的法式料理相結合；山谷景致在春日花木與深秋紅葉時節最為動人，夏季梅雨則營造幽靜煙雨氛围。",
+  "annualOverview": "隱身於湯島狩野川畔林間的16間套房美食旅宿，Arcana Izu 將每間套房的私人露天風呂與以伊豆山海食材打造的法式料理相結合；山谷景致在春日花木與深秋紅葉時節最為動人，夏季梅雨則營造幽靜煙雨氛圍。",
   "months": {
     "1": {
       "monthName": "一月",
@@ -62,7 +62,7 @@
       "insiderTip": "全館採成人取向且刻意不設電視與時鐘，建議攜帶愛書享受慢調冬日午後。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -94,7 +94,7 @@
       "insiderTip": "線上預約通常提前3個月開放，電話或電子郵件則可提前6個月洽詢，二月河津櫻週末建議及早聯繫。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -126,7 +126,7 @@
       "insiderTip": "若想在露天風呂中獲得更開闊的河景與潺潺水聲，可優先挑選河景套房。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -158,7 +158,7 @@
       "insiderTip": "可搭乘新幹線至三島站，轉乘伊豆箱根鐵道至修善寺站後再搭約20分鐘計程車抵達。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -187,10 +187,10 @@
           "detail": "於春綠最盛之際走訪湯島湧泉石砌山葵田。"
         }
       ],
-      "insiderTip": "建議避開五月一日至六日黃金週，改選五月平日以享較高私密性與用餐彈性。"
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週，改選五月平日以享較高私密性與用餐彈性。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -222,7 +222,7 @@
       "insiderTip": "前往河畔賞螢步道時建議穿著防水鞋履。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -254,7 +254,7 @@
       "insiderTip": "夏季傍晚請將露台紗門關緊，避免溪谷昆蟲靠近燈光。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "high",
@@ -286,7 +286,7 @@
       "insiderTip": "全館僅16間套房，八月盂蘭盆節檔期建議提前6個月以電子郵件洽詢。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -318,7 +318,7 @@
       "insiderTip": "出發前三日請留意伊豆天候預報，颱風豪雨可能使狩野川水位暫時升高。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -350,7 +350,7 @@
       "insiderTip": "十月兼顧極致秋旬料理、清爽泡湯與較順暢的伊豆路況。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -382,7 +382,7 @@
       "insiderTip": "十一月中旬至下旬建議提前6個月以電子郵件預約，並盡量安排平日以避開國道414號週末車潮。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

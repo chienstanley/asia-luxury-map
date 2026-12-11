@@ -120,7 +120,7 @@
       "insiderTip": "二月適逢日本職棒於沖繩北部春訓，若計畫自駕環島請提前預約名護一帶租車。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "limited",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -159,7 +159,7 @@
       "insiderTip": "麗思野餐籃需於前晚9:00前預約，另請留意戶外泳池於四月一日才正式開放。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -191,7 +191,7 @@
       "insiderTip": "四月起若希望自私人露台直通泳池層，可考慮預訂池畔小屋客房。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -223,7 +223,7 @@
       "insiderTip": "若想在五月中旬梅雨陣雨前擁有較乾燥的泳池與海灘天氣，建議選擇五月初（避開五月一日至五日黃金週）。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -255,7 +255,7 @@
       "insiderTip": "六月下旬兼具明亮夏陽與戶外泳池開放，房價亦較七、八月更具彈性。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -287,7 +287,7 @@
       "insiderTip": "七月暑假期間餐廳座位熱門，喜瀨鐵板燒與 Riva Ristorante 建議提前數週預約。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -326,7 +326,7 @@
       "insiderTip": "八月建議備妥旅遊不便險，颱風有時會使那霸機場航班暫停並影響戶外泳池運作。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -358,7 +358,7 @@
       "insiderTip": "建議挑選較高樓層海灣景豪華客房，即使在微風吹拂的九月傍晚也能欣賞開闊夕照。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -390,7 +390,7 @@
       "insiderTip": "若希望使用戶外泳池，請於十月三十一日前造訪，泳池將於十一月一日進入冬季關閉。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "limited",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -429,7 +429,7 @@
       "insiderTip": "若不以戶外泳池為必要條件，十一月具備較平穩住房率，適合高爾夫與水療旅人。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "limited",
       "visitRating": 2,
       "crowdLevel": "moderate",

@@ -108,7 +108,7 @@
       "insiderTip": "館內餐廳不提供午餐，中午12:00至下午2:00可至鄰近仙石原美術館咖啡廳用餐或預約客房餐飲。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -147,7 +147,7 @@
       "insiderTip": "若想自浴池欣賞寬幅山景可選本館，若偏好更私密的獨立浴屋氛圍則可考慮別館。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -186,7 +186,7 @@
       "insiderTip": "建議至少提前30天預訂，以享有平松一泊二食的提前預訂優惠方案。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -225,7 +225,7 @@
       "insiderTip": "平松仙石原全館皆為雙床配置，若同行情侶或夫妻希望併床請務必提前告知。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -264,7 +264,7 @@
       "insiderTip": "若重視安靜用餐勝於戶外景觀，六月較少住客讓用餐氛圍更顯從容。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -303,7 +303,7 @@
       "insiderTip": "若打算觀賞七月三十一日晚間8:00蘆之湖煙火，晚餐建議預約下午5:30場次。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -342,7 +342,7 @@
       "insiderTip": "全館僅20間客房且僅設一間私人包廂（無法提前指定預約），八月盂蘭盆節檔期請提前數月預訂。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -381,7 +381,7 @@
       "insiderTip": "若遇九月雨勢，可先將大型行李自東京以宅急便寄送，讓移動更輕鬆。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -420,7 +420,7 @@
       "insiderTip": "建議於上午9:00前或下午4:00後造訪芒草原，可避開正午團體人潮。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -459,7 +459,7 @@
       "insiderTip": "建議預約十一月平日入住，可免去國道138號週末賞楓時段長達數小時的塞車。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

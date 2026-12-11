@@ -29,7 +29,7 @@
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
-      "ratingReason": "凜冽冬日空氣（-1～7°C、低降雨）帶來極佳泡湯體驗與鄰近山隘的清晰富士山視野，惟山區結冰道路須谨慎行駛。",
+      "ratingReason": "凜冽冬日空氣（-1～7°C、低降雨）帶來極佳泡湯體驗與鄰近山隘的清晰富士山視野，惟山區結冰道路須謹慎行駛。",
       "weather": {
         "tempMinC": -1,
         "tempMaxC": 7,
@@ -84,7 +84,7 @@
         "wellness-retreat",
         "ski-snow"
       ],
-      "seasonalHighlights": "箱根較低海拔谷地可見早梅绽放，強羅則维持清冽冬意；二月初蘆之湖畔箱根神社舉行節分祭典，「YAMANOE」亦呈現晚冬根菜與相模灣貝類旬味。",
+      "seasonalHighlights": "箱根較低海拔谷地可見早梅綻放，強羅則維持清冽冬意；二月初蘆之湖畔箱根神社舉行節分祭典，「YAMANOE」亦呈現晚冬根菜與相模灣貝類旬味。",
       "oneTimeEvents": [
         {
           "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",
@@ -108,7 +108,7 @@
       "insiderTip": "建議挑選高樓層時尚頂級套房，自私人浴池即可眺望覆雪山稜。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -147,7 +147,7 @@
       "insiderTip": "預訂時建議優先選擇晚間6:00左右用餐時段，部分晚鳥方案可能會預設較晚的8:30場次。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -186,7 +186,7 @@
       "insiderTip": "四月中旬週末建議提前4至6個月預訂，並建議經由小田原於中午前抵達以避開強羅車潮。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -225,7 +225,7 @@
       "insiderTip": "建議避開四月二十九日至五月五日黃金週塞車時段，改選五月中旬平日造訪更為從容。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -264,7 +264,7 @@
       "insiderTip": "請備妥防水鞋履，並可將美術館列為雨天備案，因濃霧有時會影響遊覽船與纜車行駛。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -303,11 +303,11 @@
       "insiderTip": "在套房陽台泡湯時，傍晚請隨手關妥門窗，避免山間夏蟲飛入室內。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
-      "ratingReason": "20～27°C略顯悶熱、颱風風險與暑假人潮削弱山居靜謐感，但八月十六日山火祭典颇具看頭。",
+      "ratingReason": "20～27°C略顯悶熱、颱風風險與暑假人潮削弱山居靜謐感，但八月十六日山火祭典頗具看頭。",
       "weather": {
         "tempMinC": 20,
         "tempMaxC": 27,
@@ -342,7 +342,7 @@
       "insiderTip": "若為八月十六日大文字燒而來，建議提前6個月以上預訂，且當日下午4:00後因交管請避免自駕進入強羅。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -381,7 +381,7 @@
       "insiderTip": "建議出發前三至四天密切留意颱風預報，並保留室內美術館行程作為彈性備案。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -420,7 +420,7 @@
       "insiderTip": "建議挑選高樓層林景套房，自房內即可見證十月樹冠由綠轉金的漸層變化。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -435,7 +435,7 @@
         "onsen-season",
         "art-design"
       ],
-      "seasonalHighlights": "十一月強羅箱根美術館苔庭紅楓绚爛盛開，十一月三日箱根湯本亦舉行傳統大名行列巡遊；乾爽冬晨更常可見白雪覆頂的富士山。",
+      "seasonalHighlights": "十一月強羅箱根美術館苔庭紅楓絢爛盛開，十一月三日箱根湯本亦舉行傳統大名行列巡遊；乾爽冬晨更常可見白雪覆頂的富士山。",
       "oneTimeEvents": [
         {
           "title": "映照：從印象派到當代藝術的世界視角 (Reflections: Views of the World from Impressionism to Contemporary Art)",
@@ -459,7 +459,7 @@
       "insiderTip": "十一月建議安排週二至週四平日入住，可避開箱根登山山路週末嚴重的賞楓塞車。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -474,7 +474,7 @@
         "culinary-peak",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "十二月上旬在跨年人潮湧現前显得格外安靜；冬至時節有柚子入浴傳統，「YAMANOE」亦換上冬季海味、鍋物與跨年懷石料理。",
+      "seasonalHighlights": "十二月上旬在跨年人潮湧現前顯得格外安靜；冬至時節有柚子入浴傳統，「YAMANOE」亦換上冬季海味、鍋物與跨年懷石料理。",
       "oneTimeEvents": [
         {
           "title": "新視野：莫內與當代凝視 (The New Vision: Monet and the Contemporary Gaze)",

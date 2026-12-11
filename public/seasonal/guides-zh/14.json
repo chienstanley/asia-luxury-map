@@ -38,7 +38,7 @@
       "tags": [
         "culinary-peak",
         "art-design",
-        "festivals"
+        "wellness-retreat"
       ],
       "seasonalHighlights": "乾燥冬日空氣讓41樓視野清晰，一月初館內舉行箏曲、獅子舞、書初與新年遊戲室等傳統活動，大倉集古館亦於2027年1月1日至3月22日推出「New Year's Traditions」特展，山里則呈獻冬日懷石與茶室茶道。",
       "oneTimeEvents": [
@@ -69,7 +69,7 @@
       "insiderTip": "若偏好低樓層住宅感靜謐氛圍，可留意 Heritage Wing 客房，每間皆配有私人蒸氣桑拿並可便捷前往 Heritage Garden。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -108,7 +108,7 @@
       "insiderTip": "二月山里壽司與割烹吧台席位預約相對較彈性。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -153,7 +153,7 @@
       "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂，若想享有37樓俱樂部酒廊禮遇可留意 Prestige Tower 俱樂部客房。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -192,7 +192,7 @@
       "insiderTip": "四月 Nouvelle Epoque 與山茶花座位熱門，建議提前數週預約。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -231,7 +231,7 @@
       "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的大廳與水療時段。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -270,7 +270,7 @@
       "insiderTip": "六月訂房較為從容，適合在 Heritage Wing 享受安靜的平季氛圍。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -309,7 +309,7 @@
       "insiderTip": "七月正午虎之門山坡較熱，可自 Heritage 或 Prestige 門廳搭乘計程車。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -348,7 +348,7 @@
       "insiderTip": "若偏好較寬敞的雙面採光與起居空間，可留意 Prestige Tower 轉角客房。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -387,7 +387,7 @@
       "insiderTip": "九月雨天可就近於館內大倉集古館安排藝文行程。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -426,7 +426,7 @@
       "insiderTip": "十月為外交與休閒旅遊旺季，建議提前3至4個月預訂。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -465,7 +465,7 @@
       "insiderTip": "十一月若想欣賞夕陽與西側視野，可留意高樓層朝西客房。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",

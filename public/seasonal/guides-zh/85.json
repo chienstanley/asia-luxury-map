@@ -75,7 +75,7 @@
       "insiderTip": "冬季建議挑選面向萬座毛的洲際俱樂部客房，並留意2027年1月25日至3月6日大屋頂修繕期間的施工與動線調整。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "limited",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -120,7 +120,7 @@
       "insiderTip": "PST OKINAWA by the sea 供應融入沖繩食材的木窯拿坡里披薩，是輕鬆晚餐的好選擇。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -159,7 +159,7 @@
       "insiderTip": "建議鎖定三月中旬至下旬（3月6日修繕結束後），可享海灘重啟與較平穩的春初房價。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -191,7 +191,7 @@
       "insiderTip": "建議挑選6至9樓面向萬座毛的客房，可捕捉經典海岬夕陽景致。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -220,10 +220,10 @@
           "detail": "遇短暫陣雨時，於挑高九層中庭酒廊從容休憩。"
         }
       ],
-      "insiderTip": "建議避開五月一日至六日黃金週家庭人潮，改選五月月中旬以享較安靜的海灘與餐廳。"
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週家庭人潮，改選五月中旬以享較安靜的海灘與餐廳。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -255,7 +255,7 @@
       "insiderTip": "六月下旬兼具明亮夏陽與溫暖海溫，房價亦較七月暑假更具彈性。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -287,7 +287,7 @@
       "insiderTip": "七月暑假期間海上樂園通行證與雲海晚餐座位熱門，建議提前數週預約。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -326,7 +326,7 @@
       "insiderTip": "八月建議備妥旅遊不便險，颱風有時會使萬座海灘關閉並影響那霸機場航班。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -358,7 +358,7 @@
       "insiderTip": "九月建議依據出發前五天的颱風預報保有行程調整彈性。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -390,7 +390,7 @@
       "insiderTip": "十月兼具溫暖下海游泳與較順暢的海上樂園與海灘體驗。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "low",
@@ -422,7 +422,7 @@
       "insiderTip": "十一月中旬兼具乾爽氣候、平穩住房率與海灘開放優勢。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "limited",
       "visitRating": 2,
       "crowdLevel": "moderate",

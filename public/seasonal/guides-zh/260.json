@@ -66,7 +66,7 @@
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
-      "ratingReason": "3～12°C清冽晴朗的沿海天候维持優異富士山能見度，並便於前往伊豆欣賞早開梅花與河津櫻。",
+      "ratingReason": "3～12°C清冽晴朗的沿海天候維持優異富士山能見度，並便於前往伊豆欣賞早開梅花與河津櫻。",
       "weather": {
         "tempMinC": 3,
         "tempMaxC": 12,
@@ -101,7 +101,7 @@
       "insiderTip": "若希望擁有面向松林的私人陽台浴池，建議優先選擇沼津套房或高級陽台客房。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -133,7 +133,7 @@
       "insiderTip": "若適逢紀念日或重要慶祝行程，預訂時可洽詢安排歷史茶屋內的私人包廂用餐。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -165,7 +165,7 @@
       "insiderTip": "全館僅設8間客房，四月週末建議至少提前3個月預訂。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -194,10 +194,10 @@
           "detail": "預約60分鐘客製化有機精油按摩與劍山頭皮護理。"
         }
       ],
-      "insiderTip": "建議避開五月一日至六日黃金週，改選五月月中旬至下旬平日以享靜謐氛圍。"
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週，改選五月中旬至下旬平日以享靜謐氛圍。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -229,7 +229,7 @@
       "insiderTip": "館內浴池採用光明石礦物水而非天然火山溫泉，雨天可多加體驗 uka 水療療程。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -261,7 +261,7 @@
       "insiderTip": "建議利用上午9:00前較涼爽的時段前往千本濱海灘與沼津港散步。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "high",
@@ -293,7 +293,7 @@
       "insiderTip": "若攜帶12歲以下兒童同行，建議預訂豪華榻榻米客房或樓中樓套房等指定親子友善房型。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -325,7 +325,7 @@
       "insiderTip": "九月請留意颱風預報，豪雨可能使鄰近三島站的東海道新幹線暫時調整班次。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -357,7 +357,7 @@
       "insiderTip": "可將兩晚沼津俱樂部住宿與約30分鐘車程外的伊豆半島賞楓行程串聯。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -389,7 +389,7 @@
       "insiderTip": "建議搭乘新幹線至三島站後轉乘約20分鐘計程車前往，可避開十一月週末高速公路車流。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

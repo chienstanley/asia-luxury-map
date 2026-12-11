@@ -75,7 +75,7 @@
       "insiderTip": "自石垣港搭乘高速船約10分鐘即可抵達，並可利用飯店接駁；冬季晚間海風微涼，建議備妥輕薄防風外套。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -120,7 +120,7 @@
       "insiderTip": "確認客房後請盡快透過線上系統預約餐飲與活動，餐廳預約通常於前日下午5:00截止。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -165,7 +165,7 @@
       "insiderTip": "若希望擁有較寬敞的私人庭院與朝南微風躺椅，可考慮「Gajoni」或「Zuki」等獨棟房型。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -204,7 +204,7 @@
       "insiderTip": "建議安排連住兩晚以上，才能真正體會一日遊人潮散去後竹富島清晨與夜晚的寧靜。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -240,10 +240,10 @@
           "detail": "參加導覽一日遊，探訪鄰近西表島紅樹林河道與瀑布。"
         }
       ],
-      "insiderTip": "建議避開五月一日至六日黃金週船班與航班高峰，改選五月月中旬平日。"
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週船班與航班高峰，改選五月中旬平日。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -275,7 +275,7 @@
       "insiderTip": "六月下旬兼具夏季海水清澈度與明亮銀河夜空，且人潮較七、八月從容。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -307,7 +307,7 @@
       "insiderTip": "七月建議上午9:30前騎行前往海灘，正午紫外線最強時回到遮蔭紅瓦獨棟客房休息。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -339,7 +339,7 @@
       "insiderTip": "八月回程航班建議先於石垣島預留一天緩衝，以防颱風造成竹富渡輪暫停行駛。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -371,7 +371,7 @@
       "insiderTip": "出發前五天請留意日本氣象廳颱風預報，渡輪可能因海況臨時調整。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -403,7 +403,7 @@
       "insiderTip": "十月兼具溫暖下海游泳與豐富的竹富島秋季文化體驗。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "low",
@@ -435,7 +435,7 @@
       "insiderTip": "十一月中旬兼具乾爽氣候、較低人潮與舒適的正午下水溫度。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

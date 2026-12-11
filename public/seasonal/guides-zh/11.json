@@ -62,7 +62,7 @@
       "insiderTip": "若偏好俯瞰東京鐵塔可留意附私人陽台的東京鐵塔景觀客房，Sumi 與 Iigura 亦建議提早預約席位。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -94,7 +94,7 @@
       "insiderTip": "二月房價較為平穩，空中瑜伽與飛輪等團體課程預約亦相對彈性。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -122,7 +122,7 @@
         {
           "title": "Janu 酒廊與花園露台香檳時光",
           "scope": "on-property",
-          "detail": "於春氣渐暖時，面朝東京鐵塔享用下午茶或暮色香檳。"
+          "detail": "於春氣漸暖時，面朝東京鐵塔享用下午茶或暮色香檳。"
         },
         {
           "title": "方舟之丘與麻布台賞櫻散步",
@@ -133,7 +133,7 @@
       "insiderTip": "三月下旬至四月上旬賞櫻檔期建議提前4至6個月預訂。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -172,7 +172,7 @@
       "insiderTip": "住客於 Janu Mercato 享用早餐無須事先預約，若想坐靠窗位可留意9:00前時段。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -211,7 +211,7 @@
       "insiderTip": "建議避開五月初黃金週，改選五月中旬至下旬平日以享較從容的養生中心與餐飲時段。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -250,7 +250,7 @@
       "insiderTip": "六月雨天可利用麻布台之丘室內連通道前往美食市集與地鐵站。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -289,7 +289,7 @@
       "insiderTip": "若偏好較開闊的採光與深浸式浴缸，可留意轉角套房（Corner Suite）。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -304,7 +304,7 @@
         "monsoon-risk",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "八月中旬盂蘭盆節期間周邊辦公大樓較為安靜，25公尺泳池與水療休息區氛圍從容，傍晚花園露台亦渐吹拂微風。",
+      "seasonalHighlights": "八月中旬盂蘭盆節期間周邊辦公大樓較為安靜，25公尺泳池與水療休息區氛圍從容，傍晚花園露台亦漸吹拂微風。",
       "oneTimeEvents": [
         {
           "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
@@ -328,7 +328,7 @@
       "insiderTip": "八月正午可利用直通神谷町站地下通道或酒店計程車往返市區。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -367,7 +367,7 @@
       "insiderTip": "九月花園露台訂位可保留室內酒廊彈性，同樣可欣賞東京鐵塔景致。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -406,7 +406,7 @@
       "insiderTip": "十月為麻布台之丘與六本木旅遊旺季，建議提前3至4個月預訂。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -445,7 +445,7 @@
       "insiderTip": "十一月若想欣賞夕照與下方園區初冬燈火，可留意高樓層東京鐵塔景觀套房。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",

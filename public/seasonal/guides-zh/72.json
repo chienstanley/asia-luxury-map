@@ -108,7 +108,7 @@
       "insiderTip": "冬季晚間當地計程車較少，建議提前預約飯店自河口湖站提供的免費接駁專車。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -140,7 +140,7 @@
       "insiderTip": "建議安排連住兩晚以上，更能提高早晨遇見無雲富士山的機率。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "peak",
@@ -172,7 +172,7 @@
       "insiderTip": "四月週末建議提前30天預約 JR 富士回遊列車，避開高速公路巴士嚴重塞車。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -204,7 +204,7 @@
       "insiderTip": "建議避開四月二十九日至五月五日黃金週，改選五月中旬至下旬平日以享清幽氛圍。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
@@ -219,7 +219,7 @@
         "wellness-retreat",
         "wildlife-nature"
       ],
-      "seasonalHighlights": "六月下旬鄰近大石公園迎來河口湖香草祭，紫花薰衣草於湖畔绽放；雨霧則讓木香套房與水療更顯沉靜。",
+      "seasonalHighlights": "六月下旬鄰近大石公園迎來河口湖香草祭，紫花薰衣草於湖畔綻放；雨霧則讓木香套房與水療更顯沉靜。",
       "oneTimeEvents": [],
       "topActivities": [
         {
@@ -236,7 +236,7 @@
       "insiderTip": "若六月雲霧遮住富士山，可搭配芳香純露工作坊或鄰近久保田一竹美術館作為室內備案。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "high",
@@ -268,7 +268,7 @@
       "insiderTip": "七月一日至九月十日期間，富士山五合目健行需留意旺季加價規定。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -300,7 +300,7 @@
       "insiderTip": "八月夜晚請隨手關緊陽台門窗，避免山林昆蟲飛入套房。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -332,7 +332,7 @@
       "insiderTip": "九月中旬請密切關注颱風預報，並建議預訂可彈性調整的交通票券。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",
@@ -364,7 +364,7 @@
       "insiderTip": "若想在十一月高峰前搶先感受楓葉迴廊（十月三十一日開幕），可考慮十月下旬造訪。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -396,7 +396,7 @@
       "insiderTip": "十一月週末建議提前6個月預訂，並可順遊距飯店約5分鐘車程的久保田一竹美術館欣賞苔庭與紅葉。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",

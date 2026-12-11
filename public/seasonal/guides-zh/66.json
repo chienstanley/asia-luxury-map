@@ -157,7 +157,7 @@
       "insiderTip": "全館僅九棟別墅，三月下旬與四月建議提前5至6個月預訂。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -201,7 +201,7 @@
       "insiderTip": "四月二十九日至五月五日黃金週期間，宮之下國道1號車流較多，建議避開。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -245,7 +245,7 @@
       "insiderTip": "建議選擇五月六日至下旬的平日入住，可享最佳私人泳池天候與順暢的山路交通。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -289,7 +289,7 @@
       "insiderTip": "六月是避開旺季競爭、從容體驗九棟秘境別墅的安靜時段。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "high",
@@ -333,7 +333,7 @@
       "insiderTip": "七、八月傍晚請將別墅陽台門窗關緊，防止溪谷昆蟲飛入。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "peak",
@@ -377,7 +377,7 @@
       "insiderTip": "八月請留意颱風預報，山區豪雨可能使空中纜車與遊覽船暫停行駛。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -421,7 +421,7 @@
       "insiderTip": "建議選擇九月最後十天入住，颱風風險較低且別墅訂房更有彈性。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
@@ -465,7 +465,7 @@
       "insiderTip": "全館僅九棟別墅，十月週末建議提前4至6個月預訂。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
@@ -509,7 +509,7 @@
       "insiderTip": "十一月中旬建議提前6至9個月預約，此處是箱根極為私密的賞楓秘境。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",

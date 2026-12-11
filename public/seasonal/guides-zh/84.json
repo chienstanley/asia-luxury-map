@@ -69,7 +69,7 @@
       "insiderTip": "一月日出泳池保養期間，建議挑選海灣翼樓或洲際俱樂部翼樓，就近使用日落泳池與俱樂部泳池。"
     },
     "2": {
-      "monthName": "February",
+      "monthName": "二月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
@@ -101,7 +101,7 @@
       "insiderTip": "二月適逢日本職棒於石垣島春訓，若計畫環島自駕請及早預約租車。"
     },
     "3": {
-      "monthName": "March",
+      "monthName": "三月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -133,7 +133,7 @@
       "insiderTip": "若偏好較新穎的空間與開闊海景，可優先挑選海灣翼樓高樓層豪華海景客房。"
     },
     "4": {
-      "monthName": "April",
+      "monthName": "四月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -165,7 +165,7 @@
       "insiderTip": "自新石垣機場可搭乘專用接駁巴士或約20分鐘計程車輕鬆抵達前里。"
     },
     "5": {
-      "monthName": "May",
+      "monthName": "五月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -194,10 +194,10 @@
           "detail": "於溫和晚風中於泳池畔享用現烤石垣牛與海鮮。"
         }
       ],
-      "insiderTip": "建議避開五月一日至六日黃金週家庭人潮，改選五月月中旬平日以享較清幽的池畔空間。"
+      "insiderTip": "建議避開4 月 29 日至 5 月 5 日黃金週家庭人潮，改選五月中旬平日以享較清幽的池畔空間。"
     },
     "6": {
-      "monthName": "June",
+      "monthName": "六月",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
@@ -229,7 +229,7 @@
       "insiderTip": "六月下旬兼具夏季海水清澈度與較七、八月平穩的房價。"
     },
     "7": {
-      "monthName": "July",
+      "monthName": "七月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -261,7 +261,7 @@
       "insiderTip": "若偏好較安靜、以成人為主的池畔環境，七月可考慮升等洲際俱樂部翼樓。"
     },
     "8": {
-      "monthName": "August",
+      "monthName": "八月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "peak",
@@ -293,7 +293,7 @@
       "insiderTip": "八月回程建議預留一天緩衝並備妥旅遊不便險，以因應颱風可能造成的航班暫停。"
     },
     "9": {
-      "monthName": "September",
+      "monthName": "九月",
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
@@ -325,7 +325,7 @@
       "insiderTip": "出發前五天請留意颱風路徑，海灣翼樓的室內餐飲與水療讓短暫陣雨行程依然順暢。"
     },
     "10": {
-      "monthName": "October",
+      "monthName": "十月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
@@ -357,7 +357,7 @@
       "insiderTip": "十月兼具溫暖下海戲水與較從容的池畔空間，適合家庭與情侶同行。"
     },
     "11": {
-      "monthName": "November",
+      "monthName": "十一月",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "low",
@@ -389,7 +389,7 @@
       "insiderTip": "十一月中旬兼具乾爽氣候、適合正午下水的溫暖海溫與完整泳池設施。"
     },
     "12": {
-      "monthName": "December",
+      "monthName": "十二月",
       "propertyStatus": "limited",
       "visitRating": 2,
       "crowdLevel": "moderate",
