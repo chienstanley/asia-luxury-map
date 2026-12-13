@@ -280,7 +280,7 @@
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
-      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，但有空調百貨地下美食街與七月下旬「浴衣銀巴拉（Yukata de Ginbura）」夏夜活動。",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，但有冷氣百貨地下美食街與七月下旬「浴衣銀巴拉（Yukata de Ginbura）」夏夜活動。",
       "weather": {
         "tempMinC": 23,
         "tempMaxC": 31,
@@ -297,12 +297,12 @@
           "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
           "startDate": "2027-04-29",
           "endDate": "2027-09-23",
-          "note": "於森美術館舉行的空調當代藝術展。"
+          "note": "於森美術館舉行的冷氣當代藝術展。"
         }
       ],
       "topActivities": [
         {
-          "title": "銀座百貨地下美食街空調逛街",
+          "title": "銀座百貨地下美食街冷氣逛街",
           "scope": "nearby-cultural",
           "detail": "於三越或松屋地下美食街選購夏季哈密瓜、和菓子與便當。"
         },
@@ -343,7 +343,7 @@
         {
           "title": "歌舞伎座單幕納涼歌舞伎",
           "scope": "nearby-cultural",
-          "detail": "午後高溫時於空調劇場欣賞傳統歌舞伎。"
+          "detail": "午後高溫時於冷氣劇場欣賞傳統歌舞伎。"
         },
         {
           "title": "銀座老字號喫茶店冰咖啡巡禮",
@@ -421,7 +421,7 @@
         {
           "title": "秋之銀座茶會與中央通散步",
           "scope": "nearby-cultural",
-          "detail": "體驗戶外茶席與清爽週末步行街氛圍。"
+          "detail": "體驗戶外茶席與清爽週末行人徒步區氛圍。"
         },
         {
           "title": "NAMIKI667 秋季露台調酒",
