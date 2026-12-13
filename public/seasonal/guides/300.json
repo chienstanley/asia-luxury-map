@@ -396,8 +396,8 @@
         {
           "title": "Mid-Autumn Festival Lanterns at Gardens by the Bay & Chinatown",
           "startDate": "2027-09-08",
-          "endDate": "2027-09-19",
-          "note": "The world’s original F1 night race roars through floodlit Marina Bay streets alongside A-list Padang concerts and luminous Mid-Autumn lantern gardens."
+          "endDate": "2027-09-22",
+          "note": "Gardens by the Bay and Chinatown glow with monumental handcrafted lantern installations, traditional mooncake fairs, and waterfront cultural performances celebrating the Mid-Autumn Festival (Sep 15, 2027)."
         }
       ],
       "topActivities": [
@@ -440,8 +440,8 @@
         {
           "title": "Formula 1 Singapore Grand Prix (Oct 8–10) & Little India Deepavali Light-Up",
           "startDate": "2027-10-08",
-          "endDate": "2027-11-05",
-          "note": "Serangoon Road shimmers beneath intricate lotus and peacock arches, brimming with fragrant jasmine garlands, silk sarees, and handcrafted Indian sweets."
+          "endDate": "2027-10-31",
+          "note": "The F1 Singapore Grand Prix roars around floodlit Marina Bay (Oct 8–10, 2027) before Serangoon Road shimmers with lotus and peacock arches leading up to Deepavali on Oct 28, 2027."
         }
       ],
       "topActivities": [
@@ -468,7 +468,7 @@
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "moderate",
-      "ratingReason": "Northeast monsoon afternoon showers cool the city while Deepavali celebrations, Singapore Writers Festival, and early Orchard Christmas lights glow.",
+      "ratingReason": "Northeast monsoon afternoon showers cool the city while Singapore Writers Festival, and early Orchard Christmas lights glow.",
       "weather": {
         "tempMinC": 24,
         "tempMaxC": 31,
@@ -482,10 +482,10 @@
       "seasonalHighlights": "November heralds the northeast monsoon with dramatic afternoon showers and refreshingly cooler nights. Singapore’s famously sheltered covered walkways, world-class museums, and indoor botanical domes make rain effortless between Deepavali feasts and Orchard Road’s holiday switch-on. Set atop emerald Fort Canning Hill mere steps from the National Museum of Singapore and Peranakan Museum, METT Singapore turns passing monsoon downpours into seamless museum-to-Mediterranean-dining afternoons.",
       "oneTimeEvents": [
         {
-          "title": "Deepavali Festival of Lights, Singapore Writers Festival & Orchard Christmas Switch-On",
+          "title": "Singapore Writers Festival & Orchard Road Christmas on a Great Street Switch-On",
           "startDate": "2027-11-06",
           "endDate": "2027-11-30",
-          "note": "Deepavali eve celebrations in Little India lead into Southeast Asia’s multilingual literary festival and the grand illumination of Orchard Road’s Christmas on a Great Street."
+          "note": "Southeast Asia's premier multilingual literary festival sets the cultural tone before mid-November's grand illumination of Orchard Road's Christmas on a Great Street."
         }
       ],
       "topActivities": [
@@ -527,8 +527,8 @@
       "oneTimeEvents": [
         {
           "title": "Christmas Wonderland at Gardens by the Bay & Marina Bay Singapore Countdown",
-          "startDate": "2026-12-01",
-          "endDate": "2026-12-31",
+          "startDate": "2027-12-01",
+          "endDate": "2027-12-31",
           "note": "Italian luminarie light sculptures and tropical snowfalls enchant the Supertrees all month, climaxing in Marina Bay’s legendary New Year’s Eve drone-and-fireworks spectacular."
         }
       ],

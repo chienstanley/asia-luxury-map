@@ -171,7 +171,7 @@
         "wellness-retreat",
         "culinary-peak"
       ],
-      "seasonalHighlights": "April brings classic equatorial inter-monsoon rhythm: bright golden mornings for Perdana Botanical Gardens and historic Dataran Merdeka before dramatic 4:00 PM thunderheads roll past floor-to-ceiling sky-bar windows, clearing in time for Michelin-starred dinners at Dewakan or Molina. Perched high above Kuala Lumpur’s equatorial clouds, Park Hyatt Kuala Lumpur turns dramatic afternoon monsoon thunderstorms into an awe-inspiring floor-to-ceiling sky theater from its elevated wellness sanctuary and chocolate-and-tea salon.. During afternoon monsoon storms, Bar Trigona’s jewel-toned glass conservatory and The Spa’s traditional Malay Rotan-bamboo therapies turn Four Seasons Kuala Lumpur into a cocoon of craft and warmth.",
+      "seasonalHighlights": "April brings classic equatorial inter-monsoon rhythm: bright golden mornings for Perdana Botanical Gardens and historic Dataran Merdeka before dramatic 4:00 PM thunderheads roll past floor-to-ceiling sky-bar windows, clearing in time for Michelin-starred dinners at Dewakan or Molina. During afternoon monsoon storms, Bar Trigona’s jewel-toned glass conservatory and The Spa’s traditional Malay Rotan-bamboo therapies turn Four Seasons Kuala Lumpur into a cocoon of craft and warmth.",
       "oneTimeEvents": [
         {
           "title": "Islamic Arts Museum Malaysia & Ilham Gallery Spring Exhibitions",
@@ -303,7 +303,7 @@
         "art-design",
         "festivals"
       ],
-      "seasonalHighlights": "July maintains Kuala Lumpur’s bright dry-season rhythm—great for morning heritage walks through Kampung Attap’s indie art hubs and Petaling Street’s restored shophouses before sunset swims and panoramic skyline cocktails. Razor-sharp dry-season visibility stretches from Park Hyatt’s Merdeka 118 sky lobby across historic Dataran Merdeka, the Petronas Twin Towers, and distant Titiwangsa mountain peaks glowing crimson at dusk.. Direct access to shaded KLCC Park invites morning jogs beneath the Petronas Twin Towers before sunset honey-infused cocktails at Bar Trigona and Yun House’s seasonal dim sum.",
+      "seasonalHighlights": "July maintains Kuala Lumpur’s bright dry-season rhythm—great for morning heritage walks through Kampung Attap’s indie art hubs and Petaling Street’s restored shophouses before sunset swims and panoramic skyline cocktails. Direct access to shaded KLCC Park invites morning jogs beneath the Petronas Twin Towers before sunset honey-infused cocktails at Bar Trigona and Yun House’s seasonal dim sum.",
       "oneTimeEvents": [
         {
           "title": "KL Fashion Week Preview & Zhongshan Building Independent Arts",
@@ -347,7 +347,7 @@
         "art-design",
         "culinary-peak"
       ],
-      "seasonalHighlights": "August finishes the mid-year dry window on a celebratory high: Kuala Lumpur’s skyline glows in national colors, independent galleries launch Merdeka retrospectives, and warm rain-free evenings make rooftop dining and cocktail-bar hopping effortless. Razor-sharp dry-season visibility stretches from Park Hyatt’s Merdeka 118 sky lobby across historic Dataran Merdeka, the Petronas Twin Towers, and distant Titiwangsa mountain peaks glowing crimson at dusk.. Direct access to shaded KLCC Park invites morning jogs beneath the Petronas Twin Towers before sunset honey-infused cocktails at Bar Trigona and Yun House’s seasonal dim sum.",
+      "seasonalHighlights": "August finishes the mid-year dry window on a celebratory high: Kuala Lumpur’s skyline glows in national colors, independent galleries launch Merdeka retrospectives, and warm rain-free evenings make rooftop dining and cocktail-bar hopping effortless. Direct access to shaded KLCC Park invites morning jogs beneath the Petronas Twin Towers before sunset honey-infused cocktails at Bar Trigona and Yun House’s seasonal dim sum.",
       "oneTimeEvents": [
         {
           "title": "KL Fashion Week & Hari Merdeka Countdown at Dataran Merdeka",
@@ -482,10 +482,10 @@
       "seasonalHighlights": "November brings KL’s highest rainfall totals, concentrated almost entirely in dramatic 60-minute afternoon cloudbursts. Smart travelers plan morning cultural walks, retreat for indulgent spa rituals or afternoon tea during storms, and emerge into crisp, rain-washed culinary evenings. During afternoon monsoon storms, Bar Trigona’s jewel-toned glass conservatory and The Spa’s traditional Malay Rotan-bamboo therapies turn Four Seasons Kuala Lumpur into a cocoon of craft and warmth.",
       "oneTimeEvents": [
         {
-          "title": "Deepavali Celebrations & CIMB Artober Art & Soul Fair",
-          "startDate": "2027-11-01",
+          "title": "Kuala Lumpur Contemporary Art, Songket & Design Showcase",
+          "startDate": "2027-11-05",
           "endDate": "2027-11-22",
-          "note": "Festival of Lights feasts give way to Malaysia’s premier contemporary art, royal songket textile, and design showcase."
+          "note": "Malaysia's contemporary galleries, royal songket textile ateliers, and independent design studios open seasonal showcases across the capital ahead of year-end festivities."
         }
       ],
       "topActivities": [
@@ -527,8 +527,8 @@
       "oneTimeEvents": [
         {
           "title": "KLCC & TRX Festive Installations & New Year’s Eve Fireworks",
-          "startDate": "2026-12-05",
-          "endDate": "2026-12-31",
+          "startDate": "2027-12-05",
+          "endDate": "2027-12-31",
           "note": "Monumental holiday trees, philharmonic holiday galas, and synchronized midnight fireworks erupt above the Petronas Towers and Merdeka 118."
         }
       ],

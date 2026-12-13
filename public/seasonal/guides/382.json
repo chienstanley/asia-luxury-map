@@ -217,9 +217,9 @@
       "seasonalHighlights": "Observe candlelit Visakha Bucha temple vigils before May rains transform Khao Phanom Bencha National Park's Huay To Waterfall into roaring tiers. Back at Rayavadee, as May showers cool the peninsula, unwind inside cliffside garden suites with wild Andaman sea-salt scrubs and warm basalt therapies.",
       "oneTimeEvents": [
         {
-          "title": "Outer Andaman Marine Parks Seasonal Closure (May 16–Oct 14)",
-          "startDate": "2027-05-16",
-          "endDate": "2027-10-14",
+          "title": "Outer Andaman Marine Parks Seasonal Closure (May 15–Oct 15)",
+          "startDate": "2027-05-15",
+          "endDate": "2027-10-15",
           "note": "Koh Rok, Similan, Surin, and outer Tarutao reefs close annually for monsoon marine conservation; sheltered limestone lagoons and coastal spas stay open."
         }
       ],
@@ -302,10 +302,10 @@
         "festivals",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "Witness elaborately carved beeswax Lenten candles presented at Krabi monasteries before monks begin their three-month Rains Retreat. Back at Rayavadee, watch dramatic silver rain cascade down sheer karst walls from your Pool Pavilion terrace while dining on bespoke Thai comfort cuisine.",
+      "seasonalHighlights": "Witness elaborately carved beeswax Khao Phansa candles presented at Krabi monasteries before monks begin their three-month Rains Retreat. Back at Rayavadee, watch dramatic silver rain cascade down sheer karst walls from your Pool Pavilion terrace while dining on bespoke Thai comfort cuisine.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & Coastal Wellness Retreats",
+          "title": "Asalha Bucha, Khao Phansa & Coastal Wellness Retreats",
           "startDate": "2027-07-18",
           "endDate": "2027-07-20",
           "note": "Sacred Buddhist Lent temple offerings paired with lush cliffside mist, dramatic sunset clouds, and unhurried southern Thai culinary workshops."
@@ -323,9 +323,9 @@
           "detail": "Swap coastal rain for inland geothermal soaking and lush jungle trails via private boat-and-car transfer."
         },
         {
-          "title": "Asahna Bucha & Khao Phansa Candle Processions (Jul 18–20, 2027)",
+          "title": "Asalha Bucha & Khao Phansa Candle Processions (Jul 18–20, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Witness elaborately carved beeswax Lenten candles presented at Krabi monasteries before monks begin their three-month Rains Retreat."
+          "detail": "Witness elaborately carved beeswax Khao Phansa candles presented at Krabi monasteries before monks begin their three-month Rains Retreat."
         }
       ],
       "insiderTip": "Upgrade to a Pool Pavilion in July for green-season value and a walled garden plunge pool framed by towering limestone rock faces."
@@ -482,14 +482,14 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong & Sea Gypsy (Chao Leh) Loy Ruea Boat Festival",
-          "startDate": "2027-11-14",
-          "endDate": "2027-11-15",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-14",
           "note": "Full-moon krathong launches coincide with the ancestral Urak Lawoi Sea Gypsy Loy Ruea ceremonial wooden-boat floating on Koh Lanta and Koh Lipe."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong Candlelit Cove Ritual on Phranang Beach (Nov 14)",
+          "title": "Loy Krathong Candlelit Cove Ritual on Phranang Beach (Nov 13)",
           "scope": "on-property",
           "detail": "After day-trippers depart at dusk, float handcrafted banana-leaf krathongs beneath towering illuminated cliffs along an almost private bay."
         },
@@ -499,7 +499,7 @@
           "detail": "Join a resort guide after dark on calm November new-moon nights to watch glowing blue plankton sparkle around your fingertips."
         },
         {
-          "title": "Loy Krathong Along Krabi River & Ao Nang (Nov 14, 2027)",
+          "title": "Loy Krathong Along Krabi River & Ao Nang (Nov 13, 2027)",
           "scope": "nearby-cultural",
           "detail": "Float hand-folded banana-leaf krathongs carrying incense and marigolds along the tidal riverfront beneath limestone silhouettes on the full moon."
         }

@@ -313,7 +313,7 @@
       "seasonalHighlights": "Golden illuminations drape Ratchadamnoen Avenue for His Majesty's Birthday right after candlelit Buddhist Lent processions across historic monasteries. Back at Capella Bangkok, spend unhurried July rainy afternoons choosing fresh botanical infusions from the iconic glass-and-brass tea trolley overlooking misty river bends.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & King's Birthday Illuminations",
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
           "startDate": "2027-07-18",
           "endDate": "2027-07-28",
           "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
@@ -331,7 +331,7 @@
           "detail": "Observe monks chanting inside Thonburi's historic white stupa courtyard before cruising past July's illuminated royal riverfronts."
         },
         {
-          "title": "Asahna Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
           "scope": "nearby-cultural",
           "detail": "Golden illuminations drape Ratchadamnoen Avenue for His Majesty's Birthday right after candlelit Buddhist Lent processions across historic monasteries."
         }
@@ -445,10 +445,10 @@
       "seasonalHighlights": "Yellow flags sweep Chinatown for nine days of extraordinary vegan street banquets as Bangkok's premier contemporary art exhibitions launch along the river. Back at Capella Bangkok, celebrate Chinatown's Nine Emperor Gods week (Sep 30–Oct 8) with inspired seasonal vegetable gastronomy from both kitchens.",
       "oneTimeEvents": [
         {
-          "title": "Yaowarat Vegetarian Festival (Nine Emperor Gods) & Art Biennale",
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
           "startDate": "2027-09-30",
           "endDate": "2027-10-08",
-          "note": "Nine days of yellow-flag Chinatown vegan feasts and shrine rituals coinciding with Bangkok's autumn contemporary art season."
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
         }
       ],
       "topActivities": [
@@ -463,7 +463,7 @@
           "detail": "Let a Capella Culturist guide you straight to century-old Chinatown stalls serving yellow-flag vegan delicacies during Bangkok's sacred week."
         },
         {
-          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Bangkok Art Biennale Season",
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries Season",
           "scope": "nearby-cultural",
           "detail": "Yellow flags sweep Chinatown for nine days of extraordinary vegan street banquets as Bangkok's premier contemporary art exhibitions launch along the river."
         }
@@ -490,14 +490,14 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
-          "startDate": "2027-11-14",
+          "startDate": "2027-11-13",
           "endDate": "2027-11-30",
-          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 14, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong Private Villa-Lawn Launch & Vijit Light Show (Nov 14)",
+          "title": "Loy Krathong Private Villa-Lawn Launch & Vijit Light Show (Nov 13)",
           "scope": "on-property",
           "detail": "Craft organic lotus krathongs with Capella Culturists before releasing glowing flames from the riverside garden beneath nightly Vijit drone projections."
         },
@@ -507,12 +507,12 @@
           "detail": "Cruise directly from Capella's private jetty during November's Loy Krathong festivities and nightly drone-light shows."
         },
         {
-          "title": "Loy Krathong (Nov 14, 2027), River Festival & Vijit Chao Phraya Light Show",
+          "title": "Loy Krathong (Nov 13, 2027), River Festival & Vijit Chao Phraya Light Show",
           "scope": "nearby-cultural",
           "detail": "Ten heritage piers host cultural performances for Loy Krathong while nightly drone, laser, and light-mapping projections transform Wat Arun and Rama VIII Bridge."
         }
       ],
-      "insiderTip": "Book your Loy Krathong dinner (Nov 14) at Phra Nakhon 6 weeks ahead—the riverside lawn gives an intimate, magical vantage for both krathongs and Vijit light shows."
+      "insiderTip": "Book your Loy Krathong dinner (Nov 13) at Phra Nakhon 6 weeks ahead—the riverside lawn gives an intimate, magical vantage for both krathongs and Vijit light shows."
     },
     "12": {
       "monthName": "December",

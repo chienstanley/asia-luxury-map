@@ -176,7 +176,7 @@
           "title": "Songkran Water Blessings & Final Month Before Similan Closure",
           "startDate": "2027-04-13",
           "endDate": "2027-04-15",
-          "note": "Traditional scented water blessings and island Songkran parades—plus the final prime month to dive Similan and Surin before May 16 closure."
+          "note": "Traditional scented water blessings and island Songkran parades—plus the final prime month to dive Similan and Surin before May 15 closure."
         }
       ],
       "topActivities": [
@@ -218,8 +218,8 @@
       "oneTimeEvents": [
         {
           "title": "Similan & Surin National Marine Parks Seasonal Closure Begins",
-          "startDate": "2027-05-16",
-          "endDate": "2027-10-14",
+          "startDate": "2027-05-15",
+          "endDate": "2027-10-15",
           "note": "Thailand's Department of National Parks closes Similan and Surin Islands annually for reef regeneration during southwest monsoon swells; sheltered Phang Nga Bay remains open."
         }
       ],
@@ -302,13 +302,13 @@
         "festivals",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "Experience carved beeswax Lenten candle offerings at Wat Chalong and historic Kathu Village's UNESCO-recognized Hokkien-Thai culinary heritage. Back at InterContinental Phuket Resort, go behind the scenes with the culinary team during quiet July afternoons to sample house-fermented garums, kombuchas, and Phuket spices.",
+      "seasonalHighlights": "Experience carved beeswax Khao Phansa candle offerings at Wat Chalong and historic Kathu Village's UNESCO-recognized Hokkien-Thai culinary heritage. Back at InterContinental Phuket Resort, go behind the scenes with the culinary team during quiet July afternoons to sample house-fermented garums, kombuchas, and Phuket spices.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & Phuket Rainforest Waterfall Peak",
+          "title": "Asalha Bucha, Khao Phansa & Phuket Rainforest Waterfall Peak",
           "startDate": "2027-07-18",
           "endDate": "2027-07-20",
-          "note": "Sacred Lenten candle processions at Wat Chalong paired with lush Khao Phra Thaeo rainforest trails and tranquil green-season wellness rates."
+          "note": "Sacred Buddhist Lent candle processions at Wat Chalong paired with lush Khao Phra Thaeo rainforest trails and tranquil green-season wellness rates."
         }
       ],
       "topActivities": [
@@ -323,9 +323,9 @@
           "detail": "Explore Phuket's rich Straits-Chinese tin-mining past and historic Kathu Village street kitchens on rainy July afternoons."
         },
         {
-          "title": "Asahna Bucha & Khao Phansa (Jul 18–20, 2027) & Kathu Street Food",
+          "title": "Asalha Bucha & Khao Phansa (Jul 18–20, 2027) & Kathu Street Food",
           "scope": "nearby-cultural",
-          "detail": "Experience carved beeswax Lenten candle offerings at Wat Chalong and historic Kathu Village's UNESCO-recognized Hokkien-Thai culinary heritage."
+          "detail": "Experience carved beeswax Khao Phansa candle offerings at Wat Chalong and historic Kathu Village's UNESCO-recognized Hokkien-Thai culinary heritage."
         }
       ],
       "insiderTip": "Ask Jaras's sommelier in July for their Thai craft-spirit and organic tea pairings—they elevate southern chili heat brilliantly."
@@ -482,14 +482,14 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong Full Moon & Patong Carnival Opening Season",
-          "startDate": "2027-11-14",
-          "endDate": "2027-11-14",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-13",
           "note": "Northeast trade winds flatten the Andaman Sea just in time for candlelit krathongs drifting from Phuket and Phang Nga beaches under the full moon."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong Candlelit Lotus Ponds & Kamala Beach (Nov 14)",
+          "title": "Loy Krathong Candlelit Lotus Ponds & Kamala Beach (Nov 13)",
           "scope": "on-property",
           "detail": "Float biodegradable krathongs along the resort's sacred hillside reflection pools and Kamala's newly calm November shoreline."
         },
@@ -499,7 +499,7 @@
           "detail": "Catch mid-November's vibrant coastal energy before calm seas welcome early-season coral trips."
         },
         {
-          "title": "Loy Krathong (Nov 14, 2027) & Laguna Phuket Triathlon",
+          "title": "Loy Krathong (Nov 13, 2027) & Laguna Phuket Triathlon",
           "scope": "nearby-cultural",
           "detail": "Float banana-leaf krathongs at Nai Harn Lake, Saphan Hin, and west-coast bays on the full moon while clear skies welcome Phuket's international triathlon."
         }
@@ -543,7 +543,7 @@
           "detail": "Celebrate crisp December skies watching international racing sails off Phuket's southern tip."
         },
         {
-          "title": "Phuket King's Cup Regatta (Early Dec) & Father's Day (Dec 5, 2027)",
+          "title": "Phuket King's Cup Regatta (Early Dec) & National Day & Father's Day (Dec 5, 2027)",
           "scope": "nearby-cultural",
           "detail": "Watch Asia's most prestigious keelboat fleet race off Kata and Phuket's southwestern headlands against crisp blue December skies."
         }

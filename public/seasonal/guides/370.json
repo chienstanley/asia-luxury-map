@@ -57,7 +57,7 @@
         {
           "title": "Private Speedboat Charter to Similan & Surin Islands",
           "scope": "concierge-access",
-          "detail": "Maximize January's flat seas with an early 07:30 departure from Tab Lamu Pier to swim above vibrant granite-reef coral gardens."
+          "detail": "Maximize January's flat seas with an early 07:30 departure from Thap Lamu Pier to swim above vibrant granite-reef coral gardens."
         },
         {
           "title": "Similan & Surin Islands Prime Underwater Visibility",
@@ -126,7 +126,7 @@
         "beach-weather",
         "wildlife-nature"
       ],
-      "seasonalHighlights": "Learn centuries-old free-diving lore in the Surin archipelago and visit the Thai Royal Navy Sea Turtle Conservation Center at Tab Lamu. Back at Devasom Khao Lak Beach Resort & Villas, glide across Devasom's calm freshwater mangrove lagoon before heat rises, spotting kingfishers and monitor lizards along shaded banks.",
+      "seasonalHighlights": "Learn centuries-old free-diving lore in the Surin archipelago and visit the Thai Royal Navy Sea Turtle Conservation Center at Thap Lamu. Back at Devasom Khao Lak Beach Resort & Villas, glide across Devasom's calm freshwater mangrove lagoon before heat rises, spotting kingfishers and monitor lizards along shaded banks.",
       "oneTimeEvents": [
         {
           "title": "Laanta Lanta Heritage Festival & Warm Turquoise Seas",
@@ -149,7 +149,7 @@
         {
           "title": "Moken Sea-Gypsy Village of Koh Surin & Royal Navy Turtle Conservation",
           "scope": "nearby-cultural",
-          "detail": "Learn centuries-old free-diving lore in the Surin archipelago and visit the Thai Royal Navy Sea Turtle Conservation Center at Tab Lamu."
+          "detail": "Learn centuries-old free-diving lore in the Surin archipelago and visit the Thai Royal Navy Sea Turtle Conservation Center at Thap Lamu."
         }
       ],
       "insiderTip": "Take Devasom's complimentary morning kayak out onto the freshwater lagoon at 07:30 in March while the water mirrors the sky."
@@ -217,9 +217,9 @@
       "seasonalHighlights": "Outer marine parks close May 15–Oct 15 for coral recovery; pivot to Ton Chong Fa Waterfall and Visakha Bucha candlelit rituals at Wat Khuk Khak. Back at Devasom Khao Lak Beach Resort & Villas, transition into May's green season with bespoke sound healing, Ayurvedic warm-oil Shirodhara, and deeply restorative Thai herbal baths.",
       "oneTimeEvents": [
         {
-          "title": "Outer Andaman Marine Parks Seasonal Closure (May 16–Oct 14)",
-          "startDate": "2027-05-16",
-          "endDate": "2027-10-14",
+          "title": "Outer Andaman Marine Parks Seasonal Closure (May 15–Oct 15)",
+          "startDate": "2027-05-15",
+          "endDate": "2027-10-15",
           "note": "Koh Rok, Similan, Surin, and outer Tarutao reefs close annually for monsoon marine conservation; sheltered limestone lagoons and coastal spas stay open."
         }
       ],
@@ -302,10 +302,10 @@
         "festivals",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "Drift down clear jungle streams on hand-poled bamboo rafts and witness traditional Lenten candle donations at Phang Nga monasteries. Back at Devasom Khao Lak Beach Resort & Villas, hand-pick organic herbs from the resort's coastal garden and master centuries-old Phang Nga port recipes passed down by Takua Pa elders.",
+      "seasonalHighlights": "Drift down clear jungle streams on hand-poled bamboo rafts and witness traditional Buddhist Lent candle donations at Phang Nga monasteries. Back at Devasom Khao Lak Beach Resort & Villas, hand-pick organic herbs from the resort's coastal garden and master centuries-old Phang Nga port recipes passed down by Takua Pa elders.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & Coastal Wellness Retreats",
+          "title": "Asalha Bucha, Khao Phansa & Coastal Wellness Retreats",
           "startDate": "2027-07-18",
           "endDate": "2027-07-20",
           "note": "Sacred Buddhist Lent temple offerings paired with lush cliffside mist, dramatic sunset clouds, and unhurried southern Thai culinary workshops."
@@ -323,9 +323,9 @@
           "detail": "Drift along clear rainforest rapids poled by local guides and admire Khao Lak's multi-tiered waterfall surging at monsoon peak."
         },
         {
-          "title": "Asahna Bucha & Khao Phansa (Jul 18–20, 2027) & Bamboo Rafting Wang Kiang Koo",
+          "title": "Asalha Bucha & Khao Phansa (Jul 18–20, 2027) & Bamboo Rafting Wang Kiang Koo",
           "scope": "nearby-cultural",
-          "detail": "Drift down clear jungle streams on hand-poled bamboo rafts and witness traditional Lenten candle donations at Phang Nga monasteries."
+          "detail": "Drift down clear jungle streams on hand-poled bamboo rafts and witness traditional Buddhist Lent candle donations at Phang Nga monasteries."
         }
       ],
       "insiderTip": "July's green-season wellness retreats offer exceptional value; schedule sound healing right after an afternoon monsoon downpour."
@@ -364,7 +364,7 @@
         {
           "title": "Royal Thai Navy Sea Turtle Conservation Center & Fishing Pier",
           "scope": "concierge-access",
-          "detail": "Visit Tab Lamu's turtle nursery with resort naturalists and watch coastal longtails unload fresh Andaman catch."
+          "detail": "Visit Thap Lamu's turtle nursery with resort naturalists and watch coastal longtails unload fresh Andaman catch."
         },
         {
           "title": "Little Amazon (Klong Sang Ne) Banyan Canals & Mother's Day (Aug 12, 2027)",
@@ -482,14 +482,14 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong & Sea Gypsy (Chao Leh) Loy Ruea Boat Festival",
-          "startDate": "2027-11-14",
-          "endDate": "2027-11-15",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-14",
           "note": "Full-moon krathong launches coincide with the ancestral Urak Lawoi Sea Gypsy Loy Ruea ceremonial wooden-boat floating on Koh Lanta and Koh Lipe."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong Lantern Reflection Across Devasom Lagoon (Nov 14)",
+          "title": "Loy Krathong Lantern Reflection Across Devasom Lagoon (Nov 13)",
           "scope": "on-property",
           "detail": "Float handcrafted banana-leaf krathongs onto the mirror-still coastal lagoon where Srivijaya arches glow double in the full-moon water."
         },
@@ -499,12 +499,12 @@
           "detail": "Catch November's crisp dawn haze rising over Phang Nga's dramatic karst bay from Samet Nangshe viewpoint before returning for beach sunsets."
         },
         {
-          "title": "Loy Krathong Along Khao Lak Lagoons (Nov 14, 2027) & Turtle Hatchlings",
+          "title": "Loy Krathong Along Khao Lak Lagoons (Nov 13, 2027) & Turtle Hatchlings",
           "scope": "nearby-cultural",
           "detail": "Release organic lotus-and-banana-leaf krathongs onto tranquil coastal lagoons while calm November seas usher in crisp diving visibility."
         }
       ],
-      "insiderTip": "Reserve a lagoon-facing balcony or terrace dinner for Nov 14 Loy Krathong—the calm water doubles every candle flame."
+      "insiderTip": "Reserve a lagoon-facing balcony or terrace dinner for Nov 13 Loy Krathong—the calm water doubles every candle flame."
     },
     "12": {
       "monthName": "December",

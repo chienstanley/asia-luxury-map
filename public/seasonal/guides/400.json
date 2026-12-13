@@ -22,7 +22,7 @@
   "avoidMonths": [
     9
   ],
-  "annualOverview": "An astonishing resort-in-the-city oasis hidden immediately behind Siam Paragon, Siam Kempinski Hotel Bangkok wraps lush tropical gardens and cascading saltwater swimming pools—complete with direct pool-access Cabana Rooms—around Bangkok's shopping heartbeat, anchored by 1* MICHELIN Sra Bua by Kiin Kiin's theatrical modern Thai gastronomy, ALATi Mediterranean dining, and Kempinski The Spa. Crisp Nov–Feb turns its palm-fringed pool lagoons into sunlit bliss, while Mar–Oct rewards Michelin creativity and rain-free Siam Paragon convenience.",
+  "annualOverview": "An astonishing resort-in-the-city oasis hidden immediately behind Siam Paragon, Siam Kempinski Hotel Bangkok wraps lush tropical gardens and cascading saltwater swimming pools—complete with direct pool-access Cabana Rooms—around Bangkok's shopping heartbeat, anchored by 1* MICHELIN Sra Bua by Kiin Kiin's theatrical modern Thai gastronomy, ALATi Mediterranean dining, and Kempinski The Spa. Crisp Nov–Feb turns its palm-fringed pool lagoons into sunlit bliss, while Mar–Oct rewards Michelin creativity and covered-walkway Siam Paragon convenience.",
   "months": {
     "1": {
       "monthName": "January",
@@ -222,7 +222,7 @@
         "monsoon-risk",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "Witness ancient Brahmin rice-harvest rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at Siam Kempinski Hotel Bangkok, watch May's first tropical cloudbursts drench the lush courtyard palms before surrendering to Kempinski The Spa's four-seasons European botanical body rituals and heated stone loungers.",
+      "seasonalHighlights": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at Siam Kempinski Hotel Bangkok, watch May's first tropical cloudbursts drench the lush courtyard palms before surrendering to Kempinski The Spa's four-seasons European botanical body rituals and heated stone loungers.",
       "oneTimeEvents": [
         {
           "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha",
@@ -245,7 +245,7 @@
         {
           "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha (May 20, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Witness ancient Brahmin rice-harvest rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
+          "detail": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
         }
       ],
       "insiderTip": "Ask the Lady in Red concierge in May to reserve Kempinski The Spa's European 'Spring' or 'Summer' seasonal herbal ritual—tailored to restore jet-lagged travelers."
@@ -310,10 +310,10 @@
         "monsoon-risk",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Observe traditional carved-wax Lenten candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen. Back at Siam Kempinski Hotel Bangkok, as July's late-afternoon rains clear over Siam's skyline, experience Sra Bua's newly rotated seasonal tasting menu—reinterpreting humble Thai street classics through Michelin-starred whimsy.",
+      "seasonalHighlights": "Observe traditional carved-wax Buddhist Lent candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen. Back at Siam Kempinski Hotel Bangkok, as July's late-afternoon rains clear over Siam's skyline, experience Sra Bua's newly rotated seasonal tasting menu—reinterpreting humble Thai street classics through Michelin-starred whimsy.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & King's Birthday Illuminations",
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
           "startDate": "2027-07-18",
           "endDate": "2027-07-28",
           "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
@@ -331,9 +331,9 @@
           "detail": "Explore Siam Discovery's Nendo-designed craft concept floors by afternoon, then take a 6-minute tuk-tuk to Banthat Thong Road—Bangkok's hottest Michelin Bib Gourmand night-food street."
         },
         {
-          "title": "Asahna Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Observe traditional carved-wax Lenten candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen."
+          "detail": "Observe traditional carved-wax Buddhist Lent candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen."
         }
       ],
       "insiderTip": "Take a 6-minute evening ride in July to nearby Banthat Thong Road (Chulalongkorn food street) to graze Bangkok's buzziest Bib Gourmand crab omelets and milk-toast cafés."
@@ -445,10 +445,10 @@
       "seasonalHighlights": "Nine days of yellow-flag Chinatown vegan feasts coincide with the opening of Bangkok's flagship contemporary art biennale across central parks and shrines. Back at Siam Kempinski Hotel Bangkok, honor early October's Nine Emperor Gods week with Sra Bua's breathtaking plant-based Michelin tasting menu—proof that Bangkok's Vegetarian Festival reaches haute-cuisine heights.",
       "oneTimeEvents": [
         {
-          "title": "Yaowarat Vegetarian Festival (Nine Emperor Gods) & Art Biennale",
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
           "startDate": "2027-09-30",
           "endDate": "2027-10-08",
-          "note": "Nine days of yellow-flag Chinatown vegan feasts and shrine rituals coinciding with Bangkok's autumn contemporary art season."
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
         }
       ],
       "topActivities": [
@@ -458,12 +458,12 @@
           "detail": "Honor early October's Nine Emperor Gods week with Sra Bua's breathtaking plant-based Michelin tasting menu—proof that Bangkok's Vegetarian Festival reaches haute-cuisine heights."
         },
         {
-          "title": "Bangkok Art Biennale at BACC & Yaowarat Vegetarian Tasting",
+          "title": "Bangkok Autumn Art Galleries at BACC & Yaowarat Vegetarian Tasting",
           "scope": "concierge-access",
-          "detail": "Walk 5 minutes into BACC's flagship October Art Biennale halls by day before taking a short evening ride into Chinatown's glowing nine-day Vegetarian Festival."
+          "detail": "Walk 5 minutes into BACC's flagship October autumn contemporary art exhibitions halls by day before taking a short evening ride into Chinatown's glowing nine-day Vegetarian Festival."
         },
         {
-          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Bangkok Art Biennale",
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries",
           "scope": "nearby-cultural",
           "detail": "Nine days of yellow-flag Chinatown vegan feasts coincide with the opening of Bangkok's flagship contemporary art biennale across central parks and shrines."
         }
@@ -490,24 +490,24 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
-          "startDate": "2027-11-14",
+          "startDate": "2027-11-13",
           "endDate": "2027-11-30",
-          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 14, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong Tropical Lagoon Candlelight & Cool-Season Return (Nov 14)",
+          "title": "Loy Krathong Tropical Lagoon Candlelight & Cool-Season Return (Nov 13)",
           "scope": "on-property",
           "detail": "Celebrate November's dry full moon right inside Siam Kempinski's glowing resort gardens—floating handmade banana-leaf krathongs beneath palm silhouettes in crisp 24°C breezes."
         },
         {
           "title": "Lumphini Park Loy Krathong & Saphan Taksin Vijit Riverboat",
           "scope": "concierge-access",
-          "detail": "Glide direct on the Silom Line BTS from Siam straight to Saphan Taksin Pier on November 14 to watch Vijit Chao Phraya's glowing river light-and-drone spectacle traffic-free."
+          "detail": "Glide direct on the Silom Line BTS from Siam straight to Saphan Taksin Pier on November 13 to watch Vijit Chao Phraya's glowing river light-and-drone spectacle traffic-free."
         },
         {
-          "title": "Loy Krathong at Lumphini & Benjasiri Parks (Nov 14, 2027) & Vijit Chao Phraya",
+          "title": "Loy Krathong at Lumphini & Benjasiri Parks (Nov 13, 2027) & Vijit Chao Phraya",
           "scope": "nearby-cultural",
           "detail": "Float handcrafted banana-leaf krathongs across Lumphini or Benjasiri Park lakes under November's full moon, plus nightly Vijit Chao Phraya river lights."
         }

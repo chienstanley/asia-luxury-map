@@ -217,9 +217,9 @@
       "seasonalHighlights": "Witness Sangka-U sea-gypsy elders build and float a ceremonial Rakam-wood vessel to carry misfortune to sea; Koh Rok & Hin Daeng close May 15–Oct 15. Back at Pimalai Resort & Spa, as outer parks close May 15, retreat into thatched sala pavilions nestled beside a jungle stream for four-hand aromatherapy.",
       "oneTimeEvents": [
         {
-          "title": "Outer Andaman Marine Parks Seasonal Closure (May 16–Oct 14)",
-          "startDate": "2027-05-16",
-          "endDate": "2027-10-14",
+          "title": "Outer Andaman Marine Parks Seasonal Closure (May 15–Oct 15)",
+          "startDate": "2027-05-15",
+          "endDate": "2027-10-15",
           "note": "Koh Rok, Similan, Surin, and outer Tarutao reefs close annually for monsoon marine conservation; sheltered limestone lagoons and coastal spas stay open."
         }
       ],
@@ -305,7 +305,7 @@
       "seasonalHighlights": "Experience quiet Buddhist Lent candle offerings at island monasteries while Klong Chak jungle waterfall swells to peak rainforest drama. Back at Pimalai Resort & Spa, embrace July's deep island stillness in a two-bedroom teak villa with private chef-prepared southern comfort dishes.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & Coastal Wellness Retreats",
+          "title": "Asalha Bucha, Khao Phansa & Coastal Wellness Retreats",
           "startDate": "2027-07-18",
           "endDate": "2027-07-20",
           "note": "Sacred Buddhist Lent temple offerings paired with lush cliffside mist, dramatic sunset clouds, and unhurried southern Thai culinary workshops."
@@ -323,7 +323,7 @@
           "detail": "Join a local naturalist for an easy rain-fed forest walk to cascading pools and rubber-tapping demonstrations."
         },
         {
-          "title": "Asahna Bucha & Khao Phansa (Jul 18–20, 2027) at Wat Saladan",
+          "title": "Asalha Bucha & Khao Phansa (Jul 18–20, 2027) at Wat Saladan",
           "scope": "nearby-cultural",
           "detail": "Experience quiet Buddhist Lent candle offerings at island monasteries while Klong Chak jungle waterfall swells to peak rainforest drama."
         }
@@ -478,12 +478,12 @@
         "beach-weather",
         "shoulder-sweet-spot"
       ],
-      "seasonalHighlights": "A rare cultural double feature: Urak Lawoi sea-gypsy Loi Ruea dances at Sangka-U plus candlelit banana-leaf krathongs launched across Ba Kan Tiang Bay. Back at Pimalai Resort & Spa, join island staff on Nov 14 to weave lotus-and-banana-leaf krathongs and launch them onto calm moonlit tides directly off the resort beach.",
+      "seasonalHighlights": "A rare cultural double feature: Urak Lawoi sea-gypsy Loi Ruea dances at Sangka-U plus candlelit banana-leaf krathongs launched across Ba Kan Tiang Bay. Back at Pimalai Resort & Spa, join island staff on Nov 13 to weave lotus-and-banana-leaf krathongs and launch them onto calm moonlit tides directly off the resort beach.",
       "oneTimeEvents": [
         {
           "title": "Loy Krathong & Sea Gypsy (Chao Leh) Loy Ruea Boat Festival",
-          "startDate": "2027-11-14",
-          "endDate": "2027-11-15",
+          "startDate": "2027-11-13",
+          "endDate": "2027-11-14",
           "note": "Full-moon krathong launches coincide with the ancestral Urak Lawoi Sea Gypsy Loy Ruea ceremonial wooden-boat floating on Koh Lanta and Koh Lipe."
         }
       ],
@@ -491,7 +491,7 @@
         {
           "title": "Loy Krathong Lantern Floating on Ba Kan Tiang Crescent",
           "scope": "on-property",
-          "detail": "Join island staff on Nov 14 to weave lotus-and-banana-leaf krathongs and launch them onto calm moonlit tides directly off the resort beach."
+          "detail": "Join island staff on Nov 13 to weave lotus-and-banana-leaf krathongs and launch them onto calm moonlit tides directly off the resort beach."
         },
         {
           "title": "Eleventh-Moon Sea-Gypsy Festival & Mangrove Sunset",
@@ -499,7 +499,7 @@
           "detail": "Pair Sangka-U's autumn Loi Ruea folk dances with golden November skies over Lanta's sheltered eastern islets."
         },
         {
-          "title": "Eleventh-Moon Chao Leh Loi Ruea & Loy Krathong (Nov 14, 2027)",
+          "title": "Eleventh-Moon Chao Leh Loi Ruea & Loy Krathong (Nov 13, 2027)",
           "scope": "nearby-cultural",
           "detail": "A rare cultural double feature: Urak Lawoi sea-gypsy Loi Ruea dances at Sangka-U plus candlelit banana-leaf krathongs launched across Ba Kan Tiang Bay."
         }

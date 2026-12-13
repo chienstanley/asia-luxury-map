@@ -172,7 +172,7 @@
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
-      "ratingReason": "6～19°C清爽晴朗的高原春日，讓輕井澤森林染上明亮新綠（新綠），空氣格外清新。",
+      "ratingReason": "6～19°C清爽晴朗的高原春日，讓輕井澤森林染上明亮新綠，空氣格外清新。",
       "weather": {
         "tempMinC": 6,
         "tempMaxC": 19,
@@ -340,7 +340,7 @@
           "detail": "細品現採長野林間菇蕈，搭配舊世界與在地酒款。"
         }
       ],
-      "insiderTip": "九月下旬白日銀週過後，適合安排安靜的美術館參訪與露台時光。"
+      "insiderTip": "九月下旬銀週過後，適合安排安靜的美術館參訪與露台時光。"
     },
     "10": {
       "monthName": "十月",

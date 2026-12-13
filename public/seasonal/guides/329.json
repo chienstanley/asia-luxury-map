@@ -222,7 +222,7 @@
         "monsoon-risk",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "Witness ancient Brahmin rice-harvest rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at Rosewood Bangkok, listen to May's first tropical cloudbursts from the hushed sanctuaries of Sense Spa—reviving rare ancient Thai healing traditions with warmed poultices and botanical oils.",
+      "seasonalHighlights": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at Rosewood Bangkok, listen to May's first tropical cloudbursts from the hushed sanctuaries of Sense Spa—reviving rare ancient Thai healing traditions with warmed poultices and botanical oils.",
       "oneTimeEvents": [
         {
           "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha",
@@ -245,7 +245,7 @@
         {
           "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha (May 20, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Witness ancient Brahmin rice-harvest rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
+          "detail": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
         }
       ],
       "insiderTip": "Book Sense, A Rosewood Spa's 'Lost Remedies' ritual in May; its therapists revive centuries-old Thai royal botanical poultices you will not find on standard spa menus."
@@ -310,10 +310,10 @@
         "monsoon-risk",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Observe traditional carved-wax Lenten candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen. Back at Rosewood Bangkok, pair July's late-afternoon downpours with handcrafted truffle dim sum and fragrant oolong teas on the 19th floor as violet clouds part above Ploenchit's skyline.",
+      "seasonalHighlights": "Observe traditional carved-wax Buddhist Lent candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen. Back at Rosewood Bangkok, pair July's late-afternoon downpours with handcrafted truffle dim sum and fragrant oolong teas on the 19th floor as violet clouds part above Ploenchit's skyline.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & King's Birthday Illuminations",
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
           "startDate": "2027-07-18",
           "endDate": "2027-07-28",
           "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
@@ -331,9 +331,9 @@
           "detail": "Walk 7 minutes west or south into Langsuan and Velaa Sindhorn Village between July tropical showers for Bangkok's acclaimed Michelin Bib Gourmand kitchens."
         },
         {
-          "title": "Asahna Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Observe traditional carved-wax Lenten candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen."
+          "detail": "Observe traditional carved-wax Buddhist Lent candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen."
         }
       ],
       "insiderTip": "Ask for an outdoor terrace table at 19F Nan Bei on dry July twilight nights—the sweeping skyline view over Ploenchit after a passing shower is electric."
@@ -445,10 +445,10 @@
       "seasonalHighlights": "Nine days of yellow-flag Chinatown vegan feasts coincide with the opening of Bangkok's flagship contemporary art biennale across central parks and shrines. Back at Rosewood Bangkok, experience Bangkok's Nine Emperor Gods week through exquisite northern-and-southern Chinese plant-based banquet dishes—braised morel mushrooms, handmade tofu, and truffle dumplings.",
       "oneTimeEvents": [
         {
-          "title": "Yaowarat Vegetarian Festival (Nine Emperor Gods) & Art Biennale",
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
           "startDate": "2027-09-30",
           "endDate": "2027-10-08",
-          "note": "Nine days of yellow-flag Chinatown vegan feasts and shrine rituals coinciding with Bangkok's autumn contemporary art season."
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
         }
       ],
       "topActivities": [
@@ -458,12 +458,12 @@
           "detail": "Experience Bangkok's Nine Emperor Gods week through exquisite northern-and-southern Chinese plant-based banquet dishes—braised morel mushrooms, handmade tofu, and truffle dumplings."
         },
         {
-          "title": "Bangkok Art Biennale & Yaowarat Vegetarian Tasting",
+          "title": "Bangkok Autumn Art Galleries & Yaowarat Vegetarian Tasting",
           "scope": "concierge-access",
           "detail": "Explore October's contemporary Biennale works at nearby Central Embassy and Ratchaprasong shrines before a private guided Vegetarian Festival tasting in Yaowarat."
         },
         {
-          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Bangkok Art Biennale",
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries",
           "scope": "nearby-cultural",
           "detail": "Nine days of yellow-flag Chinatown vegan feasts coincide with the opening of Bangkok's flagship contemporary art biennale across central parks and shrines."
         }
@@ -490,24 +490,24 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
-          "startDate": "2027-11-14",
+          "startDate": "2027-11-13",
           "endDate": "2027-11-30",
-          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 14, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong 30F Full-Moon Vinyl & Crisp Terrace Breeze (Nov 14)",
+          "title": "Loy Krathong 30F Full-Moon Vinyl & Crisp Terrace Breeze (Nov 13)",
           "scope": "on-property",
           "detail": "Celebrate dry November's return from Lennon's glowing 30th-floor lounge and Nan Bei's airy outdoor terrace overlooking the full moon above central Bangkok."
         },
         {
           "title": "Lumphini Park Loy Krathong & Vijit Chao Phraya Riverboat",
           "scope": "concierge-access",
-          "detail": "Stroll down Wireless Road to Lumphini Lake on November 14 for full-moon krathong launching, or ride BTS straight to Saphan Taksin Pier for Vijit Chao Phraya's river lights."
+          "detail": "Stroll down Wireless Road to Lumphini Lake on November 13 for full-moon krathong launching, or ride BTS straight to Saphan Taksin Pier for Vijit Chao Phraya's river lights."
         },
         {
-          "title": "Loy Krathong at Lumphini & Benjasiri Parks (Nov 14, 2027) & Vijit Chao Phraya",
+          "title": "Loy Krathong at Lumphini & Benjasiri Parks (Nov 13, 2027) & Vijit Chao Phraya",
           "scope": "nearby-cultural",
           "detail": "Float handcrafted banana-leaf krathongs across Lumphini or Benjasiri Park lakes under November's full moon, plus nightly Vijit Chao Phraya river lights."
         }

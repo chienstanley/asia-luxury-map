@@ -354,7 +354,7 @@
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
-      "ratingReason": "9～18°C涼爽晴朗的天候，帶來山坡寺院紅葉與具代表性的「拼船祭（Betchar Festival）」。",
+      "ratingReason": "9～18°C涼爽晴朗的天候，帶來山坡寺院紅葉與具代表性的「尾道鬼面祭（ベッチャー祭り／Betchar Festival）」。",
       "weather": {
         "tempMinC": 9,
         "tempMaxC": 18,
@@ -365,11 +365,11 @@
         "festivals",
         "culinary-peak"
       ],
-      "seasonalHighlights": "十一月一日至三日舉行的拼船祭充滿熱鬧民俗色彩，其後耕三寺與西國寺等山坡寺院亦迎來紅楓盛期。",
+      "seasonalHighlights": "十一月一日至三日舉行的尾道鬼面祭（ベッチャー祭り）充滿熱鬧民俗色彩，其後耕三寺與西國寺等山坡寺院亦迎來紅楓盛期。",
       "oneTimeEvents": [],
       "topActivities": [
         {
-          "title": "尾道拼船祭（十一月一日至三日）",
+          "title": "尾道鬼面祭（ベッチャー祭り）（十一月一日至三日）",
           "scope": "nearby-cultural",
           "detail": "見證擁有200年歷史的秋季民俗祭典穿梭於歷史街巷。"
         },

@@ -14,6 +14,7 @@
     1,
     2,
     5,
+    8,
     9,
     12
   ],
@@ -109,7 +110,7 @@
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
-      "ratingReason": "溫和的 2–14°C 春日搭配適中降雨，喚醒林間初春野花與大分川畔晚三月櫻花。",
+      "ratingReason": "溫和的 2–14°C 春日搭配適中降雨，喚醒林間初春野花與大分川畔三月下旬櫻花。",
       "weather": {
         "tempMinC": 2,
         "tempMaxC": 14,
@@ -129,7 +130,7 @@
           "detail": "品嚐現採春季山菜與炭烤豐後牛。"
         },
         {
-          "title": "大分川晚三月櫻花散策",
+          "title": "大分川三月下旬櫻花散策",
           "scope": "nearby-cultural",
           "detail": "自旅館漫步 10 分鐘，拍攝粉櫻、油菜花與由布岳交織的春日畫卷。"
         },

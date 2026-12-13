@@ -1000,7 +1000,7 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 1,
-    "openYear": 1990,
+    "openYear": 2026,
     "privateOnsen": false,
     "highlight": "Historic Kyoto hotel with refined Western-style rooms",
     "website": "https://www.imperialhotel.co.jp/kyoto/",
@@ -1714,7 +1714,7 @@ var asiaLuxuryProperties = [
       "chase-edit"
     ],
     "michelinKeys": 0,
-    "openYear": 2020,
+    "openYear": 2027,
     "privateOnsen": false,
     "highlight": "Oceanfront resort on Cape Zanpa with cliff-edge infinity pools",
     "website": "https://www.fourseasons.com/okinawa",
@@ -2105,7 +2105,7 @@ var asiaLuxuryProperties = [
       "amex-fhr"
     ],
     "michelinKeys": 0,
-    "openYear": 2020,
+    "openYear": 2026,
     "privateOnsen": false,
     "highlight": "Nagoya luxury hotel with panoramic city views",
     "website": "https://www.hilton.com/en/hotels/ngoycj-conrad-nagoya/",
@@ -2129,7 +2129,7 @@ var asiaLuxuryProperties = [
       "amex-fhr"
     ],
     "michelinKeys": 0,
-    "openYear": 2020,
+    "openYear": 2025,
     "privateOnsen": false,
     "highlight": "Nagoya hotel near Nagoya Castle with contemporary rooms and easy access to the historic fortress and city attractions.",
     "website": "https://www.espacio.world/",
@@ -3567,7 +3567,7 @@ var asiaLuxuryProperties = [
   {
     "id": 161,
     "name": "Amanoi",
-    "city": "Ninh Van Bay",
+    "city": "Vinh Hy Bay",
     "region": "vietnam-ninavan",
     "country": "Vietnam",
     "type": "resort",
@@ -3584,11 +3584,11 @@ var asiaLuxuryProperties = [
     "michelinKeys": 2,
     "openYear": 2013,
     "privateOnsen": false,
-    "highlight": "Two MICHELIN Keys in Ninh Van Bay National Park with hilltop villas",
+    "highlight": "Two MICHELIN Keys in Nui Chua National Park overlooking Vinh Hy Bay with hilltop villas",
     "website": "https://www.aman.com/resorts/amanoi",
     "nameZh": "安縵諾怡 (Amanoi)",
-    "cityZh": "寧雲灣",
-    "highlightZh": "榮獲米其林二星鑰，隱身主山國家公園與永希灣山海之間，以極致靜謐懸崖別墅聞名"
+    "cityZh": "永熙灣",
+    "highlightZh": "榮獲米其林二星鑰，隱身主山國家公園與永熙灣山海之間，以極致靜謐懸崖別墅聞名"
   },
   {
     "id": 162,
@@ -5040,7 +5040,7 @@ var asiaLuxuryProperties = [
       "michelin-key"
     ],
     "michelinKeys": 2,
-    "openYear": 2015,
+    "openYear": 2025,
     "privateOnsen": false,
     "highlight": "Two MICHELIN Keys in Songshan with contemporary design, dedicated butler service, and refined Chinese and Japanese dining.",
     "website": "https://www.capellahotels.com/taipei",

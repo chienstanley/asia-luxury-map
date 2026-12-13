@@ -1,7 +1,7 @@
 {
   "hotelId": 161,
   "hotelName": "Amanoi",
-  "city": "Ninh Van Bay",
+  "city": "Vinh Hy Bay",
   "country": "Vietnam",
   "researchedAt": "2026-12-10",
   "bestMonths": [
@@ -172,7 +172,7 @@
         "festivals",
         "wildlife-nature"
       ],
-      "seasonalHighlights": "April delivers glass-flat mornings across Vinh Hy and Ninh Van bays, unveiling pristine table corals and reef fish just strokes offshore. Culturally, Cham and Viet pilgrims converge across south-central shrines ahead of the ancient Ponagar festival, while Ninh Thuan’s semi-arid hillsides bloom with wild coastal flora. At Amanoi, Vinh Hy Bay’s Beach Club reef turns crystal-clear for guided snorkeling and Hobie Cat sailing, while Jean-Michel Gathy’s Cliff Pool seems suspended straight over the South China Sea.",
+      "seasonalHighlights": "April delivers glass-flat mornings across Vinh Hy Bay and Nui Chua's protected coves, unveiling pristine table corals and reef fish just strokes offshore. Culturally, Cham and Viet pilgrims converge across south-central shrines ahead of the ancient Ponagar festival, while Ninh Thuan’s semi-arid hillsides bloom with wild coastal flora. At Amanoi, Vinh Hy Bay’s Beach Club reef turns crystal-clear for guided snorkeling and Hobie Cat sailing, while Jean-Michel Gathy’s Cliff Pool seems suspended straight over the South China Sea.",
       "oneTimeEvents": [
         {
           "title": "Thap Ba Ponagar Cham Temple Festival",
@@ -527,8 +527,8 @@
       "oneTimeEvents": [
         {
           "title": "Year-End Festive & Coastal Lantern Gala",
-          "startDate": "2026-12-24",
-          "endDate": "2026-12-31",
+          "startDate": "2027-12-24",
+          "endDate": "2027-12-31",
           "note": "Intimate beachfront candlelit dinners, Vietnamese acoustic ensembles, and New Year’s Eve cliffside fireworks."
         }
       ],

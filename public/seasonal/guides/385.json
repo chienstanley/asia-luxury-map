@@ -313,7 +313,7 @@
       "seasonalHighlights": "Golden illuminations drape Ratchadamnoen Avenue for His Majesty's Birthday right after candlelit Buddhist Lent processions across historic monasteries. Back at Siri Sala Private Thai Villa, invite Bangkok's finest visiting therapists and sound healers into Siri Sala's serene garden pavilions during unhurried July green-season days.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & King's Birthday Illuminations",
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
           "startDate": "2027-07-18",
           "endDate": "2027-07-28",
           "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
@@ -331,7 +331,7 @@
           "detail": "Cruise past Thonburi's towering 69-meter bronze Buddha and July's gilded royal illuminations right from Siri Sala's private dock."
         },
         {
-          "title": "Asahna Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
           "scope": "nearby-cultural",
           "detail": "Golden illuminations drape Ratchadamnoen Avenue for His Majesty's Birthday right after candlelit Buddhist Lent processions across historic monasteries."
         }
@@ -445,10 +445,10 @@
       "seasonalHighlights": "Yellow flags sweep Chinatown for nine days of extraordinary vegan street banquets as Bangkok's premier contemporary art exhibitions launch along the river. Back at Siri Sala Private Thai Villa, celebrate Bangkok's Nine Emperor Gods week (Sep 30–Oct 8) with a bespoke multi-course plant-based Thai banquet crafted exclusively for your group.",
       "oneTimeEvents": [
         {
-          "title": "Yaowarat Vegetarian Festival (Nine Emperor Gods) & Art Biennale",
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
           "startDate": "2027-09-30",
           "endDate": "2027-10-08",
-          "note": "Nine days of yellow-flag Chinatown vegan feasts and shrine rituals coinciding with Bangkok's autumn contemporary art season."
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
         }
       ],
       "topActivities": [
@@ -458,12 +458,12 @@
           "detail": "Celebrate Bangkok's Nine Emperor Gods week (Sep 30–Oct 8) with a bespoke multi-course plant-based Thai banquet crafted exclusively for your group."
         },
         {
-          "title": "Yaowarat Vegetarian Festival & Wat Arun Art Biennale (Oct)",
+          "title": "Yaowarat Vegetarian Festival & Riverfront Heritage Galleries (Oct)",
           "scope": "concierge-access",
           "detail": "Boat directly down to Chinatown's nine-day vegan street banquets (Sep 30–Oct 8) and riverfront contemporary art installations."
         },
         {
-          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Bangkok Art Biennale Season",
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries Season",
           "scope": "nearby-cultural",
           "detail": "Yellow flags sweep Chinatown for nine days of extraordinary vegan street banquets as Bangkok's premier contemporary art exhibitions launch along the river."
         }
@@ -490,14 +490,14 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
-          "startDate": "2027-11-14",
+          "startDate": "2027-11-13",
           "endDate": "2027-11-30",
-          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 14, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong Direct From Your Own Canal Pier (Nov 14)",
+          "title": "Loy Krathong Direct From Your Own Canal Pier (Nov 13)",
           "scope": "on-property",
           "detail": "Craft intricate banana-leaf krathongs in the garden and launch glowing candles directly into the peaceful, lantern-lit Bangkok Noi waterway on the full moon."
         },
@@ -507,7 +507,7 @@
           "detail": "Slip out of Bangkok Noi Canal directly opposite Grand Palace and Wat Arun for November's dazzling nightly drone and light-mapping spectacles."
         },
         {
-          "title": "Loy Krathong (Nov 14, 2027), River Festival & Vijit Chao Phraya Light Show",
+          "title": "Loy Krathong (Nov 13, 2027), River Festival & Vijit Chao Phraya Light Show",
           "scope": "nearby-cultural",
           "detail": "Ten heritage piers host cultural performances for Loy Krathong while nightly drone, laser, and light-mapping projections transform Wat Arun and Rama VIII Bridge."
         }

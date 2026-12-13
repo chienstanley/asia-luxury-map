@@ -22,7 +22,7 @@
     7,
     8
   ],
-  "annualOverview": "坐落於能登島靜謐東岸並俯瞰七尾灣與遠方立山連峰，北陸首間壽司旅宿「一能登島（Hitotsu Notojima）」將八間海景套房與能登出身主廚呈獻的板前割烹（Omakase）相結合；冬季傳奇的寒鰤、牡蠣與松葉蟹，搭配清爽春秋海島 days，構成其最具魅力的季節。",
+  "annualOverview": "坐落於能登島靜謐東岸並俯瞰七尾灣與遠方立山連峰，北陸首間壽司旅宿「一能登島（Hitotsu Notojima）」將八間海景套房與能登出身主廚呈獻的板前割烹（Omakase）相結合；冬季傳奇的寒鰤、牡蠣與松葉蟹，搭配清爽春秋海島時光，構成其最具魅力的季節。",
   "months": {
     "1": {
       "monthName": "一月",
@@ -188,7 +188,7 @@
         "wildlife-nature",
         "shoulder-sweet-spot"
       ],
-      "seasonalHighlights": "列入聯合國教科文組織非物質文化遺產的七尾「青柏祭（Seihaku-sai Dekayama）」於五月三日至五日登場，三座高12公尺、重約20公噸的巨型木造山車巡行市區；五月平穩海況亦適合賞豚與划獨木舟。",
+      "seasonalHighlights": "列入聯合國教科文組織非物質文化遺產的七尾「青柏祭（Seihaku-sai Dekayama）」於五月三日至五日登場，三座高12公尺、重約20公噸的巨型木造山車巡行市區；五月平穩海況亦適合賞海豚與划獨木舟。",
       "oneTimeEvents": [],
       "topActivities": [
         {
@@ -197,7 +197,7 @@
           "detail": "於大地主神社與仙對橋見證日本最大級木造山車在狹窄街角迴轉的壯觀場面。"
         },
         {
-          "title": "七尾灣私人賞豚與海岸遊船",
+          "title": "七尾灣私人賞海豚與海岸遊船",
           "scope": "concierge-access",
           "detail": "於五月明亮陽光與翡翠般平靜海面上，與野生瓶鼻海豚同行。"
         },
@@ -257,7 +257,7 @@
         "monsoon-risk",
         "culinary-peak"
       ],
-      "seasonalHighlights": "七月岩牡蠣、能登鮑魚與香甜海膽進入盛期，清晨海況平穩時亦適合戲水與賞豚。",
+      "seasonalHighlights": "七月岩牡蠣、能登鮑魚與香甜海膽進入盛期，清晨海況平穩時亦適合戲水與賞海豚。",
       "oneTimeEvents": [],
       "topActivities": [
         {
@@ -266,7 +266,7 @@
           "detail": "搭配冰涼石川清酒，享用清冽爽口的夏日能登貝類。"
         },
         {
-          "title": "清晨賞豚與划獨木舟",
+          "title": "清晨賞海豚與划獨木舟",
           "scope": "concierge-access",
           "detail": "上午9:00前趁暑氣升起前出海，於七尾灣與野生海豚相遇。"
         }
@@ -362,7 +362,7 @@
           "detail": "於私密板前品味炭烤喉黑魚與當令日本海秋旬魚鮮。"
         },
         {
-          "title": "晨間海岸散步與賞豚",
+          "title": "晨間海岸散步與賞海豚",
           "scope": "nearby-cultural",
           "detail": "於清爽十月海濱漫步，欣賞平靜灣景與海鳥生態。"
         },

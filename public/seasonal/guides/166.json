@@ -82,7 +82,7 @@
       "tags": [
         "festivals",
         "culinary-peak",
-        "beach-weather"
+        "dry-season"
       ],
       "seasonalHighlights": "February stays brilliantly dry and sun-drenched across Ho Chi Minh City and the southern coast. During Tet week the metropolis hushes to a magical calm before erupting in Cholon’s incense-filled Lantern Festival, while coastal waters along Ba Ria and Con Dao gleam calm and clear. InterContinental Saigon enjoys front-row proximity to Notre-Dame Cathedral’s glowing holiday plaza and Le Duan’s illuminated civic promenade, making evening strolls effortless right outside the lobby.",
       "oneTimeEvents": [
@@ -124,7 +124,7 @@
         "rainLevel": "low"
       },
       "tags": [
-        "beach-weather",
+        "dry-season",
         "art-design",
         "shoulder-sweet-spot"
       ],
@@ -170,13 +170,13 @@
       "tags": [
         "extreme-heat",
         "festivals",
-        "beach-weather"
+        "dry-season"
       ],
       "seasonalHighlights": "April is southern Vietnam’s warmest dry month, with noon temperatures touching 36°C inland while coastal headlands enjoy brisk sea breezes and peak underwater visibility. Travelers pace sightseeing for dawn and twilight, rewarded by festive late-April riverfront illuminations. Steps from shaded Book Street (Duong Sach) and Independence Palace, the hotel pairs crisp architectural sightseeing with afternoon craft-coffee flights and Yu Chu’s hand-pulled noodles.",
       "oneTimeEvents": [
         {
           "title": "Reunification Day Fireworks & Hung Kings Commemoration",
-          "startDate": "2027-04-26",
+          "startDate": "2027-04-16",
           "endDate": "2027-04-30",
           "note": "Riverfront fireworks burst over Saigon River on April 30 alongside traditional banh chung offerings honoring the legendary Hung Kings."
         }
@@ -264,7 +264,7 @@
       "oneTimeEvents": [
         {
           "title": "Doan Ngo Mid-Year Festival & Southern Fruit Culinary Weeks",
-          "startDate": "2027-06-19",
+          "startDate": "2027-06-09",
           "endDate": "2027-06-28",
           "note": "Locals mark the 5th day of the 5th lunar month with fermented sticky rice wine (com ruou), duck dishes, and peak orchard tastings."
         }
@@ -476,7 +476,7 @@
         "rainLevel": "low"
       },
       "tags": [
-        "beach-weather",
+        "dry-season",
         "shoulder-sweet-spot",
         "art-design"
       ],
@@ -521,15 +521,15 @@
       },
       "tags": [
         "festivals",
-        "beach-weather",
+        "dry-season",
         "culinary-peak"
       ],
       "seasonalHighlights": "December brings southern Vietnam’s breeziest, coolest nights (dipping to 22°C) paired with dry, golden afternoons. Downtown Saigon sparkles with festive cathedral light displays and the open-air Hozo Music Festival, while southern beaches glow under calm, crystalline winter sun. InterContinental Saigon enjoys front-row proximity to Notre-Dame Cathedral’s glowing holiday plaza and Le Duan’s illuminated civic promenade, making evening strolls effortless right outside the lobby.",
       "oneTimeEvents": [
         {
           "title": "Saigon Christmas Lights & Hozo International Music Festival",
-          "startDate": "2026-12-12",
-          "endDate": "2026-12-31",
+          "startDate": "2027-12-12",
+          "endDate": "2027-12-31",
           "note": "Notre-Dame Cathedral, Le Loi, and Nguyen Hue shimmer with festive arches, open-air world-music stages, and New Year’s Eve fireworks."
         }
       ],

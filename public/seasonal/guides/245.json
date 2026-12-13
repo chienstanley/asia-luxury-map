@@ -22,14 +22,14 @@
     8,
     9
   ],
-  "annualOverview": "A mid-century-modern 42-room boutique hotel in Kita-Aoyama steps from Gaienmae Station and Meiji Jingu Gaien's iconic Ginkgo Avenue, The Aoyama Grand Hotel pairs complimentary minibar rooms with six buzz-worthy venues: THE BELCOMO, SHIKAKU, Tonkatsu Jun-chan, Aoyama SUSHI KANESAKA, 20th-floor Rossi, and botanical rooftop bar The Top. Its stylish rhythm peaks in spring and autumn when The Top. operates (April–November), while winter closes the rooftop bar.",
+  "annualOverview": "A mid-century-modern 42-room boutique hotel in Kita-Aoyama steps from Gaienmae Station and Meiji Jingu Gaien's iconic Ginkgo Avenue, The Aoyama Grand Hotel pairs complimentary minibar rooms with six buzz-worthy venues: THE BELCOMO, SHIKAKU, Tonkatsu Jun-chan, Aoyama SUSHI KANESAKA, 20th-floor Rossi, and botanical rooftop bar The Top Its stylish rhythm peaks in spring and autumn when The Top operates (April–November), while winter closes the rooftop bar.",
   "months": {
     "1": {
       "monthName": "January",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
-      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear views from 20th-floor Rossi and cozy Omotesando strolling, though rooftop bar The Top. is closed for winter (Dec–Mar).",
+      "ratingReason": "Crisp, sunny winter days (2 to 10°C, low rain) deliver clear views from 20th-floor Rossi and cozy Omotesando strolling, though rooftop bar The Top is closed for winter (Dec–Mar).",
       "weather": {
         "tempMinC": 2,
         "tempMaxC": 10,
@@ -40,7 +40,7 @@
         "art-design",
         "seasonal-closure"
       ],
-      "seasonalHighlights": "Note that 20th-floor botanical rooftop bar The Top. is closed from December through March (reopening April 2027). Indoors, Rossi serves panoramic Italian winter dining, Aoyama SUSHI KANESAKA offers winter Edomae omakase, and Tonkatsu Jun-chan (supervised by Kurogi) serves coveted lunch-only tonkatsu.",
+      "seasonalHighlights": "Note that 20th-floor botanical rooftop bar The Top is closed from December through March (reopening April 2027). Indoors, Rossi serves panoramic Italian winter dining, Aoyama SUSHI KANESAKA offers winter Edomae omakase, and Tonkatsu Jun-chan (supervised by Kurogi) serves coveted lunch-only tonkatsu.",
       "oneTimeEvents": [],
       "topActivities": [
         {
@@ -59,14 +59,14 @@
           "detail": "Walk 10 minutes to Kengo Kuma's bamboo-lined museum and flagship boutiques along Omotesando."
         }
       ],
-      "insiderTip": "Take advantage of the complimentary in-room minibar (restocked daily with craft beer, wine, and snacks), and note that rooftop bar The Top. is closed until April."
+      "insiderTip": "Take advantage of the complimentary in-room minibar (restocked daily with craft beer, wine, and snacks), and note that rooftop bar The Top is closed until April."
     },
     "2": {
       "monthName": "February",
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
-      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer uncrowded access to Aoyama SUSHI KANESAKA, SHIKAKU, and Omotesando's flagship boutiques while The Top. remains closed for winter.",
+      "ratingReason": "Cold, dry skies (3 to 11°C, low rain) offer uncrowded access to Aoyama SUSHI KANESAKA, SHIKAKU, and Omotesando's flagship boutiques while The Top remains closed for winter.",
       "weather": {
         "tempMinC": 3,
         "tempMaxC": 11,
@@ -77,7 +77,7 @@
         "art-design",
         "seasonal-closure"
       ],
-      "seasonalHighlights": "While The Top. remains closed through March, 4th-floor THE BELCOMO buzzes from breakfast through late-night cocktails, and SHIKAKU serves refined winter Japanese counter cuisine.",
+      "seasonalHighlights": "While The Top remains closed through March, 4th-floor THE BELCOMO buzzes from breakfast through late-night cocktails, and SHIKAKU serves refined winter Japanese counter cuisine.",
       "oneTimeEvents": [],
       "topActivities": [
         {
@@ -98,7 +98,7 @@
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",
-      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Aoyama Cemetery's sakura tunnel, though rooftop bar The Top. remains closed until April.",
+      "ratingReason": "Mild spring temperatures (6 to 14°C, moderate rain) bring late-March cherry blossoms to nearby Aoyama Cemetery's sakura tunnel, though rooftop bar The Top remains closed until April.",
       "weather": {
         "tempMinC": 6,
         "tempMaxC": 14,
@@ -130,14 +130,14 @@
           "detail": "Start mild spring mornings with avocado toast, acai bowls, and coffee on the 4th-floor terrace."
         }
       ],
-      "insiderTip": "If experiencing the 20th-floor rooftop bar The Top. is a must, time your spring visit for April rather than March."
+      "insiderTip": "If experiencing the 20th-floor rooftop bar The Top is a must, time your spring visit for April rather than March."
     },
     "4": {
       "monthName": "April",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "peak",
-      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) celebrate the April reopening of 20th-floor botanical rooftop bar The Top. alongside peak Aoyama cherry blossoms.",
+      "ratingReason": "Pleasant spring days (11 to 19°C, moderate rain) celebrate the April reopening of 20th-floor botanical rooftop bar The Top alongside peak Aoyama cherry blossoms.",
       "weather": {
         "tempMinC": 11,
         "tempMaxC": 19,
@@ -148,7 +148,7 @@
         "art-design",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Botanical rooftop bar The Top. reopens for the season in April (happy hour 5:30–7:30 PM, ages 20+), pairing exotic global plants and skyline views with peak spring sakura across Aoyama and Meiji Jingu.",
+      "seasonalHighlights": "Botanical rooftop bar The Top reopens for the season in April (happy hour 5:30–7:30 PM, ages 20+), pairing exotic global plants and skyline views with peak spring sakura across Aoyama and Meiji Jingu.",
       "oneTimeEvents": [
         {
           "title": "DIVA",
@@ -169,14 +169,14 @@
           "detail": "Walk 8 minutes west past flagship buildings by Tadao Ando, SANAA, and Toyo Ito."
         }
       ],
-      "insiderTip": "Book April stays 4 to 6 months ahead—with only 42 rooms, Aoyama Grand sells out quickly once The Top. reopens."
+      "insiderTip": "Book April stays 4 to 6 months ahead—with only 42 rooms, Aoyama Grand sells out quickly once The Top reopens."
     },
     "5": {
       "monthName": "May",
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
-      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes 20th-floor rooftop drinks at The Top. and walking Omotesando's shaded zelkova boulevard effortless once Golden Week clears.",
+      "ratingReason": "Warm, breezy weather (16 to 24°C, moderate rain) makes 20th-floor rooftop drinks at The Top and walking Omotesando's shaded zelkova boulevard effortless once Golden Week clears.",
       "weather": {
         "tempMinC": 16,
         "tempMaxC": 24,
@@ -187,7 +187,7 @@
         "art-design",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Lush emerald leaves shade Omotesando and Meiji Jingu Gaien right outside the hotel, while warm evenings make The Top. one of Tokyo's most stylish open-air rooftop lounges.",
+      "seasonalHighlights": "Lush emerald leaves shade Omotesando and Meiji Jingu Gaien right outside the hotel, while warm evenings make The Top one of Tokyo's most stylish open-air rooftop lounges.",
       "oneTimeEvents": [
         {
           "title": "New Rules of Play: Art, Children, and Society",
@@ -254,7 +254,7 @@
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
-      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday boutique strolling taxing, though breezy evening sessions at 20th-floor The Top. shine after sunset.",
+      "ratingReason": "Intense urban heat and humidity (23 to 31°C, high rain) make midday boutique strolling taxing, though breezy evening sessions at 20th-floor The Top shine after sunset.",
       "weather": {
         "tempMinC": 23,
         "tempMaxC": 31,
@@ -265,7 +265,7 @@
         "monsoon-risk",
         "culinary-peak"
       ],
-      "seasonalHighlights": "After sunset, 20th-floor rooftop bar The Top. catches welcome summer breezes, while THE BELCOMO serves chilled parfaits, iced coffees, and late-night drinks.",
+      "seasonalHighlights": "After sunset, 20th-floor rooftop bar The Top catches welcome summer breezes, while THE BELCOMO serves chilled parfaits, iced coffees, and late-night drinks.",
       "oneTimeEvents": [
         {
           "title": "New Rules of Play: Art, Children, and Society",
@@ -371,7 +371,7 @@
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "high",
-      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes 20th-floor cocktails at The Top. and strolling Omotesando and Minami-Aoyama effortless.",
+      "ratingReason": "Crisp, comfortable autumn air (15 to 22°C, moderate rain) makes 20th-floor cocktails at The Top and strolling Omotesando and Minami-Aoyama effortless.",
       "weather": {
         "tempMinC": 15,
         "tempMaxC": 22,
@@ -382,7 +382,7 @@
         "art-design",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Crisp 20°C evenings make The Top. and THE BELCOMO's terrace shine, while SHIKAKU and Rossi celebrate peak autumn Japanese mushrooms and truffles.",
+      "seasonalHighlights": "Crisp 20°C evenings make The Top and THE BELCOMO's terrace shine, while SHIKAKU and Rossi celebrate peak autumn Japanese mushrooms and truffles.",
       "oneTimeEvents": [
         {
           "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
@@ -421,7 +421,7 @@
         "art-design",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Meiji Jingu Gaien's famous 300-meter Ginkgo Avenue turns blindingly luminous gold right down the street from the hotel, while November 30 marks the final evening of rooftop bar The Top. before its winter closure.",
+      "seasonalHighlights": "Meiji Jingu Gaien's famous 300-meter Ginkgo Avenue turns blindingly luminous gold right down the street from the hotel, while November 30 marks the final evening of rooftop bar The Top before its winter closure.",
       "oneTimeEvents": [
         {
           "title": "Echoes of Antiquity: European Masterpieces from the Princely Collections Liechtenstein",
@@ -449,7 +449,7 @@
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "high",
-      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring sparkling Omotesando Christmas illuminations and festive dining at Rossi and THE BELCOMO, though The Top. is closed for winter.",
+      "ratingReason": "Dry, sunny winter days (5 to 12°C, low rain) bring sparkling Omotesando Christmas illuminations and festive dining at Rossi and THE BELCOMO, though The Top is closed for winter.",
       "weather": {
         "tempMinC": 5,
         "tempMaxC": 12,
@@ -460,7 +460,7 @@
         "festivals",
         "seasonal-closure"
       ],
-      "seasonalHighlights": "Omotesando's zelkova trees glow with 900,000 champagne-gold Christmas lights just 8 minutes west, while Rossi and THE BELCOMO host festive holiday menus (note: The Top. is closed Dec–Mar).",
+      "seasonalHighlights": "Omotesando's zelkova trees glow with 900,000 champagne-gold Christmas lights just 8 minutes west, while Rossi and THE BELCOMO host festive holiday menus (note: The Top is closed Dec–Mar).",
       "oneTimeEvents": [],
       "topActivities": [
         {

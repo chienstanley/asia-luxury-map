@@ -222,7 +222,7 @@
         "monsoon-risk",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "Witness ancient Brahmin rice-harvest rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at The Okura Prestige Bangkok, watch May's first monsoon storms sweep across Bangkok from the 25th floor before unwinding with The Okura Spa's signature heated bamboo therapy and soothing Japanese green-tea wraps.",
+      "seasonalHighlights": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at The Okura Prestige Bangkok, watch May's first monsoon storms sweep across Bangkok from the 25th floor before unwinding with The Okura Spa's signature heated bamboo therapy and soothing Japanese green-tea wraps.",
       "oneTimeEvents": [
         {
           "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha",
@@ -245,7 +245,7 @@
         {
           "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha (May 20, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Witness ancient Brahmin rice-harvest rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
+          "detail": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
         }
       ],
       "insiderTip": "Book an Okura Club Room in May—the 33rd-floor Club Lounge offers tranquil panoramic skyline rain-watching, complimentary pressing, and generous Japanese-inspired evening cocktails."
@@ -310,10 +310,10 @@
         "monsoon-risk",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Observe traditional carved-wax Lenten candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen. Back at The Okura Prestige Bangkok, watch July's late-afternoon downpours break into luminous violet skies from Elements' outdoor cantilevered deck before a refined seven-course French-Japanese tasting menu.",
+      "seasonalHighlights": "Observe traditional carved-wax Buddhist Lent candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen. Back at The Okura Prestige Bangkok, watch July's late-afternoon downpours break into luminous violet skies from Elements' outdoor cantilevered deck before a refined seven-course French-Japanese tasting menu.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & King's Birthday Illuminations",
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
           "startDate": "2027-07-18",
           "endDate": "2027-07-28",
           "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
@@ -331,9 +331,9 @@
           "detail": "Book The Okura Prestige's own luxury Chao Phraya river cruiser for an unforgettable kaiseki dinner cruise beneath July's dramatic post-rain skyline and royal golden lights."
         },
         {
-          "title": "Asahna Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Observe traditional carved-wax Lenten candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen."
+          "detail": "Observe traditional carved-wax Buddhist Lent candle offerings before golden royal illuminations light up Sukhumvit, Ploenchit, and Ratchadamnoen."
         }
       ],
       "insiderTip": "Ask concierge to reserve the Okura Cruise on the Chao Phraya River—sailing past illuminated Wat Arun over authentic kaiseki or teppanyaki is uniquely Okura."
@@ -445,10 +445,10 @@
       "seasonalHighlights": "Nine days of yellow-flag Chinatown vegan feasts coincide with the opening of Bangkok's flagship contemporary art biennale across central parks and shrines. Back at The Okura Prestige Bangkok, celebrate October's clearing skies with rare imported Japanese matsutake mushroom kaiseki—or request refined Zen-inspired shojin ryori plant dishes during Vegetarian Festival week.",
       "oneTimeEvents": [
         {
-          "title": "Yaowarat Vegetarian Festival (Nine Emperor Gods) & Art Biennale",
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
           "startDate": "2027-09-30",
           "endDate": "2027-10-08",
-          "note": "Nine days of yellow-flag Chinatown vegan feasts and shrine rituals coinciding with Bangkok's autumn contemporary art season."
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
         }
       ],
       "topActivities": [
@@ -458,12 +458,12 @@
           "detail": "Celebrate October's clearing skies with rare imported Japanese matsutake mushroom kaiseki—or request refined Zen-inspired shojin ryori plant dishes during Vegetarian Festival week."
         },
         {
-          "title": "Bangkok Art Biennale & Yaowarat Vegetarian Run",
+          "title": "Bangkok Autumn Art Galleries & Yaowarat Vegetarian Run",
           "scope": "concierge-access",
           "detail": "Explore October's contemporary Biennale installations right across neighboring Central Embassy and Ratchaprasong shrines before heading to Chinatown's nine-day Vegetarian Festival."
         },
         {
-          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Bangkok Art Biennale",
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries",
           "scope": "nearby-cultural",
           "detail": "Nine days of yellow-flag Chinatown vegan feasts coincide with the opening of Bangkok's flagship contemporary art biennale across central parks and shrines."
         }
@@ -490,14 +490,14 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
-          "startDate": "2027-11-14",
+          "startDate": "2027-11-13",
           "endDate": "2027-11-30",
-          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 14, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong 25F Full-Moon Pool Glow & Cool-Season Breeze (Nov 14)",
+          "title": "Loy Krathong 25F Full-Moon Pool Glow & Cool-Season Breeze (Nov 13)",
           "scope": "on-property",
           "detail": "Celebrate dry November's arrival beside the starry 25th-floor cantilevered pool, then stroll down Wireless Road for Lumphini Park's serene full-moon krathong float."
         },
@@ -507,7 +507,7 @@
           "detail": "Experience Bangkok's ultimate November 14 Loy Krathong aboard the Okura Cruise on the glowing Chao Phraya River—floating right through Vijit's nightly light and drone shows."
         },
         {
-          "title": "Loy Krathong at Lumphini & Benjasiri Parks (Nov 14, 2027) & Vijit Chao Phraya",
+          "title": "Loy Krathong at Lumphini & Benjasiri Parks (Nov 13, 2027) & Vijit Chao Phraya",
           "scope": "nearby-cultural",
           "detail": "Float handcrafted banana-leaf krathongs across Lumphini or Benjasiri Park lakes under November's full moon, plus nightly Vijit Chao Phraya river lights."
         }

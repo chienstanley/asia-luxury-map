@@ -29,7 +29,7 @@
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
-      "ratingReason": "清冽乾爽的冬日（0–8°C）降雨稀少，於白雪輕覆的鷹峯群山之下暢游熱氣氤氳的戶外溫泉池，令人難以忘懷。",
+      "ratingReason": "清冽乾爽的冬日（0–8°C）降雨稀少，於白雪輕覆的鷹峯群山之下暢遊熱氣氤氳的戶外溫泉池，令人難以忘懷。",
       "weather": {
         "tempMinC": 0,
         "tempMaxC": 8,
@@ -51,7 +51,7 @@
       ],
       "topActivities": [
         {
-          "title": "冬日戶外天然溫泉泳池暢游",
+          "title": "冬日戶外天然溫泉泳池暢遊",
           "scope": "on-property",
           "detail": "於天然加溫的松園溫泉水中悠游，被裊裊水氣與洛北山間清冷空氣溫柔環抱。"
         },
@@ -246,7 +246,7 @@
         {
           "title": "晨間溫泉泳池與溪畔朝食",
           "scope": "on-property",
-          "detail": "在 18°C 清新晨光中於翡翠青楓下暢游，隨後於 TENJIN 享用精緻早餐。"
+          "detail": "在 18°C 清新晨光中於翡翠青楓下暢遊，隨後於 TENJIN 享用精緻早餐。"
         },
         {
           "title": "光悅寺與源光庵新綠散策",
@@ -334,7 +334,7 @@
         {
           "title": "燈火下的夜間溫泉泳池",
           "scope": "on-property",
-          "detail": "避開正午烈日，待日落山風微涼後再入池暢游。"
+          "detail": "避開正午烈日，待日落山風微涼後再入池暢遊。"
         },
         {
           "title": "祇園祭宵山夜遊專車",
@@ -386,7 +386,7 @@
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "low",
-      "ratingReason": "氣溫由暖漸涼（19–27°C），月初雖有颱風降雨風險，但九月下旬提供清幽的平季高性價比。",
+      "ratingReason": "氣溫由暖漸涼（19–27°C），月初雖有颱風降雨風險，但九月下旬提供清幽的平季高 CP 值。",
       "weather": {
         "tempMinC": 19,
         "tempMaxC": 27,

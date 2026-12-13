@@ -222,7 +222,7 @@
         "monsoon-risk",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "Witness ancient Brahmin rice-harvest rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at Park Hyatt Bangkok, watch May's first monsoon storms sweep across Ploenchit's skyline before retreating to PAÑPURI Organic Spa's thermal suites, Japanese-inspired serenity, and organic jasmine-oil massages.",
+      "seasonalHighlights": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries. Back at Park Hyatt Bangkok, watch May's first monsoon storms sweep across Ploenchit's skyline before retreating to PAÑPURI Organic Spa's thermal suites, Japanese-inspired serenity, and organic jasmine-oil massages.",
       "oneTimeEvents": [
         {
           "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha",
@@ -245,7 +245,7 @@
         {
           "title": "Royal Ploughing Ceremony (Raek Na Khwan) & Visakha Bucha (May 20, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Witness ancient Brahmin rice-harvest rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
+          "detail": "Witness ancient Brahmin rice-planting rituals at Sanam Luang in early May and candlelit Visakha Bucha vigils at Bangkok's royal monasteries."
         }
       ],
       "insiderTip": "Book PAÑPURI Organic Spa at least 48 hours ahead on rainy May weekends; its tranquil Japanese-inspired wood-and-stone treatment suites fill up fast with Bangkok locals."
@@ -310,10 +310,10 @@
         "monsoon-risk",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Observe traditional Lenten candle offerings at central temples before golden royal illuminations light up Ratchaprasong and Rajadamri. Back at Park Hyatt Bangkok, pair July's predictable afternoon cloudbursts with crisp cava and Catalan red-prawn rice at Embassy Room just as violet sunset light breaks across Wireless Road.",
+      "seasonalHighlights": "Observe traditional Buddhist Lent candle offerings at central temples before golden royal illuminations light up Ratchaprasong and Rajadamri. Back at Park Hyatt Bangkok, pair July's predictable afternoon cloudbursts with crisp cava and Catalan red-prawn rice at Embassy Room just as violet sunset light breaks across Wireless Road.",
       "oneTimeEvents": [
         {
-          "title": "Asahna Bucha, Khao Phansa & King's Birthday Illuminations",
+          "title": "Asalha Bucha, Khao Phansa & King's Birthday Illuminations",
           "startDate": "2027-07-18",
           "endDate": "2027-07-28",
           "note": "Buddhist Lent candle offerings (Jul 18–20) followed by golden royal light arches glowing across Ratchadamnoen and Wireless Road on Jul 28."
@@ -331,9 +331,9 @@
           "detail": "Step straight downstairs to Central Embassy's Siwilai City Club terrace or cross Ploenchit into Soi Somkid's leafy boutique cafés between July rain showers."
         },
         {
-          "title": "Asahna Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
+          "title": "Asalha Bucha, Khao Phansa (Jul 18–20) & King's Birthday Lights (Jul 28, 2027)",
           "scope": "nearby-cultural",
-          "detail": "Observe traditional Lenten candle offerings at central temples before golden royal illuminations light up Ratchaprasong and Rajadamri."
+          "detail": "Observe traditional Buddhist Lent candle offerings at central temples before golden royal illuminations light up Ratchaprasong and Rajadamri."
         }
       ],
       "insiderTip": "Order the signature red-prawn rice and crisp Catalan vermouth at Embassy Room on a rainy July night—one of central Bangkok's most underrated Mediterranean kitchens."
@@ -445,10 +445,10 @@
       "seasonalHighlights": "Nine days of yellow-flag Chinatown vegan feasts meet the opening of Bangkok's flagship contemporary art biennale across central shrines and galleries. Back at Park Hyatt Bangkok, reclaim the 36th-floor open-air Rooftop Bar as October monsoon clouds clear, preceded by seasonal Catalan autumn truffle and mushroom specials at Embassy Room.",
       "oneTimeEvents": [
         {
-          "title": "Yaowarat Vegetarian Festival (Nine Emperor Gods) & Art Biennale",
+          "title": "Bangkok Vegetarian Festival (Nine Emperor Gods) & Autumn Gallery Season",
           "startDate": "2027-09-30",
           "endDate": "2027-10-08",
-          "note": "Nine days of yellow-flag Chinatown vegan feasts and shrine rituals coinciding with Bangkok's autumn contemporary art season."
+          "note": "Yaowarat (Chinatown) flies yellow flags for nine days of plant-based street gastronomy and Taoist temple rites (Sep 30–Oct 8, 2027), alongside autumn exhibitions across Bangkok's contemporary galleries."
         }
       ],
       "topActivities": [
@@ -458,12 +458,12 @@
           "detail": "Reclaim the 36th-floor open-air Rooftop Bar as October monsoon clouds clear, preceded by seasonal Catalan autumn truffle and mushroom specials at Embassy Room."
         },
         {
-          "title": "Bangkok Art Biennale at Central Embassy & Yaowarat Run",
+          "title": "Bangkok Autumn Art Galleries at Central Embassy & Yaowarat Run",
           "scope": "concierge-access",
           "detail": "Discover October's contemporary Biennale installations right inside Central Embassy's atrium and neighboring shrines before an evening Vegetarian Festival street-food tour in Yaowarat."
         },
         {
-          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Bangkok Art Biennale",
+          "title": "Yaowarat Vegetarian Festival (Sep 30–Oct 8, 2027) & Autumn Art Galleries",
           "scope": "nearby-cultural",
           "detail": "Nine days of yellow-flag Chinatown vegan feasts meet the opening of Bangkok's flagship contemporary art biennale across central shrines and galleries."
         }
@@ -490,24 +490,24 @@
       "oneTimeEvents": [
         {
           "title": "Loy Krathong Full Moon & Vijit Chao Phraya River Lights",
-          "startDate": "2027-11-14",
+          "startDate": "2027-11-13",
           "endDate": "2027-11-30",
-          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 14, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
+          "note": "Float banana-leaf krathongs across Lumphini Lake and the Chao Phraya on Nov 13, with nightly architectural light-and-drone spectacles at Wat Arun and Rama VIII Bridge."
         }
       ],
       "topActivities": [
         {
-          "title": "Loy Krathong 36F Full-Moon Toast & Cool-Season Poolside (Nov 14)",
+          "title": "Loy Krathong 36F Full-Moon Toast & Cool-Season Poolside (Nov 13)",
           "scope": "on-property",
           "detail": "Celebrate dry November's arrival beside the sun-warmed 40m infinity pool by day and under November 14's luminous full moon from Bangkok's sleekest rooftop bar by night."
         },
         {
           "title": "Lumphini Park Loy Krathong & Chao Phraya Vijit Lights",
           "scope": "concierge-access",
-          "detail": "Walk 10 minutes down Wireless Road to Lumphini Lake on November 14 for full-moon krathong launching, or glide by BTS to Saphan Taksin Pier for Vijit Chao Phraya's river light show."
+          "detail": "Walk 10 minutes down Wireless Road to Lumphini Lake on November 13 for full-moon krathong launching, or glide by BTS to Saphan Taksin Pier for Vijit Chao Phraya's river light show."
         },
         {
-          "title": "Loy Krathong at Lumphini Park (Nov 14, 2027) & Vijit Chao Phraya",
+          "title": "Loy Krathong at Lumphini Park (Nov 13, 2027) & Vijit Chao Phraya",
           "scope": "nearby-cultural",
           "detail": "Float natural banana-leaf krathongs across nearby Lumphini Lake under November's full moon, plus nightly Vijit Chao Phraya river light shows."
         }

@@ -73,7 +73,7 @@
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "low",
-      "ratingReason": "Wet-season showers continue with lush landscapes, minimal crowds, and festive Chinese-Balinese Lunar New Year syncretism.",
+      "ratingReason": "Monsoon rains drape Central Java's Kedu Plain in emerald green with minimal crowds, misty Borobudur dawns, and festive Lunar New Year heritage in Magelang and Yogyakarta.",
       "weather": {
         "tempMinC": 23,
         "tempMaxC": 30,
@@ -425,7 +425,7 @@
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
-      "ratingReason": "Warm, predominantly dry days culminate in the world-renowned Ubud Writers & Readers Festival—Southeast Asia’s intellectual summit.",
+      "ratingReason": "Warm, clear late dry-season days showcase dramatic Merapi panoramas, golden Borobudur sunrises, and vibrant Javanese court arts in nearby Yogyakarta.",
       "weather": {
         "tempMinC": 23,
         "tempMaxC": 31,
@@ -513,7 +513,7 @@
       "propertyStatus": "open",
       "visitRating": 2,
       "crowdLevel": "peak",
-      "ratingReason": "Warm tropical showers alternate with bright festive sunbeams, framing lavish candlelit jungle banquets and beachfront New Year galas.",
+      "ratingReason": "Tropical afternoon showers alternate with luminous mornings, setting a dramatic backdrop for year-end gamelan performances and candlelit limestone-colonnade feasts facing Borobudur.",
       "weather": {
         "tempMinC": 23,
         "tempMaxC": 30,
@@ -528,8 +528,8 @@
       "oneTimeEvents": [
         {
           "title": "Central Java Gamelan & Ancient Temple Heritage Season",
-          "startDate": "2026-12-10",
-          "endDate": "2026-12-20",
+          "startDate": "2027-12-10",
+          "endDate": "2027-12-20",
           "note": "Intimate gamelan recitals echo across Amanjiwo’s rotunda while misty Kedu Plain temples glow after tropical showers."
         }
       ],

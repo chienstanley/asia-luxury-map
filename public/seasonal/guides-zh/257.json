@@ -162,7 +162,7 @@
       "propertyStatus": "open",
       "visitRating": 3,
       "crowdLevel": "moderate",
-      "ratingReason": "6～19°C清爽晴朗的高原春日，讓輕井澤森林染上明亮新綠（新綠）。",
+      "ratingReason": "6～19°C清爽晴朗的高原春日，讓輕井澤森林染上明亮新綠。",
       "weather": {
         "tempMinC": 6,
         "tempMaxC": 19,
@@ -325,7 +325,7 @@
           "detail": "細品現採信州林間菇蕈與香甜秋果。"
         }
       ],
-      "insiderTip": "九月下旬白日銀週過後，酒廊時段較為清幽，餐飲預約亦更具彈性。"
+      "insiderTip": "九月下旬銀週過後，酒廊時段較為清幽，餐飲預約亦更具彈性。"
     },
     "10": {
       "monthName": "十月",
