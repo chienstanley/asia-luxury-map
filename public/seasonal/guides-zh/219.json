@@ -91,7 +91,7 @@
           "detail": "透過禮賓部安排，體驗私人日式品茶文化。"
         }
       ],
-      "insiderTip": "住客可請禮賓部協助預約 SÉZANNE 餐期，確認2月10日以後日期後建議盡早聯繫。"
+      "insiderTip": "住客可請禮賓部協助預約 SÉZANNE 餐期，確認2月10日以後日期後建議盡早聯絡。"
     },
     "3": {
       "monthName": "三月",
@@ -254,7 +254,7 @@
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
-      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合空調米其林餐飲與地下通道往返。",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合冷氣米其林餐飲與地下通道往返。",
       "weather": {
         "tempMinC": 23,
         "tempMaxC": 31,
@@ -271,7 +271,7 @@
           "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
           "startDate": "2027-04-29",
           "endDate": "2027-09-23",
-          "note": "於森美術館舉行的空調當代藝術展。"
+          "note": "於森美術館舉行的冷氣當代藝術展。"
         }
       ],
       "topActivities": [
@@ -283,7 +283,7 @@
         {
           "title": "八重洲與銀座地下購物散步",
           "scope": "nearby-cultural",
-          "detail": "自地下通道前往空調商場與精品店。"
+          "detail": "自地下通道前往冷氣商場與精品店。"
         }
       ],
       "insiderTip": "SÉZANNE 接待13歲以上賓客且不提供客製化飲食調整，家庭聚餐可優先考慮 MAISON MARUNOUCHI。"
