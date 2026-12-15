@@ -1,149 +1,688 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="theme-color" content="#181614" />
-  <title>Asia Luxury Atlas — 376 Michelin Key Hotels, Ryokans &amp; 12-Month Seasonal Guides</title>
-  <meta name="description" content="Explore 376 Michelin Key hotels, ryokans, Amex FHR &amp; Chase Edit resorts across 12 Asian countries with 12-month seasonal guides and your travel passport." />
-  <meta name="keywords" content="Asia luxury hotels, Michelin Key hotels Asia, Michelin Key Japan, Amex FHR Asia, Chase The Edit hotels, luxury ryokans Japan, Thailand luxury resorts, Singapore luxury hotels, South Korea luxury hotels, Taiwan luxury hotels, Bali luxury resorts, 亞洲奢華旅宿誌, 亞洲頂級酒店地圖, 米其林星鑰酒店, 日本奢華溫泉旅館, 台灣頂級飯店" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-  <meta name="author" content="Asia Luxury Atlas" />
-  <link rel="canonical" id="canonical-link" href="https://chienstanley.github.io/asia-luxury-map/" />
-  <link rel="alternate" hreflang="en" href="https://chienstanley.github.io/asia-luxury-map/" />
-  <link rel="alternate" hreflang="zh-Hant" href="https://chienstanley.github.io/asia-luxury-map/?lang=zh-TW" />
-  <link rel="alternate" hreflang="x-default" href="https://chienstanley.github.io/asia-luxury-map/" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#142038">
+<title>Asia Luxury Hotels &amp; Resorts — Interactive Map of 376 Michelin Key, FHR &amp; Ryokan Stays</title>
+<meta name="description" content="Explore 376 curated luxury hotels, resorts, and ryokans across 12 Asian countries. Filter by Michelin Keys, Amex FHR, Chase The Edit, private onsen, and 12-month seasonal guides, and track your stays with your personal Travel Passport.">
+<meta name="keywords" content="Asia luxury hotels, Michelin Key hotels Asia, Michelin Key Japan, Amex FHR Asia, Chase The Edit hotels, luxury ryokans Japan, Thailand luxury resorts, Singapore luxury hotels, South Korea luxury hotels, Taiwan luxury hotels, Bali luxury resorts, 亞洲頂級飯店地圖, 米其林星鑰飯店, 日本奢華溫泉旅館, 台灣頂級飯店">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Asia Luxury Map">
+<link rel="canonical" id="canonical-link" href="https://chienstanley.github.io/asia-luxury-map/">
+<link rel="alternate" hreflang="en" href="https://chienstanley.github.io/asia-luxury-map/">
+<link rel="alternate" hreflang="zh-Hant" href="https://chienstanley.github.io/asia-luxury-map/?lang=zh-TW">
+<link rel="alternate" hreflang="x-default" href="https://chienstanley.github.io/asia-luxury-map/">
 
-  <!-- OpenGraph / Social Share Cards -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Asia Luxury Atlas" />
-  <meta property="og:url" content="https://chienstanley.github.io/asia-luxury-map/" />
-  <meta property="og:title" content="Asia Luxury Atlas — 376 Michelin Key Hotels, Ryokans &amp; Seasonal Guides" />
-  <meta property="og:description" content="Explore 376 Michelin Key hotels, ryokans, Amex FHR &amp; Chase Edit resorts across 12 Asian countries with 12-month seasonal guides and your travel passport." />
-  <meta property="og:image" content="https://chienstanley.github.io/asia-luxury-map/og-card.jpg" />
-  <meta property="og:image:width" content="1408" />
-  <meta property="og:image:height" content="768" />
-  <meta property="og:image:alt" content="Cartographic atlas of East and Southeast Asia highlighting luxury hotel destinations including Tokyo, Kyoto, Seoul, Taipei, Bangkok, Singapore, and Bali" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="zh_TW" />
+<!-- OpenGraph / Social Share Cards -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Asia Luxury Map">
+<meta property="og:url" content="https://chienstanley.github.io/asia-luxury-map/">
+<meta property="og:title" content="Asia Luxury Hotels &amp; Resorts — Interactive Map (376 Curated Stays)">
+<meta property="og:description" content="Discover 376 Michelin Key hotels, luxury ryokans, Amex FHR &amp; Chase The Edit properties across 12 Asian countries with bilingual 12-month seasonal cultural guides and personal Travel Passport.">
+<meta property="og:image" content="https://chienstanley.github.io/asia-luxury-map/og-card.jpg">
+<meta property="og:image:width" content="1408">
+<meta property="og:image:height" content="768">
+<meta property="og:image:alt" content="Cartographic atlas of East and Southeast Asia highlighting luxury hotel destinations including Tokyo, Kyoto, Seoul, Taipei, Bangkok, Singapore, and Bali">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
 
-  <!-- Twitter / X Cards -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Asia Luxury Atlas — 376 Michelin Key Hotels, Ryokans &amp; Seasonal Guides" />
-  <meta name="twitter:description" content="Explore 376 Michelin Key hotels, ryokans, Amex FHR &amp; Chase Edit resorts across 12 Asian countries with 12-month seasonal guides and your travel passport." />
-  <meta name="twitter:image" content="https://chienstanley.github.io/asia-luxury-map/og-card.jpg" />
-  <meta name="twitter:image:alt" content="Cartographic atlas of Asia luxury hotel destinations" />
+<!-- Twitter / X Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Asia Luxury Hotels &amp; Resorts — Interactive Map (376 Curated Stays)">
+<meta name="twitter:description" content="Explore 376 Michelin Key hotels, ryokans, Amex FHR &amp; Chase Edit resorts across 12 Asian countries with 12-month seasonal guides and your travel passport.">
+<meta name="twitter:image" content="https://chienstanley.github.io/asia-luxury-map/og-card.jpg">
+<meta name="twitter:image:alt" content="Cartographic atlas of Asia luxury hotel destinations">
 
-  <!-- Structured Data (Schema.org JSON-LD) -->
-  <script type="application/ld+json" id="site-jsonld">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebApplication",
-        "@id": "https://chienstanley.github.io/asia-luxury-map/#webapp",
-        "name": "Asia Luxury Atlas",
-        "alternateName": ["Asia Luxury Map", "亞洲奢華旅宿誌", "亞洲頂級酒店地圖"],
-        "url": "https://chienstanley.github.io/asia-luxury-map/",
-        "image": "https://chienstanley.github.io/asia-luxury-map/og-card.jpg",
-        "description": "Explore 376 Michelin Key hotels, ryokans, Amex FHR & Chase Edit resorts across 12 Asian countries with 12-month seasonal guides and your travel passport.",
-        "applicationCategory": "TravelApplication",
-        "operatingSystem": "All",
-        "inLanguage": ["en", "zh-TW"],
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "featureList": [
-          "Interactive map of 376 luxury hotels, resorts, and ryokans across 12 Asian countries",
-          "Filter by Michelin Keys (1, 2, and 3 Keys), Amex Fine Hotels + Resorts (FHR), Chase The Edit, hotel loyalty chains, and private onsen",
-          "Deep-research bilingual (English and Traditional Chinese) 12-month seasonal and cultural guides for every property",
-          "Personal Asia Luxury Travel Passport to track Been There stays, optional star ratings, and cloud-synced Trip Shortlists"
-        ]
+<!-- Structured Data (Schema.org JSON-LD) -->
+<script type="application/ld+json" id="site-jsonld">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://chienstanley.github.io/asia-luxury-map/#webapp",
+      "name": "Asia Luxury Hotels & Resorts — Interactive Map",
+      "alternateName": ["Asia Luxury Map", "亞洲頂級飯店地圖"],
+      "url": "https://chienstanley.github.io/asia-luxury-map/",
+      "image": "https://chienstanley.github.io/asia-luxury-map/og-card.jpg",
+      "description": "Interactive luxury travel map covering 376 curated hotels, resorts, and ryokans across 12 Asian countries with Michelin Keys, Amex FHR, Chase The Edit, bilingual 12-month seasonal guides, and personal Travel Passport tracking.",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "All",
+      "inLanguage": ["en", "zh-TW"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "ItemList",
-        "@id": "https://chienstanley.github.io/asia-luxury-map/#destinations",
-        "name": "Asian Destinations Covered in Asia Luxury Atlas",
-        "numberOfItems": 12,
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Japan Luxury Hotels & Ryokans" },
-          { "@type": "ListItem", "position": 2, "name": "Thailand Luxury Hotels & Resorts" },
-          { "@type": "ListItem", "position": 3, "name": "Indonesia & Bali Luxury Resorts" },
-          { "@type": "ListItem", "position": 4, "name": "Vietnam Luxury Resorts & Hotels" },
-          { "@type": "ListItem", "position": 5, "name": "Singapore Luxury Hotels" },
-          { "@type": "ListItem", "position": 6, "name": "South Korea Luxury Hotels" },
-          { "@type": "ListItem", "position": 7, "name": "Taiwan Luxury Hotels & Hot Spring Resorts" },
-          { "@type": "ListItem", "position": 8, "name": "Malaysia Luxury Hotels & Resorts" },
-          { "@type": "ListItem", "position": 9, "name": "Philippines Luxury Resorts & Hotels" },
-          { "@type": "ListItem", "position": 10, "name": "Cambodia Luxury Hotels & Resorts" },
-          { "@type": "ListItem", "position": 11, "name": "Laos Heritage Luxury Hotels" },
-          { "@type": "ListItem", "position": 12, "name": "Bhutan Luxury Lodges & Resorts" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://chienstanley.github.io/asia-luxury-map/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which Asian countries and luxury hotel programs are included on Asia Luxury Atlas?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Asia Luxury Atlas covers 376 curated luxury hotels, resorts, and traditional ryokans across 12 Asian countries: Japan, Thailand, Indonesia, Vietnam, Singapore, South Korea, Taiwan, Malaysia, the Philippines, Cambodia, Laos, and Bhutan. Properties can be filtered by Michelin Keys, Amex Fine Hotels + Resorts (FHR), Chase The Edit, private onsen, and loyalty chains."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do the 12-month seasonal and cultural guides help plan a trip?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Every single property includes a month-by-month seasonal guide in both English and Traditional Chinese, detailing prime travel months, weather and crowd levels, dated local festivals, on-property cultural experiences, and insider concierge tips."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I track hotels I have stayed at and save a trip shortlist across devices?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. You can browse freely without an account, and sign in with Google to save your Been There stays, optional star ratings, collector passport rank, and Trip Shortlist to the cloud across all your devices."
-            }
+      "featureList": [
+        "Interactive map of 376 luxury hotels, resorts, and ryokans across 12 Asian countries",
+        "Filter by Michelin Keys (1, 2, and 3 Keys), Amex Fine Hotels + Resorts (FHR), Chase The Edit, hotel loyalty chains, and private onsen",
+        "Deep-research bilingual (English and Traditional Chinese) 12-month seasonal and cultural guides for every property",
+        "Personal Asia Luxury Travel Passport to track Been There stays, optional star ratings, and cloud-synced Trip Shortlists"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://chienstanley.github.io/asia-luxury-map/#destinations",
+      "name": "Asian Destinations Covered in Asia Luxury Map",
+      "numberOfItems": 12,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Japan Luxury Hotels & Ryokans" },
+        { "@type": "ListItem", "position": 2, "name": "Thailand Luxury Hotels & Resorts" },
+        { "@type": "ListItem", "position": 3, "name": "Indonesia & Bali Luxury Resorts" },
+        { "@type": "ListItem", "position": 4, "name": "Vietnam Luxury Resorts & Hotels" },
+        { "@type": "ListItem", "position": 5, "name": "Singapore Luxury Hotels" },
+        { "@type": "ListItem", "position": 6, "name": "South Korea Luxury Hotels" },
+        { "@type": "ListItem", "position": 7, "name": "Taiwan Luxury Hotels & Hot Spring Resorts" },
+        { "@type": "ListItem", "position": 8, "name": "Malaysia Luxury Hotels & Resorts" },
+        { "@type": "ListItem", "position": 9, "name": "Philippines Luxury Resorts & Hotels" },
+        { "@type": "ListItem", "position": 10, "name": "Cambodia Luxury Hotels & Resorts" },
+        { "@type": "ListItem", "position": 11, "name": "Laos Heritage Luxury Hotels" },
+        { "@type": "ListItem", "position": 12, "name": "Bhutan Luxury Lodges & Resorts" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://chienstanley.github.io/asia-luxury-map/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which Asian countries and luxury hotel programs are included on Asia Luxury Map?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Asia Luxury Map covers 376 curated luxury hotels, resorts, and traditional ryokans across 12 Asian countries: Japan, Thailand, Indonesia, Vietnam, Singapore, South Korea, Taiwan, Malaysia, the Philippines, Cambodia, Laos, and Bhutan. Properties can be filtered by Michelin Keys, Amex Fine Hotels + Resorts (FHR), Chase The Edit, private onsen, and loyalty chains."
           }
-        ]
-      }
-    ]
+        },
+        {
+          "@type": "Question",
+          "name": "How do the 12-month seasonal and cultural guides help plan a trip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every single property includes a month-by-month seasonal guide in both English and Traditional Chinese, detailing prime travel months, weather and crowd levels, dated local festivals, on-property cultural experiences, and insider concierge tips."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I track hotels I have stayed at and save a trip shortlist across devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can browse freely without an account, and sign in with Google to save your Been There stays, optional star ratings, collector passport rank, and Trip Shortlist to the cloud across all your devices."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="./atlas-base.css" />
+
+<style>
+/* ── Map Typography, Cluster & Layout Polish ──────────────── */
+:root {
+  --font: 'Plus Jakarta Sans', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+}
+
+#map-wrap {
+  background: #D4E4EE;
+}
+
+/* Unified top floating toolbar (consistent 38px height, crisp 10px radius, 16px edge insets) */
+#map-top-controls {
+  top: 16px;
+  left: 16px;
+  right: 72px;
+  gap: 8px;
+  align-items: center;
+}
+
+.map-toolbar-divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(20, 32, 56, 0.14);
+  margin: 0 2px;
+  flex-shrink: 0;
+}
+
+.map-pill-btn {
+  height: 38px;
+  padding: 0 13px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(20, 32, 56, 0.11);
+  box-shadow: 0 2px 10px rgba(16, 26, 46, 0.08);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--navy);
+  transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+
+.map-pill-btn:hover {
+  background: #FFFFFF;
+  border-color: rgba(182, 145, 64, 0.65);
+  box-shadow: 0 4px 14px rgba(16, 26, 46, 0.12);
+}
+
+#sidebar-toggle {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+}
+
+.month-select-pill {
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(20, 32, 56, 0.11);
+  box-shadow: 0 2px 10px rgba(16, 26, 46, 0.08);
+  gap: 7px;
+  font-size: 12.5px;
+  transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.month-select-pill:hover {
+  background: #FFFFFF;
+  border-color: rgba(182, 145, 64, 0.65);
+}
+
+.month-select-pill select {
+  font-size: 12.5px;
+  font-weight: 600;
+  padding-right: 2px;
+}
+
+.quick-filters {
+  gap: 7px;
+  padding: 0;
+}
+
+.quick-pill {
+  height: 38px;
+  padding: 0 13px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(20, 32, 56, 0.11);
+  box-shadow: 0 2px 10px rgba(16, 26, 46, 0.08);
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #243045;
+  letter-spacing: 0.01em;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.quick-pill i {
+  font-size: 11.5px;
+  opacity: 0.82;
+}
+
+.quick-pill:hover {
+  background: #FFFFFF;
+  border-color: rgba(182, 145, 64, 0.65);
+  color: var(--navy);
+  box-shadow: 0 4px 14px rgba(16, 26, 46, 0.12);
+}
+
+.quick-pill.active i {
+  opacity: 1;
+}
+
+/* Harmonized top-right Leaflet zoom & fit-bounds controls */
+.leaflet-top.leaflet-right .leaflet-control {
+  margin-top: 16px !important;
+  margin-right: 16px !important;
+}
+
+.leaflet-top.leaflet-right .leaflet-control + .leaflet-control {
+  margin-top: 8px !important;
+}
+
+.leaflet-bar {
+  border: 1px solid rgba(20, 32, 56, 0.11) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 2px 10px rgba(16, 26, 46, 0.08) !important;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+}
+
+.leaflet-bar a,
+.leaflet-fit-btn {
+  width: 36px !important;
+  height: 36px !important;
+  line-height: 36px !important;
+  font-size: 14px !important;
+  font-weight: 600;
+  color: var(--navy) !important;
+  background: transparent !important;
+  border-bottom-color: rgba(20, 32, 56, 0.09) !important;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.leaflet-bar a:hover,
+.leaflet-fit-btn:hover {
+  background: #FFFFFF !important;
+  color: var(--gold-dark) !important;
+}
+
+/* Harmonized bottom-left Legend & bottom-right Map Style Switcher */
+.legend {
+  bottom: 16px;
+  left: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(20, 32, 56, 0.11);
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 10px rgba(16, 26, 46, 0.08);
+  min-width: 112px;
+}
+
+.legend h4 {
+  height: 38px;
+  padding: 0 13px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--navy);
+}
+
+.map-style-switcher {
+  bottom: 28px;
+  right: 16px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(20, 32, 56, 0.11);
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 10px rgba(16, 26, 46, 0.08);
+  gap: 7px;
+}
+
+.map-style-switcher select {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.leaflet-control-attribution {
+  font-family: var(--font) !important;
+  font-size: 10px !important;
+  color: rgba(20, 32, 56, 0.62) !important;
+  background: rgba(255, 255, 255, 0.78) !important;
+  backdrop-filter: blur(6px);
+  padding: 2px 8px !important;
+  border-top-left-radius: 6px;
+}
+
+.leaflet-control-attribution a {
+  color: rgba(20, 32, 56, 0.74) !important;
+}
+
+/* Proportional, non-overlapping cluster bubbles & visited badges */
+.marker-cluster {
+  border-radius: 999px !important;
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.marker-cluster:hover {
+  transform: scale(1.06);
+  z-index: 900 !important;
+}
+
+.marker-cluster-small {
+  background: rgba(20, 32, 56, 0.15) !important;
+}
+
+.marker-cluster-medium {
+  background: rgba(20, 32, 56, 0.17) !important;
+}
+
+.marker-cluster-large {
+  background: rgba(20, 32, 56, 0.2) !important;
+}
+
+.marker-cluster-small div,
+.marker-cluster-medium div,
+.marker-cluster-large div {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 999px !important;
+  background: linear-gradient(145deg, #182744 0%, #0F1A2E 100%) !important;
+  color: #FFFFFF !important;
+  font-family: var(--font) !important;
+  font-weight: 700 !important;
+  font-variant-numeric: tabular-nums !important;
+  letter-spacing: -0.02em;
+  line-height: 1 !important;
+  border: 1.75px solid rgba(216, 178, 94, 0.78) !important;
+  box-shadow: 0 3px 10px rgba(16, 26, 46, 0.28);
+  position: relative;
+}
+
+.marker-cluster-small div {
+  width: 30px !important;
+  height: 30px !important;
+  margin-left: 4px !important;
+  margin-top: 4px !important;
+  font-size: 11.5px !important;
+}
+
+.marker-cluster-medium div {
+  width: 36px !important;
+  height: 36px !important;
+  margin-left: 4px !important;
+  margin-top: 4px !important;
+  font-size: 12.5px !important;
+}
+
+.marker-cluster-large div {
+  width: 42px !important;
+  height: 42px !important;
+  margin-left: 4px !important;
+  margin-top: 4px !important;
+  font-size: 13px !important;
+}
+
+.marker-cluster.has-visited {
+  background: rgba(182, 145, 64, 0.24) !important;
+}
+
+.marker-cluster.has-visited div {
+  border: 2px solid #DFBD6B !important;
+  box-shadow: 0 4px 12px rgba(16, 26, 46, 0.3), 0 0 0 1px rgba(216, 178, 94, 0.24);
+}
+
+.cluster-visited-badge {
+  position: absolute;
+  top: -8px;
+  right: -11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 21px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0D7D59 0%, #074F38 100%);
+  color: #FAF8F4;
+  border: 1.5px solid #F0D588;
+  font-size: 9.5px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 6px rgba(16, 26, 46, 0.34);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.cluster-visited-badge.is-pushpin {
+  background: linear-gradient(135deg, #C82D3F 0%, #861624 100%);
+  border-color: #F4DB95;
+}
+
+/* Mobile polish */
+@media (max-width: 768px) {
+  #map-top-controls {
+    top: calc(env(safe-area-inset-top, 0px) + 12px);
+    left: 12px;
+    right: 12px;
+    gap: 6px;
   }
-  </script>
-
-  <!-- Editorial Typography: Cormorant Garamond, Plus Jakarta Sans, IBM Plex Mono, Noto Serif TC, Noto Sans TC -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Cartographic Styles -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  .map-toolbar-divider { display: none; }
+  .map-pill-btn { height: 40px; }
+  #sidebar-toggle { width: 40px; height: 40px; }
+  .month-select-pill { height: 40px; }
+  .quick-pill { height: 34px; padding: 0 11px; font-size: 12px; }
+  .legend { bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); left: 12px; }
+  .map-style-switcher { bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); right: 12px; }
+}
+</style>
 </head>
 <body>
-  <div id="root"></div>
 
-  <noscript>
-    <main style="max-width:760px;margin:40px auto;padding:24px;font-family:Georgia,serif;line-height:1.7;color:#181614;">
-      <h1>Asia Luxury Atlas — 376 Michelin Key Hotels, Ryokans &amp; Seasonal Guides</h1>
-      <p>Explore 376 curated luxury hotels, resorts, and traditional ryokans across 12 Asian countries — Japan, Thailand, Indonesia, Vietnam, Singapore, South Korea, Taiwan, Malaysia, the Philippines, Cambodia, Laos, and Bhutan — with Michelin Keys, Amex Fine Hotels + Resorts (FHR), Chase The Edit filters, and bilingual (English &amp; Traditional Chinese) 12-month seasonal cultural guides.</p>
-      <p>Please enable JavaScript to view the interactive map, filter properties by travel month, and track your stays with your personal Asia Luxury Travel Passport.</p>
-    </main>
-  </noscript>
+<div id="app">
+  <div id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-header-top">
+        <h1><i class="fas fa-torii-gate"></i> <span id="app-title">Asia Luxury Map</span></h1>
+        <div class="header-actions">
+          <button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()" title="Toggle language">EN / 繁</button>
+          <button class="sidebar-close-mobile" onclick="closeSidebar()" aria-label="Close sidebar"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+      <div class="subtitle" id="app-subtitle">Hotels · Ryokans · Michelin Keys · FHR · Chase Edit</div>
+      <div class="account-bar" id="account-bar"></div>
+    </div>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
-  <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.20/leaflet-maplibre-gl.js"></script>
-  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script type="module" src="/src/main.tsx"></script>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="explore"><i class="fas fa-compass"></i> Explore</button>
+      <button class="tab-btn" data-tab="shortlist"><i class="fas fa-heart"></i> Shortlist <span class="badge" id="shortlist-count">0</span></button>
+      <button class="tab-btn" data-tab="stays"><i class="fas fa-suitcase"></i> Stays <span class="badge" id="stays-count">0</span></button>
+    </div>
+
+    <div class="tab-content active" id="tab-explore">
+      <div class="search-wrap">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="search-input" placeholder="Search hotels, ryokans, cities...">
+          <button class="search-clear" id="search-clear" title="Clear search"><i class="fas fa-times"></i></button>
+          <span class="search-kbd">/</span>
+        </div>
+      </div>
+      <div class="filters-scroll" id="filters-container"></div>
+      <div class="filter-footer">
+        <div class="result-count">Showing <span id="match-count">0</span> properties</div>
+        <button class="reset-btn" id="reset-btn"><i class="fas fa-undo"></i> Reset</button>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-shortlist">
+      <div class="shortlist-content" id="shortlist-content"></div>
+    </div>
+
+    <div class="tab-content" id="tab-stays">
+      <div class="shortlist-content" id="stays-content"></div>
+    </div>
+  </div>
+
+  <div id="sidebar-overlay"></div>
+
+  <div id="map-wrap">
+    <div id="map-top-controls">
+      <button id="sidebar-toggle" class="map-pill-btn" title="Toggle Sidebar"><i class="fas fa-chevron-left"></i></button>
+      <button id="list-toggle" class="map-pill-btn" title="Toggle List View"><i class="fas fa-list"></i> <span>List</span></button>
+      <span class="map-toolbar-divider" aria-hidden="true"></span>
+      <div class="month-select-pill" id="month-select-pill" title="Travel Month">
+        <i class="fas fa-calendar-alt"></i>
+        <select id="month-select" aria-label="Travel Month">
+          <option value="0">Any Month</option>
+          <option value="1">Jan</option><option value="2">Feb</option><option value="3">Mar</option>
+          <option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option>
+          <option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option>
+          <option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option>
+        </select>
+      </div>
+      <div class="quick-filters" id="quick-filters">
+        <button class="quick-pill" id="prime-month-pill" data-quick="prime-month" style="display:none;"><i class="fas fa-sun"></i> <span>3★ Prime</span></button>
+        <button class="quick-pill" data-quick="michelin-key"><i class="fas fa-key"></i> <span>Key</span></button>
+        <button class="quick-pill" data-quick="amex-fhr"><span>FHR</span></button>
+        <button class="quick-pill" data-quick="chase-edit"><span>Chase Edit</span></button>
+        <button class="quick-pill" data-quick="onsen"><i class="fas fa-hot-tub"></i> <span>Onsen</span></button>
+        <button class="quick-pill" data-quick="stayed"><i class="fas fa-check-circle"></i> <span>Stayed</span></button>
+        <button class="quick-pill inline-clear-pill" id="inline-clear-btn" style="display:none;"><i class="fas fa-times"></i> <span>Clear</span></button>
+      </div>
+    </div>
+
+    <div id="filter-bar" style="display:none;">
+      <div class="filter-bar-label"><i class="fas fa-filter"></i> Active Filters:</div>
+      <div class="filter-bar-chips" id="filter-bar-chips"></div>
+      <button class="filter-bar-clear" id="filter-bar-clear"><i class="fas fa-times"></i> Clear All</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div class="map-style-switcher" title="Map Style">
+      <i class="fas fa-layer-group"></i>
+      <select id="map-style-select" aria-label="Map Style">
+        <option value="liberty">Liberty Editorial (Default)</option>
+        <option value="positron">Positron (Minimal)</option>
+        <option value="bright">Bright (Classic)</option>
+        <option value="fiord">Fiord (Midnight Blue)</option>
+        <option value="satellite">Satellite</option>
+        <option value="esri">Esri Street</option>
+      </select>
+    </div>
+
+    <div class="legend" id="legend">
+      <h4 onclick="document.getElementById('legend').classList.toggle('expanded')">Pin Legend</h4>
+      <div class="legend-body">
+        <div class="legend-item"><div class="legend-dot visited is-pushpin" id="legend-visited-dot"><i class="fas fa-thumbtack" style="font-size:7px"></i></div> <span>Been There (Stayed)</span></div>
+        <div class="legend-item"><div class="legend-dot gold"><i class="fas fa-key" style="font-size:7px"></i></div> <span>Michelin Key</span></div>
+        <div class="legend-item"><div class="legend-dot navy"></div> <span>Amex FHR</span></div>
+        <div class="legend-item"><div class="legend-dot emerald"></div> <span>Chase The Edit</span></div>
+        <div class="legend-item"><div class="legend-dot purple"><i class="fas fa-star" style="font-size:7px"></i></div> <span>Multi-Program</span></div>
+        <div class="legend-item"><div class="legend-dot slate"></div> <span>Other Luxury</span></div>
+        <div class="legend-style-row">
+          <div class="legend-style-title" id="legend-style-title">Visited Pin Style</div>
+          <div class="pin-style-switch light" id="legend-pin-switch">
+            <button type="button" data-pin-style="pushpin" onclick="setVisitedPinStyle('pushpin')"><i class="fas fa-thumbtack"></i> <span>Pushpin</span></button>
+            <button type="button" data-pin-style="seal" onclick="setVisitedPinStyle('seal')"><i class="fas fa-check"></i> <span>Check Seal</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="list-overlay">
+  <div class="list-overlay-header">
+    <div class="list-overlay-title">
+      <i class="fas fa-list"></i> Property List
+      <span class="list-overlay-count" id="list-overlay-count">0 properties</span>
+    </div>
+    <div class="list-overlay-controls">
+      <select id="list-sort" class="list-sort-select">
+        <option value="name">Sort by Name</option>
+        <option value="country">Sort by Country</option>
+        <option value="michelinKeys">Sort by Michelin Keys</option>
+        <option value="city">Sort by City</option>
+        <option value="newest">Sort by Newest</option>
+        <option value="oldest">Sort by Oldest</option>
+        <option value="myRating">Sort by My Rating</option>
+      </select>
+      <button class="list-overlay-close" id="list-overlay-close"><i class="fas fa-times"></i></button>
+    </div>
+  </div>
+  <div class="list-overlay-body" id="list-overlay-body"></div>
+</div>
+
+<div id="detail-overlay"></div>
+<div id="detail-panel">
+  <button class="detail-close" id="detail-close"><i class="fas fa-times"></i></button>
+  <div class="detail-hero">
+    <div class="detail-hero-pattern"></div>
+    <div class="detail-hero-content">
+      <span class="type-badge" id="detail-type">Hotel</span>
+      <h2 id="detail-name"></h2>
+      <div class="location" id="detail-location"><i class="fas fa-map-marker-alt"></i> <span></span></div>
+    </div>
+  </div>
+  <div class="detail-body">
+    <div class="detail-badges" id="detail-badges"></div>
+    <div class="detail-meta" id="detail-meta"></div>
+    <div class="detail-highlight" id="detail-highlight"></div>
+    <div class="detail-seasonal" id="detail-seasonal" style="display:none;"></div>
+    <div class="detail-actions">
+      <button class="save-btn" id="detail-save"><i class="far fa-heart"></i> Save to Trip</button>
+      <a class="website-btn" id="detail-website" href="#" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Website</a>
+      <a class="website-btn" id="detail-gmaps" href="#" target="_blank" rel="noopener"><i class="fas fa-map-marked-alt"></i> Maps</a>
+    </div>
+    <div class="detail-stay-section" id="detail-stay-section">
+      <div class="detail-stay-header">
+        <button class="been-there-btn" id="detail-been-there"><i class="fas fa-suitcase"></i> Been There</button>
+      </div>
+      <div class="detail-rating" id="detail-rating" style="display:none;">
+        <span class="rating-label">Your Rating:</span>
+        <div class="star-rating" id="star-rating">
+          <i class="far fa-star" data-star="1"></i>
+          <i class="far fa-star" data-star="2"></i>
+          <i class="far fa-star" data-star="3"></i>
+          <i class="far fa-star" data-star="4"></i>
+          <i class="far fa-star" data-star="5"></i>
+        </div>
+        <span class="rating-text" id="rating-text"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="map-quick-menu" class="map-quick-menu" role="dialog" aria-hidden="true"></div>
+
+<div id="auth-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+  <div class="auth-modal">
+    <div class="auth-modal-hero">
+      <button type="button" class="auth-modal-close" id="auth-modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div class="auth-modal-crest" id="auth-modal-crest"><i class="fas fa-passport"></i></div>
+      <div class="auth-modal-kicker" id="auth-modal-kicker">Asia Luxury Passport</div>
+      <h3 class="auth-modal-title" id="auth-modal-title">Save Your Travel Passport</h3>
+    </div>
+    <div class="auth-modal-body">
+      <p class="auth-modal-desc" id="auth-modal-desc">Sign in with Google to keep your stays, ratings, and trip shortlist safely synced across all your devices.</p>
+      <div class="auth-modal-providers">
+        <button type="button" class="auth-modal-apple-btn" id="auth-modal-apple-btn" hidden>
+          <svg class="apple-logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></svg>
+          <span id="auth-modal-apple-label">Continue with Apple</span>
+        </button>
+        <button type="button" class="auth-modal-google-btn" id="auth-modal-google-btn">
+          <svg class="google-g-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+          <span id="auth-modal-google-label">Continue with Google</span>
+        </button>
+      </div>
+      <div class="auth-modal-error" id="auth-modal-error"></div>
+      <button type="button" class="auth-modal-guest-btn" id="auth-modal-guest-btn">Continue on this device only</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toast-msg"></span></div>
+<div class="passport-progress-toast" id="passport-progress-toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <main style="max-width:760px;margin:40px auto;padding:24px;font-family:'Plus Jakarta Sans','Noto Sans TC',sans-serif;line-height:1.6;color:#1A1F2B;">
+    <h1>Asia Luxury Hotels &amp; Resorts — Interactive Map</h1>
+    <p>Explore 376 curated luxury hotels, resorts, and traditional ryokans across 12 Asian countries — Japan, Thailand, Indonesia, Vietnam, Singapore, South Korea, Taiwan, Malaysia, the Philippines, Cambodia, Laos, and Bhutan — with Michelin Keys, Amex Fine Hotels + Resorts (FHR), Chase The Edit filters, and bilingual (English &amp; Traditional Chinese) 12-month seasonal cultural guides.</p>
+    <p>Please enable JavaScript to view the interactive map, filter properties by travel month, and track your stays with your personal Asia Luxury Travel Passport.</p>
+  </main>
+</noscript>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.20/leaflet-maplibre-gl.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script type="module" src="/src/firebaseCloud.ts"></script>
 </body>
 </html>

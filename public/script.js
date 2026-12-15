@@ -376,13 +376,20 @@ var map = L.map('map', {
 });
 
 var currentBaseLayers = [];
-var savedMapStyle = localStorage.getItem('asia-luxury-map-style-v2') || 'street';
+var rawSavedMapStyle = localStorage.getItem('asia-luxury-map-style-v2');
+var savedMapStyle = (!rawSavedMapStyle || rawSavedMapStyle === 'street' || rawSavedMapStyle === 'voyager' || rawSavedMapStyle === 'carto-light')
+  ? 'liberty'
+  : rawSavedMapStyle;
 
 function setMapStyle(styleKey) {
   currentBaseLayers.forEach(function(lyr) {
     if (map.hasLayer(lyr)) map.removeLayer(lyr);
   });
   currentBaseLayers = [];
+
+  if (styleKey === 'street' || styleKey === 'voyager' || styleKey === 'carto-light') {
+    styleKey = 'liberty';
+  }
 
   var vectorStyles = {
     liberty: 'https://tiles.openfreemap.org/styles/liberty',
@@ -401,7 +408,7 @@ function setMapStyle(styleKey) {
       localStorage.setItem('asia-luxury-map-style-v2', styleKey);
       return;
     } catch (err) {
-      styleKey = 'street';
+      styleKey = 'esri';
     }
   }
 
@@ -416,6 +423,7 @@ function setMapStyle(styleKey) {
     }).addTo(map);
     currentBaseLayers.push(sat, labels);
   } else {
+    styleKey = 'esri';
     var esriStreet = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
       attribution: 'Tiles &copy; Esri',
       maxZoom: 18
@@ -424,6 +432,14 @@ function setMapStyle(styleKey) {
   }
   localStorage.setItem('asia-luxury-map-style-v2', styleKey);
 }
+
+map.on('resize', function() {
+  currentBaseLayers.forEach(function(lyr) {
+    if (lyr && typeof lyr.getMaplibreMap === 'function') {
+      try { lyr.getMaplibreMap().resize(); } catch (e) {}
+    }
+  });
+});
 
 setMapStyle(savedMapStyle);
 var styleSelectEl = document.getElementById('map-style-select');
@@ -448,8 +464,9 @@ var markerClusterGroup = L.markerClusterGroup({
       if (m && m.propertyId && state.stays[m.propertyId]) visitedCount++;
     });
     var size = 'small';
-    if (count > 25) size = 'large';
-    else if (count > 9) size = 'medium';
+    var px = 38;
+    if (count > 25) { size = 'large'; px = 50; }
+    else if (count > 9) { size = 'medium'; px = 44; }
     var isPushpin = state.pinStyle === 'pushpin';
     var extraClass = '';
     if (visitedCount > 0) {
@@ -458,12 +475,12 @@ var markerClusterGroup = L.markerClusterGroup({
     }
     var badgeHTML = visitedCount > 0
       ? '<span class="cluster-visited-badge' + (isPushpin ? ' is-pushpin' : '') + '" title="' + visitedCount + ' visited">' +
-        (isPushpin ? '<i class="fas fa-thumbtack" style="font-size:7px;margin-right:2px;"></i>' : '\u2713') + visitedCount + '</span>'
+        (isPushpin ? '<i class="fas fa-thumbtack" style="font-size:7px;"></i>' : '\u2713') + visitedCount + '</span>'
       : '';
     return L.divIcon({
       html: '<div><span>' + count + '</span>' + badgeHTML + '</div>',
       className: 'marker-cluster marker-cluster-' + size + extraClass,
-      iconSize: L.point(34, 34)
+      iconSize: L.point(px, px)
     });
   }
 });
