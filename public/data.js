@@ -3417,7 +3417,7 @@ var asiaLuxuryProperties = [
     "website": "https://www.marriott.com/en-us/hotels/dpsxr-the-st-regis-bali-resort/overview/",
     "nameZh": "峇里島瑞吉度假村 (St. Regis Bali Resort)",
     "cityZh": "努沙杜瓦",
-    "highlightZh": "榮獲米其林一星鑰，座落努沙杜瓦純淨沙灘，提供經典私人管家服務與潟湖泳池別墅"
+    "highlightZh": "榮獲米其林一星鑰，座落努沙杜瓦純淨沙灘，提供經典私人管家服務與瀉湖泳池別墅"
   },
   {
     "id": 155,
@@ -4372,7 +4372,7 @@ var asiaLuxuryProperties = [
     "website": "https://all.accor.com/hotel/9078/index.en.shtml",
     "nameZh": "峇里島努沙杜瓦海灘索菲特度假村 (Sofitel Bali Nusa Dua Beach Resort)",
     "cityZh": "努沙杜瓦",
-    "highlightZh": "座落努沙杜瓦沙灘的法式優雅海濱度假村，設有多座潟湖泳池與寬敞庭園景觀"
+    "highlightZh": "座落努沙杜瓦沙灘的法式優雅海濱度假村，設有多座瀉湖泳池與寬敞庭園景觀"
   },
   {
     "id": 196,
@@ -6586,7 +6586,7 @@ var asiaLuxuryProperties = [
     "id": 297,
     "nameZh": "迪沙魯海岸安納塔拉度假村 (Anantara Desaru Coast Resort & Villas)",
     "cityZh": "柔佛迪沙魯海岸",
-    "highlightZh": "座落南海畔的馬來傳統風格海濱度假村，設有私密潟湖泳池別墅"
+    "highlightZh": "座落南中國海畔的馬來傳統風格海濱度假村，設有私密瀉湖泳池別墅"
   },
   {
     "name": "The St. Regis Langkawi",
@@ -8073,7 +8073,7 @@ var asiaLuxuryProperties = [
     "id": 358,
     "nameZh": "華欣安納塔拉度假村 (Anantara Hua Hin Resort)",
     "cityZh": "華欣",
-    "highlightZh": "榮獲米其林一星鑰的全球首家安納塔拉品牌發源地，由 Bill Bensley 以傳統泰式村落、蓮花潟湖與熱帶庭園精雕而成"
+    "highlightZh": "榮獲米其林一星鑰的全球首家安納塔拉品牌發源地，由 Bill Bensley 以傳統泰式村落、蓮花瀉湖與熱帶庭園精雕而成"
   },
   {
     "name": "Anantara Lawana Koh Samui Resort",
@@ -8361,7 +8361,7 @@ var asiaLuxuryProperties = [
     "id": 370,
     "nameZh": "拷叻德瓦頌海灘度假村 (Devasom Khao Lak Beach Resort & Villas)",
     "cityZh": "拷叻",
-    "highlightZh": "榮獲米其林一星鑰的拷叻潟湖海灘交會秘境，重現古南泰文明建築美學，坐擁 Takola 必比登推薦泰菜與絕美夕陽沙灘"
+    "highlightZh": "榮獲米其林一星鑰的拷叻瀉湖海灘交會秘境，重現古南泰文明建築美學，坐擁 Takola 必比登推薦泰菜與絕美夕陽沙灘"
   },
   {
     "name": "Garrya Tongsai Bay Samui",
@@ -8483,7 +8483,7 @@ var asiaLuxuryProperties = [
     "id": 375,
     "nameZh": "蘇美島金普頓基塔蕾度假酒店 (Kimpton Kitalay Samui)",
     "cityZh": "蘇美島",
-    "highlightZh": "榮獲米其林一星鑰的曾蒙海灘漁村風情奢華度假村，以巨型泳池潟湖、寵物友善精神、FishHouse 海鮮與社交時光聞名"
+    "highlightZh": "榮獲米其林一星鑰的曾蒙海灘漁村風情奢華度假村，以巨型泳池瀉湖、寵物友善精神、FishHouse 海鮮與社交時光聞名"
   },
   {
     "name": "Kimpton Maa-Lai Bangkok",
@@ -9018,7 +9018,7 @@ var asiaLuxuryProperties = [
     "id": 397,
     "nameZh": "普吉島悅榕莊 (Banyan Tree Phuket)",
     "cityZh": "普吉島",
-    "highlightZh": "全球悅榕莊品牌創始發源地，座落邦濤海灘樂古浪潟湖畔，以經典雙泳池隱私別墅、Saffron 泰菜與傳奇悅榕芳療聞名"
+    "highlightZh": "全球悅榕莊品牌創始發源地，座落邦濤海灘樂古浪瀉湖畔，以經典雙泳池隱私別墅、Saffron 泰菜與傳奇悅榕芳療聞名"
   },
   {
     "name": "Conrad Koh Samui",
@@ -9090,7 +9090,7 @@ var asiaLuxuryProperties = [
     "id": 400,
     "nameZh": "曼谷暹羅凱賓斯基酒店 (Siam Kempinski Hotel Bangkok)",
     "cityZh": "曼谷",
-    "highlightZh": "緊鄰暹羅百麗宮的都會渡假型五星宮殿，坐擁廣闊熱帶鹽水潟湖泳池、泳池直通客房與米其林一星 Sra Bua 泰菜"
+    "highlightZh": "緊鄰暹羅百麗宮的都會渡假型五星宮殿，坐擁廣闊熱帶鹽水瀉湖泳池、泳池直通客房與米其林一星 Sra Bua 泰菜"
   },
   {
     "name": "Sindhorn Kempinski Hotel Bangkok",

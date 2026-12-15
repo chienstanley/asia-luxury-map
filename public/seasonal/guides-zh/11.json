@@ -254,7 +254,7 @@
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
-      "ratingReason": "23～31°C高溫潮濕讓正午戶外步行較吃力，適合約4,000平方公尺室內養生中心與八間冷氣餐飲空間。",
+      "ratingReason": "23～31°C高溫潮濕讓正午戶外步行較吃力，適合約4,000平方公尺室內養生中心與八間空調餐飲空間。",
       "weather": {
         "tempMinC": 23,
         "tempMaxC": 31,
@@ -265,13 +265,13 @@
         "monsoon-risk",
         "culinary-peak"
       ],
-      "seasonalHighlights": "館內八間冷氣餐廳與酒吧提供多樣夏日選擇，自 Janu Mercato 冰涼義大利麵到 Janu Bar 晚間調酒皆可室內體驗。",
+      "seasonalHighlights": "館內八間空調餐廳與酒吧提供多樣夏日選擇，自 Janu Mercato 冰涼義大利麵到 Janu Bar 晚間調酒皆可室內體驗。",
       "oneTimeEvents": [
         {
           "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
           "startDate": "2027-04-29",
           "endDate": "2027-09-23",
-          "note": "於森美術館舉行的冷氣當代藝術展。"
+          "note": "於森美術館舉行的空調當代藝術展。"
         }
       ],
       "topActivities": [
@@ -322,7 +322,7 @@
         {
           "title": "Janu Bar 晚間調酒與週末 DJ",
           "scope": "on-property",
-          "detail": "日落後於冷氣酒廊享用手工調酒與音樂。"
+          "detail": "日落後於空調酒廊享用手工調酒與音樂。"
         }
       ],
       "insiderTip": "八月正午可利用直通神谷町站地下通道或酒店計程車往返市區。"

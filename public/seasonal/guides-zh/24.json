@@ -254,7 +254,7 @@
       "propertyStatus": "open",
       "visitRating": 1,
       "crowdLevel": "moderate",
-      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合冷氣中庭餐飲與搭乘山手線前往各區。",
+      "ratingReason": "23～31°C高溫潮濕讓正午步行較吃力，適合空調中庭餐飲與搭乘山手線前往各區。",
       "weather": {
         "tempMinC": 23,
         "tempMaxC": 31,
@@ -265,13 +265,13 @@
         "monsoon-risk",
         "culinary-peak"
       ],
-      "seasonalHighlights": "Rhythmos 與 Melodia 於七層樓冷氣中庭推出冰涼夏果聖代與熱帶下午茶，提供避暑去處。",
+      "seasonalHighlights": "Rhythmos 與 Melodia 於七層樓空調中庭推出冰涼夏果聖代與熱帶下午茶，提供避暑去處。",
       "oneTimeEvents": [
         {
           "title": "遊戲新規則：藝術、兒童與社會 (New Rules of Play: Art, Children, and Society)",
           "startDate": "2027-04-29",
           "endDate": "2027-09-23",
-          "note": "於森美術館舉行的冷氣當代藝術展。"
+          "note": "於森美術館舉行的空調當代藝術展。"
         }
       ],
       "topActivities": [
@@ -286,7 +286,7 @@
           "detail": "搭配冰涼白酒，享用現煎夏旬海鮮與和牛。"
         }
       ],
-      "insiderTip": "七月正午可利用品川站冷氣通道與山手線移動。"
+      "insiderTip": "七月正午可利用品川站空調通道與山手線移動。"
     },
     "8": {
       "monthName": "八月",

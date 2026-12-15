@@ -22,7 +22,7 @@
     9,
     12
   ],
-  "annualOverview": "規劃於恩納村佔地約40公頃海岸園區開幕，沖繩四季酒店（Four Seasons Resort Okinawa）將設有海濱客房、私人別墅與俯瞰東海的海灘俱樂部；截至2026年12月尚未正式開幕，未來營運後恩納海岸氣候以溫暖清爽的春秋兩季最為宜人，夏季則需留意颱風風險。",
+  "annualOverview": "規劃於恩納村佔地約40公頃海岸園區開幕，沖繩四季酒店（Four Seasons Resort Okinawa）將設有海濱客房、私人別墅與俯瞰東中國海的海灘俱樂部；截至2026年12月尚未正式開幕，未來營運後恩納海岸氣候以溫暖清爽的春秋兩季最為宜人，夏季則需留意颱風風險。",
   "months": {
     "1": {
       "monthName": "一月",
@@ -130,7 +130,7 @@
         "wildlife-nature",
         "wellness-retreat"
       ],
-      "seasonalHighlights": "恩納村由溫和冬日轉向早春海灘季，春潮清澈時可見東海沿岸珊瑚礁景致。",
+      "seasonalHighlights": "恩納村由溫和冬日轉向早春海灘季，春潮清澈時可見東中國海沿岸珊瑚礁景致。",
       "oneTimeEvents": [
         {
           "title": "琉球燈籠祭 (Ryukyu Lantern Festival)",
@@ -173,7 +173,7 @@
       "oneTimeEvents": [],
       "topActivities": [
         {
-          "title": "海灘俱樂部與東海休憩",
+          "title": "海灘俱樂部與東中國海休憩",
           "scope": "on-property",
           "detail": "於約40公頃海岸園區中享受溫暖春陽與海風。"
         },
@@ -242,7 +242,7 @@
           "detail": "把握六月下旬明亮陽光與約27°C海溫下水暢遊。"
         },
         {
-          "title": "Bios 之丘（Bios on the Hill）亞熱帶庭園",
+          "title": "名護菠蘿公園 (Bios on the Hill) 亞熱帶庭園",
           "scope": "nearby-cultural",
           "detail": "距恩納車程約15分鐘，乘船遊覽林蔭湖泊與蘭花園。"
         }
@@ -276,7 +276,7 @@
         {
           "title": "夕陽海灘俱樂部小酌",
           "scope": "on-property",
-          "detail": "於傍晚海風中欣賞東海落日餘暉。"
+          "detail": "於傍晚海風中欣賞東中國海落日餘暉。"
         }
       ],
       "insiderTip": "盛夏高溫期間，附設遮蔭戶外空間與私人戲水池的別墅會更為舒適。"
@@ -379,7 +379,7 @@
         {
           "title": "夕陽海岸餐飲",
           "scope": "on-property",
-          "detail": "於溫和十月海風中俯瞰東海享用戶外晚餐。"
+          "detail": "於溫和十月海風中俯瞰東中國海享用戶外晚餐。"
         }
       ],
       "insiderTip": "度假村於2027年開幕後，十月是結合溫暖下海與舒適海濱度假的亮眼月份。"
